@@ -1,7 +1,5 @@
 {
   "published": {
-    "4a9dff4d2cc6af37fbb2843b2c52ee71d8f6ef72f9f41ffb862af4c3a2b249f5": 1793379905,
-    "dda11676d8425af2be929c39c40ce462759b8e63fe2350c6c46e3f9524668f42": 1793380639,
     "87f9be010c3621525d5f123a460c1f62ae40a3940db7c534bc1cc34d24e11874": 1793382797,
     "a2d493270c1512794920cc8634e0d3d88b80966f0b246b5b5cd336535eaa4c73": 1793383992,
     "c720a734c8f02e7fbdaf8be5dc566105266e69c4bade501d51d1fe359e5157a8": 1793385664,
@@ -1374,30 +1372,30 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1795971898.3935435,
+    "last_start_ts": 1795973366.5837607,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1795971898.3935435,
-    "last_success_ts": 1795971898.3935435,
-    "last_candidates": 12,
+    "last_run_ts": 1795973366.5837607,
+    "last_success_ts": 1795973366.5837607,
+    "last_candidates": 11,
     "last_published": 0,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1795971936.4567273
+      "disabled_until": 1795977014.5068395,
+      "reason": "The read operation timed out",
+      "updated_at": 1795973414.5068424
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1795971660.3960056
+      "disabled_until": 1795977017.9970503,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1795973417.9970522
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1795971660.3960056
+      "disabled_until": 1796059839.5458539,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1795973439.5458562
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1405,9 +1403,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1795971660.3960056
+      "disabled_until": 1795977038.6788027,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1795973438.6788049
     }
   },
   "stories": {
@@ -1701,136 +1699,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1795760940,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "admission_blocked_published_key",
-      "searched": true,
-      "duration_sec": 34.93,
-      "candidates": 10,
-      "queue_before": 0,
-      "queue_after": 0,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 6,
-        "known_recent": 1,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 3,
-        "added": 0,
-        "candidate_count": 10,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.0,
-          "bonus_total": 42.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходим немедленный пересмотр протоколов безопасности при внедрении автономных ИИ-агентов в бизнес-процессы.",
-            "title": "Anthropic research reveals AI agent sandbox security risks - Tech Wire Asia",
-            "final_score": 70.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 55,
-        "raw_items": 498,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": -1,
-          "Hugging Face": 0,
-          "Ars Technica": 0,
-          "Habr AI/News": 34,
-          "CNews": 6,
-          "Euronews": 14
-        },
-        "score_filtered": 466,
-        "quality_filtered": 19,
-        "story_dedup": 3,
-        "candidates": 10,
-        "candidate_rate": 0.0226,
-        "score_buckets": {
-          "0–39": 441,
-          "40–49": 42,
-          "50–59": 15,
-          "60–69": 0,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 1,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1795761680,
       "status": "OK",
@@ -24719,10 +24587,136 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1795973366,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 72.99,
+      "candidates": 11,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 10,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 0,
+        "candidate_count": 11,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 61,
+        "raw_items": 706,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 20
+        },
+        "score_filtered": 669,
+        "quality_filtered": 18,
+        "story_dedup": 8,
+        "candidates": 11,
+        "candidate_rate": 0.0171,
+        "score_buckets": {
+          "0–39": 643,
+          "40–49": 42,
+          "50–59": 19,
+          "60–69": 1,
+          "70–79": 1,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 4,
+        "blocked": 4,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1795971898.3935435,
+  "last_search_ts": 1795973366.5837607,
   "last_publish_ts": 1795971662.4089036,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
