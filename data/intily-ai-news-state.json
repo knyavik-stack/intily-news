@@ -1,6 +1,5 @@
 {
   "published": {
-    "6fe1b8baedd9c75a052b2181a2acb74cb3620a248762799591adeffdbd475fc6": 1793362627,
     "09436635f4eb7b6c15122ea9c2570ecad6de61c0510282c18a14228a5beaee44": 1793363103,
     "81d1da808798407b522142aa8183a80f53687a6efc71359aff160a39af7cdbc2": 1793363594,
     "a4f008eeae94e5edbc7cdd7ef80f89fcf6e3231bd5ad40a90b052c571dbd88a8": 1793363835,
@@ -1423,30 +1422,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1795954364.7868898,
+    "last_start_ts": 1795955076.9360278,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1795954364.7868898,
-    "last_success_ts": 1795954364.7868898,
-    "last_candidates": 0,
-    "last_published": 1,
+    "last_run_ts": 1795955076.9360278,
+    "last_success_ts": 1795955076.9360278,
+    "last_candidates": 8,
+    "last_published": 0,
     "queue_size": 1
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1795954364.7849321
+      "disabled_until": 1795958720.1013741,
+      "reason": "The read operation timed out",
+      "updated_at": 1795955120.1013772
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1795953879.6340659
+      "disabled_until": 1795958722.229634,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1795955122.2296362
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1795953879.6340659
+      "disabled_until": 1796041528.6765673,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1795955128.6765695
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1454,9 +1453,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1795953879.6340659
+      "disabled_until": 1795958727.4375973,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1795955127.437599
     }
   },
   "stories": {
@@ -1743,132 +1742,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1795703341,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": true,
-      "duration_sec": 58.57,
-      "candidates": 31,
-      "queue_before": 17,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 8,
-        "known_recent": 8,
-        "already_queued": 9,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 6,
-        "candidate_count": 31,
-        "admission_rate": 19.35,
-        "dominant_block": "already_queued",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 60,
-        "query_errors": 4,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 190,
-        "raw_items": 1153,
-        "source_counts": {
-          "TechCrunch AI": 0,
-          "VentureBeat AI": -1,
-          "The Verge AI": 1,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 2,
-          "Ars Technica": 2,
-          "Habr AI/News": 40,
-          "CNews": 95,
-          "Euronews": 50
-        },
-        "score_filtered": 1070,
-        "quality_filtered": 45,
-        "story_dedup": 7,
-        "candidates": 31,
-        "candidate_rate": 0.0322,
-        "score_buckets": {
-          "0–39": 1007,
-          "40–49": 103,
-          "50–59": 37,
-          "60–69": 6,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 3,
-          "6": 2,
-          "7": 9,
-          "8": 2,
-          "9": 1,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GROQ",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": null,
-        "failovers": 0,
-        "failures": 4,
-        "blocked": 4,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1795703592,
       "status": "OK",
@@ -23945,10 +23818,136 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1795955076,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": true,
+      "duration_sec": 51.75,
+      "candidates": 8,
+      "queue_before": 1,
+      "queue_after": 1,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 7,
+        "known_recent": 0,
+        "already_queued": 1,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 8,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 54,
+        "raw_items": 463,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 14
+        },
+        "score_filtered": 443,
+        "quality_filtered": 11,
+        "story_dedup": 1,
+        "candidates": 8,
+        "candidate_rate": 0.0196,
+        "score_buckets": {
+          "0–39": 432,
+          "40–49": 21,
+          "50–59": 7,
+          "60–69": 3,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 1,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 4,
+        "blocked": 4,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1795953881.3678784,
+  "last_search_ts": 1795955076.9360278,
   "last_publish_ts": 1795954364.7868898,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
