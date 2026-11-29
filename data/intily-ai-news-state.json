@@ -1383,29 +1383,293 @@
     "0802cb83e747213953b899eca521401a15f46eb89ff642e1648c3269a57b0164": 1795890546,
     "567ab8532427ec55c7fc19f1b5dd6c2581812d8019819c33aea41e9d23356729": 1795890789,
     "d7cfd9338fa8c351fe39143ced9ac6bb26dbc4737a2a427b0e47df0ae17c94c3": 1795891984,
-    "32f70b03cd2b6c246652696257decc6ab529960de400dabc781957a7e47abff1": 1795894629
+    "32f70b03cd2b6c246652696257decc6ab529960de400dabc781957a7e47abff1": 1795894629,
+    "44e4b895522a28319d6189d4f83ef5837acbb778727730c768632985520c2250": 1795928444
   },
   "known": {
-    "567ab8532427ec55c7fc19f1b5dd6c2581812d8019819c33aea41e9d23356729": 1795890546.467666,
-    "d7cfd9338fa8c351fe39143ced9ac6bb26dbc4737a2a427b0e47df0ae17c94c3": 1795891984.8241184,
-    "32f70b03cd2b6c246652696257decc6ab529960de400dabc781957a7e47abff1": 1795892225.1313512
+    "44e4b895522a28319d6189d4f83ef5837acbb778727730c768632985520c2250": 1795928444.7437005,
+    "9c40e3869b42bd153ebdd4ab990cd0c29d9b3f05d2fe7bb9d1864d4d2f8da9df": 1795928444.7437005,
+    "c2c8083f963270fee89332a39b45b2fa8f8f6fe6c935921a48b416aa7aa1bec3": 1795928444.7437005,
+    "02428d509b02d27f05479b616cd5360f0f92a743f7efc34479a74df1abc42a0c": 1795928444.7437005,
+    "5e96aacc7d6c2d70d093330f1fe53561d17aeebd51edb7d6dbe61a955a79e4f3": 1795928444.7437005,
+    "4b962b8f180b0fb2f28a62778945ac9b46b122eb6b39f73e57ebca368a068564": 1795928444.7437005,
+    "6c6e55860d0d620ec9814877a190cdbf71a67e9d5a5c093cfe80f8376f6a5608": 1795928444.7437005,
+    "d8a950d2590a669c351c5e6a86dc3044640f39cb39ed9507cf41bfc3d1a6e575": 1795928444.7437005
   },
-  "queue": [],
+  "queue": [
+    {
+      "region": "RUSSIA",
+      "title": "Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз",
+      "link": "https://habr.com/ru/articles/1113634/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113634",
+      "desc": "Однажды утром Claude Code не ответил на первый же запрос. Вместо ответа пришло вежливое This organization has been disabled , а в почте — письмо от Anthropic’s Safeguards Team: «An internal investigation of suspicious signals associated with your account indicates a violation of our Usage Policy. As a result, we have revoked your access to Claude». Подписку Max за 200 долларов я продлил за шесть дней до этого. Это были самые дорогие шесть дней в моей жизни разработчика. Первым подозреваемым стал кот, который спал на клавиатуре, но он ни при чём. Правил я не нарушал. Живу и работаю в стране, где Claude доступен официально, но много езжу: роуминг, гостиничный Wi-Fi, иногда VPN в публичных сетях. Видимо, этого хватило. Подал апелляцию и через девять дней получил шаблонный отказ. Позлился и полез разбираться, как всё это устроено. В статье расскажу, куда на самом деле ходит Claude Code (с таблицей, скриптом для проверки и замером), почему ANTHROPIC_BASE_URL перенаправляет меньше, чем кажется, как должен быть устроен шлюз, через который весь трафик уходит из одного места, и где у такого шлюза граница доверия. Клиентская часть открыта на GitHub, серверную опишу схемами и словами. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1795899055.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 9.0,
+        "event_concreteness": 16.5,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 50.5,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 74.5
+      },
+      "base_score": 50.5,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 74.5,
+      "key": "9c40e3869b42bd153ebdd4ab990cd0c29d9b3f05d2fe7bb9d1864d4d2f8da9df",
+      "importance": 74.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "models"
+      ],
+      "audience_score": 8.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP‑приложению",
+      "link": "https://habr.com/ru/articles/1113612/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113612",
+      "desc": "Практически все сегодня понимают как AI-модели обрабатывают информацию, генерируют ответы и взаимодействуют с приложениями через API. Однако возможности AI становятся гораздо интереснее, когда модели могут использовать внешние инструменты, получать данные из других систем и выполнять реальные действия. Представим, что у нас есть AI-ассистент, встроенный в интернет-магазин. Пользователь может задавать ему вопросы: Читать далее",
+      "source": "Habr AI/News",
+      "time": 1795895926.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 11.0,
+        "event_concreteness": 11.5,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 49.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 49.0
+      },
+      "base_score": 49.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 49.0,
+      "key": "c2c8083f963270fee89332a39b45b2fa8f8f6fe6c935921a48b416aa7aa1bec3",
+      "importance": 49.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "models",
+        "tools"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "WORLD",
+      "title": "Global Privacy Assembly affirms AI agents must follow existing privacy law - Superpower Daily",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDF1bzBRWGNXckFzSDAyU0gwN213andiSHNVZDd0Q0prT0swVWRMOVR1MElxZGNuQnZiUTNnaGtWenRxS2lZTkMxN09Ua2M5WF9FXzU0OXFPcklWMEU4dFB6UllzUDVxUGdRaHdLaEx3NmtJeVBWajRVUllOTlpfR1RoZER6c3hWN0dZWllyemdTVnQ0QkVaLUZCMjB0NzU1YXJnMTdiQm9rcngy?oc=5",
+      "desc": "Global Privacy Assembly affirms AI agents must follow existing privacy law Superpower Daily",
+      "source": "Superpower Daily",
+      "time": 1795913340.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 10.0,
+        "event_concreteness": 14.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 45.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 45.5
+      },
+      "base_score": 45.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 45.5,
+      "key": "02428d509b02d27f05479b616cd5360f0f92a743f7efc34479a74df1abc42a0c",
+      "importance": 45.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents",
+        "security_regulation"
+      ],
+      "audience_score": null,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
+      "title": "Swarms of 1,000 Autonomous AI Agents Probe Enterprise Perimeters While Defenders Race to Patch Human-Made Flaws + Video - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5WSmRFWVhqQ24taDJIVWZHTGxvblJIU0FsT3ZpMXRwYWRTVVNuaTZDZGZXd2Y2cFhXVnY0?oc=5",
+      "desc": "Swarms of 1,000 Autonomous AI Agents Probe Enterprise Perimeters While Defenders Race to Patch Human-Made Flaws + Video Howl.Link",
+      "source": "Howl.Link",
+      "time": 1795911293.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 7.0,
+        "event_concreteness": 12.5,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 2.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 45.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 45.0
+      },
+      "base_score": 45.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 45.0,
+      "key": "5e96aacc7d6c2d70d093330f1fe53561d17aeebd51edb7d6dbe61a955a79e4f3",
+      "importance": 45.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents",
+        "business",
+        "security_regulation"
+      ],
+      "audience_score": null,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
+      "title": "“AI Rally Hit by Midterm Election Shock and Nvidia Setback” Fed Warns of Risks From Debt-Linked Investments - https://economy.ac/",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZS3hoMlMwUU14U05tZ25sYU5wb0Q0VlpNU04tajNXSXFiSGhhY1JUM0ZVU3pPY29OOHNpeTlBY1k1UzFKYkl4Yk1FU3dESDUtdEczNlZoOA?oc=5",
+      "desc": "“AI Rally Hit by Midterm Election Shock and Nvidia Setback” Fed Warns of Risks From Debt-Linked Investments https://economy.ac/",
+      "source": "https://economy.ac/",
+      "time": 1795920744.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 8.0,
+        "event_concreteness": 12.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 2.0,
+        "freshness": 1.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 42.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 42.0
+      },
+      "base_score": 42.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 42.0,
+      "key": "4b962b8f180b0fb2f28a62778945ac9b46b122eb6b39f73e57ebca368a068564",
+      "importance": 42.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "business",
+        "chips"
+      ],
+      "audience_score": null,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
+      "title": "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock. - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPVjhFV25qTkx1YnVKRXoxY0lKZkNWZWhtd3JUZ3VnRUlsZkNiNkpIOThmVFVqbnBjczgxVnY3TnQ2Z0FRcWMtRUQ2LTE2X0hnaXZVcHBVMm9mU0lyZEhMMV9KaDRCNnhYSEtVWkxQQ21vaGVtYVVHbFAyQTB5YklzbnA0eTJ4eWotSUJnaFZYTnVDN1lQUDVleWVSRjFnMjRfbnZjVHFmckZ5LUpIU25LUmFPQUhxOF9SbFN3cVdRMnAwbTNWUUI1RFlpZjVCQkFwWXRlTlZWUW1GS04wMGJNR2h4MVBuTWg0NzFKYkRCcXN3UTZMYmRWUUpFYmpWRDdLVlFIazQyaVdjUQ?oc=5",
+      "desc": "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock. Barchart.com",
+      "source": "Barchart.com",
+      "time": 1795895740.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 9.0,
+        "event_concreteness": 13.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 2.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 42.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 42.0
+      },
+      "base_score": 42.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 42.0,
+      "key": "6c6e55860d0d620ec9814877a190cdbf71a67e9d5a5c093cfe80f8376f6a5608",
+      "importance": 42.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "chips"
+      ],
+      "audience_score": null,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
+      "title": "Amazon Agrees to Acquire Decart AI Technology in Deal Reportedly Valued at $7.5 Billion - inkl",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnc1S2lEaGwwc1BLSDVDV19qZ2VWYURiYWtRQ2RFQzVXRDAyZV91NHVZa19xX2xncjdMT2FleGtKNk1sNng4VmNFaGxnM0FtQ3RWMEtyaXFPS1l2OUdDMWE0eFBqcVUtTmVXT3l3ZTBEUG9ZLVY3ZVdxTXUxdl9QWVYxMWJrUWtBUXBOaXV3UkVucmVlUWlWdUptNU4xY3d3VVEwZFdlcmVNNU1ZY0FNS3V3?oc=5",
+      "desc": "Amazon Agrees to Acquire Decart AI Technology in Deal Reportedly Valued at $7.5 Billion inkl",
+      "source": "inkl",
+      "time": 1795901356.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 9.0,
+        "event_concreteness": 13.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 41.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 41.0
+      },
+      "base_score": 41.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 41.0,
+      "key": "d8a950d2590a669c351c5e6a86dc3044640f39cb39ed9507cf41bfc3d1a6e575",
+      "importance": 41.0,
+      "editorial_value": 50.0,
+      "topics": [],
+      "audience_score": null,
+      "tier": "A"
+    }
+  ],
   "health": {
-    "last_start_ts": 1795895799.9330509,
+    "last_start_ts": 1795928444.7437005,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1795895799.9330509,
-    "last_success_ts": 1795895799.9330509,
-    "last_candidates": 16,
-    "last_published": 0,
-    "queue_size": 0
+    "last_run_ts": 1795928444.7437005,
+    "last_success_ts": 1795928444.7437005,
+    "last_candidates": 11,
+    "last_published": 1,
+    "queue_size": 7
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1795895831.0541968
+      "updated_at": 1795928480.6103058
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1666,11 +1930,17 @@
       "desc": "Сбербанк в 2027 году запустит ИИ-продукты, которые смогут брать на себя задачи человека от начала до конца prospect.com.ru",
       "source": "prospect.com.ru",
       "region": "RUSSIA"
+    },
+    "44e4b895522a28319d6189d4f83ef5837acbb778727730c768632985520c2250": {
+      "time": 1795928444,
+      "title": "Модель уровня Qwen 27B, но быстрее в 4 раза: почему все тестируют Inkling 2 Mini",
+      "desc": "20 ноября случилось то, из-за чего я реально отложил все дела: Thinking Machines Lab, компания бывшего технического директора OpenAI Миры Мурати выпустила Inkling 2 Mini . Открытые веса, лицензия Apache 2.0, 26,4 млрд параметров – и всё это помещается в MacBook с 32 ГБ памяти . Работает офлайн. Поэтому я полез в бенчмарки, карточку модели, треды, посмотрел, что нагоняли тестеры на своих видеокартах и даже на iPhone, и собрал всё в один разбор. По факту – первая по-настоящему массовая looped-архитектура , которая показывает уровень флагманских открытых моделей 27B-класса, весит около 20 ГБ и запускается на ноутбуке. Ниже – подробный разбор: как устроен цикл внутри модели, что она реально показывает в бенчмарках, почему сообщество бегает вокруг неё с секундомером и как запусить её у себя. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "RUSSIA",
@@ -1688,97 +1958,10 @@
     "RUSSIA",
     "RUSSIA",
     "WORLD",
+    "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1795686029,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 7.55,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 17,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://habr.com/ru/companies/timeweb/articles/1095876/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1095876",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 8.0,
-          "bonus_total": 48.0,
-          "max_score": 9.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 9.0,
-            "bonus": 27.0,
-            "reason": "Позволяет избежать критических финансовых ошибок при выборе инфраструктуры для AI-продуктов.",
-            "title": "Локальные LLM на своем сервере: что выбрать и как посчитать экономику",
-            "final_score": 74.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 5,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1795686303,
       "status": "OK",
@@ -23496,11 +23679,151 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1795928444,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 37.02,
+      "candidates": 11,
+      "queue_before": 0,
+      "queue_after": 7,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 3,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 8,
+        "candidate_count": 11,
+        "admission_rate": 72.73,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/articles/1113634/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113634",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.0,
+          "bonus_total": 48.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Необходимость внедрения прокси-шлюза для предотвращения внезапной потери доступа к рабочим AI-инструментам.",
+            "title": "Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз",
+            "final_score": 74.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 6,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 49,
+        "query_errors": 15,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 26,
+        "raw_items": 271,
+        "source_counts": {
+          "TechCrunch AI": 2,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 20,
+          "CNews": 0,
+          "Euronews": 3
+        },
+        "score_filtered": 255,
+        "quality_filtered": 1,
+        "story_dedup": 4,
+        "candidates": 11,
+        "candidate_rate": 0.0449,
+        "score_buckets": {
+          "0–39": 243,
+          "40–49": 13,
+          "50–59": 13,
+          "60–69": 2,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1795895799.9330509,
-  "last_publish_ts": 1795894629.292173,
+  "last_search_ts": 1795928444.7437005,
+  "last_publish_ts": 1795928444.7437005,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
