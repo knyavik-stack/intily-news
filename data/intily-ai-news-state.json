@@ -1,6 +1,5 @@
 {
   "published": {
-    "20d642ce9d65b675224241814369cf78a05ce604c58ac5ef8d65c4aadf02f172": 1793387844,
     "8324c01b0b73708981c264348425caa0265fbc01ec60820343d3e6ef9bf6ba48": 1793389027,
     "19a45ded516d91c074b09b917d9d9765e09f5d12f04020ce9b1458bf09520a54": 1793389986,
     "71545c616bbfd482897bac9b19de8b0e577a142314055b5b02f89d61ce6aaa21": 1793424066,
@@ -1408,34 +1407,38 @@
         "security_regulation"
       ],
       "audience_score": 7.0,
-      "tier": "A"
+      "tier": "A",
+      "last_failed_at": 1795980063,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1795980363
     }
   ],
   "health": {
-    "last_start_ts": 1795979827.3362126,
+    "last_start_ts": 1795980063.462155,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1795979827.3362126,
-    "last_success_ts": 1795979827.3362126,
-    "last_candidates": 0,
-    "last_published": 1,
+    "last_run_ts": 1795980063.462155,
+    "last_success_ts": 1795980063.462155,
+    "last_candidates": 13,
+    "last_published": 0,
     "queue_size": 1
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1795979827.3342216
+      "disabled_until": 1795983718.7497666,
+      "reason": "The read operation timed out",
+      "updated_at": 1795980118.7497697
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1795978864.7939155
+      "disabled_until": 1795983721.951466,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1795980121.951468
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1795978864.7939155
+      "disabled_until": 1796066529.841493,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1795980129.8414948
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1443,9 +1446,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1795978864.7939155
+      "disabled_until": 1795983728.9450855,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1795980128.9450872
     }
   },
   "stories": {
@@ -1732,96 +1735,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1795769346,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 20.95,
-      "candidates": 0,
-      "queue_before": 8,
-      "queue_after": 7,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "html_img": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "html_img",
-            "source_url": "https://vk.company/ru/press/releases/12535/",
-            "image_url": "https://corp.vkcdn.ru/media_s3/corp-site-prod/public_mixed_content/media/2026/11/27/image-20261127100031-1.jpeg",
-            "width": 1200,
-            "height": 697,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 6.0,
-          "bonus_total": 54.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Позволяет внедрить автоматизацию обработки почты в бизнес-процессы через стандартный протокол.",
-            "title": "Mail запустил MCP-сервер для ИИ-агентов - vk.company",
-            "final_score": 65.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1795769589,
       "status": "OK",
@@ -24781,10 +24694,144 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1795980063,
+      "status": "OK",
+      "business_result": "PUBLISH_FAILED",
+      "business_reason": "all_attempted_items_failed",
+      "searched": true,
+      "duration_sec": 66.39,
+      "candidates": 13,
+      "queue_before": 1,
+      "queue_after": 1,
+      "published": 0,
+      "publish_attempts": 1,
+      "item_failures": 1,
+      "admission": {
+        "published_key": 12,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 0,
+        "candidate_count": 13,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.5,
+          "bonus_total": 45.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Внедрение MCP критически снижает затраты на интеграцию инструментов в ИИ-агентов, что требует пересмотра архитектуры текущих решений.",
+            "title": "MCP-серверы в Claude, Codex и OpenCode: сравниваем подключение",
+            "final_score": 74.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 52,
+        "query_errors": 12,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 56,
+        "raw_items": 613,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 14
+        },
+        "score_filtered": 572,
+        "quality_filtered": 20,
+        "story_dedup": 8,
+        "candidates": 13,
+        "candidate_rate": 0.0233,
+        "score_buckets": {
+          "0–39": 550,
+          "40–49": 41,
+          "50–59": 20,
+          "60–69": 1,
+          "70–79": 1,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 1,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI",
+          "GEMINI",
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 4,
+        "blocked": 4,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1795979584.2440217,
+  "last_search_ts": 1795980063.462155,
   "last_publish_ts": 1795979827.3362126,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
