@@ -1,7 +1,5 @@
 {
   "published": {
-    "aefec4e8d6433df413b30133b65e4a51a373b4efa5bae45d5fea322651aae59b": 1793377505,
-    "987f41aa911ad510eef64ddc795edb7066aa5d9a380f300537bef1dbcb91514c": 1793377748,
     "4ef6625d1122bf16cee52ec4ee47f9074f3b52d7b38452c2806b1a9b41b8022f": 1793379189,
     "4a9dff4d2cc6af37fbb2843b2c52ee71d8f6ef72f9f41ffb862af4c3a2b249f5": 1793379905,
     "dda11676d8425af2be929c39c40ce462759b8e63fe2350c6c46e3f9524668f42": 1793380639,
@@ -1367,38 +1365,39 @@
     "ce780ba7db6809283099c9630bb7df8cec5662fb1518f8b14649848af2d40d71": 1795964241,
     "dffba39d1e13f7926da44965200475239437d303419af39229a3c629934b971e": 1795965659,
     "e0874cee650e074d592a4bf344470ffe63c376f826f426b2732c177b8158293f": 1795966382,
-    "10c558d048d6684cdb4e03390a757bf673defb3d29de35d9348349503cff4481": 1795967104
+    "10c558d048d6684cdb4e03390a757bf673defb3d29de35d9348349503cff4481": 1795967104,
+    "35c0d8027b36cd5805df552d42ce1b9f23aeb2872c1b4a606adc081107b098b5": 1795970461
   },
   "known": {
-    "dffba39d1e13f7926da44965200475239437d303419af39229a3c629934b971e": 1795964464.0667722,
-    "10c558d048d6684cdb4e03390a757bf673defb3d29de35d9348349503cff4481": 1795966382.3132758
+    "10c558d048d6684cdb4e03390a757bf673defb3d29de35d9348349503cff4481": 1795966382.3132758,
+    "35c0d8027b36cd5805df552d42ce1b9f23aeb2872c1b4a606adc081107b098b5": 1795970461.3465972
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1795969022.991264,
+    "last_start_ts": 1795970461.3465972,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1795969022.991264,
-    "last_success_ts": 1795969022.991264,
-    "last_candidates": 12,
-    "last_published": 0,
+    "last_run_ts": 1795970461.3465972,
+    "last_success_ts": 1795970461.3465972,
+    "last_candidates": 11,
+    "last_published": 1,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1795972414.1077476,
-      "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1795968814.10775
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1795970506.3357017
     },
     "GROQ": {
-      "disabled_until": 1795972416.1592453,
-      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1795968816.1592476
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1795970461.2582645
     },
     "OPENAI": {
-      "disabled_until": 1796055462.717805,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1795969062.7178068
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1795970461.2582645
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1406,9 +1405,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1795972661.9751227,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1795969061.9751248
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1795970461.2582645
     }
   },
   "stories": {
@@ -1663,10 +1662,16 @@
       "desc": "Итоги недели: принятие закона о криптовалютах в Украине и возвращение Хуанга в Nvidia ForkLog",
       "source": "ForkLog",
       "region": "RUSSIA"
+    },
+    "35c0d8027b36cd5805df552d42ce1b9f23aeb2872c1b4a606adc081107b098b5": {
+      "time": 1795970461,
+      "title": "Google DeepMind chief credits AI betterment for faster Gemini releases - The News International",
+      "desc": "Google DeepMind chief credits AI betterment for faster Gemini releases The News International",
+      "source": "The News International",
+      "region": "WORLD"
     }
   },
   "publication_regions": [
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "RUSSIA",
@@ -1685,99 +1690,10 @@
     "WORLD",
     "WORLD",
     "RUSSIA",
-    "RUSSIA"
+    "RUSSIA",
+    "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1795759501,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 8.62,
-      "candidates": 0,
-      "queue_before": 2,
-      "queue_after": 1,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://cryptobriefing.com/amazon-study-llms-improve-agent-harnesses/",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 7.0,
-          "bonus_total": 21.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Понимание лимитов автономности помогает реалистично планировать затраты на разработку и поддержку AI-систем.",
-            "title": "Amazon study finds AI models can build agent harnesses but struggle to improve them - Crypto Briefing",
-            "final_score": 63.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1795759746,
       "status": "OK",
@@ -24672,11 +24588,153 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1795970461,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 46.67,
+      "candidates": 11,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 9,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 1,
+        "candidate_count": 11,
+        "admission_rate": 9.09,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://www.thenews.com.pk/amp/1425674-google-deepmind-chief-credits-ai-self-improvement-for-faster-gemini-releases",
+            "image_url": "https://www.thenews.com.pk/assets/uploads/2026-11-29/1425674_092300_updates.jpg",
+            "width": 1200,
+            "height": 686,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 7.67,
+          "bonus_total": 69.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Ускорение цикла обновлений Gemini требует от бизнеса пересмотра стратегии интеграции и адаптации к быстро меняющимся API.",
+            "title": "Google DeepMind chief credits AI betterment for faster Gemini releases - The News International",
+            "final_score": 68.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 60,
+        "query_errors": 4,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 60,
+        "raw_items": 715,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 19
+        },
+        "score_filtered": 683,
+        "quality_filtered": 13,
+        "story_dedup": 8,
+        "candidates": 11,
+        "candidate_rate": 0.0168,
+        "score_buckets": {
+          "0–39": 662,
+          "40–49": 33,
+          "50–59": 18,
+          "60–69": 1,
+          "70–79": 1,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI",
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 3,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1795969022.991264,
-  "last_publish_ts": 1795967104.4524364,
+  "last_search_ts": 1795970461.3465972,
+  "last_publish_ts": 1795970461.3465972,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
