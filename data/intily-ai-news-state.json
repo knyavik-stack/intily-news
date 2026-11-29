@@ -1370,40 +1370,41 @@
     "710e81d70ec15636d8df8d6dd78ba395ae95cd2afc4d2b4f949856909996fa44": 1795958210,
     "748691f58b60ee8d4b97d59ec0782fa1bcc55bbb1632ba38dd330d9117d46c4a": 1795959636,
     "7d4a4871ab648610b977f7bbf5dda795291bef59f14be5bc0c68a2c2dfe7492c": 1795960387,
-    "4a0bff60423d6de5dbfe38b00bd57ebdd2c3bbcd522ef281a3206008a600fdf1": 1795961343
+    "4a0bff60423d6de5dbfe38b00bd57ebdd2c3bbcd522ef281a3206008a600fdf1": 1795961343,
+    "9fdd3809783d9f4b67e560a5150949dcaf9470fbae99708ae05c16fa9018ee83": 1795962776
   },
   "known": {
-    "710e81d70ec15636d8df8d6dd78ba395ae95cd2afc4d2b4f949856909996fa44": 1795956995.5578444,
     "748691f58b60ee8d4b97d59ec0782fa1bcc55bbb1632ba38dd330d9117d46c4a": 1795959162.9049954,
     "7d4a4871ab648610b977f7bbf5dda795291bef59f14be5bc0c68a2c2dfe7492c": 1795960118.4198792,
-    "4a0bff60423d6de5dbfe38b00bd57ebdd2c3bbcd522ef281a3206008a600fdf1": 1795960859.339235
+    "4a0bff60423d6de5dbfe38b00bd57ebdd2c3bbcd522ef281a3206008a600fdf1": 1795960859.339235,
+    "9fdd3809783d9f4b67e560a5150949dcaf9470fbae99708ae05c16fa9018ee83": 1795962776.4925036
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1795962058.5519094,
+    "last_start_ts": 1795962776.4925036,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1795962058.5519094,
-    "last_success_ts": 1795962058.5519094,
-    "last_candidates": 10,
-    "last_published": 0,
+    "last_run_ts": 1795962776.4925036,
+    "last_success_ts": 1795962776.4925036,
+    "last_candidates": 13,
+    "last_published": 1,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1795965703.3412142,
-      "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1795962103.3412166
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1795962823.2169497
     },
     "GROQ": {
-      "disabled_until": 1795965706.5775504,
-      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1795962106.577552
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1795962776.4170618
     },
     "OPENAI": {
-      "disabled_until": 1796048515.3856792,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1795962115.3856814
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1795962776.4170618
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1411,19 +1412,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1795965714.450406,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1795962114.4504082
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1795962776.4170618
     }
   },
   "stories": {
-    "198df35a2940779dd18fd07ccef824c33da5c551cf1e5d505a83cfce259e871b": {
-      "time": 1795875911,
-      "title": "Квест на 192 гигабайта RAM: как заставить Windows 11 и VirtualBox отдать всю RAM под локальный ИИ и “зоопарк” агентов",
-      "desc": "Представьте ситуацию: у вас под рукой рабочая станция мечты. Внутри - свежий i9 Core Ultra (285K), профессиональная видеокарта NVIDIA RTX 4000 Ada / Blackwell (24 ГБ VRAM), два скоростных Samsung 990 Pro по 2 ТБ и “барские” (но ещё не “царские”) 192 ГБ оперативной памяти DDR5. Казалось бы, с таким запасом ОЗУ о слове «нехватка памяти» можно было забыть лет на пять. Но стоило построить на этой машине локальный стенд для автономных ИИ-агентов, как Windows 11 и VirtualBox устроили настоящий технический детектив: при 30+ гигабайтах формально свободной памяти гипервизор наотрез отказывался запускать новые виртуальные машины. Рассказываю, как проходил этот квест, почему отключение файла подкачки на 192 ГБ ОЗУ оказалось ловушкой и как короткий вызов недокументированной функции ядра ntdll.dll решил проблему без потери производительности. Уровень 1. Архитектура стенда и завязка сюжета. Железо выбиралось под конкретную задачу: полностью локальная, автономная среда разработки с ИИ-агентами без утечки кода в облака. • Хост (Windows 11): на нём в среде Strata крутится одна тяжелая локальная модель - Qwen 3.8 Unsloth Q8 (в “правильной” редакции), расшаренная по локальной сети в режиме OpenAI Compatible API. • Виртуальные машины (VirtualBox): несколько изолированных сред на базе Windows 11 и Kali Linux, внутри которых развёрнуты VS Code + Cline и Hermes Agent. Агенты одновременно дёргают локальный API хоста, пишут код, запускают тесты, пентестят, парсят окружение и дружно познают мир. Чтобы агенты не толкались локтями, виртуалок нужно много, а памяти, как уже было сказано ранее -192 ГБ. Файл подкачки по старой привычке «у меня много ОЗУ, зачем насиловать SSD» был полностью отключен. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "2d88cabd5baae2ff29102fc91cbdfb07c23828c29c30cc72c96aadcfc8d0c9bc": {
       "time": 1795876862,
       "title": "OpenAI and Apple accuse each other of committing trade secret theft, OpenAI countersues",
@@ -1689,10 +1683,16 @@
       "desc": "AI agents give every hacker nation-state capabilities and leave companies choosing between break or breach, CrowdStrike CEO George Kurtz tells All-In Dealroom",
       "source": "Dealroom",
       "region": "WORLD"
+    },
+    "9fdd3809783d9f4b67e560a5150949dcaf9470fbae99708ae05c16fa9018ee83": {
+      "time": 1795962776,
+      "title": "MCP-серверы в Claude, Codex и OpenCode: сравниваем подключение",
+      "desc": "Года два назад подключение любого внешнего инструмента к LLM было сложной ручной работой — свой формат, свои костыли, свои обёртки и интеграции. И тогда Anthropic выпустила Model Context Protocol — вещь, не побоюсь этого слова, революционную для ИИ-мира. OpenAI принял его в Codex, Google — в Gemini, Microsoft — в Copilot и VS Code. Протокол переехал под крыло Linux Foundation, и к осени 2026-го насчитывал 50 тысяч серверов в официальном реестре. И по сути — вещь это невероятно полезная, хоть и со своими издержками: занимает контекст, более сложные вызовы, множество подключенных MCP к ИИ-агенту иногда хуже, чем множество скиллов. Но она упростила интеграцию и дала новый этап эволюции ИИ-агентов, которые теперь могли взаимодействовать с внешними инструментами более нативно. Поиск по документации, доступ к каталогу, хоть оформление заказа продуктов! В этой статье я хочу рассказать о том, как подключить MCP-серверы в Claude, Codex и OpenCode — сравним различия и особенности. В качестве примера будем подключать MCP-сервер Context7 (поиск по актуальной документации) и «Вкусвилл» (выбор и заказ продуктов). Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "WORLD",
@@ -1711,150 +1711,10 @@
     "RUSSIA",
     "RUSSIA",
     "WORLD",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1795715815,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 58.24,
-      "candidates": 31,
-      "queue_before": 15,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 9,
-        "known_recent": 6,
-        "already_queued": 10,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 6,
-        "candidate_count": 31,
-        "admission_rate": 19.35,
-        "dominant_block": "already_queued",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "IMAGE_CANDIDATES_FAILED: og_image:IMAGE_SOURCE_TOO_LARGE | og_image:IMAGE_SOURCE_TOO_LARGE | og_image:IMAGE_SOURCE_TOO_LARGE | html_img:IMAGE_CONTENT_TYPE_INVAL": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "IMAGE_CANDIDATES_FAILED: og_image:IMAGE_SOURCE_TOO_LARGE | og_image:IMAGE_SOURCE_TOO_LARGE | og_image:IMAGE_SOURCE_TOO_LARGE | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID |"
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 6.67,
-          "bonus_total": 60.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 6.0,
-            "bonus": 18.0,
-            "reason": "Высокий риск блокировки аккаунтов и утечки данных делает этот метод непригодным для серьезных бизнес-задач.",
-            "title": "В России расцвел хитрый бизнес по преодолению запрета россиянам пользоваться ИИ Claude",
-            "final_score": 66.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 5,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 198,
-        "raw_items": 1286,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 1,
-          "OpenAI News": 0,
-          "Google DeepMind": -1,
-          "Hugging Face": 1,
-          "Ars Technica": 2,
-          "Habr AI/News": 40,
-          "CNews": 103,
-          "Euronews": 50
-        },
-        "score_filtered": 1196,
-        "quality_filtered": 52,
-        "story_dedup": 7,
-        "candidates": 31,
-        "candidate_rate": 0.0285,
-        "score_buckets": {
-          "0–39": 1126,
-          "40–49": 116,
-          "50–59": 40,
-          "60–69": 4,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 6,
-          "6": 2,
-          "7": 5,
-          "8": 2,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 2,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1795716816,
       "status": "OK",
@@ -24452,11 +24312,151 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1795962776,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 48.55,
+      "candidates": 13,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 12,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 1,
+        "candidate_count": 13,
+        "admission_rate": 7.69,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/companies/bothub/articles/1113750/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113750",
+            "image_url": "https://habr.com/share/publication/1113750/0e54a9e93e97f3aac9613b57de2e3f6c/",
+            "width": 1200,
+            "height": 630,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.0,
+          "bonus_total": 48.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Внедрение MCP радикально снижает затраты на разработку интеграций для ИИ-агентов и ускоряет автоматизацию бизнес-процессов.",
+            "title": "MCP-серверы в Claude, Codex и OpenCode: сравниваем подключение",
+            "final_score": 75.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 56,
+        "raw_items": 668,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 16
+        },
+        "score_filtered": 639,
+        "quality_filtered": 13,
+        "story_dedup": 3,
+        "candidates": 13,
+        "candidate_rate": 0.0212,
+        "score_buckets": {
+          "0–39": 622,
+          "40–49": 29,
+          "50–59": 14,
+          "60–69": 3,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1795962058.5519094,
-  "last_publish_ts": 1795961343.6033459,
+  "last_search_ts": 1795962776.4925036,
+  "last_publish_ts": 1795962776.4925036,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
