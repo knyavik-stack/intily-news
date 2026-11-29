@@ -1,6 +1,5 @@
 {
   "published": {
-    "97c36d0a6699e0250fe86416d8c7c620e919a086cf2cc39523138772465ce13f": 1793364551,
     "6660527320bf2a33ad58b9074b86ce45e819d115c0976492ec96277134540e58": 1793365277,
     "dbffb501a98833aa8cf234086d05c14370f8f87586b6d436d13c5975330f22ca": 1793365512,
     "eb5e3abafc93ce79db13d1b0f8b657db676aa58fa03b8eb466a7c7e5a793b88a": 1793367925,
@@ -1384,30 +1383,30 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1795956522.923087,
+    "last_start_ts": 1795956764.0112333,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1795956522.923087,
-    "last_success_ts": 1795956522.923087,
-    "last_candidates": 9,
+    "last_run_ts": 1795956764.0112333,
+    "last_success_ts": 1795956764.0112333,
+    "last_candidates": 10,
     "last_published": 0,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1795960163.9366348,
-      "reason": "The read operation timed out",
-      "updated_at": 1795956563.9366384
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1795956791.8477674
     },
     "GROQ": {
-      "disabled_until": 1795960166.9505532,
-      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1795956566.9505553
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1795956763.9313412
     },
     "OPENAI": {
-      "disabled_until": 1796042980.2199829,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1795956580.2199845
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1795956763.9313412
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1415,9 +1414,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1795960179.3486474,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1795956579.3486497
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1795956763.9313412
     }
   },
   "stories": {
@@ -1711,94 +1710,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1795706243,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 25.04,
-      "candidates": 0,
-      "queue_before": 20,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "html_img": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "html_img",
-            "source_url": "https://talkmarkets.com/article/open-source-vs-closed-source-ai-can-self-hosted-models-take-revenue-from-anthrop",
-            "image_url": "https://agcoltwfivlzpiwvpapy.supabase.co/storage/v1/object/public/article-images/09e2c4c2-c4a5-460d-a51a-ec8b304ce55e/articles/67c0d5ee-a606-4c11-9487-f8d7b5e4720a/0e65f486-fb0e-4a7a-8a6c-16b98c622ce1-preferred-thumbnail-crop-v2.png",
-            "width": 600,
-            "height": 400,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.5,
-          "bonus_total": 45.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Позволяет оценить целесообразность перехода на self-hosted решения для снижения затрат и повышения безопасности данных.",
-            "title": "Open Source Vs Closed Source AI: Can Self-Hosted Models Take Revenue From Anthropic And OpenAI? - TalkMarkets - Howl.Link",
-            "final_score": 70.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1795706698,
       "status": "OK",
@@ -24013,10 +23924,140 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1795956764,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 27.84,
+      "candidates": 10,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 10,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 10,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.0,
+          "bonus_total": 48.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Прямой риск для стратегии закупок и долгосрочного планирования инфраструктуры из-за политической волатильности.",
+            "title": "Любовь с аппаратным ускорением: как Nvidia проверяет границы доверия",
+            "final_score": 77.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 54,
+        "raw_items": 490,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 14
+        },
+        "score_filtered": 466,
+        "quality_filtered": 11,
+        "story_dedup": 3,
+        "candidates": 10,
+        "candidate_rate": 0.0229,
+        "score_buckets": {
+          "0–39": 454,
+          "40–49": 22,
+          "50–59": 11,
+          "60–69": 3,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1795956522.923087,
+  "last_search_ts": 1795956764.0112333,
   "last_publish_ts": 1795956285.1272178,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
