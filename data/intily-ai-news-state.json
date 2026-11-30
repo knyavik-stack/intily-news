@@ -1363,7 +1363,8 @@
     "4e36290bcdf945f7a2a3a10a7d1ecbdea8a68b45072e04f42fb14d1ef1880e31": 1796014864,
     "36d3fe08916a1d3068b26a8ad5923caaa93b009a53b46e0ae60c8f6d120feb14": 1796015358,
     "8132f3a81256b5160861fabe9d92324fd1d05ece704e77e9d3aff30939ceb70c": 1796018470,
-    "feea3d96899de7d60b3f41c812ab67117d2366de030c2c586fe009bcc58c2358": 1796020628
+    "feea3d96899de7d60b3f41c812ab67117d2366de030c2c586fe009bcc58c2358": 1796020628,
+    "b0a34fe74a45e56bde91272a37267314307cbb918fc2ad00ad7703b2ba53ec29": 1796021111
   },
   "known": {
     "2932d08e7aa943dbaeda2db9a0a472aeb8097bed13111348e32982dc2cd0027a": 1796018234.2837148,
@@ -1374,43 +1375,6 @@
     "6a75cb4d0869363bdbaa43cb5bdefbbd9ebef182421aad79685cccef13871a2a": 1796020628.8436515
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "Сбербанк представил новое поколение моделей для повышения эффективности ИИ-агентов",
-      "link": "https://www.cnews.ru/news/line/2026-11-30_sberbank_predstavil_novoe",
-      "desc": "Улучшить ИИ-агентов помогут FRIDA Decisions V2 — открытые модели для принятия структурированных решений на основе русского...",
-      "source": "CNews",
-      "time": 1796014380.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 10.0,
-        "event_concreteness": 13.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 5.0,
-        "evidence": 2.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 49.0,
-        "audience_score": 7.0,
-        "audience_bonus": 21.0,
-        "final_score": 70.0
-      },
-      "base_score": 49.0,
-      "audience_bonus": 21.0,
-      "score_stage": "final",
-      "score": 70.0,
-      "key": "b0a34fe74a45e56bde91272a37267314307cbb918fc2ad00ad7703b2ba53ec29",
-      "importance": 70.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents"
-      ],
-      "audience_score": 7.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
     {
       "region": "RUSSIA",
       "title": "Сбербанк представил фреймворк для автоматического совершенствования ИИ-агентов",
@@ -1485,6 +1449,80 @@
         "tools"
       ],
       "audience_score": 8.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Как мы делали MarkCraft Everest: Python-мониторинг для Windows 7, победа над SSL и 4 языка интерфейса",
+      "link": "https://habr.com/ru/articles/1113852/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113852",
+      "desc": "Привет, Хабр! Меня зовут Марк, я основатель MarkCraft Corporation. Мы небольшая команда (всего 5 человек), которая пишет полезный и безопасный софт для Windows. У нас уже есть флагманский продукт — MarkCraft Cleaner, но нам хотелось сделать что-то, что пользователь будет открывать каждый день, чтобы просто посмотреть, как поживает его «железо». Так родилась идея утилиты для мониторинга системы — MarkCraft Everest. Сегодня я хочу рассказать, как мы собирали Everest 1.1, с какими техническими (и не очень) граблями столкнулись и почему иногда лучше использовать «костыли», чем ждать идеального решения. Стек и первая боль: Python 3.8, Windows 7 и psutil Мы решили писать на Python + CustomTkinter. Это дает быстрый прототип и красивый современный интерфейс без плясок с PyQt. Но первое, с чем мы столкнулись при сборке — библиотека psutil. Она нужна для чтения информации о процессоре и оперативной памяти. И тут началось веселье. Если вы сидите на Windows 7 и Python 3.8 (32-bit), как наша тестовая машина, pip install psutil просто падает. Ему нужны Visual C++ Build Tools для компиляции из исходников. Пришлось искать обходные пути: скачивать готовые .whl файлы (wheel-архивы) с неофициальных зеркал и ставить их вручную через командную строку. Вот так выглядит настоящая работа с legacy-окружением: python -m pip install psutil-5.9.8-cp38-cp38-win32.whl Если вы пишете софт под старые системы — всегда держите под рукой папку с проверенными .whl файлами. ** Боль №2: Как получить имя видеокарты без танцев с бубном?** В стандартной библиотеке Python нет функции «дай мне название моей видюхи». Пришлось использовать WMI через subprocess и вызывать wmic. def get_gpu_info(): try: output = subprocess.check_output(“wmic path win32_VideoController get name”, shell=True).decode() lines = [line.strip() for line in output.split(‘\\n’) if line.strip()] if len(lines) > 1: return lines[1] except: pass return “Неизвестно” Это работает, но на старых машинах вызов wmic может занимать секунду-полторы. Чтобы интерфейс не подвисал, мы вынесли сбор всей информации в отдельный поток: threading.Thread(target=self._gather_info, daemon=True).start() Боль №3: Датчики температуры и «Н/Д» Самый смешной и грустный момент. Чтобы получить температуру процессора, мы пытались использовать wmi с неймспейсом root\\OpenHardwareMonitor. Но фишка в том, что она работает только если у пользователя запущен OpenHardwareMonitor в фоне. В Windows нет простого API для температуры. Поэтому в Everest мы сделали так: если датчики не найдены, программа не падает и не выдает ошибку, а просто пишет «Н/Д». Это важный принцип — приложение должно быть стабильным в любой среде. Сертификаты SSL: как мы победили cacert.pem Самая эпичная битва случилась при попытке прикрутить к Everest лицензионную систему на Firebase. Мы собрали .exe через PyInstaller, запустили на Windows 7… и получили ошибку: TLS CA certificate bundle, invalid path: C:\\Users…_MEI4882 Читать далее",
+      "source": "Habr AI/News",
+      "time": 1796018927.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 10.0,
+        "event_concreteness": 11.5,
+        "practical_value": 5.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 51.5,
+        "audience_score": 4.0,
+        "audience_bonus": 12.0,
+        "final_score": 63.5
+      },
+      "base_score": 51.5,
+      "audience_bonus": 12.0,
+      "score_stage": "final",
+      "score": 63.5,
+      "key": "991d5adaca9c4f3807f3818a472ee89e5893d2d674143b5135618ead84cecd89",
+      "importance": 63.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "chips",
+        "security_regulation",
+        "tools"
+      ],
+      "audience_score": 4.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Параллельная разработка фронтенда: как организовать совместную работу команды",
+      "link": "https://habr.com/ru/companies/dalee_group/articles/1113024/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113024",
+      "desc": "Подключить к проекту нескольких разработчиков — еще не значит ускорить работу. Участники команды могут по-разному понимать структуру проекта, приоритеты и способы реализации похожих элементов. Если не договориться об этом заранее, во время параллельной работы придется постоянно уточнять требования и согласовывать решения. Я Елизавета Каторгина, фронтенд-разработчик в Далее . Я считаю полезным сначала подготовить основу проекта и общие правила, а затем распределять реализацию. Расскажу, что предусмотреть до старта, как организовать работу в процессе и где подключить ИИ к рутинным задачам. Эти рекомендации могут пригодиться менеджерам проектов, техлидам и самим разработчикам. В конце — короткий чек-лист для начала работы. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1796018755.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 4.0,
+        "event_concreteness": 13.0,
+        "practical_value": 5.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 45.5,
+        "audience_score": 6.0,
+        "audience_bonus": 18.0,
+        "final_score": 63.5
+      },
+      "base_score": 45.5,
+      "audience_bonus": 18.0,
+      "score_stage": "final",
+      "score": 63.5,
+      "key": "cc4c37efd4207891256866190644c19aa5436549ae3bac37eedcb341a4cf8d18",
+      "importance": 63.5,
+      "editorial_value": 50.0,
+      "topics": [],
+      "audience_score": 6.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
     },
@@ -1565,80 +1603,6 @@
     },
     {
       "region": "RUSSIA",
-      "title": "Как мы делали MarkCraft Everest: Python-мониторинг для Windows 7, победа над SSL и 4 языка интерфейса",
-      "link": "https://habr.com/ru/articles/1113852/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113852",
-      "desc": "Привет, Хабр! Меня зовут Марк, я основатель MarkCraft Corporation. Мы небольшая команда (всего 5 человек), которая пишет полезный и безопасный софт для Windows. У нас уже есть флагманский продукт — MarkCraft Cleaner, но нам хотелось сделать что-то, что пользователь будет открывать каждый день, чтобы просто посмотреть, как поживает его «железо». Так родилась идея утилиты для мониторинга системы — MarkCraft Everest. Сегодня я хочу рассказать, как мы собирали Everest 1.1, с какими техническими (и не очень) граблями столкнулись и почему иногда лучше использовать «костыли», чем ждать идеального решения. Стек и первая боль: Python 3.8, Windows 7 и psutil Мы решили писать на Python + CustomTkinter. Это дает быстрый прототип и красивый современный интерфейс без плясок с PyQt. Но первое, с чем мы столкнулись при сборке — библиотека psutil. Она нужна для чтения информации о процессоре и оперативной памяти. И тут началось веселье. Если вы сидите на Windows 7 и Python 3.8 (32-bit), как наша тестовая машина, pip install psutil просто падает. Ему нужны Visual C++ Build Tools для компиляции из исходников. Пришлось искать обходные пути: скачивать готовые .whl файлы (wheel-архивы) с неофициальных зеркал и ставить их вручную через командную строку. Вот так выглядит настоящая работа с legacy-окружением: python -m pip install psutil-5.9.8-cp38-cp38-win32.whl Если вы пишете софт под старые системы — всегда держите под рукой папку с проверенными .whl файлами. ** Боль №2: Как получить имя видеокарты без танцев с бубном?** В стандартной библиотеке Python нет функции «дай мне название моей видюхи». Пришлось использовать WMI через subprocess и вызывать wmic. def get_gpu_info(): try: output = subprocess.check_output(“wmic path win32_VideoController get name”, shell=True).decode() lines = [line.strip() for line in output.split(‘\\n’) if line.strip()] if len(lines) > 1: return lines[1] except: pass return “Неизвестно” Это работает, но на старых машинах вызов wmic может занимать секунду-полторы. Чтобы интерфейс не подвисал, мы вынесли сбор всей информации в отдельный поток: threading.Thread(target=self._gather_info, daemon=True).start() Боль №3: Датчики температуры и «Н/Д» Самый смешной и грустный момент. Чтобы получить температуру процессора, мы пытались использовать wmi с неймспейсом root\\OpenHardwareMonitor. Но фишка в том, что она работает только если у пользователя запущен OpenHardwareMonitor в фоне. В Windows нет простого API для температуры. Поэтому в Everest мы сделали так: если датчики не найдены, программа не падает и не выдает ошибку, а просто пишет «Н/Д». Это важный принцип — приложение должно быть стабильным в любой среде. Сертификаты SSL: как мы победили cacert.pem Самая эпичная битва случилась при попытке прикрутить к Everest лицензионную систему на Firebase. Мы собрали .exe через PyInstaller, запустили на Windows 7… и получили ошибку: TLS CA certificate bundle, invalid path: C:\\Users…_MEI4882 Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796018927.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 10.0,
-        "event_concreteness": 11.5,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 51.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 51.5
-      },
-      "base_score": 51.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 51.5,
-      "key": "991d5adaca9c4f3807f3818a472ee89e5893d2d674143b5135618ead84cecd89",
-      "importance": 51.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "chips",
-        "security_regulation",
-        "tools"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Параллельная разработка фронтенда: как организовать совместную работу команды",
-      "link": "https://habr.com/ru/companies/dalee_group/articles/1113024/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113024",
-      "desc": "Подключить к проекту нескольких разработчиков — еще не значит ускорить работу. Участники команды могут по-разному понимать структуру проекта, приоритеты и способы реализации похожих элементов. Если не договориться об этом заранее, во время параллельной работы придется постоянно уточнять требования и согласовывать решения. Я Елизавета Каторгина, фронтенд-разработчик в Далее . Я считаю полезным сначала подготовить основу проекта и общие правила, а затем распределять реализацию. Расскажу, что предусмотреть до старта, как организовать работу в процессе и где подключить ИИ к рутинным задачам. Эти рекомендации могут пригодиться менеджерам проектов, техлидам и самим разработчикам. В конце — короткий чек-лист для начала работы. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796018755.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 4.0,
-        "event_concreteness": 13.0,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 45.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 45.5
-      },
-      "base_score": 45.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 45.5,
-      "key": "cc4c37efd4207891256866190644c19aa5436549ae3bac37eedcb341a4cf8d18",
-      "importance": 45.5,
-      "editorial_value": 50.0,
-      "topics": [],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
       "title": "Кооперативный текстовый редактор для онлайн-обучения, или тестируем Gemini 4 Neon",
       "link": "https://habr.com/ru/articles/1113836/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113836",
       "desc": "Учу немецкий на онлайн-курсах. Занятия проходят в Microsoft Teams, в группе до 16 человек, а для письменных заданий преподаватель обычно открывает Edupad (кооперативный текстовый редактор). Это простой совместный редактор без регистрации, где каждый пишет текстом со своей подсветкой. На одном из уроков Edupad посреди упражнения выдал 502 Bad Gateway. Поскольку все писали прямо там, а не в отдельном редакторе, проверить выполненную работу мы уже не смогли, и урок просто закончился без разбора. Сама ошибка пропала только пару часов спустя. Этот случай подтолкнул меня к небольшому проекту выходного дня, а заодно стал хорошим поводом опробовать в реальной работе Gemini 4 Neon. Так появился Heft.im Читать далее",
@@ -1677,41 +1641,6 @@
     },
     {
       "region": "RUSSIA",
-      "title": "Сбербанк и «Ларта Гласс» запускают комплексную ИИ-трансформацию стекольного производства",
-      "link": "https://www.cnews.ru/news/line/2026-11-30_sberbank_i_larta_glass",
-      "desc": "Сбербанк и «Ларта Гласс», один из участников российского рынка листового стекла, объявили о стратегическом партнерстве....",
-      "source": "CNews",
-      "time": 1796017500.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 3.0,
-        "impact": 0.0,
-        "event_concreteness": 15.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 5.0,
-        "evidence": 2.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 42.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 42.0
-      },
-      "base_score": 42.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 42.0,
-      "key": "1afea5457b9bd968748530588f65eeb01cdc01de726ac8fe6419cbf92e4f773f",
-      "importance": 42.0,
-      "editorial_value": 50.0,
-      "topics": [],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
       "title": "AIRI представил экономичную текстовую модель для агентных задач",
       "link": "https://www.cnews.ru/news/line/2026-11-30_airi_predstavil_ekonomichnuyu",
       "desc": "Институт AIRI представил малую модель для агентных задач общего назначения. Модель предназначена для длительных...",
@@ -1744,6 +1673,41 @@
         "agents",
         "models"
       ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Сбербанк и «Ларта Гласс» запускают комплексную ИИ-трансформацию стекольного производства",
+      "link": "https://www.cnews.ru/news/line/2026-11-30_sberbank_i_larta_glass",
+      "desc": "Сбербанк и «Ларта Гласс», один из участников российского рынка листового стекла, объявили о стратегическом партнерстве....",
+      "source": "CNews",
+      "time": 1796017500.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 0.0,
+        "event_concreteness": 15.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 5.0,
+        "evidence": 2.0,
+        "freshness": 1.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 41.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 41.5
+      },
+      "base_score": 41.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 41.5,
+      "key": "1afea5457b9bd968748530588f65eeb01cdc01de726ac8fe6419cbf92e4f773f",
+      "importance": 41.5,
+      "editorial_value": 50.0,
+      "topics": [],
       "audience_score": null,
       "tier": "A",
       "russia_weight_bonus": 0.0
@@ -1822,20 +1786,20 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796020628.8436515,
+    "last_start_ts": 1796021111.8044856,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796020628.8436515,
-    "last_success_ts": 1796020628.8436515,
-    "last_candidates": 17,
+    "last_run_ts": 1796021111.8044856,
+    "last_success_ts": 1796021111.8044856,
+    "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 12
+    "queue_size": 11
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1796020660.7824757
+      "updated_at": 1796021122.1097124
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2124,11 +2088,17 @@
       "desc": "Сбербанк представил новую ИИ-технологию Omnimodal Full-Duplex. Система умеет поддерживать диалог с пользователем на русском...",
       "source": "CNews",
       "region": "RUSSIA"
+    },
+    "b0a34fe74a45e56bde91272a37267314307cbb918fc2ad00ad7703b2ba53ec29": {
+      "time": 1796021111,
+      "title": "Сбербанк представил новое поколение моделей для повышения эффективности ИИ-агентов",
+      "desc": "Улучшить ИИ-агентов помогут FRIDA Decisions V2 — открытые модели для принятия структурированных решений на основе русского...",
+      "source": "CNews",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "WORLD",
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "WORLD",
@@ -2141,6 +2111,7 @@
     "RUSSIA",
     "WORLD",
     "WORLD",
+    "RUSSIA",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
@@ -2149,84 +2120,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1795781137,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 34.75,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 19,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 8.0,
-          "bonus_total": 24.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Implement semantic controls to secure AI data access.",
-            "title": "Как мы искали границу между семантическим слоем и контролем ИИ-агента",
-            "final_score": 81.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 9,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1795781348,
       "status": "OK",
@@ -25366,11 +25259,101 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796021111,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 31.49,
+      "candidates": 0,
+      "queue_before": 12,
+      "queue_after": 11,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 1,
+          "fallback_reasons": {
+            "IMAGE_CANDIDATES_FAILED: html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_DIMENS": 1
+          },
+          "sources": {},
+          "last": {
+            "status": "fallback_text",
+            "method": null,
+            "source_url": null,
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": "IMAGE_CANDIDATES_FAILED: html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_DIMENSIONS_INVALID | html_img:IMAGE_DIMENSIONS_INVALID | html_img:IMAGE_DIMENSIONS_INV"
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 5.67,
+          "bonus_total": 51.0,
+          "max_score": 7.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Позволяет локальным компаниям внедрять более точные ИИ-агенты для автоматизации рутинных бизнес-процессов.",
+            "title": "Сбербанк представил новое поколение моделей для повышения эффективности ИИ-агентов",
+            "final_score": 70.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 5,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796020628.8436515,
-  "last_publish_ts": 1796020628.8436515,
+  "last_publish_ts": 1796021111.8044856,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
