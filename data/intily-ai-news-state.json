@@ -1,6 +1,5 @@
 {
   "published": {
-    "57430f846a2901e6877a470c43ea464510fc416171dc504468f03b637e1cdc3b": 1793462704,
     "e827ab1cce1c07fcee5dafa6e644668ae046a5ec82067c9569712220853a9f02": 1793465568,
     "47a4298af4b32c21c117a98bafbe1ee4b9045e98d1d80152dc8ca69d9b06b3b2": 1793466055,
     "c6a8c8d087f22775f5310e7a6a823a81c1cc54f62804a54ae0dfe0b55d61d3f1": 1793466777,
@@ -1369,18 +1368,6 @@
     "6dd433e1ca16998b6683cfab0547417b05fa8b70a68f36a3218eb6f53072464f": 1796053511
   },
   "known": {
-    "1b2f3c14dd54ce1d23c86f20333766858cb1770e41173edbf06bfa12d51029a5": 1796048745.8736188,
-    "c8c714ac74599a1b55cf1f5df15b4389b4b5b0dde63ae513871e788bb7a73520": 1796048745.8736188,
-    "7cc1d9a188b7b6f36356ebd4f864fcf7fe33fc86102e6fa1e488c7fd1b62174c": 1796048745.8736188,
-    "0781e2248b3e96c7da880dcd6ee3f07d5aca345278bdcac272201b1ace630ab6": 1796048745.8736188,
-    "c42823e200a437829685f4fe653b93b3ab204c9b26735116563a665c658dc176": 1796048745.8736188,
-    "68aed86e20852171d0ec72631115c2be624bf79f359529943b7a85350160416f": 1796048745.8736188,
-    "1b214ca4ed34cc0dbdd163fe18fa8672721f5685ac318fdbccf77bdd84e2e54d": 1796048745.8736188,
-    "87cd1e057d69606a0742bd04692caa491e66cf72a3a477b01ab4ce96aaad5a14": 1796048745.8736188,
-    "512fbe1ecfcf08ce0e9da8a2d9416357fcebde6d866bd138ac99cafaa4ec5823": 1796048745.8736188,
-    "cf3e97a9f55f496a66550d05fc09eb78d03b4e791ded29d2a16050d46720c1e7": 1796048745.8736188,
-    "a787cf839ce251f070c2dedfdb02fb38cf82029e52a014ecf03c2159a30b72c8": 1796048745.8736188,
-    "94bb0c575ec8caf07bc7114356ff638e67e86e081ef8964245aed82df3a18132": 1796048745.8736188,
     "570934f8f55c9bcaccc8cf69fbe6213c642850525bdd9b375ed90f309dce2026": 1796050636.1565447,
     "c0d1dd723566fbea83931e58248100e1f5a676cf4e6974b0290386a0243b8fba": 1796050636.1565447,
     "6dd433e1ca16998b6683cfab0547417b05fa8b70a68f36a3218eb6f53072464f": 1796053057.3812785,
@@ -2106,30 +2093,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796053511.8097246,
+    "last_start_ts": 1796054715.8806887,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796053511.8097246,
-    "last_success_ts": 1796053511.8097246,
+    "last_run_ts": 1796054715.8806887,
+    "last_success_ts": 1796054715.8806887,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 19
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796053511.589999
+      "disabled_until": 1796058306.186409,
+      "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
+      "updated_at": 1796054706.1864116
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796053503.8046224
+      "disabled_until": 1796058309.7106555,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796054709.7106571
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796053503.8046224
+      "disabled_until": 1796141115.6038604,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1796054715.6038623
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2137,9 +2124,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796053503.8046224
+      "disabled_until": 1796058314.5433052,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796054714.543307
     }
   },
   "stories": {
@@ -2440,96 +2427,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1795804378,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 7.87,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 17,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://www.pravda.ru/news/economics/2450437-ai-cross-border-deal/",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 6.0,
-          "bonus_total": 36.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость пересмотра стратегии автоматизации B2B-процессов для исключения человеческого фактора в сделках.",
-            "title": "Машины договорились сами: ИИ впервые закрыл трансграничную сделку без участия людей - Правда.Ру",
-            "final_score": 64.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1795804623,
       "status": "OK",
@@ -25862,6 +25759,78 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1796054715,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 12.24,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 19,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 2,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
