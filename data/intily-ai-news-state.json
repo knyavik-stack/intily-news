@@ -1393,7 +1393,8 @@
     "fca95f12b2b686eaa35db8541f91579daa634410524ec74861e67f7c184c6342": 1796123348,
     "5711e157632f8ef31b47b690e1b19694eea32f6d1baa0b93eda58cb25a0820e0": 1796124077,
     "4295d29e286cc449841830c98b314eef83455ffdcfa3cab646aaae8f0547d0a8": 1796124345,
-    "7f6438e65696ea17bd0e0fda8be2ac46459aec11c49ec1a88d161894e3154144": 1796126711
+    "7f6438e65696ea17bd0e0fda8be2ac46459aec11c49ec1a88d161894e3154144": 1796126711,
+    "e6a49b05838faeb9a86e999799166021b6cc1eac6cf4130ad4e7841d44040ed5": 1796127081
   },
   "known": {
     "4295d29e286cc449841830c98b314eef83455ffdcfa3cab646aaae8f0547d0a8": 1796123348.2838228,
@@ -1605,6 +1606,41 @@
       "topics": [
         "security_regulation"
       ],
+      "audience_score": 7.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Открытые ИИ-модели догоняют закрытые: Hugging Face подвела итоги осени 2026 года",
+      "link": "https://habr.com/ru/companies/otus/articles/1114488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114488",
+      "desc": "Разрыв между открытыми и проприетарными ИИ-моделями продолжает сокращаться: в некоторых задачах разница в качестве уже минимальна, а в стоимости использования — кратна. Вчера Hugging Face опубликовала осенний отчёт о состоянии открытого ИИ в 2026 году. Разбираемся, как меняется расстановка сил на рынке, какую роль в этом играют китайские разработчики и в каких областях открытым моделям ещё далеко до лидеров. Узнать, как изменился рынок ИИ",
+      "source": "Habr AI/News",
+      "time": 1796118467.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 9.0,
+        "event_concreteness": 10.5,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 1.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 46.5,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 67.5
+      },
+      "base_score": 46.5,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 67.5,
+      "key": "4a495a23803603ec12cefb0b0e8a4f5e9b186b1bdff1cde0a62d23bc89e00930",
+      "importance": 67.5,
+      "editorial_value": 50.0,
+      "topics": [],
       "audience_score": 7.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
@@ -2019,80 +2055,6 @@
     },
     {
       "region": "RUSSIA",
-      "title": "[Перевод] C++ нужно наверстать упущенное — и быстро",
-      "link": "https://habr.com/ru/articles/1114544/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114544",
-      "desc": "Одной безопасностью памяти недостающий стек не построить Если кто и был изначально настроен писать новую платформу для разработчиков с интенсивным сетевым взаимодействием на C++, то это я. Я создал Boost.Beast - отдельную библиотеку с наибольшим числом звёзд в организации boostorg и вторую по распространённости библиотеку Boost после Boost.Asio. Я участвовал в создании Boost.JSON и Boost.URL , а за последний год мы с командой разработали Boost.Capy и Boost.Corosio ( corosio.org ) - две библиотеки ввода-вывода и сетевого взаимодействия, построенные исключительно на корутинах C++20. В сентябре 2026 года их условно приняли в Boost. Я президент The C++ Alliance . У меня работают штатные инженеры по разработке компиляторов GCC и Clang; я также обеспечиваю финансовое сопровождение Boost и фронтенда C++ от EDG. Моя карьера, мои дружеские связи и мои ресурсы неразрывно связаны с успехом C++. Я люблю этот язык и хочу, чтобы следующее поколение разработчиков тоже его полюбило. И всё же 28 июля 2026 года, когда я сел писать Runvil ( cppalliance/runvil ) - открытую платформу под лицензией Boost Software License, объединяющую среду исполнения ИИ-промптов, шлюз инференса, ABI для плагинов и настольную IDE, - я выбрал Rust. Проверка заимствований и безопасность памяти не имели к этому решению никакого отношения. Я годами избегал Rust и очень хотел написать Runvil на C++. Но выбор за меня сделал календарь: параллельно с Runvil я готовил предложения для WG21, писал пять книг, нанимал инженеров компиляторов, занимался финансовым сопровождением проектов и проходил ревью Capy и Corosio для включения в Boost. При такой нагрузке выпустить Runvil на C++ было бы физически невозможно. За пятьдесят дней рабочее пространство проекта выросло до 45 крейтов, 210 000 строк Rust, интерфейса на TypeScript со строгой проверкой типов и 3400 тестов; появились установщики для Windows, macOS и Linux. В Runvil вошли Harness - среда исполнения промптов на Markdown и Lua с детерминированным воспроизведением; Gateway - шлюз, объединяющий 23 облачных провайдера , локальные GGUF-модели и голосовое взаимодействие в реальном времени; IDE Workshop ; а также плагины с горячей загрузкой через ABI C99 и C++. При этом unsafe по умолчанию запрещён во всём рабочем пространстве и допускается исключительно на проверенных границах FFI, а unwrap и expect повсеместно запрещены средствами Cargo , Clippy и собственных AST-линтов . Скорость, с которой ИИ-агенты набирают код, объясняет лишь малую часть этих темпов. Большую часть возможностей Runvil обеспечивают чужие библиотеки, которые за считаные секунды подключаются через Cargo.toml . В C++ большинство таких библиотек либо не существует, либо не использует общих типов, либо требует недель хирургических вмешательств в CMake, чтобы собраться под три операционные системы. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796124201.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 10.0,
-        "event_concreteness": 10.0,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 50.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 50.0
-      },
-      "base_score": 50.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 50.0,
-      "key": "e6a49b05838faeb9a86e999799166021b6cc1eac6cf4130ad4e7841d44040ed5",
-      "importance": 50.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "security_regulation",
-        "tools"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Открытые ИИ-модели догоняют закрытые: Hugging Face подвела итоги осени 2026 года",
-      "link": "https://habr.com/ru/companies/otus/articles/1114488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114488",
-      "desc": "Разрыв между открытыми и проприетарными ИИ-моделями продолжает сокращаться: в некоторых задачах разница в качестве уже минимальна, а в стоимости использования — кратна. Вчера Hugging Face опубликовала осенний отчёт о состоянии открытого ИИ в 2026 году. Разбираемся, как меняется расстановка сил на рынке, какую роль в этом играют китайские разработчики и в каких областях открытым моделям ещё далеко до лидеров. Узнать, как изменился рынок ИИ",
-      "source": "Habr AI/News",
-      "time": 1796118467.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 9.0,
-        "event_concreteness": 10.5,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 46.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 46.5
-      },
-      "base_score": 46.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 46.5,
-      "key": "4a495a23803603ec12cefb0b0e8a4f5e9b186b1bdff1cde0a62d23bc89e00930",
-      "importance": 46.5,
-      "editorial_value": 50.0,
-      "topics": [],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
       "title": "ФБР запустило программу для защиты от кибератак с применением ИИ - prospect.com.ru",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1RSNUw0ZnBhY2lxN1Axb2tFSDVwUTJjVnVHVU9SUTVQNGZCMklQYXZGblF2dl9nTi1LQTdEOGprSmJlTktxbzJUQzBLaDBlR2JlMnlBenZjS3N6cm1lc2VSTVE2VjRIdE5jcnF4aGxKTTA5UzFCODhfYXFGblp3cTFrV2RSLVpFTS10ZFRRMWwwQW1adUdKLXkxRkdvcUxEd2hKV1k5VHY2aU85U2c?oc=5",
       "desc": "ФБР запустило программу для защиты от кибератак с применением ИИ prospect.com.ru",
@@ -2131,25 +2093,25 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796126711.3689034,
+    "last_start_ts": 1796127081.7600465,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796126711.3689034,
-    "last_success_ts": 1796126711.3689034,
-    "last_candidates": 32,
+    "last_run_ts": 1796127081.7600465,
+    "last_success_ts": 1796127081.7600465,
+    "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 19
+    "queue_size": 18
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796126763.17703
+      "disabled_until": 1796130567.7983155,
+      "reason": "The read operation timed out",
+      "updated_at": 1796126967.7983181
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796123348.0970075
+      "disabled_until": 1796130573.870146,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796126973.8701482
     },
     "OPENAI": {
       "disabled_until": 0,
@@ -2164,17 +2126,10 @@
     "OPENROUTER": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1796123348.0970075
+      "updated_at": 1796127081.6012762
     }
   },
   "stories": {
-    "19f0a500c27eb6979da6e5a95fece875b0c7e7f96657ce5aa169fa0441215ed7": {
-      "time": 1796040540,
-      "title": "Сбер подписал соглашения о внедрении ИИ-прогнозиста энергопотребления с крупнейшими энергосбытовыми компаниями России - Континент Сибирь Online",
-      "desc": "Сбер подписал соглашения о внедрении ИИ-прогнозиста энергопотребления с крупнейшими энергосбытовыми компаниями России Континент Сибирь Online",
-      "source": "Континент Сибирь Online",
-      "region": "RUSSIA"
-    },
     "9f8988342e22b6826672a822fdf67e08dc0a7582c35bda8e1f345072a17eb619": {
       "time": 1796041017,
       "title": "Cars24 Eyes Enterprise AI Revenue With Launch Of Six Specialised Models - Inc42",
@@ -2552,13 +2507,19 @@
       "desc": "В России готовят инфраструктуру совместного пользования для автономных систем - сеть объектов под сервисное обслуживание, зарядку и стоянку беспилотной техники. Развитие инфраструктуры начнут с пилотных зон в приоритетных регионах: там обеспечат высокоскоростную связь, дифференциальную навигацию и интегрированные цифровые среды. Финансирование предполагается смешанное - за счет бюджета, частных инвестиций и государственно‑частного партнёрства. Это часть проекта национальной стратегии развития автономных систем до 2036 г., подготовленной ассоциацией «Национальные автономные системы» по поручению Президента России.",
       "source": "CNews",
       "region": "RUSSIA"
+    },
+    "e6a49b05838faeb9a86e999799166021b6cc1eac6cf4130ad4e7841d44040ed5": {
+      "time": 1796127081,
+      "title": "[Перевод] C++ нужно наверстать упущенное — и быстро",
+      "desc": "Одной безопасностью памяти недостающий стек не построить Если кто и был изначально настроен писать новую платформу для разработчиков с интенсивным сетевым взаимодействием на C++, то это я. Я создал Boost.Beast - отдельную библиотеку с наибольшим числом звёзд в организации boostorg и вторую по распространённости библиотеку Boost после Boost.Asio. Я участвовал в создании Boost.JSON и Boost.URL , а за последний год мы с командой разработали Boost.Capy и Boost.Corosio ( corosio.org ) - две библиотеки ввода-вывода и сетевого взаимодействия, построенные исключительно на корутинах C++20. В сентябре 2026 года их условно приняли в Boost. Я президент The C++ Alliance . У меня работают штатные инженеры по разработке компиляторов GCC и Clang; я также обеспечиваю финансовое сопровождение Boost и фронтенда C++ от EDG. Моя карьера, мои дружеские связи и мои ресурсы неразрывно связаны с успехом C++. Я люблю этот язык и хочу, чтобы следующее поколение разработчиков тоже его полюбило. И всё же 28 июля 2026 года, когда я сел писать Runvil ( cppalliance/runvil ) - открытую платформу под лицензией Boost Software License, объединяющую среду исполнения ИИ-промптов, шлюз инференса, ABI для плагинов и настольную IDE, - я выбрал Rust. Проверка заимствований и безопасность памяти не имели к этому решению никакого отношения. Я годами избегал Rust и очень хотел написать Runvil на C++. Но выбор за меня сделал календарь: параллельно с Runvil я готовил предложения для WG21, писал пять книг, нанимал инженеров компиляторов, занимался финансовым сопровождением проектов и проходил ревью Capy и Corosio для включения в Boost. При такой нагрузке выпустить Runvil на C++ было бы физически невозможно. За пятьдесят дней рабочее пространство проекта выросло до 45 крейтов, 210 000 строк Rust, интерфейса на TypeScript со строгой проверкой типов и 3400 тестов; появились установщики для Windows, macOS и Linux. В Runvil вошли Harness - среда исполнения промптов на Markdown и Lua с детерминированным воспроизведением; Gateway - шлюз, объединяющий 23 облачных провайдера , локальные GGUF-модели и голосовое взаимодействие в реальном времени; IDE Workshop ; а также плагины с горячей загрузкой через ABI C99 и C++. При этом unsafe по умолчанию запрещён во всём рабочем пространстве и допускается исключительно на проверенных границах FFI, а unwrap и expect повсеместно запрещены средствами Cargo , Clippy и собственных AST-линтов . Скорость, с которой ИИ-агенты набирают код, объясняет лишь малую часть этих темпов. Большую часть возможностей Runvil обеспечивают чужие библиотеки, которые за считаные секунды подключаются через Cargo.toml . В C++ большинство таких библиотек либо не существует, либо не использует общих типов, либо требует недель хирургических вмешательств в CMake, чтобы собраться под три операционные системы. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "WORLD",
     "WORLD",
     "WORLD",
-    "WORLD",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
@@ -2574,139 +2535,10 @@
     "WORLD",
     "WORLD",
     "WORLD",
+    "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1795882138,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "admission_blocked_published_key",
-      "searched": true,
-      "duration_sec": 36.88,
-      "candidates": 13,
-      "queue_before": 0,
-      "queue_after": 0,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 12,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 1,
-        "added": 0,
-        "candidate_count": 13,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.5,
-          "bonus_total": 45.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Демонстрирует реальный кейс внедрения агентской архитектуры для оптимизации бизнес-процессов найма.",
-            "title": "Я один, агентов много: от идеи GrowPath до продакшена",
-            "final_score": 77.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 69,
-        "raw_items": 756,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 1,
-          "Habr AI/News": 40,
-          "CNews": 0,
-          "Euronews": 27
-        },
-        "score_filtered": 731,
-        "quality_filtered": 7,
-        "story_dedup": 5,
-        "candidates": 13,
-        "candidate_rate": 0.0189,
-        "score_buckets": {
-          "0–39": 708,
-          "40–49": 30,
-          "50–59": 14,
-          "60–69": 3,
-          "70–79": 1,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 1,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1795882624,
       "status": "OK",
@@ -25028,11 +24860,99 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796127081,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 137.41,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 18,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/companies/otus/articles/1114488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114488",
+            "image_url": "https://habr.com/share/publication/1114488/3ddbe97bb48cc1142fb32e69f9a43cd4/",
+            "width": 1200,
+            "height": 630,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.0,
+          "bonus_total": 42.0,
+          "max_score": 7.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Конкретный сигнал к пересмотру затрат на инференс и стратегии деплоя: открытые модели готовы к продакшену для большинства задач, требуется план миграции.",
+            "title": "Открытые ИИ-модели догоняют закрытые: Hugging Face подвела итоги осени 2026 года",
+            "final_score": 67.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796126711.3689034,
-  "last_publish_ts": 1796126711.3689034,
+  "last_publish_ts": 1796127081.7600465,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
