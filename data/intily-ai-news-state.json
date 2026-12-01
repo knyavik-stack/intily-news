@@ -2154,30 +2154,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796149987.8245685,
+    "last_start_ts": 1796150250.8827507,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796149987.8245685,
-    "last_success_ts": 1796149987.8245685,
-    "last_candidates": 47,
-    "last_published": 1,
+    "last_run_ts": 1796150250.8827507,
+    "last_success_ts": 1796150250.8827507,
+    "last_candidates": 0,
+    "last_published": 0,
     "queue_size": 19
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796150068.892016
+      "disabled_until": 1796153839.320797,
+      "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
+      "updated_at": 1796150239.3207994
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796148303.5303144
+      "disabled_until": 1796153842.783731,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796150242.7837327
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796148303.5303144
+      "disabled_until": 1796236650.6742067,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1796150250.6742094
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2185,19 +2185,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796148303.5303144
+      "disabled_until": 1796153849.7324986,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796150249.7325006
     }
   },
   "stories": {
-    "7cc1d9a188b7b6f36356ebd4f864fcf7fe33fc86102e6fa1e488c7fd1b62174c": {
-      "time": 1796063591,
-      "title": "Anthropic Raises $91.6 Billion in IPO, Begins Nasdaq Trading - Small Business Trends",
-      "desc": "Anthropic Raises $91.6 Billion in IPO, Begins Nasdaq Trading Small Business Trends",
-      "source": "Small Business Trends",
-      "region": "WORLD"
-    },
     "46d2ef66d73d723fc92745f9195ded4ad92ed9c2521a46191fe2307feafa3b15": {
       "time": 1796064792,
       "title": "Anthropic stock soars Monday as CEO pushes for federal regulations on artificial intelligence industry - Fox Business",
@@ -2551,87 +2544,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1795939752,
-      "status": "OK",
-      "business_result": "PUBLISH_FAILED",
-      "business_reason": "all_attempted_items_failed",
-      "searched": false,
-      "duration_sec": 40.48,
-      "candidates": 0,
-      "queue_before": 3,
-      "queue_after": 3,
-      "published": 0,
-      "publish_attempts": 2,
-      "item_failures": 2,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 4.0,
-          "bonus_total": 12.0,
-          "max_score": 4.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 4.0,
-            "bonus": 12.0,
-            "reason": "Практическое последствие слабое: это новость о доходности инвестора, а не о доступном инструменте или изменении рынка для работы.",
-            "title": "На свой страх: как Anthropic сделала одного из своих первых инвесторов миллиардером - Forbes.ru",
-            "final_score": 53.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": null,
-        "failovers": 0,
-        "failures": 2,
-        "blocked": 14,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1795940200,
       "status": "OK",
@@ -24102,6 +24014,78 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1796150250,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 19.09,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 19,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 3,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
