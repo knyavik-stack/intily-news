@@ -1426,19 +1426,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 1.5,
+        "freshness": 1.0,
         "low_signal_penalty": 0.0,
-        "base_score": 60.5,
+        "base_score": 60.0,
         "audience_score": 8.0,
         "audience_bonus": 24.0,
-        "final_score": 84.5
+        "final_score": 84.0
       },
-      "base_score": 60.5,
+      "base_score": 60.0,
       "audience_bonus": 24.0,
       "score_stage": "final",
-      "score": 84.5,
+      "score": 84.0,
       "key": "1848e6f6237cc29dabd4a1c9c1cb5f227dcaa5d3b72874732da6a1ed7acd6105",
-      "importance": 84.5,
+      "importance": 84.0,
       "editorial_value": 50.0,
       "topics": [
         "agents",
@@ -2170,30 +2170,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796229452.7571738,
+    "last_start_ts": 1796229924.8834324,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796229452.7571738,
-    "last_success_ts": 1796229452.7571738,
+    "last_run_ts": 1796229924.8834324,
+    "last_success_ts": 1796229924.8834324,
     "last_candidates": 0,
     "last_published": 0,
     "queue_size": 20
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796233032.915942,
+      "disabled_until": 1796233511.972601,
       "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796229432.915944
+      "updated_at": 1796229911.9726028
     },
     "GROQ": {
-      "disabled_until": 1796233036.0561013,
+      "disabled_until": 1796233515.029282,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796229436.0561037
+      "updated_at": 1796229915.0292842
     },
     "OPENAI": {
-      "disabled_until": 1796315852.6127074,
+      "disabled_until": 1796316324.6247654,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796229452.6127093
+      "updated_at": 1796229924.6247675
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2201,9 +2201,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796233051.7154284,
+      "disabled_until": 1796233523.759889,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796229451.7154307
+      "updated_at": 1796229923.7598903
     }
   },
   "stories": {
@@ -2448,94 +2448,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1796015358,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 21.19,
-      "candidates": 0,
-      "queue_before": 9,
-      "queue_after": 8,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://www.cnews.ru/news/line/2026-11-30_sberbank_predstavil_novoe",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.5,
-          "bonus_total": 45.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Позволяет улучшить качество логики ИИ-агентов в локальных бизнес-процессах без привязки к западным проприетарным API.",
-            "title": "Сбербанк представил новое поколение моделей для повышения эффективности ИИ-агентов",
-            "final_score": 70.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 6,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796016334,
       "status": "OK",
@@ -22177,6 +22089,78 @@
       "business_reason": "no_eligible_item",
       "searched": false,
       "duration_sec": 22.64,
+      "candidates": 0,
+      "queue_before": 20,
+      "queue_after": 20,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 4,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
+    },
+    {
+      "ts": 1796229924,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 13.76,
       "candidates": 0,
       "queue_before": 20,
       "queue_after": 20,
