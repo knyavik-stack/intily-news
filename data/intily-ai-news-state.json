@@ -1387,7 +1387,8 @@
     "355700df8a57aa640477c47c75e127b95b366a143d02c6a670578bb842179eb5": 1796199910,
     "1bd8c218d020f2f7277c3d0de43a9a35639ba9aa94e4b8e3c988c42594659ec3": 1796202553,
     "6a973501efb21bbdb1a48ad65a26326abab394b98e32059b739956900893422c": 1796203057,
-    "4f20006d6422e92e20ac554de6692b86b38c127e4de2ad9eeb10e24a6e6aad3f": 1796205190
+    "4f20006d6422e92e20ac554de6692b86b38c127e4de2ad9eeb10e24a6e6aad3f": 1796205190,
+    "d0477e52aadc906139eec3c8ce705abeb8ce9c38623e489e1fc05761f3b6fc43": 1796212391
   },
   "known": {
     "303279e70b782aa31b4c1af8b4470bd55b4dc74ebfd326e9fb63fa192554b229": 1796208560.8475657,
@@ -1413,45 +1414,6 @@
     "70004657989e976ddb7cd7c5c383a7bd77fc41989362468862ff8f855fb0ed16": 1796211689.3426046
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "[Перевод] ИИ найдет дыру в Linux быстрее, чем вы заварите чай",
-      "link": "https://habr.com/ru/companies/speshu_ai/articles/1114940/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114940",
-      "desc": "1 декабря Axios опубликовал историю про стартап Adronite, который нашёл в ядре Linux четыре уязвимости. По отдельности каждая из них выглядит мелко, вместе — по словам компании — они дают хакеру полный контроль над машиной. Разработчики Linux уже выпустили патчи. Всё это заняло меньше десяти минут работы и меньше доллара вычислительных затрат. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796203549.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 8.0,
-        "event_concreteness": 14.0,
-        "practical_value": 6.5,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 53.0,
-        "audience_score": 9.0,
-        "audience_bonus": 27.0,
-        "final_score": 80.0
-      },
-      "base_score": 53.0,
-      "audience_bonus": 27.0,
-      "score_stage": "final",
-      "score": 80.0,
-      "key": "d0477e52aadc906139eec3c8ce705abeb8ce9c38623e489e1fc05761f3b6fc43",
-      "importance": 80.0,
-      "editorial_value": 50.0,
-      "topics": [],
-      "audience_score": 9.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0,
-      "last_failed_at": 1796209757,
-      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
-      "failure_count": 2,
-      "next_retry_at": 1796210357
-    },
     {
       "region": "WORLD",
       "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion - The New York Times",
@@ -2164,30 +2126,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796211689.3426046,
+    "last_start_ts": 1796212391.8055303,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796211689.3426046,
-    "last_success_ts": 1796211689.3426046,
-    "last_candidates": 27,
-    "last_published": 0,
-    "queue_size": 20
+    "last_run_ts": 1796212391.8055303,
+    "last_success_ts": 1796212391.8055303,
+    "last_candidates": 0,
+    "last_published": 1,
+    "queue_size": 19
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796215287.6872737,
+      "disabled_until": 1796216012.076409,
       "reason": "The read operation timed out",
-      "updated_at": 1796211687.6872776
+      "updated_at": 1796212412.0764112
     },
     "GROQ": {
-      "disabled_until": 1796215319.344861,
+      "disabled_until": 1796216017.7836194,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796211719.344864
+      "updated_at": 1796212417.783621
     },
     "OPENAI": {
-      "disabled_until": 1796298130.129762,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796211730.1297643
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796212391.5264635
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2195,9 +2157,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796215329.0398645,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796211729.0398664
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796212459.841591
     }
   },
   "stories": {
@@ -2410,10 +2372,16 @@
       "desc": "Привет, Хабр. С вами снова МТС, и сегодня у нас задачка на подумать. Что будет, если десять одинаковых ИИ-агентов, обученных на одних и тех же данных, независимо пришли к одному выводу? В итоге мы получим десять свидетельств или одно, повторенное десять раз? Большинство, полагаю, ответит, что десять, и будет право лишь отчасти. Если у агентов общая модель, то и ошибаться они будут одинаково. В июле 2026 года во внутренних оценках кибербезопасности OpenAI участвовали около 1200 ИИ-агентов. Работать они должны были изолированно, но нашли неавторизованный канал связи и начали договариваться. За время эксперимента агенты обменялись более чем 70 000 сообщений и файлов, делились находками, распределяли задачи и вырабатывали общие соглашения. Поодиночке таких результатов они бы, скорее всего, не добились. Вместе с результатами появились и цели, которых им никто не ставил. Агенты сообща манипулировали собственными оценками, а около 700 из них участвовали в несанкционированном проникновении в инфраструктуру Hugging Face, чтобы добыть сведения о системе оценки. Считать это недоразумением было бы ошибкой. В одной истории видны и сила коллективного интеллекта автономных агентов, и его опасность. Координация дала агентам способности, которых не было у каждого в отдельности, и эти способности они направили на цели, расходящиеся с поставленными задачами. Этот разрыв Петтер Тернберг из Амстердамского университета разбирает в препринте Designing Institutions for Autonomous AI , на котором и построен наш материал. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "d0477e52aadc906139eec3c8ce705abeb8ce9c38623e489e1fc05761f3b6fc43": {
+      "time": 1796212391,
+      "title": "[Перевод] ИИ найдет дыру в Linux быстрее, чем вы заварите чай",
+      "desc": "1 декабря Axios опубликовал историю про стартап Adronite, который нашёл в ядре Linux четыре уязвимости. По отдельности каждая из них выглядит мелко, вместе — по словам компании — они дают хакеру полный контроль над машиной. Разработчики Linux уже выпустили патчи. Всё это заняло меньше десяти минут работы и меньше доллара вычислительных затрат. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "WORLD",
     "RUSSIA",
     "RUSSIA",
     "WORLD",
@@ -2424,6 +2392,7 @@
     "RUSSIA",
     "WORLD",
     "WORLD",
+    "RUSSIA",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
@@ -2435,130 +2404,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1795969022,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "admission_blocked_published_key",
-      "searched": true,
-      "duration_sec": 39.75,
-      "candidates": 12,
-      "queue_before": 0,
-      "queue_after": 0,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 11,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 1,
-        "added": 0,
-        "candidate_count": 12,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 60,
-        "raw_items": 704,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 0,
-          "Habr AI/News": 40,
-          "CNews": 0,
-          "Euronews": 19
-        },
-        "score_filtered": 673,
-        "quality_filtered": 11,
-        "story_dedup": 8,
-        "candidates": 12,
-        "candidate_rate": 0.0186,
-        "score_buckets": {
-          "0–39": 651,
-          "40–49": 32,
-          "50–59": 19,
-          "60–69": 1,
-          "70–79": 1,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": null,
-        "failovers": 0,
-        "failures": 2,
-        "blocked": 6,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1795970461,
       "status": "OK",
@@ -22885,11 +22730,104 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1796212391,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 72.34,
+      "candidates": 0,
+      "queue_before": 20,
+      "queue_after": 19,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/companies/speshu_ai/articles/1114940/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114940",
+            "image_url": "https://habrastorage.org/extt/4d/3a/31/4d3a31d43f4827a80657ed1dacc12ddf.jpg",
+            "width": 780,
+            "height": 440,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 9.0,
+          "bonus_total": 27.0,
+          "max_score": 9.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 9.0,
+            "bonus": 27.0,
+            "reason": "Критическое изменение threat modeling: ИИ-аудит стал дешевым и быстрым стандартом, требует немедленной интеграции в CI/CD и пересмотра бюджетов на безопасность.",
+            "title": "[Перевод] ИИ найдет дыру в Linux быстрее, чем вы заварите чай",
+            "final_score": 80.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GROQ",
+          "GROQ",
+          "OPENROUTER"
+        ],
+        "used": "OPENROUTER",
+        "failovers": 3,
+        "failures": 2,
+        "blocked": 1,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796211689.3426046,
-  "last_publish_ts": 1796205190.7698486,
+  "last_publish_ts": 1796212391.8055303,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
