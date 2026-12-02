@@ -1,6 +1,5 @@
 {
   "published": {
-    "a2e099a4837f76329e4147f8efdcfcefa6a4a06a0209099a6620cc17238c1742": 1793620602,
     "335047645de203974d609c1a4acdb4e67bd50dd10c5b9d8a98821c4f40d60514": 1793620845,
     "82386c8870a04b3480a6501b1c98048de25b3d02b6288cc17507238e3a61466d": 1793622043,
     "e78353039d86b1cd35805e317fe925f08dac33a5393494761269f18de7e1dd97": 1793622774,
@@ -1447,10 +1446,10 @@
       "topics": [],
       "audience_score": 10.0,
       "tier": "A",
-      "last_failed_at": 1796209757,
+      "last_failed_at": 1796212625,
       "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
-      "failure_count": 2,
-      "next_retry_at": 1796210357
+      "failure_count": 3,
+      "next_retry_at": 1796213825
     },
     {
       "region": "RUSSIA",
@@ -1487,7 +1486,11 @@
       ],
       "audience_score": 8.0,
       "tier": "A",
-      "russia_weight_bonus": 0.0
+      "russia_weight_bonus": 0.0,
+      "last_failed_at": 1796212625,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1796212925
     },
     {
       "region": "RUSSIA",
@@ -2126,13 +2129,13 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796212391.8055303,
+    "last_start_ts": 1796212625.9344938,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796212391.8055303,
-    "last_success_ts": 1796212391.8055303,
+    "last_run_ts": 1796212625.9344938,
+    "last_success_ts": 1796212625.9344938,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 19
   },
   "providers": {
@@ -2147,9 +2150,9 @@
       "updated_at": 1796212417.783621
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796212391.5264635
+      "disabled_until": 1796299039.0072732,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1796212639.0072756
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2157,9 +2160,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796212459.841591
+      "disabled_until": 1796216238.2241635,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796212638.2241664
     }
   },
   "stories": {
@@ -2404,148 +2407,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1795970461,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 46.67,
-      "candidates": 11,
-      "queue_before": 0,
-      "queue_after": 0,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 9,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 1,
-        "added": 1,
-        "candidate_count": 11,
-        "admission_rate": 9.09,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://www.thenews.com.pk/amp/1425674-google-deepmind-chief-credits-ai-self-improvement-for-faster-gemini-releases",
-            "image_url": "https://www.thenews.com.pk/assets/uploads/2026-11-29/1425674_092300_updates.jpg",
-            "width": 1200,
-            "height": 686,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.67,
-          "bonus_total": 69.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Ускорение цикла обновлений Gemini требует от бизнеса пересмотра стратегии интеграции и адаптации к быстро меняющимся API.",
-            "title": "Google DeepMind chief credits AI betterment for faster Gemini releases - The News International",
-            "final_score": 68.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 60,
-        "query_errors": 4,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 60,
-        "raw_items": 715,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 0,
-          "Habr AI/News": 40,
-          "CNews": 0,
-          "Euronews": 19
-        },
-        "score_filtered": 683,
-        "quality_filtered": 13,
-        "story_dedup": 8,
-        "candidates": 11,
-        "candidate_rate": 0.0168,
-        "score_buckets": {
-          "0–39": 662,
-          "40–49": 33,
-          "50–59": 18,
-          "60–69": 1,
-          "70–79": 1,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 3,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1795970701,
       "status": "OK",
@@ -22821,6 +22682,81 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1796212625,
+      "status": "OK",
+      "business_result": "PUBLISH_FAILED",
+      "business_reason": "all_attempted_items_failed",
+      "searched": false,
+      "duration_sec": 13.42,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 19,
+      "published": 0,
+      "publish_attempts": 2,
+      "item_failures": 2,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 2,
+        "blocked": 14,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
