@@ -1394,7 +1394,8 @@
     "a382ffa2dceb14ddea553049c67cce4e78d809c08ecb134257b645b808ab0370": 1796190317,
     "8e8939d932bf66e7ade153c20090e04b4568bb9ecf54674c53411595283f3e13": 1796190552,
     "08d65020e00d47fbf56b3bc641def21be4dd31c21c651012ab7ac13eb3eed0f7": 1796190798,
-    "0fcc4effd0768f259cc3c9864952893c3017c8f98fe21d7d2aedadbcaceab9b5": 1796192723
+    "0fcc4effd0768f259cc3c9864952893c3017c8f98fe21d7d2aedadbcaceab9b5": 1796192723,
+    "163e580bf62c74a930d5a62090683b51c5d001b93eb344c661860c8ad1750d53": 1796197999
   },
   "known": {
     "8011faf75fee912f5b3aa0343b2e462a40345721faeec1fc74eaa371e855fa78": 1796192723.385869,
@@ -1414,9 +1415,54 @@
     "0ac0f0063f4a4ccd3de87c71a3ecd64cbadd911edaa66a6c7fc1162b84400816": 1796195410.7540083,
     "6346fdb017c47fab34977e864cdd177bf968ec5208c81bebb11b1f4c1c588006": 1796195410.7540083,
     "c49a8dbc6bdc2150106902d1e177049ae74d415a82370ae27bafda27222f3ea3": 1796195410.7540083,
-    "354c653578936ce6b7402b0e2f21ac8ef2c62c142d070670e3978157e4861295": 1796195410.7540083
+    "354c653578936ce6b7402b0e2f21ac8ef2c62c142d070670e3978157e4861295": 1796195410.7540083,
+    "db2f8784b74c6ed2860bacf9dc1f028f8ecb4eaf99d5805b0ad342c22cf28750": 1796197999.9655526,
+    "9c454c0d66b54e469ff35ba7b48d7bdb1d2a6952fd7dbd42b9fbc93efd1c82f5": 1796197999.9655526,
+    "519ce0b2559f8de518f24d682557cb3ff7232be8b7052d28d7bd8e2ed4014ed2": 1796197999.9655526,
+    "6e7e0b6eefabd997bcc2f8869e3d6dfe9357995ee832424b018a093ae8002ec1": 1796197999.9655526,
+    "84b26d08c2369f39565901492c5360f23c8e140a293aec7b32738e747ceed59f": 1796197999.9655526,
+    "eb72fa3e24f47135390daf90e282ab9a47c236ac76325347b099c0326c0aa049": 1796197999.9655526,
+    "028b07023a067111e72c1c876c90f8bbb472aa91eafd9149d0870be8d4fe5469": 1796197999.9655526
   },
   "queue": [
+    {
+      "region": "RUSSIA",
+      "title": "T-Decision-1 — открытые decision-модели от 0,8 до 27 млрд параметров",
+      "link": "https://habr.com/ru/companies/tbank/articles/1114614/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114614",
+      "desc": "Привет, Хабр! На связи Толя Потапов, MLE в Т-Банке. Мы с командой выпускаем T-Decision-1 — пять открытых моделей, которые принимают решения на русском и английском. Модель получает контекст, вопрос и допустимые ответы, за один проход оценивает вероятность каждого варианта и возвращает выбранный. Можно направить обращение в нужную очередь поддержки, проверить, соблюдено ли правило, или поставить оценку по шкале. Новые классы и критерии задаются прямо в запросе, дообучать под них модель не нужно. Модели доступны на Hugging Face под лицензией Apache 2.0. Старшую модель, 27B, мы обучили на базе Qwen3.8, остальные четыре, 9B, 4B, 2B и 0,8B, — на базе Qwen3.5. Для сравнения моделей собрали T Decision Index — набор бенчмарков на русском и английском. В русской части индекса наша 27B показала лучший результат среди всех измеренных моделей, опередив Perplexity Decider v1.3 и более чем вдвое крупную Copernicus-57B. На одной H100 в BF16 модели семейства обрабатывают от 5,94 до 112,38 запроса в секунду. Это позволяет подобрать модель под требования конкретного сервиса к качеству и пропускной способности. Расскажем, зачем сделали слои полного внимания двунаправленными и добавили Brier loss ради калиброванных вероятностей. Покажем, как в ходе эксперимента отбор данных по таксономии дал результат не хуже на выборке в 2,4 раза меньше и втрое дешевле по GPU-часам. В конце расскажем, как мы собирали оценку на внутреннем трафике банка и что получилось у внутренних моделей на этих задачах. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1796194928.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 12.0,
+        "event_concreteness": 17.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 53.0,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 77.0
+      },
+      "base_score": 53.0,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 77.0,
+      "key": "9348ec6a62f2ad57320475698aec972c148251fb8a003382a2057def65bc3e52",
+      "importance": 77.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "chips",
+        "models"
+      ],
+      "audience_score": 8.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
     {
       "region": "RUSSIA",
       "title": "Сбер2B: 60% компаний в России хотят получить возврат инвестиций в ИИ менее чем за два года",
@@ -1603,83 +1649,6 @@
     },
     {
       "region": "RUSSIA",
-      "title": "Кампания React2Keys: более 50 000 украденных секретов с сайтов на Next.js через прошлогоднюю React2Shell",
-      "link": "https://habr.com/ru/companies/codescoring/articles/1114854/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114854",
-      "desc": "30 ноября исследователи CloudSEK опубликовали отчёт о кампании React2Keys. Злоумышленник автоматически находил сайты на Next.js, проникал на сервер через уязвимость React2Shell (CVE-2025-55182) и выкачивал все доступные секреты. По оценке исследователей, похищено 50 000+ учётных данных с более чем 19 000 скомпрометированных ресурсов по всему миру; затронута облачная, ИИ- и CI/CD-инфраструктура свыше 400 организаций. По данным монитора утечек CloudSEK , больше всего пострадавших пришлось на Бразилию (22,9%), Индию (18,4%) и Германию (13,6%), а Россия оказалась на четвёртом месте с долей 10,7%. Ход кампании удалось восстановить по материалам из инфраструктуры самого атакующего. В распоряжении исследователей оказались журнал эксфильтрации на 1,9 млн строк, папки с данными по каждой взломанной цели и набор инструментов из более чем 900 000 файлов. Атака была массовой и не целилась в конкретные отрасли или регионы: под удар попали и крупные компании, и малый бизнес. React2Shell раскрыли 3 декабря 2025 года. Ошибка при разборе запросов к React Server Functions позволяет удалённо выполнить код на сервере без аутентификации — уязвимость получила максимальную оценку CVSS 10.0. Исправления вышли в пакетах react-server-dom-webpack, react-server-dom-parcel и react-server-dom-turbopack версий 19.0.1, 19.1.2 и 19.2.1, а также в Next.js и других фреймворках с поддержкой Server Components. При этом приложение остаётся уязвимым, даже если не использует собственные Server Functions — достаточно поддержки React Server Components. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796193944.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 8.0,
-        "event_concreteness": 15.5,
-        "practical_value": 6.5,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 55.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 55.0
-      },
-      "base_score": 55.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 55.0,
-      "key": "163e580bf62c74a930d5a62090683b51c5d001b93eb344c661860c8ad1750d53",
-      "importance": 55.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "business",
-        "security_regulation",
-        "tools"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "T-Decision-1 — открытые decision-модели от 0,8 до 27 млрд параметров",
-      "link": "https://habr.com/ru/companies/tbank/articles/1114614/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114614",
-      "desc": "Привет, Хабр! На связи Толя Потапов, MLE в Т-Банке. Мы с командой выпускаем T-Decision-1 — пять открытых моделей, которые принимают решения на русском и английском. Модель получает контекст, вопрос и допустимые ответы, за один проход оценивает вероятность каждого варианта и возвращает выбранный. Можно направить обращение в нужную очередь поддержки, проверить, соблюдено ли правило, или поставить оценку по шкале. Новые классы и критерии задаются прямо в запросе, дообучать под них модель не нужно. Модели доступны на Hugging Face под лицензией Apache 2.0. Старшую модель, 27B, мы обучили на базе Qwen3.8, остальные четыре, 9B, 4B, 2B и 0,8B, — на базе Qwen3.5. Для сравнения моделей собрали T Decision Index — набор бенчмарков на русском и английском. В русской части индекса наша 27B показала лучший результат среди всех измеренных моделей, опередив Perplexity Decider v1.3 и более чем вдвое крупную Copernicus-57B. На одной H100 в BF16 модели семейства обрабатывают от 5,94 до 112,38 запроса в секунду. Это позволяет подобрать модель под требования конкретного сервиса к качеству и пропускной способности. Расскажем, зачем сделали слои полного внимания двунаправленными и добавили Brier loss ради калиброванных вероятностей. Покажем, как в ходе эксперимента отбор данных по таксономии дал результат не хуже на выборке в 2,4 раза меньше и втрое дешевле по GPU-часам. В конце расскажем, как мы собирали оценку на внутреннем трафике банка и что получилось у внутренних моделей на этих задачах. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796194928.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 12.0,
-        "event_concreteness": 17.5,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 53.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 53.0
-      },
-      "base_score": 53.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 53.0,
-      "key": "9348ec6a62f2ad57320475698aec972c148251fb8a003382a2057def65bc3e52",
-      "importance": 53.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "chips",
-        "models"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
       "title": "У нас так не пишут: как мы учили ИИ‑агентов писать код в проекте, где легаси копилось 12 лет",
       "link": "https://habr.com/ru/companies/yandex/articles/1114438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114438",
       "desc": "ИИ‑агенты могут реализовать отображение статуса в UI десятками разных способов. Например, найти в проекте LiveData и использовать вместо Flow или подписаться на EventBus вместо того, чтобы получать данные из репозитория. Они вполне могут вызвать старую команду там, где мы ждём UseCase на корутинах. Да, код работает, но для нового экрана команда уже использует другой подход. В проекте с многолетней историей всегда есть откуда списать. Шутка ли, 150–200 Gradle‑модулей, более 400 000 строк кода (Kotlin, Java, XML) и более 7500 исходных файлов. С 2012 года у нас сменилось несколько поколений технологий и архитектурных подходов — XML и Compose, Java и Kotlin, MVP, MVVM и MVI. Все они оставили свой след, так что в репозитории хватает кода, который мы не хотим повторять, однако ИИ‑агенты легко принимают его за образец для решения новых задач. Чтобы встроить нейросети в работу команды с таким богатым наследством, нам пришлось серьёзно поработать: записать правила рядом с кодом, определить, кто что делает, и научиться проверять результаты. Меня зовут Максим Кирьяков, я мобильный разработчик в Яндекс 360 и сегодня расскажу вам, как мы собрали общие правила для ИИ‑агентов и встроили их работу в командный процесс — от исследования кода до проверки изменений. Читать далее",
@@ -1718,6 +1687,43 @@
     },
     {
       "region": "RUSSIA",
+      "title": "Сбербанк выпустил открытую модель мира Kandinsky WM 1.5 и показал генеративный симулятор вождения на ее основе",
+      "link": "https://www.cnews.ru/news/line/2026-12-02_sberbank_vypustil_otkrytuyu",
+      "desc": "Сбербанк выложил в открытый доступ новую версию собственной модели мира — Kandinsky WM 1.5. Нейросеть генерирует видео...",
+      "source": "CNews",
+      "time": 1796196360.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 10.0,
+        "event_concreteness": 13.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 5.0,
+        "evidence": 2.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 49.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 49.0
+      },
+      "base_score": 49.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 49.0,
+      "key": "db2f8784b74c6ed2860bacf9dc1f028f8ecb4eaf99d5805b0ad342c22cf28750",
+      "importance": 49.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "models"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
       "title": "До 20% PR ИИ-агента ослабляют старые тесты: что даёт храповик в дополнение к гейту PDLC",
       "link": "https://habr.com/ru/articles/1114748/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114748",
       "desc": "В прошлой статье я описал храповик: проверку, которая останавливает сборку, если PR удаляет или меняет утверждение в существующем тесте без строки RATCHET-OK: причина . Вернуться к нему заставил whitepaper Сбера «AI-Disrupt PDLC»: его гейт регрессий пропускает слияние при 95% прошедших тестов, но считает только те тесты, что остались. Если агент вместе с правкой кода смягчил утверждение, тест зелёный и порог молчит. Я посчитал, как часто это бывает, на двух своих проектах: где храповик стоит с июля, и где его нет. Читать далее",
@@ -1732,19 +1738,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 48.5,
+        "base_score": 48.0,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 48.5
+        "final_score": 48.0
       },
-      "base_score": 48.5,
+      "base_score": 48.0,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 48.5,
+      "score": 48.0,
       "key": "1bd8c218d020f2f7277c3d0de43a9a35639ba9aa94e4b8e3c988c42594659ec3",
-      "importance": 48.5,
+      "importance": 48.0,
       "editorial_value": 50.0,
       "topics": [
         "agents"
@@ -1790,6 +1796,43 @@
       "audience_score": null,
       "tier": "A",
       "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "WORLD",
+      "title": "Lawmakers Seek Tighter AI Chip Export Curbs After Nvidia CEO Linked to Suspected Chinese Spy - News and Statistics - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTDA3b1F5a2k5YUVQNlFwUGZiOGRSeFR4cDdLMFp0Mm1rdGExU1pEcXBxbWNic0dxdjhoVFZvdG9RVUhHU21SUTZjMlNCekhzOXIzeHRVUFJZcUJBeS1BQzZVSVpiLTU2V2VfcUluNHhkR3d5V3VremE1Sk1HLVhLQ3pPQWczQ0pPSXJ1QWtaand2N0pFbGV4UjUzWmVPbDNabWV1bHRZN1BrMF9OdUNUNEoyRmhXbDNmdGtHS0plMlFIdkZpVkNlQl9uTlBxeHppNnduYm9FS1I3c0QwT0ZUN3d3VGM5c212VElXbWlWZ3ZCQ1hIQ3pucjVCWQ?oc=5",
+      "desc": "Lawmakers Seek Tighter AI Chip Export Curbs After Nvidia CEO Linked to Suspected Chinese Spy - News and Statistics IndexBox",
+      "source": "IndexBox",
+      "time": 1796184196.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 10.0,
+        "event_concreteness": 15.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 2.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 46.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 46.5
+      },
+      "base_score": 46.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 46.5,
+      "key": "9c454c0d66b54e469ff35ba7b48d7bdb1d2a6952fd7dbd42b9fbc93efd1c82f5",
+      "importance": 46.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "chips",
+        "security_regulation"
+      ],
+      "audience_score": null,
+      "tier": "A"
     },
     {
       "region": "RUSSIA",
@@ -2087,30 +2130,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796197061.4891927,
+    "last_start_ts": 1796197999.9655526,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796197061.4891927,
-    "last_success_ts": 1796197061.4891927,
-    "last_candidates": 0,
-    "last_published": 0,
-    "queue_size": 18
+    "last_run_ts": 1796197999.9655526,
+    "last_success_ts": 1796197999.9655526,
+    "last_candidates": 32,
+    "last_published": 1,
+    "queue_size": 19
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796200650.3575816,
-      "reason": "The read operation timed out",
-      "updated_at": 1796197050.357585
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796197999.7249575
     },
     "GROQ": {
-      "disabled_until": 1796200653.9471962,
-      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796197053.9471982
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796197991.2051387
     },
     "OPENAI": {
-      "disabled_until": 1796283461.2646308,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796197061.2646322
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796197991.2051387
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2118,19 +2161,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796200660.3070176,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796197060.307019
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796197991.2051387
     }
   },
   "stories": {
-    "ab1efc8aa6c7a6133875b3d59a669da8d373b335906639b24499a8aeec2fe28a": {
-      "time": 1796110877,
-      "title": "AI-Powered Cyberattacks Surge Up to 100%, Overwhelming Cybersecurity Firms Worldwide (Video) - South Florida Reporter",
-      "desc": "AI-Powered Cyberattacks Surge Up to 100%, Overwhelming Cybersecurity Firms Worldwide (Video) South Florida Reporter",
-      "source": "South Florida Reporter",
-      "region": "WORLD"
-    },
     "6e4596570af53ff7b24bcbc21234fa5a5a7ec7fe4c248fd39a3c61137ecfa5a1": {
       "time": 1796111835,
       "title": "Продажа доли в ООО: как переписать компанию, ввести инвестора или вывести партнера — и что с налогами",
@@ -2396,10 +2432,16 @@
       "desc": "В конце ноября 2026 года состоялся выпуск открытого проекта FreeRDP 3.34, включающий ​ ​​экспериментальную поддержку кодеков AV2 и HEVC, а также усиление мер безопасности в проекте из‑за распространения ИИ. Это реализация протокола удалённого рабочего стола Microsoft (Remote Desktop Protocol — RDP), опубликованная на GitHub под лицензией Apache License 2.0. Исходный код проекта написан на С и С++. Разработка решения ведётся более 15 лет. Стабильная версия FreeRDP 3.20 вышла в декабре 2025 года. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "163e580bf62c74a930d5a62090683b51c5d001b93eb344c661860c8ad1750d53": {
+      "time": 1796197999,
+      "title": "Кампания React2Keys: более 50 000 украденных секретов с сайтов на Next.js через прошлогоднюю React2Shell",
+      "desc": "30 ноября исследователи CloudSEK опубликовали отчёт о кампании React2Keys. Злоумышленник автоматически находил сайты на Next.js, проникал на сервер через уязвимость React2Shell (CVE-2025-55182) и выкачивал все доступные секреты. По оценке исследователей, похищено 50 000+ учётных данных с более чем 19 000 скомпрометированных ресурсов по всему миру; затронута облачная, ИИ- и CI/CD-инфраструктура свыше 400 организаций. По данным монитора утечек CloudSEK , больше всего пострадавших пришлось на Бразилию (22,9%), Индию (18,4%) и Германию (13,6%), а Россия оказалась на четвёртом месте с долей 10,7%. Ход кампании удалось восстановить по материалам из инфраструктуры самого атакующего. В распоряжении исследователей оказались журнал эксфильтрации на 1,9 млн строк, папки с данными по каждой взломанной цели и набор инструментов из более чем 900 000 файлов. Атака была массовой и не целилась в конкретные отрасли или регионы: под удар попали и крупные компании, и малый бизнес. React2Shell раскрыли 3 декабря 2025 года. Ошибка при разборе запросов к React Server Functions позволяет удалённо выполнить код на сервере без аутентификации — уязвимость получила максимальную оценку CVSS 10.0. Исправления вышли в пакетах react-server-dom-webpack, react-server-dom-parcel и react-server-dom-turbopack версий 19.0.1, 19.1.2 и 19.2.1, а также в Next.js и других фреймворках с поддержкой Server Components. При этом приложение остаётся уязвимым, даже если не использует собственные Server Functions — достаточно поддержки React Server Components. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "WORLD",
@@ -2417,131 +2459,11 @@
     "RUSSIA",
     "WORLD",
     "WORLD",
+    "RUSSIA",
     "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1795957492,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": true,
-      "duration_sec": 48.1,
-      "candidates": 11,
-      "queue_before": 1,
-      "queue_after": 1,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 10,
-        "known_recent": 0,
-        "already_queued": 1,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 11,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 54,
-        "raw_items": 494,
-        "source_counts": {
-          "TechCrunch AI": 0,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": -1,
-          "Hugging Face": 0,
-          "Ars Technica": 0,
-          "Habr AI/News": 40,
-          "CNews": 0,
-          "Euronews": 14
-        },
-        "score_filtered": 469,
-        "quality_filtered": 11,
-        "story_dedup": 3,
-        "candidates": 11,
-        "candidate_rate": 0.025,
-        "score_buckets": {
-          "0–39": 456,
-          "40–49": 23,
-          "50–59": 12,
-          "60–69": 3,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1795958210,
       "status": "OK",
@@ -23499,11 +23421,148 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1796197999,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 39.7,
+      "candidates": 32,
+      "queue_before": 18,
+      "queue_after": 19,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 3,
+        "known_recent": 7,
+        "already_queued": 13,
+        "story_queue": 1,
+        "story_history": 1,
+        "added": 7,
+        "candidate_count": 32,
+        "admission_rate": 21.88,
+        "dominant_block": "already_queued",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/companies/tbank/articles/1114614/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114614",
+            "image_url": "https://habr.com/share/publication/1114614/a28dc672823a76c143657a73f5e2082a/",
+            "width": 1200,
+            "height": 630,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 9.0,
+          "bonus_total": 54.0,
+          "max_score": 10.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Готовый инструмент для автоматизации классификации запросов, снижающий затраты на разработку и инфраструктуру.",
+            "title": "T-Decision-1 — открытые decision-модели от 0,8 до 27 млрд параметров",
+            "final_score": 77.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 13,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 63,
+        "query_errors": 1,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 111,
+        "raw_items": 550,
+        "source_counts": {
+          "TechCrunch AI": 7,
+          "VentureBeat AI": -1,
+          "The Verge AI": 3,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 4,
+          "Habr AI/News": 40,
+          "CNews": 32,
+          "Euronews": 25
+        },
+        "score_filtered": 496,
+        "quality_filtered": 19,
+        "story_dedup": 3,
+        "candidates": 32,
+        "candidate_rate": 0.0729,
+        "score_buckets": {
+          "0–39": 462,
+          "40–49": 53,
+          "50–59": 29,
+          "60–69": 6,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 0,
+          "5": 0,
+          "6": 1,
+          "7": 2,
+          "8": 1,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1796195410.7540083,
-  "last_publish_ts": 1796192723.385869,
+  "last_search_ts": 1796197999.9655526,
+  "last_publish_ts": 1796197999.9655526,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
