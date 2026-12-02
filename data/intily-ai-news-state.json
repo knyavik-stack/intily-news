@@ -1378,7 +1378,8 @@
     "e039cf53bbfb798e39f8b0cf48d008d219df4a7cd1ed35733629457b09f5eb02": 1796220794,
     "303279e70b782aa31b4c1af8b4470bd55b4dc74ebfd326e9fb63fa192554b229": 1796221033,
     "3ae3a0e616ecdf460a5f555539b01592e4cbf865431c342fc7d41c9ef03ddd2e": 1796224164,
-    "1a494e9fa58440ee7597ad1a0df196def9faefd19ccb0a5d6832ef4f92078090": 1796233995
+    "1a494e9fa58440ee7597ad1a0df196def9faefd19ccb0a5d6832ef4f92078090": 1796233995,
+    "1848e6f6237cc29dabd4a1c9c1cb5f227dcaa5d3b72874732da6a1ed7acd6105": 1796236888
   },
   "known": {
     "1a494e9fa58440ee7597ad1a0df196def9faefd19ccb0a5d6832ef4f92078090": 1796232368.2977786,
@@ -1408,50 +1409,6 @@
     "86e5a1999a4d45a23d7298a7b40fc7e109e20ba7bee1727050542c19b0ef47b2": 1796235697.850418
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "Почему LLM не должны считать деньги: опыт создания кредитного ИИ-аналитика для МСБ",
-      "link": "https://habr.com/ru/articles/1115134/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115134",
-      "desc": "Проект начался как практический эксперимент для друга: нужно было собрать автономного цифрового кредитного аналитика для малого и среднего бизнеса (МСБ). На вход система получает сырую бухгалтерскую отчётность — Баланс (Ф1), отчёт о прибылях и убытках (Ф2) и оборотно-сальдовую ведомость (ОСВ) по стандартам НСБУ. На выходе за одну-две минуты должен формироваться готовый кредитный меморандум. С первого дня было зафиксировано жёсткое архитектурное ограничение: нейросети не считают математику . Языковая модель хорошо справляется с извлечением структуры из неструктурированного текста и формулированием выводов, но доверять ей сложение счетов и расчёт финансовых коэффициентов в кредитном андеррайтинге нельзя. С чего всё начиналось Первый рабочий прототип был собран быстро, чтобы проверить гипотезу. В качестве оркестратора был взят Make.com, интерфейсом стал Telegram-бот, а ИИ-логику развернули во Flowise (Agentflow / LangGraph). Конвейер состоял из четырёх последовательных звеньев: Агент-Парсер — достаёт нужные цифры из загруженных отчётов. Кастомный JS-инструмент — детерминированно считает финансовые коэффициенты. Агент-Аналитик — оценивает риски на основе полученных показателей. Агент-Репортер — собирает финальный текст меморандума. На бумаге схема выглядела логично, но при переходе от тестовых прогонов к реальным отчётам посыпалась сразу в нескольких местах. Пять инженерных проблем и как они были решены 1. Когнитивная перегрузка LLM и сломанный JSON Проблема. Когда Агент-Парсер пытался одновременно искать нужные строки в отчёте, складывать счета ОСВ и следить за знаками, модели начинали «плыть»: придумывали несуществующие поля и ломали JSON из-за неэкранированных кавычек (Double Escaping). Вдобавок встроенный Structured Output Parser искажал пустые значения — превращал null в 0 . Для финансового анализа это критично: отсутствие показателя и нулевой показатель — принципиально разные вещи. Решение. Парсер был упрощён до «тупого сканера» с нулевой температурой ( temperature = 0 ) и плоским (flat) JSON без вложенностей. От встроенного Structured Output Parser было решено отказаться. Вся математика, обработка null и расстановка знаков была перенесена в детерминированный JS-калькулятор. 2. Баги фреймворков и потеря контекста Проблема. Инструменты начали подводить на базовых операциях: во Flowise 3.x API «ронял» бинарные Excel-файлы ( multipart/form-data ); Google Vertex AI падал с ошибкой 400 INVALID_ARGUMENT при вызове инструментов через LangChain; Агент-Аналитик периодически «слеп» и читал сырую отчётность вместо готовых расчётов калькулятора. Решение. Чтение Excel было вынесено из Flowise наружу с конвертацией в плоский текст — это заодно сократило расход токенов. Память чата полностью была отключена, чтобы исключить смешивание данных разных клиентов. Передачу данных между шагами завязали на Shared State Далее",
-      "source": "Habr AI/News",
-      "time": 1796218794.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 16.0,
-        "event_concreteness": 15.0,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 60.0,
-        "audience_score": 8.0,
-        "audience_bonus": 24.0,
-        "final_score": 84.0
-      },
-      "base_score": 60.0,
-      "audience_bonus": 24.0,
-      "score_stage": "final",
-      "score": 84.0,
-      "key": "1848e6f6237cc29dabd4a1c9c1cb5f227dcaa5d3b72874732da6a1ed7acd6105",
-      "importance": 84.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "business",
-        "models",
-        "tools"
-      ],
-      "audience_score": 8.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0,
-      "last_failed_at": 1796224164,
-      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
-      "failure_count": 1,
-      "next_retry_at": 1796224464
-    },
     {
       "region": "RUSSIA",
       "title": "[Перевод] 45 навыков для Claude Code: пишем SQL, анализируем данные и строим графики",
@@ -1531,6 +1488,82 @@
     },
     {
       "region": "WORLD",
+      "title": "Amazon releases Ergo, a 1.1 trillion-parameter open-weight AI model for coding agents - Business Upturn",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUWtMTXEtNU1lQTM4cUszMjVhZkE1NHI3OXl4Y2pCWXJZMDZaVzBVSXhXdXFaM2owd3gtbGREaHd2N0lmR0czallYNFhUeFNEdzViRkZERlpiQVZuVjVyVzlEUzJXS0JucThsYWRLOHJzQWtuOGI5NVlXTFNxejJvYzVRUHNDLTVKZ0FNMVJFSXpFTVBkaUFNT2t3WjFJa0U5c0ZvSzZNd2RRcGxVVXpxM2hudmowQXZoUTl1a1E4YXVYemd3?oc=5",
+      "desc": "Amazon releases Ergo, a 1.1 trillion-parameter open-weight AI model for coding agents Business Upturn",
+      "source": "Business Upturn",
+      "time": 1796223668.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 10.0,
+        "event_concreteness": 13.5,
+        "practical_value": 5.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 50.5,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 74.5
+      },
+      "base_score": 50.5,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 74.5,
+      "key": "4301ee6cbbca23c3ebc8f8a4da222fc876773577d0a3ee32a357975462446a65",
+      "importance": 74.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents",
+        "business",
+        "models"
+      ],
+      "audience_score": 8.0,
+      "tier": "A"
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Amazon выпустила открытую ИИ-модель Ergo для программирования - Kommersant",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aenVYWmFTNDR5Zmd4cTRvVFVqNUg3Mi1GN19WSVZmSUtHSU9UYlc1UUl0VW1obEUtTzRQOWVCUTFOcVUtYkdyX19IdkdnQQ?oc=5",
+      "desc": "Amazon выпустила открытую ИИ-модель Ergo для программирования Kommersant",
+      "source": "Kommersant",
+      "time": 1796225306.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 12.0,
+        "event_concreteness": 15.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 51.5,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 72.5
+      },
+      "base_score": 51.5,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 72.5,
+      "key": "6d67cf4d5e34ffa6316e778d2d63dafe9d4fdd2517576498ee9e9faa011b2982",
+      "importance": 72.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "models",
+        "tools"
+      ],
+      "audience_score": 7.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "WORLD",
       "title": "Amazon launches new AI model Ergo in pivot to business-first approach",
       "link": "https://www.euronews.com/2026/12/02/amazon-launches-new-ai-model-ergo-in-pivot-to-business-first-approach",
       "desc": "The company launched its agentic reasoning model on Monday targeting business and software development clients. It also provides an alternative to Chinese open-weight AI models at a time when the US is cracking down on Chinese tech.",
@@ -1545,19 +1578,19 @@
         "novelty": 0.0,
         "source_quality": 4.0,
         "evidence": 3.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 52.0,
+        "base_score": 51.5,
         "audience_score": 7.0,
         "audience_bonus": 21.0,
-        "final_score": 73.0
+        "final_score": 72.5
       },
-      "base_score": 52.0,
+      "base_score": 51.5,
       "audience_bonus": 21.0,
       "score_stage": "final",
-      "score": 73.0,
+      "score": 72.5,
       "key": "12b1be61a99c4a00bf84181407138714638b9441f22994a8e43d04dc16bf098e",
-      "importance": 73.0,
+      "importance": 72.5,
       "editorial_value": 50.0,
       "topics": [
         "agents",
@@ -1946,82 +1979,6 @@
       "russia_weight_bonus": 0.0
     },
     {
-      "region": "RUSSIA",
-      "title": "Amazon выпустила открытую ИИ-модель Ergo для программирования - Kommersant",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aenVYWmFTNDR5Zmd4cTRvVFVqNUg3Mi1GN19WSVZmSUtHSU9UYlc1UUl0VW1obEUtTzRQOWVCUTFOcVUtYkdyX19IdkdnQQ?oc=5",
-      "desc": "Amazon выпустила открытую ИИ-модель Ergo для программирования Kommersant",
-      "source": "Kommersant",
-      "time": 1796225306.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 12.0,
-        "event_concreteness": 15.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 1.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 51.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 51.5
-      },
-      "base_score": 51.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 51.5,
-      "key": "6d67cf4d5e34ffa6316e778d2d63dafe9d4fdd2517576498ee9e9faa011b2982",
-      "importance": 51.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "models",
-        "tools"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "WORLD",
-      "title": "Amazon releases Ergo, a 1.1 trillion-parameter open-weight AI model for coding agents - Business Upturn",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUWtMTXEtNU1lQTM4cUszMjVhZkE1NHI3OXl4Y2pCWXJZMDZaVzBVSXhXdXFaM2owd3gtbGREaHd2N0lmR0czallYNFhUeFNEdzViRkZERlpiQVZuVjVyVzlEUzJXS0JucThsYWRLOHJzQWtuOGI5NVlXTFNxejJvYzVRUHNDLTVKZ0FNMVJFSXpFTVBkaUFNT2t3WjFJa0U5c0ZvSzZNd2RRcGxVVXpxM2hudmowQXZoUTl1a1E4YXVYemd3?oc=5",
-      "desc": "Amazon releases Ergo, a 1.1 trillion-parameter open-weight AI model for coding agents Business Upturn",
-      "source": "Business Upturn",
-      "time": 1796223668.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 10.0,
-        "event_concreteness": 13.5,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 1.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 50.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 50.5
-      },
-      "base_score": 50.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 50.5,
-      "key": "4301ee6cbbca23c3ebc8f8a4da222fc876773577d0a3ee32a357975462446a65",
-      "importance": 50.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "business",
-        "models"
-      ],
-      "audience_score": null,
-      "tier": "A"
-    },
-    {
       "region": "WORLD",
       "title": "Amazon launches Ergo as businesses seek lower AI costs - JournalArta",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ1RRSS1GU2N6VEZiOXdvemJ2SGk2enQ5NHJoVEh5cjI4R2NZTkxJN0tWZl9IM2pxUkpVVld3TmxlbEhId2RYUy1OanR5dENtZDlHTXh5b3BuZ2VleEtYdmtoN0JYUGRMQkd0UV9TZXFrSEtlOWEwTnI1TlhMYXpaOVhvQW9kQ2NsQ1d5ajFRVlRKOFJNcTY4bw?oc=5",
@@ -2133,30 +2090,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796236473.548303,
+    "last_start_ts": 1796236888.0466652,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796236473.548303,
-    "last_success_ts": 1796236473.548303,
+    "last_run_ts": 1796236888.0466652,
+    "last_success_ts": 1796236888.0466652,
     "last_candidates": 0,
-    "last_published": 0,
-    "queue_size": 19
+    "last_published": 1,
+    "queue_size": 18
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796240024.1263447,
-      "reason": "The read operation timed out",
-      "updated_at": 1796236424.1263478
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796236892.8422306
     },
     "GROQ": {
-      "disabled_until": 1796240026.090063,
-      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796236426.0900652
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796236880.869668
     },
     "OPENAI": {
-      "disabled_until": 1796322873.342312,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796236473.3423138
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796236880.869668
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2164,9 +2121,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796240072.6179683,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796236472.61797
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796236880.869668
     }
   },
   "stories": {
@@ -2351,10 +2308,16 @@
       "desc": "1 декабря 2026 года в рамках конференции AWS re:Invent компания Amazon представила Ergo — большую языковую модель с открытыми весами, ориентированную на разработку программного обеспечения, создание AI-агентов и автоматизацию сложных рабочих процессов. Модель разработана подразделением Amazon Frontier Model Research (FMR). При её создании основной акцент был сделан на выполнении продолжительных многоэтапных задач, высокой скорости инференса и снижении вычислительных затрат. Она получила архитектуру Mixture-of-Experts , 1.1 трлн параметров, из которых 55 млрд активируются при обработке каждого токена, и контекстное окно объёмом 1 млн токенов. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "1848e6f6237cc29dabd4a1c9c1cb5f227dcaa5d3b72874732da6a1ed7acd6105": {
+      "time": 1796236888,
+      "title": "Почему LLM не должны считать деньги: опыт создания кредитного ИИ-аналитика для МСБ",
+      "desc": "Проект начался как практический эксперимент для друга: нужно было собрать автономного цифрового кредитного аналитика для малого и среднего бизнеса (МСБ). На вход система получает сырую бухгалтерскую отчётность — Баланс (Ф1), отчёт о прибылях и убытках (Ф2) и оборотно-сальдовую ведомость (ОСВ) по стандартам НСБУ. На выходе за одну-две минуты должен формироваться готовый кредитный меморандум. С первого дня было зафиксировано жёсткое архитектурное ограничение: нейросети не считают математику . Языковая модель хорошо справляется с извлечением структуры из неструктурированного текста и формулированием выводов, но доверять ей сложение счетов и расчёт финансовых коэффициентов в кредитном андеррайтинге нельзя. С чего всё начиналось Первый рабочий прототип был собран быстро, чтобы проверить гипотезу. В качестве оркестратора был взят Make.com, интерфейсом стал Telegram-бот, а ИИ-логику развернули во Flowise (Agentflow / LangGraph). Конвейер состоял из четырёх последовательных звеньев: Агент-Парсер — достаёт нужные цифры из загруженных отчётов. Кастомный JS-инструмент — детерминированно считает финансовые коэффициенты. Агент-Аналитик — оценивает риски на основе полученных показателей. Агент-Репортер — собирает финальный текст меморандума. На бумаге схема выглядела логично, но при переходе от тестовых прогонов к реальным отчётам посыпалась сразу в нескольких местах. Пять инженерных проблем и как они были решены 1. Когнитивная перегрузка LLM и сломанный JSON Проблема. Когда Агент-Парсер пытался одновременно искать нужные строки в отчёте, складывать счета ОСВ и следить за знаками, модели начинали «плыть»: придумывали несуществующие поля и ломали JSON из-за неэкранированных кавычек (Double Escaping). Вдобавок встроенный Structured Output Parser искажал пустые значения — превращал null в 0 . Для финансового анализа это критично: отсутствие показателя и нулевой показатель — принципиально разные вещи. Решение. Парсер был упрощён до «тупого сканера» с нулевой температурой ( temperature = 0 ) и плоским (flat) JSON без вложенностей. От встроенного Structured Output Parser было решено отказаться. Вся математика, обработка null и расстановка знаков была перенесена в детерминированный JS-калькулятор. 2. Баги фреймворков и потеря контекста Проблема. Инструменты начали подводить на базовых операциях: во Flowise 3.x API «ронял» бинарные Excel-файлы ( multipart/form-data ); Google Vertex AI падал с ошибкой 400 INVALID_ARGUMENT при вызове инструментов через LangChain; Агент-Аналитик периодически «слеп» и читал сырую отчётность вместо готовых расчётов калькулятора. Решение. Чтение Excel было вынесено из Flowise наружу с конвертацией в плоский текст — это заодно сократило расход токенов. Память чата полностью была отключена, чтобы исключить смешивание данных разных клиентов. Передачу данных между шагами завязали на Shared State Далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "WORLD",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
@@ -2373,97 +2336,10 @@
     "RUSSIA",
     "RUSSIA",
     "WORLD",
+    "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796023754,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 11.11,
-      "candidates": 0,
-      "queue_before": 12,
-      "queue_after": 11,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/articles/1111496/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111496",
-            "image_url": "https://habr.com/share/publication/1111496/aa45647fa1068c20150b9d0fb68f001b/",
-            "width": 1200,
-            "height": 630,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 9.0,
-          "bonus_total": 54.0,
-          "max_score": 10.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 10.0,
-            "bonus": 30.0,
-            "reason": "Критическая необходимость внедрения отказоустойчивого кода для предотвращения остановки бизнес-процессов.",
-            "title": "API нейросетей из России в конце 2026: что подключается напрямую и как не зависеть от одного поставщика",
-            "final_score": 73.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796025203,
       "status": "OK",
@@ -22073,11 +21949,101 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1796236888,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 12.48,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 18,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/articles/1115134/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115134",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 7.67,
+          "bonus_total": 69.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Критическое архитектурное ограничение для разработки любых финансовых AI-агентов.",
+            "title": "Почему LLM не должны считать деньги: опыт создания кредитного ИИ-аналитика для МСБ",
+            "final_score": 84.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 3,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796235697.850418,
-  "last_publish_ts": 1796233995.967615,
+  "last_publish_ts": 1796236888.0466652,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
