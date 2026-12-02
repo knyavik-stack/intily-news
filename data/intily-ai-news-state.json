@@ -1395,7 +1395,8 @@
     "08d65020e00d47fbf56b3bc641def21be4dd31c21c651012ab7ac13eb3eed0f7": 1796190798,
     "0fcc4effd0768f259cc3c9864952893c3017c8f98fe21d7d2aedadbcaceab9b5": 1796192723,
     "163e580bf62c74a930d5a62090683b51c5d001b93eb344c661860c8ad1750d53": 1796197999,
-    "9348ec6a62f2ad57320475698aec972c148251fb8a003382a2057def65bc3e52": 1796199436
+    "9348ec6a62f2ad57320475698aec972c148251fb8a003382a2057def65bc3e52": 1796199436,
+    "d7daf32a36810c82b02fb63a30986210236aac5e2dfab27f875d798f1754bd56": 1796199682
   },
   "known": {
     "163e580bf62c74a930d5a62090683b51c5d001b93eb344c661860c8ad1750d53": 1796195410.7540083,
@@ -1422,48 +1423,6 @@
     "028b07023a067111e72c1c876c90f8bbb472aa91eafd9149d0870be8d4fe5469": 1796197999.9655526
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "У нас так не пишут: как мы учили ИИ‑агентов писать код в проекте, где легаси копилось 12 лет",
-      "link": "https://habr.com/ru/companies/yandex/articles/1114438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114438",
-      "desc": "ИИ‑агенты могут реализовать отображение статуса в UI десятками разных способов. Например, найти в проекте LiveData и использовать вместо Flow или подписаться на EventBus вместо того, чтобы получать данные из репозитория. Они вполне могут вызвать старую команду там, где мы ждём UseCase на корутинах. Да, код работает, но для нового экрана команда уже использует другой подход. В проекте с многолетней историей всегда есть откуда списать. Шутка ли, 150–200 Gradle‑модулей, более 400 000 строк кода (Kotlin, Java, XML) и более 7500 исходных файлов. С 2012 года у нас сменилось несколько поколений технологий и архитектурных подходов — XML и Compose, Java и Kotlin, MVP, MVVM и MVI. Все они оставили свой след, так что в репозитории хватает кода, который мы не хотим повторять, однако ИИ‑агенты легко принимают его за образец для решения новых задач. Чтобы встроить нейросети в работу команды с таким богатым наследством, нам пришлось серьёзно поработать: записать правила рядом с кодом, определить, кто что делает, и научиться проверять результаты. Меня зовут Максим Кирьяков, я мобильный разработчик в Яндекс 360 и сегодня расскажу вам, как мы собрали общие правила для ИИ‑агентов и встроили их работу в командный процесс — от исследования кода до проверки изменений. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796194883.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 10.0,
-        "event_concreteness": 12.5,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 52.0,
-        "audience_score": 8.0,
-        "audience_bonus": 24.0,
-        "final_score": 76.0
-      },
-      "base_score": 52.0,
-      "audience_bonus": 24.0,
-      "score_stage": "final",
-      "score": 76.0,
-      "key": "d7daf32a36810c82b02fb63a30986210236aac5e2dfab27f875d798f1754bd56",
-      "importance": 76.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "research"
-      ],
-      "audience_score": 8.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0,
-      "last_failed_at": 1796198731,
-      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
-      "failure_count": 1,
-      "next_retry_at": 1796199031
-    },
     {
       "region": "RUSSIA",
       "title": "Число критических уязвимостей в III квартале 2026 г. выросло в 2,5 раза",
@@ -1687,6 +1646,43 @@
       "russia_weight_bonus": 0.0
     },
     {
+      "region": "RUSSIA",
+      "title": "Почему один фильтр не защитит LLM-бота от prompt injection: шесть уроков с собственного эксперимента",
+      "link": "https://habr.com/ru/articles/1114808/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114808",
+      "desc": "Когда речь заходит о защите чат-бота от prompt injection, разговор обычно сводится к вопросу «какой фильтр поставить». Регулярные выражения, классификаторы, LLM-судья - каждый вариант обещает закрыть проблему. По итогам эксперимента атаки собственного бота, применения послойной защиты был сделан вывод о том, что сам вопрос поставлен неверно. Фильтр решает меньшую часть задачи. Большая часть - это то, как вы измеряете защищённость, что делаете, когда защита сама ломается, и сколько человеческого времени вы готовы потратить на то, что автоматика не видит. Ниже шесть уроков, которые из этого следуют. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1796185253.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 6.0,
+        "event_concreteness": 13.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 45.5,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 69.5
+      },
+      "base_score": 45.5,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 69.5,
+      "key": "de2e61290ec39f4bb389c295e484f13db0f28f2894a237bd53b7699f0375dddf",
+      "importance": 69.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "applications"
+      ],
+      "audience_score": 8.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
       "region": "WORLD",
       "title": "SpaceX is planning to launch $19 billion of chips into space every year",
       "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
@@ -1798,6 +1794,42 @@
       "russia_weight_bonus": 0.0
     },
     {
+      "region": "WORLD",
+      "title": "Anthropic calls for law on frontier AI safety rules - channellife.co.nz",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTTR1X0ZkX0l2LWFfSjNRMjRVQ1hoekQ1am1iRXRuOGJxVkpxcVhQbzdfS0k1MTlFaXFUeXFKa1BHMUlCRElvUW1ydHNkdjJid3F6N19YLWNNVVdYdHZGSUw2MHFjRThTbDZ3a0FoNmpkNXItdE9ENHFZZ2FyU0RnaTIwX3RvcmJ3dmw4?oc=5",
+      "desc": "Anthropic calls for law on frontier AI safety rules channellife.co.nz",
+      "source": "channellife.co.nz",
+      "time": 1796161500.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 9.0,
+        "event_concreteness": 17.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 44.5,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 65.5
+      },
+      "base_score": 44.5,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 65.5,
+      "key": "07d70ba47336c42cdc1a3615c622a8c96e871e376085d9b98cf5fa2918f64639",
+      "importance": 65.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "security_regulation"
+      ],
+      "audience_score": 7.0,
+      "tier": "A"
+    },
+    {
       "region": "RUSSIA",
       "title": "Две ставки до выхода Gaia DR4: где сойдутся физики в споре о гравитации и кто первым проверит сигнал тёмной материи",
       "link": "https://habr.com/ru/articles/1114770/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114770",
@@ -1833,79 +1865,6 @@
       "audience_score": 3.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Почему один фильтр не защитит LLM-бота от prompt injection: шесть уроков с собственного эксперимента",
-      "link": "https://habr.com/ru/articles/1114808/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114808",
-      "desc": "Когда речь заходит о защите чат-бота от prompt injection, разговор обычно сводится к вопросу «какой фильтр поставить». Регулярные выражения, классификаторы, LLM-судья - каждый вариант обещает закрыть проблему. По итогам эксперимента атаки собственного бота, применения послойной защиты был сделан вывод о том, что сам вопрос поставлен неверно. Фильтр решает меньшую часть задачи. Большая часть - это то, как вы измеряете защищённость, что делаете, когда защита сама ломается, и сколько человеческого времени вы готовы потратить на то, что автоматика не видит. Ниже шесть уроков, которые из этого следуют. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796185253.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 6.0,
-        "event_concreteness": 13.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 45.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 45.5
-      },
-      "base_score": 45.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 45.5,
-      "key": "de2e61290ec39f4bb389c295e484f13db0f28f2894a237bd53b7699f0375dddf",
-      "importance": 45.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "applications"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "WORLD",
-      "title": "Anthropic calls for law on frontier AI safety rules - channellife.co.nz",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTTR1X0ZkX0l2LWFfSjNRMjRVQ1hoekQ1am1iRXRuOGJxVkpxcVhQbzdfS0k1MTlFaXFUeXFKa1BHMUlCRElvUW1ydHNkdjJid3F6N19YLWNNVVdYdHZGSUw2MHFjRThTbDZ3a0FoNmpkNXItdE9ENHFZZ2FyU0RnaTIwX3RvcmJ3dmw4?oc=5",
-      "desc": "Anthropic calls for law on frontier AI safety rules channellife.co.nz",
-      "source": "channellife.co.nz",
-      "time": 1796161500.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 3.0,
-        "impact": 9.0,
-        "event_concreteness": 17.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 0.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 44.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 44.5
-      },
-      "base_score": 44.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 44.5,
-      "key": "07d70ba47336c42cdc1a3615c622a8c96e871e376085d9b98cf5fa2918f64639",
-      "importance": 44.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "security_regulation"
-      ],
-      "audience_score": null,
-      "tier": "A"
     },
     {
       "region": "WORLD",
@@ -2056,20 +2015,20 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796199436.0520134,
+    "last_start_ts": 1796199682.1048348,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796199436.0520134,
-    "last_success_ts": 1796199436.0520134,
+    "last_run_ts": 1796199682.1048348,
+    "last_success_ts": 1796199682.1048348,
     "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 17
+    "queue_size": 16
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1796199445.1781116
+      "updated_at": 1796199684.690603
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2358,11 +2317,17 @@
       "desc": "Привет, Хабр! На связи Толя Потапов, MLE в Т-Банке. Мы с командой выпускаем T-Decision-1 — пять открытых моделей, которые принимают решения на русском и английском. Модель получает контекст, вопрос и допустимые ответы, за один проход оценивает вероятность каждого варианта и возвращает выбранный. Можно направить обращение в нужную очередь поддержки, проверить, соблюдено ли правило, или поставить оценку по шкале. Новые классы и критерии задаются прямо в запросе, дообучать под них модель не нужно. Модели доступны на Hugging Face под лицензией Apache 2.0. Старшую модель, 27B, мы обучили на базе Qwen3.8, остальные четыре, 9B, 4B, 2B и 0,8B, — на базе Qwen3.5. Для сравнения моделей собрали T Decision Index — набор бенчмарков на русском и английском. В русской части индекса наша 27B показала лучший результат среди всех измеренных моделей, опередив Perplexity Decider v1.3 и более чем вдвое крупную Copernicus-57B. На одной H100 в BF16 модели семейства обрабатывают от 5,94 до 112,38 запроса в секунду. Это позволяет подобрать модель под требования конкретного сервиса к качеству и пропускной способности. Расскажем, зачем сделали слои полного внимания двунаправленными и добавили Brier loss ради калиброванных вероятностей. Покажем, как в ходе эксперимента отбор данных по таксономии дал результат не хуже на выборке в 2,4 раза меньше и втрое дешевле по GPU-часам. В конце расскажем, как мы собирали оценку на внутреннем трафике банка и что получилось у внутренних моделей на этих задачах. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "d7daf32a36810c82b02fb63a30986210236aac5e2dfab27f875d798f1754bd56": {
+      "time": 1796199682,
+      "title": "У нас так не пишут: как мы учили ИИ‑агентов писать код в проекте, где легаси копилось 12 лет",
+      "desc": "ИИ‑агенты могут реализовать отображение статуса в UI десятками разных способов. Например, найти в проекте LiveData и использовать вместо Flow или подписаться на EventBus вместо того, чтобы получать данные из репозитория. Они вполне могут вызвать старую команду там, где мы ждём UseCase на корутинах. Да, код работает, но для нового экрана команда уже использует другой подход. В проекте с многолетней историей всегда есть откуда списать. Шутка ли, 150–200 Gradle‑модулей, более 400 000 строк кода (Kotlin, Java, XML) и более 7500 исходных файлов. С 2012 года у нас сменилось несколько поколений технологий и архитектурных подходов — XML и Compose, Java и Kotlin, MVP, MVVM и MVI. Все они оставили свой след, так что в репозитории хватает кода, который мы не хотим повторять, однако ИИ‑агенты легко принимают его за образец для решения новых задач. Чтобы встроить нейросети в работу команды с таким богатым наследством, нам пришлось серьёзно поработать: записать правила рядом с кодом, определить, кто что делает, и научиться проверять результаты. Меня зовут Максим Кирьяков, я мобильный разработчик в Яндекс 360 и сегодня расскажу вам, как мы собрали общие правила для ИИ‑агентов и встроили их работу в командный процесс — от исследования кода до проверки изменений. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "WORLD",
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "WORLD",
@@ -2377,151 +2342,13 @@
     "RUSSIA",
     "WORLD",
     "WORLD",
+    "RUSSIA",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1795960387,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 34.28,
-      "candidates": 11,
-      "queue_before": 1,
-      "queue_after": 0,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 10,
-        "known_recent": 0,
-        "already_queued": 1,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 11,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://habr.com/ru/articles/1113742/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113742",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 8.5,
-          "bonus_total": 51.0,
-          "max_score": 10.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Геополитическое регулирование ИИ напрямую влияет на доступность моделей и комплаенс-стратегии для международного бизнеса.",
-            "title": "Кто вправе замедлить ИИ?",
-            "final_score": 78.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 56,
-        "raw_items": 636,
-        "source_counts": {
-          "TechCrunch AI": 0,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 0,
-          "Habr AI/News": 40,
-          "CNews": 0,
-          "Euronews": 16
-        },
-        "score_filtered": 609,
-        "quality_filtered": 13,
-        "story_dedup": 3,
-        "candidates": 11,
-        "candidate_rate": 0.019,
-        "score_buckets": {
-          "0–39": 591,
-          "40–49": 30,
-          "50–59": 13,
-          "60–69": 2,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1795960624,
       "status": "OK",
@@ -23258,11 +23085,101 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796199682,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 13.28,
+      "candidates": 0,
+      "queue_before": 17,
+      "queue_after": 16,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/companies/yandex/articles/1114438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114438",
+            "image_url": "https://habr.com/share/publication/1114438/427574cc855054738054c33134aaf409/",
+            "width": 1200,
+            "height": 630,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 7.67,
+          "bonus_total": 69.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Дает конкретный фреймворк для интеграции LLM в энтерпрайз-разработку, снижая риск деградации архитектуры.",
+            "title": "У нас так не пишут: как мы учили ИИ‑агентов писать код в проекте, где легаси копилось 12 лет",
+            "final_score": 76.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 4,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796197999.9655526,
-  "last_publish_ts": 1796199436.0520134,
+  "last_publish_ts": 1796199682.1048348,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
