@@ -1396,7 +1396,31 @@
     "14315aa120ff034cd484f28fa74da50f2fe25bcf4b2b08099b9e4619a77268de": 1796299289.9677649,
     "940c46b20bdbd4530260f1cbdfc42f6b37147844b41a6b37dd36f7320daae3bf": 1796299289.9677649,
     "834b00c18b6bf8b7e4c3b7c11d8a06dd6eb0f032af900f8d84248b2911dfe699": 1796299289.9677649,
-    "4f138f649c450def218a2152c4f89a0bae48cb9e7dc09bf67caeef48dcd0238a": 1796299289.9677649
+    "4f138f649c450def218a2152c4f89a0bae48cb9e7dc09bf67caeef48dcd0238a": 1796299289.9677649,
+    "c0a93f07656b7bf901f09fad0394d9fd100fe140d80537653fbbddc0a23c8cc1": 1796301199.433332,
+    "90e3dbfb4230f50d572ed4abeb8c94403818d41f3d4f91ec3b475d97e018a5e3": 1796301199.433332,
+    "67d980fe7d6c0b988df35b838d0008db3b071aa8a1443e4d6c1f5466f2a9795e": 1796301199.433332,
+    "9525f3ce55d661c380b1b95687f559feb8d27ec20effa5344fe3476eb556abf0": 1796301199.433332,
+    "0c26f54ab1bdcb422206b903ee05d6723950dc50a33156cda8f12c267fe952da": 1796301199.433332,
+    "ac0f76a8def2e2e2c4210d24d895bfe2da150a190f69a284aa955588f2ec6720": 1796301199.433332,
+    "eb9d4c80bfca75d127c63387de66285c4fed4daac10b0aebd92a19be5aeeac5d": 1796301199.433332,
+    "deadd353e051cf6f04ddb00a8ff97afeecabbaf99c1606d3576ea50fc39240c1": 1796301199.433332,
+    "9dfbb2de299c2df2c7b32a5cb46d9b21cbe133509f18b8f5af7552c508c86871": 1796301199.433332,
+    "0b1a4e37f7b388de8f22cb4805029fc73213c8b523e2e7348afe3154d941c632": 1796301199.433332,
+    "0bcf694a1aad564841eeb74d777e512255e4e67c74a1de4127fa55504cfe48ba": 1796301199.433332,
+    "3e5ff8ce11fb97f6f1d4c4c91986c0333f6d2739a310e46661ea3ab0e5021536": 1796301199.433332,
+    "3edaf5300f3580ecb74f459a7064908785588fade160027678fc6fcc49571f15": 1796301199.433332,
+    "534227e8111b828c9399d74e637a44cf67b6580753d794e05fe2f9d2714ca5cd": 1796301199.433332,
+    "d750c20f996e360c4c47a739e3baa81a8f42c307121a24286a2d45c13a6710da": 1796301199.433332,
+    "bf2ccb0712b93db48c0e359cbd9b13a1af3940e6656b0e366f9e3e468375e68b": 1796301199.433332,
+    "118d4033bdef4a93f84a468121e494cd5ebe09ac8538cb2e28d5296886698b60": 1796301199.433332,
+    "4dad89371cd451f7dff9b283eda5608cbd439543e09e953c7b1396ebd9f82c68": 1796301199.433332,
+    "1b6edc139e3acfc65515c82b07df3a0d1fc0dfe0928b1540a5e7dd87860387c3": 1796301199.433332,
+    "4b56f541baabbc80d8f8ada1a52e27f81f423b9a1aea0c44297b5ed74e97cf16": 1796301199.433332,
+    "260ad18b4523626447206edf641a55e67bfe5169c327993427d112c6a011df45": 1796301199.433332,
+    "8617b291403fc6f0a696527e28364777bf9b6ade6bfe2048bd51695f26fad01e": 1796301199.433332,
+    "6b9395277ccbbfe826c22dda84609888c2485556a223dca33a0931cd5dcce315": 1796301199.433332,
+    "d791952ca767fe43756cdc6821859da40b3a65253852295241199cf8936dd2a2": 1796301199.433332
   },
   "queue": [
     {
@@ -2109,33 +2133,70 @@
       "audience_score": 4.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "physis: Kubernetes без нод, который сам решает, на какой физике вычислять. Инфраструктура завтрашнего дня, часть 2",
+      "link": "https://habr.com/ru/companies/aenix/articles/1115542/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115542",
+      "desc": "Три недели назад я опубликовал на Хабре большую статью о том, какой станет инфраструктура, когда энергия превратится в главное ограничение, а вычисления разойдутся по десяткам разных физик, от привычных процессоров до машин Изинга, фотонных чипов и живых нейронов в пробирке. Статья вышла длинной, а прототип такой системы оркестрации завтрашнего дня я показал только ближе к концу. Прототип называется physisи в этой статье я расскажу только о нем, без предыстории и анализа предпосылок: что это за система, что она умеет, как устроена и как её запустить у себя. Если говорить коротко, physis представляет собой слой планирования и исполнения поверх обычного API Kubernetes, в котором вообще нет нод и подов. Вместо них есть задачи, описанные через целевой результат, и подложки, то есть любое железо или архитектура, которые способны этот результат выдать. Код, данные и записи всех прогонов лежат в открытом репозитории kuberoot-dev/physis под лицензией Apache 2.0. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1796300202.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 7.0,
+        "event_concreteness": 10.5,
+        "practical_value": 5.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 47.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 47.5
+      },
+      "base_score": 47.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 47.5,
+      "key": "c0a93f07656b7bf901f09fad0394d9fd100fe140d80537653fbbddc0a23c8cc1",
+      "importance": 47.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "chips"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
     }
   ],
   "health": {
-    "last_start_ts": 1796300717.6397214,
+    "last_start_ts": 1796301199.433332,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796300717.6397214,
-    "last_success_ts": 1796300717.6397214,
-    "last_candidates": 0,
+    "last_run_ts": 1796301199.433332,
+    "last_success_ts": 1796301199.433332,
+    "last_candidates": 47,
     "last_published": 0,
-    "queue_size": 19
+    "queue_size": 20
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796304318.686812,
+      "disabled_until": 1796304834.1842258,
       "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796300718.686814
+      "updated_at": 1796301234.1842287
     },
     "GROQ": {
-      "disabled_until": 1796304321.8452754,
+      "disabled_until": 1796304837.190732,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796300721.845278
+      "updated_at": 1796301237.1907344
     },
     "OPENAI": {
-      "disabled_until": 1796387130.7789006,
+      "disabled_until": 1796387648.1796112,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796300730.7789028
+      "updated_at": 1796301248.179613
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2143,9 +2204,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796304329.8143432,
+      "disabled_until": 1796304847.6707566,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796300729.814345
+      "updated_at": 1796301247.6707585
     }
   },
   "stories": {
@@ -2453,139 +2514,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796061422,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": true,
-      "duration_sec": 63.69,
-      "candidates": 44,
-      "queue_before": 16,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 14,
-        "known_recent": 14,
-        "already_queued": 8,
-        "story_queue": 0,
-        "story_history": 1,
-        "added": 7,
-        "candidate_count": 44,
-        "admission_rate": 15.91,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 8.0,
-          "bonus_total": 24.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Ужесточение экспортного контроля напрямую ударит по доступности и стоимости GPU для инфраструктурных проектов.",
-            "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-            "final_score": 79.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 4,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 63,
-        "query_errors": 1,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 221,
-        "raw_items": 1414,
-        "source_counts": {
-          "TechCrunch AI": 9,
-          "VentureBeat AI": -1,
-          "The Verge AI": 4,
-          "OpenAI News": 0,
-          "Google DeepMind": -1,
-          "Hugging Face": 4,
-          "Ars Technica": 5,
-          "Habr AI/News": 40,
-          "CNews": 109,
-          "Euronews": 50
-        },
-        "score_filtered": 1307,
-        "quality_filtered": 55,
-        "story_dedup": 8,
-        "candidates": 44,
-        "candidate_rate": 0.0369,
-        "score_buckets": {
-          "0–39": 1230,
-          "40–49": 127,
-          "50–59": 52,
-          "60–69": 5,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 1,
-          "5": 2,
-          "6": 6,
-          "7": 3,
-          "8": 4,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GROQ",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 4,
-        "blocked": 4,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796061693,
       "status": "OK",
@@ -22079,10 +22007,136 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1796301199,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": true,
+      "duration_sec": 51.9,
+      "candidates": 47,
+      "queue_before": 19,
+      "queue_after": 20,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 7,
+        "known_recent": 4,
+        "already_queued": 10,
+        "story_queue": 1,
+        "story_history": 1,
+        "added": 24,
+        "candidate_count": 47,
+        "admission_rate": 51.06,
+        "dominant_block": "already_queued",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 201,
+        "raw_items": 1078,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 1,
+          "Ars Technica": 3,
+          "Habr AI/News": 40,
+          "CNews": 107,
+          "Euronews": 48
+        },
+        "score_filtered": 973,
+        "quality_filtered": 50,
+        "story_dedup": 8,
+        "candidates": 47,
+        "candidate_rate": 0.0536,
+        "score_buckets": {
+          "0–39": 916,
+          "40–49": 103,
+          "50–59": 52,
+          "60–69": 7,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1,
+          "5": 1,
+          "6": 3,
+          "7": 6,
+          "8": 7,
+          "9": 1,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 4,
+        "blocked": 4,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1796299289.9677649,
+  "last_search_ts": 1796301199.433332,
   "last_publish_ts": 1796300495.5239327,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
