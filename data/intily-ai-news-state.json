@@ -1,6 +1,5 @@
 {
   "published": {
-    "ce9fb9acb7b382d7ab635d5de2ad14b6238813d63aa5b29f1aaeafa3f82a1271": 1793706519,
     "d26acaecf1bdbc981674f93058ec7ae60d711a801ce7089f697ab7f214e81f45": 1793707477,
     "9e57b8b04a1d1dc863470da039743dc41c2a50e05ccd273274ebec339fd39af1": 1793707712,
     "9f01c93201c909d1c65d858dd44e5be36d2e76e163cb585ddd8596eb90169b6e": 1793707959,
@@ -1383,13 +1382,10 @@
     "f8622eea7488c234324a416a19636a164f95b6d52d0ea501ae9bfe2f20bd6367": 1796292567,
     "1db7aa5ead3ae8987f55f37d7916619cad17ca10582e77d16c6e485151f0da42": 1796293048,
     "711ec86ef875b88720ed4b3cec74715ec68c6f9522c786acfd2ae3c888cb6ca9": 1796293520,
-    "90f881f83985e4d92e029af85f5bb81704f691ec44b1d09c2efb84639f75517f": 1796298329
+    "90f881f83985e4d92e029af85f5bb81704f691ec44b1d09c2efb84639f75517f": 1796298329,
+    "bab9abdaeb867e48cbbff303a885e21337bc49d785247fa1228c17417c9255fd": 1796298802
   },
   "known": {
-    "456c4cc78e388363542e1290e9a07e5d469f413b400b9e687af3675bbbec33ce": 1796293048.0727677,
-    "118d4033bdef4a93f84a468121e494cd5ebe09ac8538cb2e28d5296886698b60": 1796293048.0727677,
-    "4dad89371cd451f7dff9b283eda5608cbd439543e09e953c7b1396ebd9f82c68": 1796293048.0727677,
-    "335020cc72fed97cce73cf4e728ff2d25e71cc954b52de659cbf939c21343b79": 1796293048.0727677,
     "fcf090a40caa69aa82e0e1381019c2aaeb721abbcc86f4262cded101ab54281c": 1796295234.729263,
     "3e5ff8ce11fb97f6f1d4c4c91986c0333f6d2739a310e46661ea3ab0e5021536": 1796295234.729263,
     "d750c20f996e360c4c47a739e3baa81a8f42c307121a24286a2d45c13a6710da": 1796295234.729263,
@@ -1406,6 +1402,41 @@
     "ee593bb712d2f8de05865d85727c72118338de9c969e5162aa69864834b2f925": 1796297402.502119
   },
   "queue": [
+    {
+      "region": "RUSSIA",
+      "title": "Самолечение CI/CD через nested pipeline: 6 сканеров, AI-триаж и обязательный human-gate",
+      "link": "https://habr.com/ru/articles/1115400/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115400",
+      "desc": "Наверное, нет DevOps-инженера, который бы не старался внедрить сканеры уязвимостей прямо в CI/CD. И это правильное решение: такие пайплайны генерируют отчёты, складывают SARIF в Code Scanning и дают понятную картину того, что происходит в репозитории. Но почти все на этом останавливаются. Возьмём обычный случай: в Dockerfile , который описал разработчик, не хватает пробела, открыт лишний EXPOSE , образ собирается от root или в конфиге забыли переменную окружения. Ни один SAST/DAST-сканер это сам не исправит — он честно заблокирует сборку и остановит пайплайн, пока инженер не откроет логи и не поправит файл руками. В проекте aiheal ( github.com/mosidze/aiheal ) мы сделали следующий шаг — nested pipeline с самолечением, который умеет переписывать инфраструктурные файлы на уровне таких ошибок и перезапускать проверку, но без права самостоятельно мерджить изменения в main . Читать далее",
+      "source": "Habr AI/News",
+      "time": 1796294951.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 5.0,
+        "event_concreteness": 13.5,
+        "practical_value": 5.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 1.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 47.5,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 71.5
+      },
+      "base_score": 47.5,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 71.5,
+      "key": "4b0072e1016cbe3b46909a300715f769c0d3ceae95128ff6ad906a832be6b51d",
+      "importance": 71.5,
+      "editorial_value": 50.0,
+      "topics": [],
+      "audience_score": 8.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
     {
       "region": "RUSSIA",
       "title": "Прирученные хакерами нейросети громят сайты российских компаний",
@@ -1609,19 +1640,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 1.5,
+        "freshness": 1.0,
         "low_signal_penalty": 0.0,
-        "base_score": 48.0,
+        "base_score": 47.5,
         "audience_score": 7.0,
         "audience_bonus": 21.0,
-        "final_score": 69.0
+        "final_score": 68.5
       },
-      "base_score": 48.0,
+      "base_score": 47.5,
       "audience_bonus": 21.0,
       "score_stage": "final",
-      "score": 69.0,
+      "score": 68.5,
       "key": "fefcb12cd9e5b81adc9bbe4257927bec60b308ad81d599abaf4ed040944b8b1a",
-      "importance": 69.0,
+      "importance": 68.5,
       "editorial_value": 50.0,
       "topics": [
         "applications",
@@ -2002,78 +2033,6 @@
       "russia_weight_bonus": 0.0
     },
     {
-      "region": "RUSSIA",
-      "title": "Почему API для агента — не то же самое, что API для человека: навигация вместо дерева файлов",
-      "link": "https://habr.com/ru/companies/agima/articles/1115486/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115486",
-      "desc": "Я Виктор Косымов, AI-архитектор в AGIMA. Разберём вопрос, с которым сотрудник приходит к агенту: «Почему изменились требования к интеграции и что мы обещали клиенту на старте?» Спецификация лежит в проекте, причину изменения обсуждали на встрече, а первое предложение команда готовила ещё на пресейле. В веб-интерфейсе сотрудник видит название проекта, вкладку со встречами и ссылку на карточку клиента. У агента, который получил только перечень файлов, этих ориентиров нет. Он может прочитать каждый файл. Но по имени meeting_12.txt трудно решить, с какого начать. В первой статье мы рассказывали, как команда сохраняет общий контекст в «Онтологии» AGIMA. Здесь посмотрим на него со стороны разработчика API. Сравним два представления одних и тех же четырёх источников и проследим, где заканчиваются подсказки интерфейса и начинается проверка по документам. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796295907.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 9.0,
-        "event_concreteness": 14.0,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 53.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 53.0
-      },
-      "base_score": 53.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 53.0,
-      "key": "bab9abdaeb867e48cbbff303a885e21337bc49d785247fa1228c17417c9255fd",
-      "importance": 53.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Самолечение CI/CD через nested pipeline: 6 сканеров, AI-триаж и обязательный human-gate",
-      "link": "https://habr.com/ru/articles/1115400/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115400",
-      "desc": "Наверное, нет DevOps-инженера, который бы не старался внедрить сканеры уязвимостей прямо в CI/CD. И это правильное решение: такие пайплайны генерируют отчёты, складывают SARIF в Code Scanning и дают понятную картину того, что происходит в репозитории. Но почти все на этом останавливаются. Возьмём обычный случай: в Dockerfile , который описал разработчик, не хватает пробела, открыт лишний EXPOSE , образ собирается от root или в конфиге забыли переменную окружения. Ни один SAST/DAST-сканер это сам не исправит — он честно заблокирует сборку и остановит пайплайн, пока инженер не откроет логи и не поправит файл руками. В проекте aiheal ( github.com/mosidze/aiheal ) мы сделали следующий шаг — nested pipeline с самолечением, который умеет переписывать инфраструктурные файлы на уровне таких ошибок и перезапускать проверку, но без права самостоятельно мерджить изменения в main . Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796294951.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 5.0,
-        "event_concreteness": 13.5,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 48.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 48.0
-      },
-      "base_score": 48.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 48.0,
-      "key": "4b0072e1016cbe3b46909a300715f769c0d3ceae95128ff6ad906a832be6b51d",
-      "importance": 48.0,
-      "editorial_value": 50.0,
-      "topics": [],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
       "region": "WORLD",
       "title": "Major tech companies including Google, Amazon and Apple release joint warning for increased AI security - UNILAD",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWdTWnFKZl9DY1hIZlhTRGxKc3kxOUxWcDZoOXc3NFhyZGI4ZnlJVlpPaXdkZWEwc3ZuMnl5aDhZejlZb2owUWhDcXVreGVoWS1Pc1hHNXJaTlJ0X01zQ1FpOEZJQ3pwNlNtajJZelE3c1BURlhkenFjWW1naVFxREJ2OGF3Qk1YX2R1YUFJcHBQN2dwUVcweGdoRTU0Zw?oc=5",
@@ -2111,20 +2070,20 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796298329.3346212,
+    "last_start_ts": 1796298802.5691183,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796298329.3346212,
-    "last_success_ts": 1796298329.3346212,
+    "last_run_ts": 1796298802.5691183,
+    "last_success_ts": 1796298802.5691183,
     "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 19
+    "queue_size": 18
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1796298329.1222794
+      "updated_at": 1796298802.381805
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2148,13 +2107,6 @@
     }
   },
   "stories": {
-    "d0477e52aadc906139eec3c8ce705abeb8ce9c38623e489e1fc05761f3b6fc43": {
-      "time": 1796212391,
-      "title": "[Перевод] ИИ найдет дыру в Linux быстрее, чем вы заварите чай",
-      "desc": "1 декабря Axios опубликовал историю про стартап Adronite, который нашёл в ядре Linux четыре уязвимости. По отдельности каждая из них выглядит мелко, вместе — по словам компании — они дают хакеру полный контроль над машиной. Разработчики Linux уже выпустили патчи. Всё это заняло меньше десяти минут работы и меньше доллара вычислительных затрат. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "0e8839d57cc11a7d60c6b1c33fcb87115f86356e0caf6aa11544fdaad499f676": {
       "time": 1796215987,
       "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion - The New York Times",
@@ -2420,10 +2372,16 @@
       "desc": "Запустить большую языковую модель на сервере с GPU можно за один день. Но что произойдет, когда модель потребуется обновить без остановки сервиса, количество пользователей вырастет в несколько раз, а на те же вычислительные ресурсы начнут претендовать несколько команд? Именно на этом этапе становится понятно, насколько удачно была спроектирована инфраструктура. Решение, которое отлично показало себя на пилоте, может оказаться трудоемким в эксплуатации, плохо масштабироваться и требовать постоянного ручного вмешательства. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "bab9abdaeb867e48cbbff303a885e21337bc49d785247fa1228c17417c9255fd": {
+      "time": 1796298802,
+      "title": "Почему API для агента — не то же самое, что API для человека: навигация вместо дерева файлов",
+      "desc": "Я Виктор Косымов, AI-архитектор в AGIMA. Разберём вопрос, с которым сотрудник приходит к агенту: «Почему изменились требования к интеграции и что мы обещали клиенту на старте?» Спецификация лежит в проекте, причину изменения обсуждали на встрече, а первое предложение команда готовила ещё на пресейле. В веб-интерфейсе сотрудник видит название проекта, вкладку со встречами и ссылку на карточку клиента. У агента, который получил только перечень файлов, этих ориентиров нет. Он может прочитать каждый файл. Но по имени meeting_12.txt трудно решить, с какого начать. В первой статье мы рассказывали, как команда сохраняет общий контекст в «Онтологии» AGIMA. Здесь посмотрим на него со стороны разработчика API. Сравним два представления одних и тех же четырёх источников и проследим, где заканчиваются подсказки интерфейса и начинается проверка по документам. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "WORLD",
@@ -2441,82 +2399,11 @@
     "RUSSIA",
     "RUSSIA",
     "WORLD",
+    "RUSSIA",
     "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796058578,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 35.65,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 18,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 2,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796059505,
       "status": "OK",
@@ -22078,11 +21965,99 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796298802,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 7.75,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 18,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/articles/1115400/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115400",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.0,
+          "bonus_total": 48.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Снижение времени простоя пайплайнов и автоматизация рутинного дебаггинга напрямую повышают производительность команды разработки.",
+            "title": "Самолечение CI/CD через nested pipeline: 6 сканеров, AI-триаж и обязательный human-gate",
+            "final_score": 71.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796297402.502119,
-  "last_publish_ts": 1796298329.3346212,
+  "last_publish_ts": 1796298802.5691183,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
