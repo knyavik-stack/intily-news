@@ -1380,7 +1380,8 @@
     "ad709eecbe51647e7c7c57a7ab222301420f4b3138eaa6025b6a97f8c721fc47": 1796240725,
     "2fda51dd01f03885c1bc4affe50f498160c1866f3cbbe54248efabf8dfd5092b": 1796240973,
     "dad8f7f086f286162615874b91f76ba3aa6b8498d9ae99a6a2d623d03a62267f": 1796274071,
-    "fbf0b4f3f27da0a23a59282c44f5ae95588a8c836864104743b32624493170a1": 1796276009
+    "fbf0b4f3f27da0a23a59282c44f5ae95588a8c836864104743b32624493170a1": 1796276009,
+    "4cc1b2c909c44e66fcd064dd251beed306b8eb0eb56170d60c96c95de4fbd351": 1796276487
   },
   "known": {
     "dad8f7f086f286162615874b91f76ba3aa6b8498d9ae99a6a2d623d03a62267f": 1796274071.52862,
@@ -1412,39 +1413,75 @@
   },
   "queue": [
     {
-      "region": "RUSSIA",
-      "title": "Битрикс24 склеил разных клиентов в один контакт. Причиной оказалась подпись чат-бота",
-      "link": "https://habr.com/ru/articles/1115294/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115294",
-      "desc": "К одному контакту в нашем Битрикс24 стали приклеиваться лиды разных людей. В карточке накапливались чужие телефоны, фамилии и чаты, а менеджер видел «одного клиента», которого не существует. Разбор занял день и три агентных прохода; на втором пять веток проверки шли параллельно. Источником оказался не коннектор мессенджеров и не интеграция, а подпись «Email: info@…» в конце первого сообщения нашего же чат-бота. Если коротко, механика такая. Открытые линии Битрикс24 не умеют инициировать диалог: чтобы написать клиенту первым, адаптер к Telegram, MAX или WhatsApp отправляет в Открытую линию «входящее» сообщение от имени клиента — только так открывается чат. Один из таких адаптеров wappi мы и подключаем к Битрикс2. Наш модуль AI Советник оценивал источник лида, какие страницы сайта смотрел человек, и готовил стартовое сообщение. То есть текст компании ушёл в канал, где Битрикс24 ждёт слов клиента. Проблему вызывает именно это: чат-трекер извлекает контактные данные из входящего сообщения, потому что считает его словами клиента. В приветствии стоял наш корпоративный e-mail — и каждый новый клиент «опознавался» как один давний клиент. Что обнаружили Симптом: у контакта в поле «Телефоны» несколько номеров разных людей, в IM — username аккаунта-отправителя, а в связанных лидах — пять разных клиентов за три дня. Первый срез по точному фильтру EMAIL = info@archeon.io : 7 лидов за три дня, все прошли через чат-бот; 3 контакта , созданных автопривязкой Советника и «дополненных» Открытой линией; 41 другой лид, созданный Открытой линией за это же время, — без этого адреса. Адрес появляется не всегда, а только там, где отработал чат-бот. На контакте-«магните»: 6 лидов при первом просмотре и 5 при повторном (один менеджер успел отвязать), 4 чата Открытых линий. У всех семи лидов в EMAIL стоял info@archeon.io плюс адрес вида *@telegram.wappi или *@max.wappi ; у пяти из семи в IM — один и тот же TELEGRAM: username аккаунта, от которого адаптер шлёт сообщения. Телефоны в самих лидах не пострадали: у каждого ровно один, свой номер. Подмена касалась контакта и поля «Контакт» у лида. Хронология — три дня: День 1. Первый клиент: e-mail info@archeon.io сохранён в лид, через четыре минуты из лида создан контакт. Это первый «носитель» адреса. День 2. Три лида. Первый привязан к «магниту», его телефон дописан в карточку. У второго свой контакт, третий уходит на «магнит»; Советник помечает их дублями. День 3. Ещё три. Первый — на «магнит», в карточку дописаны телефон и фамилия. У второго автопривязка дала свой контакт, но через две минуты лид уже числился на «магните», и в логах за это окно нет ни одной записи Советника. Третий пришёл с CRM-формы сайта: до диалога поле «Контакт» пустое, через секунду после первого сообщения в Telegram — привязка и дописанный телефон. Через час менеджер его отвязал. Как исследовали: три прохода и пять веток Разбор шёл тремя агентными проходами. Перв Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796259708.0,
+      "region": "WORLD",
+      "title": "Meta is close to buying AI chips from Google, why it is a big threat to Nvidia and may mean billions of d - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPM3plbzUycVM0aXBiNF9PVzhTM1R0ODlzUkVRWU5iQjNlZnJHVmpVOXptcktKRDdFb0c3UG9DY3A2VDQ4YU43RWtoOGdsX000Rmd3NHFvcS0wcW5Ta29IY1lpeTc1MUlTSC04MjUtU1RSeEotYkxuaTRJaEZZRTBnS290bnNZRDdRU1hJNC1sdFgtYmdpckExX2FVNjZiTkVvdEZVMnBoRnJ4WW9CTEdKbTVTY2FtQU5td2Q1VzhkVXR6RWF1X0hua2txaWFHV1IwWlBqWld6ZmhXMkdNYUNMRzNSLU1uWW1FZHg3LWMyeTJ3OGh2RER2NWJIVW0zME13SHd1YUxYM1hNdF9kN3kyMUluTlJzZTBqNEVVcjZiQkJVeG0yekRDNTZ1U2JEWkHSAbQCQVVfeXFMUFhXS2F2RHYxQjRiTG02SnlwcTRtd0wwbzBtZXh5UjBoUFhlc0ozU3JyWmtnbnBZbklnQ1BRSm9Ja1Z0MkpxVGRXbXprczUzYm9LMjFxVnlsbTFZSjBWdFhCT2piTmc4U0lMcklyWU9lQ0dVS1U4NFRyQXVQazVGeHZPR0xXZkM0WXQza3ZtR19GWmxKa2xIUGdNUU4zYkt2WUZ3ajNMbEVJVzFIek5uOXFRVGdLdkFaVGtLak9fbHNMRlBiZHZjbXJBZTdiS013UW9JVmE3dk44VjRiNDVtTGtpUXdFaDVHUWdfaUtONUxKdGo4UXM4SEFUWnExcGRKNmNGeGRxSW9kOWFGWWtxNjFrZEx6QUdMZjBFM3lxdjB1VjVQUEwyclNsTWpsT2xyUUdxYmc?oc=5",
+      "desc": "Meta is close to buying AI chips from Google, why it is a big threat to Nvidia and may mean billions of d The Times of India",
+      "source": "The Times of India",
+      "time": 1796268540.0,
       "_score_components": {
         "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 7.0,
-        "event_concreteness": 11.5,
-        "practical_value": 5.0,
+        "ai_specificity": 4.5,
+        "impact": 12.0,
+        "event_concreteness": 13.0,
+        "practical_value": 0.0,
         "novelty": 0.0,
         "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.0,
+        "evidence": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 47.5,
+        "base_score": 47.0,
         "audience_score": 8.0,
         "audience_bonus": 24.0,
-        "final_score": 71.5
+        "final_score": 71.0
       },
-      "base_score": 47.5,
+      "base_score": 47.0,
       "audience_bonus": 24.0,
       "score_stage": "final",
-      "score": 71.5,
-      "key": "4cc1b2c909c44e66fcd064dd251beed306b8eb0eb56170d60c96c95de4fbd351",
-      "importance": 71.5,
+      "score": 71.0,
+      "key": "7086b9b5c67e87c4b6766e7d1a8d0b0b45cba8acc6b0d44cf7865f690dce3f86",
+      "importance": 71.0,
       "editorial_value": 50.0,
       "topics": [
-        "agents"
+        "chips"
       ],
       "audience_score": 8.0,
+      "tier": "A"
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Безопасность важнее скорости: Anthropic откладывает обучение новой модели и призывает к регулированию ИИ - prospect.com.ru",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUnFQMnZKUW5aSW50eURWN2VXVGhmeVJlRlV0a2NraUFsT2UybXZHTUpQSEc4OU9hWXZ2enFWY0NobTBfVFRLNjNTS2ZoQUtoYks0UEVhVEFTQ0NzYU85UmY3UGVqT1NlNXpsS3pMVzR6MG9zb2Y2QWhvQklTVV9NSDAtVkItRm1ONXNlQjJWcmJ3ZWY4X1JkWHNibms0NkNPQ2xNN3NmMWRjMXI2UDZnU3FhcjZzUHhfLWtoWGpHUjh1MWhJS3lENEhBTVFuSjR6U29FMUU4RVZuZw?oc=5",
+      "desc": "Безопасность важнее скорости: Anthropic откладывает обучение новой модели и призывает к регулированию ИИ prospect.com.ru",
+      "source": "prospect.com.ru",
+      "time": 1796234440.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 11.0,
+        "event_concreteness": 15.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 2.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 48.0,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 69.0
+      },
+      "base_score": 48.0,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 69.0,
+      "key": "c4d6093f6f9a31948329a59c8ed241f91c7565e805d794165b7ddaf72486ea94",
+      "importance": 69.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "security_regulation"
+      ],
+      "audience_score": 7.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
     },
@@ -1557,79 +1594,6 @@
         "tools"
       ],
       "audience_score": 7.0,
-      "tier": "A"
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Безопасность важнее скорости: Anthropic откладывает обучение новой модели и призывает к регулированию ИИ - prospect.com.ru",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUnFQMnZKUW5aSW50eURWN2VXVGhmeVJlRlV0a2NraUFsT2UybXZHTUpQSEc4OU9hWXZ2enFWY0NobTBfVFRLNjNTS2ZoQUtoYks0UEVhVEFTQ0NzYU85UmY3UGVqT1NlNXpsS3pMVzR6MG9zb2Y2QWhvQklTVV9NSDAtVkItRm1ONXNlQjJWcmJ3ZWY4X1JkWHNibms0NkNPQ2xNN3NmMWRjMXI2UDZnU3FhcjZzUHhfLWtoWGpHUjh1MWhJS3lENEhBTVFuSjR6U29FMUU4RVZuZw?oc=5",
-      "desc": "Безопасность важнее скорости: Anthropic откладывает обучение новой модели и призывает к регулированию ИИ prospect.com.ru",
-      "source": "prospect.com.ru",
-      "time": 1796234440.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 11.0,
-        "event_concreteness": 15.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 2.0,
-        "freshness": 0.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 48.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 48.0
-      },
-      "base_score": 48.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 48.0,
-      "key": "c4d6093f6f9a31948329a59c8ed241f91c7565e805d794165b7ddaf72486ea94",
-      "importance": 48.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "security_regulation"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "WORLD",
-      "title": "Meta is close to buying AI chips from Google, why it is a big threat to Nvidia and may mean billions of d - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPM3plbzUycVM0aXBiNF9PVzhTM1R0ODlzUkVRWU5iQjNlZnJHVmpVOXptcktKRDdFb0c3UG9DY3A2VDQ4YU43RWtoOGdsX000Rmd3NHFvcS0wcW5Ta29IY1lpeTc1MUlTSC04MjUtU1RSeEotYkxuaTRJaEZZRTBnS290bnNZRDdRU1hJNC1sdFgtYmdpckExX2FVNjZiTkVvdEZVMnBoRnJ4WW9CTEdKbTVTY2FtQU5td2Q1VzhkVXR6RWF1X0hua2txaWFHV1IwWlBqWld6ZmhXMkdNYUNMRzNSLU1uWW1FZHg3LWMyeTJ3OGh2RER2NWJIVW0zME13SHd1YUxYM1hNdF9kN3kyMUluTlJzZTBqNEVVcjZiQkJVeG0yekRDNTZ1U2JEWkHSAbQCQVVfeXFMUFhXS2F2RHYxQjRiTG02SnlwcTRtd0wwbzBtZXh5UjBoUFhlc0ozU3JyWmtnbnBZbklnQ1BRSm9Ja1Z0MkpxVGRXbXprczUzYm9LMjFxVnlsbTFZSjBWdFhCT2piTmc4U0lMcklyWU9lQ0dVS1U4NFRyQXVQazVGeHZPR0xXZkM0WXQza3ZtR19GWmxKa2xIUGdNUU4zYkt2WUZ3ajNMbEVJVzFIek5uOXFRVGdLdkFaVGtLak9fbHNMRlBiZHZjbXJBZTdiS013UW9JVmE3dk44VjRiNDVtTGtpUXdFaDVHUWdfaUtONUxKdGo4UXM4SEFUWnExcGRKNmNGeGRxSW9kOWFGWWtxNjFrZEx6QUdMZjBFM3lxdjB1VjVQUEwyclNsTWpsT2xyUUdxYmc?oc=5",
-      "desc": "Meta is close to buying AI chips from Google, why it is a big threat to Nvidia and may mean billions of d The Times of India",
-      "source": "The Times of India",
-      "time": 1796268540.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 12.0,
-        "event_concreteness": 13.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 2.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 47.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 47.0
-      },
-      "base_score": 47.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 47.0,
-      "key": "7086b9b5c67e87c4b6766e7d1a8d0b0b45cba8acc6b0d44cf7865f690dce3f86",
-      "importance": 47.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "chips"
-      ],
-      "audience_score": null,
       "tier": "A"
     },
     {
@@ -2070,30 +2034,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796276257.3348682,
+    "last_start_ts": 1796276487.8988674,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796276257.3348682,
-    "last_success_ts": 1796276257.3348682,
+    "last_run_ts": 1796276487.8988674,
+    "last_success_ts": 1796276487.8988674,
     "last_candidates": 0,
-    "last_published": 0,
-    "queue_size": 18
+    "last_published": 1,
+    "queue_size": 17
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796279844.187775,
-      "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796276244.187777
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796276493.1721876
     },
     "GROQ": {
-      "disabled_until": 1796279847.652392,
-      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796276247.652394
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796276480.9368298
     },
     "OPENAI": {
-      "disabled_until": 1796362657.1202104,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796276257.1202123
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796276480.9368298
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2101,9 +2065,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796279855.9027023,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796276255.9027042
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796276480.9368298
     }
   },
   "stories": {
@@ -2302,13 +2266,19 @@
       "desc": "Nvidia's AI Chip Market Share Nears 80% as Annual Revenue Surges to $215.9 Billion BigGo Finance",
       "source": "BigGo Finance",
       "region": "WORLD"
+    },
+    "4cc1b2c909c44e66fcd064dd251beed306b8eb0eb56170d60c96c95de4fbd351": {
+      "time": 1796276487,
+      "title": "Битрикс24 склеил разных клиентов в один контакт. Причиной оказалась подпись чат-бота",
+      "desc": "К одному контакту в нашем Битрикс24 стали приклеиваться лиды разных людей. В карточке накапливались чужие телефоны, фамилии и чаты, а менеджер видел «одного клиента», которого не существует. Разбор занял день и три агентных прохода; на втором пять веток проверки шли параллельно. Источником оказался не коннектор мессенджеров и не интеграция, а подпись «Email: info@…» в конце первого сообщения нашего же чат-бота. Если коротко, механика такая. Открытые линии Битрикс24 не умеют инициировать диалог: чтобы написать клиенту первым, адаптер к Telegram, MAX или WhatsApp отправляет в Открытую линию «входящее» сообщение от имени клиента — только так открывается чат. Один из таких адаптеров wappi мы и подключаем к Битрикс2. Наш модуль AI Советник оценивал источник лида, какие страницы сайта смотрел человек, и готовил стартовое сообщение. То есть текст компании ушёл в канал, где Битрикс24 ждёт слов клиента. Проблему вызывает именно это: чат-трекер извлекает контактные данные из входящего сообщения, потому что считает его словами клиента. В приветствии стоял наш корпоративный e-mail — и каждый новый клиент «опознавался» как один давний клиент. Что обнаружили Симптом: у контакта в поле «Телефоны» несколько номеров разных людей, в IM — username аккаунта-отправителя, а в связанных лидах — пять разных клиентов за три дня. Первый срез по точному фильтру EMAIL = info@archeon.io : 7 лидов за три дня, все прошли через чат-бот; 3 контакта , созданных автопривязкой Советника и «дополненных» Открытой линией; 41 другой лид, созданный Открытой линией за это же время, — без этого адреса. Адрес появляется не всегда, а только там, где отработал чат-бот. На контакте-«магните»: 6 лидов при первом просмотре и 5 при повторном (один менеджер успел отвязать), 4 чата Открытых линий. У всех семи лидов в EMAIL стоял info@archeon.io плюс адрес вида *@telegram.wappi или *@max.wappi ; у пяти из семи в IM — один и тот же TELEGRAM: username аккаунта, от которого адаптер шлёт сообщения. Телефоны в самих лидах не пострадали: у каждого ровно один, свой номер. Подмена касалась контакта и поля «Контакт» у лида. Хронология — три дня: День 1. Первый клиент: e-mail info@archeon.io сохранён в лид, через четыре минуты из лида создан контакт. Это первый «носитель» адреса. День 2. Три лида. Первый привязан к «магниту», его телефон дописан в карточку. У второго свой контакт, третий уходит на «магнит»; Советник помечает их дублями. День 3. Ещё три. Первый — на «магнит», в карточку дописаны телефон и фамилия. У второго автопривязка дала свой контакт, но через две минуты лид уже числился на «магните», и в логах за это окно нет ни одной записи Советника. Третий пришёл с CRM-формы сайта: до диалога поле «Контакт» пустое, через секунду после первого сообщения в Telegram — привязка и дописанный телефон. Через час менеджер его отвязал. Как исследовали: три прохода и пять веток Разбор шёл тремя агентными проходами. Перв Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "RUSSIA",
@@ -2324,149 +2294,10 @@
     "RUSSIA",
     "WORLD",
     "RUSSIA",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796034782,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 55.16,
-      "candidates": 23,
-      "queue_before": 16,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 10,
-        "known_recent": 0,
-        "already_queued": 7,
-        "story_queue": 0,
-        "story_history": 1,
-        "added": 5,
-        "candidate_count": 23,
-        "admission_rate": 21.74,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "IMAGE_CANDIDATES_FAILED: html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_DIMENS": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "IMAGE_CANDIDATES_FAILED: html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_DIMENSIONS_INVALID | html_img:IMAGE_DIMENSIONS_INVALID | html_img:IMAGE_DIMENSIONS_INV"
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.0,
-          "bonus_total": 42.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 6.0,
-            "bonus": 18.0,
-            "reason": "Позволяет оценить возможность автоматизации клиентского сервиса, но требует проверки на реальных кейсах.",
-            "title": "«Яндекс» расширил возможности «Алисы AI для бизнеса»",
-            "final_score": 71.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 159,
-        "raw_items": 864,
-        "source_counts": {
-          "TechCrunch AI": 0,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 0,
-          "Habr AI/News": 40,
-          "CNews": 85,
-          "Euronews": 34
-        },
-        "score_filtered": 795,
-        "quality_filtered": 41,
-        "story_dedup": 5,
-        "candidates": 23,
-        "candidate_rate": 0.0326,
-        "score_buckets": {
-          "0–39": 757,
-          "40–49": 76,
-          "50–59": 28,
-          "60–69": 3,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 1,
-          "4": 1,
-          "5": 1,
-          "6": 4,
-          "7": 4,
-          "8": 5,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 1,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796035749,
       "status": "OK",
@@ -22043,11 +21874,101 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1796276487,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 15.13,
+      "candidates": 0,
+      "queue_before": 18,
+      "queue_after": 17,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/articles/1115294/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115294",
+            "image_url": "https://habrastorage.org/extt/d1/c5/d9/d1c5d98ad7ccb84315f9cf20b933f75b.png",
+            "width": 1280,
+            "height": 720,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 7.67,
+          "bonus_total": 69.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Необходимость аудита парсинга входящих данных при интеграции AI-агентов в CRM для предотвращения порчи клиентской базы.",
+            "title": "Битрикс24 склеил разных клиентов в один контакт. Причиной оказалась подпись чат-бота",
+            "final_score": 71.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 12,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796276009.4642198,
-  "last_publish_ts": 1796276009.4642198,
+  "last_publish_ts": 1796276487.8988674,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
