@@ -1,6 +1,5 @@
 {
   "published": {
-    "dc56bbea10f89fc50e5ff1f3056ae1a8fb98a9b2c1c32647c9755bae465b3a08": 1793726451,
     "9f95c44e690d39eddd5eb14185a8e081729711651556625e55812fb939e63443": 1793730783,
     "6e35d0b065ee1dcfcf44d0d2853e896e156bc7311868e6441bbd3e5a2c24be7a": 1793731479,
     "a1da4977b8c6f20d6dffa93e70b43058f1910b68a93f6710c419f7e6b1a98b90": 1793735336,
@@ -2175,30 +2174,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796318283.8089702,
+    "last_start_ts": 1796318498.8670318,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796318283.8089702,
-    "last_success_ts": 1796318283.8089702,
-    "last_candidates": 49,
+    "last_run_ts": 1796318498.8670318,
+    "last_success_ts": 1796318498.8670318,
+    "last_candidates": 0,
     "last_published": 0,
     "queue_size": 20
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796321841.7147613,
+      "disabled_until": 1796322087.1482077,
       "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796318241.7147639
+      "updated_at": 1796318487.1482096
     },
     "GROQ": {
-      "disabled_until": 1796321844.8878748,
+      "disabled_until": 1796322090.308203,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796318244.8878767
+      "updated_at": 1796318490.3082054
     },
     "OPENAI": {
-      "disabled_until": 1796404683.6095738,
+      "disabled_until": 1796404898.6603012,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796318283.6095757
+      "updated_at": 1796318498.6603034
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2206,9 +2205,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796321882.4333389,
+      "disabled_until": 1796322097.7423606,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796318282.433341
+      "updated_at": 1796318497.7423632
     }
   },
   "stories": {
@@ -2488,78 +2487,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796109454,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 28.32,
-      "candidates": 0,
-      "queue_before": 16,
-      "queue_after": 16,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 4,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796110877,
       "status": "OK",
@@ -21838,6 +21765,78 @@
         },
         "audience_stage": "post_editorial"
       },
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
+    },
+    {
+      "ts": 1796318498,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 12.82,
+      "candidates": 0,
+      "queue_before": 20,
+      "queue_after": 20,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 4,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
       "provider": {
         "attempts": [],
         "used": null,
