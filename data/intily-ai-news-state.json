@@ -1388,17 +1388,6 @@
     "9ed8770fa1fe1e05ca027398d01b60931f0bc09e1c3cf943594cd66e6bdc1f3d": 1796398839
   },
   "known": {
-    "ab61f6d77f61c675a598547d1f6c94736387cc801ce5bbbf62bfe5f8e288965b": 1796393560.4841533,
-    "09faec6fc0c5ed1840e13fceaca376a96a154be2506be4010675d9f1f7eaca9b": 1796393560.4841533,
-    "32e4cab388a7d9c87563d324cef41ea0319841b40bdc03bfe41f39eefe1f79cd": 1796393560.4841533,
-    "9ed8770fa1fe1e05ca027398d01b60931f0bc09e1c3cf943594cd66e6bdc1f3d": 1796393560.4841533,
-    "f18c2e6e98dabc1743db2f237b69d1ea2c5a8b5179ae64baf0f8502f0effe9ad": 1796393560.4841533,
-    "a34c19cf465dce47a7efdeee043c74c10731096a5c9f2c7fff8dc99928de6099": 1796393560.4841533,
-    "1350a9b83e11abcf68167ed03de4f9d6152a45419c9e52f03f6ad5ccb133bf39": 1796393560.4841533,
-    "f2fc8a6d6a039ca1a9e90fe27c129b09102856ce4eaa5f877a8fb5cb0fb26a45": 1796393560.4841533,
-    "6371655fcc635a671d5a557d0165486ea6860a4943c575a715b01d3a06152f07": 1796393560.4841533,
-    "2613ce7261fc6ac42839cb1e7e67dae3743114a9d39f4a7e17a5ff9b581ced89": 1796393560.4841533,
-    "5ff174f2320ae618eb3b890f99ce78f4fbb696a95548d7f5acb7616a487a48b5": 1796393560.4841533,
     "171512a7e30081fcad567bee4a0cc88703a6b139b0778276273b55934e341f62": 1796395733.4228537,
     "100aed0a83dc2fade689d2cac715a7a49644bdff7cf8e8b5b2565907d71ffdd3": 1796395733.4228537,
     "5146c9b07490a47a33d2fa58997084c048c240f6bb00d0a2b867c13a28327bb3": 1796395733.4228537,
@@ -1456,7 +1445,11 @@
       ],
       "audience_score": 8.0,
       "tier": "A",
-      "russia_weight_bonus": 0.0
+      "russia_weight_bonus": 0.0,
+      "last_failed_at": 1796399082,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1796399382
     },
     {
       "region": "WORLD",
@@ -1492,7 +1485,11 @@
         "chips"
       ],
       "audience_score": 6.0,
-      "tier": "A"
+      "tier": "A",
+      "last_failed_at": 1796399082,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1796399382
     },
     {
       "region": "RUSSIA",
@@ -1510,19 +1507,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 47.5,
+        "base_score": 47.0,
         "audience_score": 6.0,
         "audience_bonus": 18.0,
-        "final_score": 65.5
+        "final_score": 65.0
       },
-      "base_score": 47.5,
+      "base_score": 47.0,
       "audience_bonus": 18.0,
       "score_stage": "final",
-      "score": 65.5,
+      "score": 65.0,
       "key": "f39ac01e65b34081f16d32e9b5e81d900786e5eed1873fdfb5ac8bb8c43644e0",
-      "importance": 65.5,
+      "importance": 65.0,
       "editorial_value": 50.0,
       "topics": [
         "tools"
@@ -2124,13 +2121,13 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796398839.5391161,
+    "last_start_ts": 1796399082.7966201,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796398839.5391161,
-    "last_success_ts": 1796398839.5391161,
+    "last_run_ts": 1796399082.7966201,
+    "last_success_ts": 1796399082.7966201,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 19
   },
   "providers": {
@@ -2140,14 +2137,14 @@
       "updated_at": 1796398860.275738
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796398862.2011876
+      "disabled_until": 1796402686.1121693,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796399086.1121712
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796398835.0734906
+      "disabled_until": 1796485496.0673447,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1796399096.067346
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2155,9 +2152,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796398835.0734906
+      "disabled_until": 1796402694.9611936,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796399094.9611957
     }
   },
   "stories": {
@@ -2472,127 +2469,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1796188902,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": true,
-      "duration_sec": 63.04,
-      "candidates": 37,
-      "queue_before": 3,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 3,
-        "story_queue": 0,
-        "story_history": 1,
-        "added": 33,
-        "candidate_count": 37,
-        "admission_rate": 89.19,
-        "dominant_block": "already_queued",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 18,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 63,
-        "query_errors": 1,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 91,
-        "raw_items": 591,
-        "source_counts": {
-          "TechCrunch AI": 9,
-          "VentureBeat AI": -1,
-          "The Verge AI": 4,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 10,
-          "Habr AI/News": 40,
-          "CNews": 13,
-          "Euronews": 15
-        },
-        "score_filtered": 522,
-        "quality_filtered": 24,
-        "story_dedup": 8,
-        "candidates": 37,
-        "candidate_rate": 0.074,
-        "score_buckets": {
-          "0–39": 476,
-          "40–49": 69,
-          "50–59": 41,
-          "60–69": 5,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 1,
-          "5": 0,
-          "6": 1,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796189357,
       "status": "OK",
@@ -21905,6 +21781,82 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1796399082,
+      "status": "OK",
+      "business_result": "PUBLISH_FAILED",
+      "business_reason": "all_attempted_items_failed",
+      "searched": false,
+      "duration_sec": 13.75,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 19,
+      "published": 0,
+      "publish_attempts": 2,
+      "item_failures": 2,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 3,
+        "blocked": 13,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
