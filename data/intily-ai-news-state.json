@@ -1,7 +1,5 @@
 {
   "published": {
-    "3f4616efbc76d156264e06ae02f64784f9bd9112fa4ba12dcf21a39fee32efe1": 1793778998,
-    "b40308d177bb2f235feb24eee48564f55dbd7497e50a47204f8fe993f3ad3153": 1793779720,
     "5d7ba8b315e68594bddf80804ac734c23d83728735a9134b1d8d669c5995f942": 1793781402,
     "2bd0581f0b9b7712537d7a524f6b20ff01f7166e43ddd33e535574d96a1df1a6": 1793784290,
     "bf945d500b8d54ff1376c6b57710549252a299be243052fbcea919a0d811c607": 1793785496,
@@ -1372,58 +1370,21 @@
     "99c4325292dba282e6919ed0bd7147e6047b8d32ff40dba5ebf54495859d02f9": 1796366724,
     "a25da55004b97c7543d21302e5bfc74c5720ac20a6368733f0e96f6f3adf09ae": 1796367205,
     "70cfff10116b1ce2cec1d7ce5ad0657b1ac9476d79697a6c4e75889fecd46e31": 1796369388,
-    "1feb1888af580560c3c40ed3284f26c6bdf20e52a69d43ccc17902775088dec9": 1796369604
+    "1feb1888af580560c3c40ed3284f26c6bdf20e52a69d43ccc17902775088dec9": 1796369604,
+    "14bd9b9d6398597e6d688132cd57fc70003886ac23b1622f15b26a57db684fb1": 1796371767
   },
   "known": {
-    "82332899eb2d1fc6205202bb12852beb0e1ecc5482890917e8087710e99a63f0": 1796365521.2568467,
-    "24fc6a6c0a06520515d3b663f8ba0da477c6aba7ee9907337bf0481b5dac8ee5": 1796365521.2568467,
-    "7d4f486f13e109b89c360c9db63278bf1c0c0cc14934d694bbeed63fd74ee178": 1796365521.2568467,
     "1feb1888af580560c3c40ed3284f26c6bdf20e52a69d43ccc17902775088dec9": 1796369388.2666783,
     "14bd9b9d6398597e6d688132cd57fc70003886ac23b1622f15b26a57db684fb1": 1796369388.2666783,
     "04522aa0759aa121d084474f54cb860a06aea989089bdbffc7c8d437e0a10e2b": 1796369388.2666783,
     "c66b7a9e5064f75b4b84038e8d58e7a0578db09e3cee6bd9620b4608f835ed9a": 1796369388.2666783,
     "9adbd403b7e8c24ca1fd603f426e466e41f832169dbce1d92c38728276c51c12": 1796369388.2666783,
-    "e261d4fb499491a549cfcbe20e20b4b61b998946938ea0fad8e5b37789fccf97": 1796369388.2666783
+    "e261d4fb499491a549cfcbe20e20b4b61b998946938ea0fad8e5b37789fccf97": 1796369388.2666783,
+    "83a7bb5cc00d4e2c036a3338b418d7905eb83e5703169d0437d5b807ba63893b": 1796371767.6309402,
+    "151f34a72f2243e6780e6168738f3bcbd3c45bdf433f9130fc1697126ce627f3": 1796371767.6309402,
+    "8c9032b1924d1296fa8721b86721bee9d64380079f8bf60e1ec66654b6b4c03e": 1796371767.6309402
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "Как мы ещё раз переписали платформу агентов Алисы AI и сократили время ожидания с секунды до 250 мс",
-      "link": "https://habr.com/ru/companies/yandex/articles/1115528/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115528",
-      "desc": "Сложные режимы Алисы AI, такие как «Действуй!» и «Эксперт», не сводятся к одному вызову модели. За одним запросом может стоять целое дерево агентов, инструментов и моделей, которые работают в разных сервисах. Запрос может выполняться часами, и за это время может выйти релиз, оборваться соединение или упасть процесс. Если после сбоя всё начинается заново, пользователь ждёт ещё раз, а уже выполненные вызовы моделей приходится повторять. Меня зовут Алексей Логинов, и я ведущий разработчик в группе транспортной системы агентов Алисы. Мы делаем Agent Transport System (ATS) — платформу, через которую агенты, инструменты и модели надёжно общаются друг с другом. Первую версию мы собрали на Temporal продакшен. О ней я рассказывал в прошлой статье . Первая версия решала задачу восстановления, но у этого была цена. В нашем тесте агент вызывал всего один инструмент, который ничего не делал, а клиент ждал ответа около секунды. Когда мы переписали платформу, на том же тесте ожидание сократилось до 230–250 мс (p50–p90). Код агентов при переезде менять не пришлось. Расскажу, куда уходило это время, от каких гарантий Temporal мы смогли отказаться и как теперь восстанавливаем работу после сбоя. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796367795.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 11.0,
-        "event_concreteness": 11.5,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 52.5,
-        "audience_score": 8.0,
-        "audience_bonus": 24.0,
-        "final_score": 76.5
-      },
-      "base_score": 52.5,
-      "audience_bonus": 24.0,
-      "score_stage": "final",
-      "score": 76.5,
-      "key": "14bd9b9d6398597e6d688132cd57fc70003886ac23b1622f15b26a57db684fb1",
-      "importance": 76.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "tools"
-      ],
-      "audience_score": 8.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
     {
       "region": "RUSSIA",
       "title": "Сбер на AI Journey: ИИ-агенты научились заключать сделки, а линейка роботов пополнилась тремя моделями - Myfin.by",
@@ -1463,6 +1424,42 @@
       "russia_weight_bonus": 0.0
     },
     {
+      "region": "WORLD",
+      "title": "Daily Digest: AI coding startup Cognition hits funding jackpot, S.F. home sells for over $23 million - The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSXN0Rm1aM1NqaG9SM0xXNjNqRlFKYmJVcWpmVUZXTVlsRlFjRFVDNGx4Sjg4bTRsRGVnYlo2c28xTWNXTFZiM18xRDBRNmROX0tEVlFSQVhSdlZBS2hZaXUwVFV0aTN5QkVKYy1POS1VVVdNdUZDUWkxZlktbGdHMDZabndNTTFWNnlfT3VrUUpOcUlkTTZrdDhHYUpZdG4xM21DMWpSSWlGV1JJ?oc=5",
+      "desc": "Daily Digest: AI coding startup Cognition hits funding jackpot, S.F. home sells for over $23 million The Business Journals",
+      "source": "The Business Journals",
+      "time": 1796334900.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 6.0,
+        "event_concreteness": 10.5,
+        "practical_value": 5.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 2.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 43.5,
+        "audience_score": 10.0,
+        "audience_bonus": 30.0,
+        "final_score": 73.5
+      },
+      "base_score": 43.5,
+      "audience_bonus": 30.0,
+      "score_stage": "final",
+      "score": 73.5,
+      "key": "493d82b55e174d968d4d78212976fb7b1cdd0ca877eb95773b22812e77c3e34d",
+      "importance": 73.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "business"
+      ],
+      "audience_score": 10.0,
+      "tier": "A"
+    },
+    {
       "region": "RUSSIA",
       "title": "Алгоритм RSA не взломали — шифрование устояло перед ИИ-системами OpenAI и Anthropic",
       "link": "https://habr.com/ru/articles/1115742/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115742",
@@ -1478,19 +1475,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 1.5,
+        "freshness": 1.0,
         "low_signal_penalty": 0.0,
-        "base_score": 44.5,
+        "base_score": 44.0,
         "audience_score": 8.0,
         "audience_bonus": 24.0,
-        "final_score": 68.5
+        "final_score": 68.0
       },
-      "base_score": 44.5,
+      "base_score": 44.0,
       "audience_bonus": 24.0,
       "score_stage": "final",
-      "score": 68.5,
+      "score": 68.0,
       "key": "fb7f3ba3323d0fbe724cfec8a61f1fe6199d68ae488a890d397d45743e9a9305",
-      "importance": 68.5,
+      "importance": 68.0,
       "editorial_value": 50.0,
       "topics": [
         "research",
@@ -1503,6 +1500,43 @@
       "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
       "failure_count": 1,
       "next_retry_at": 1796369688
+    },
+    {
+      "region": "WORLD",
+      "title": "Anthropic Launches Claude \"One-Click Install\" Feature, Enabling Mass Production of Desktop Apps Without Writing Code - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sdUpJb1NOVkdLemZoSXUwM2ZseVZmMTJ1M2N5ZVphODNEZkdsVkc4N0ozQ2hkck5IcHpmQmVod2EzdkpXVEo3eDNvUklJd1AwNTJ4Tks5VndGa3ZVbTFwWUZraUFsUFNGXzVfUmVsRkphMlVZSEE?oc=5",
+      "desc": "Anthropic Launches Claude \"One-Click Install\" Feature, Enabling Mass Production of Desktop Apps Without Writing Code BigGo Finance",
+      "source": "BigGo Finance",
+      "time": 1796349960.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 7.0,
+        "event_concreteness": 13.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 2.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 42.5,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 66.5
+      },
+      "base_score": 42.5,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 66.5,
+      "key": "354f3925f84c68eb037c217a246f7df84aa8606b8bca0337a319ac2d618f80ff",
+      "importance": 66.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "models",
+        "tools"
+      ],
+      "audience_score": 8.0,
+      "tier": "A"
     },
     {
       "region": "RUSSIA",
@@ -1657,76 +1691,77 @@
     },
     {
       "region": "WORLD",
-      "title": "Daily Digest: AI coding startup Cognition hits funding jackpot, S.F. home sells for over $23 million - The Business Journals",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSXN0Rm1aM1NqaG9SM0xXNjNqRlFKYmJVcWpmVUZXTVlsRlFjRFVDNGx4Sjg4bTRsRGVnYlo2c28xTWNXTFZiM18xRDBRNmROX0tEVlFSQVhSdlZBS2hZaXUwVFV0aTN5QkVKYy1POS1VVVdNdUZDUWkxZlktbGdHMDZabndNTTFWNnlfT3VrUUpOcUlkTTZrdDhHYUpZdG4xM21DMWpSSWlGV1JJ?oc=5",
-      "desc": "Daily Digest: AI coding startup Cognition hits funding jackpot, S.F. home sells for over $23 million The Business Journals",
-      "source": "The Business Journals",
-      "time": 1796334900.0,
+      "title": "What’s next for Nvidia after Jensen Huang’s Senate grilling?",
+      "link": "https://www.euronews.com/2026/12/04/whats-next-for-nvidia-after-jensen-huangs-senate-grilling",
+      "desc": "Nvidia shares recovered most of their losses as Jensen Huang faced questions in the US Senate over how the company's chips reach China. Nvidia's quarterly filing is due on Friday as lawmakers press the company to explain how it reports sales through Singapore.",
+      "source": "Euronews",
+      "time": 1796370075.0,
       "_score_components": {
         "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 6.0,
-        "event_concreteness": 10.5,
-        "practical_value": 5.0,
+        "ai_specificity": 4.5,
+        "impact": 10.0,
+        "event_concreteness": 15.0,
+        "practical_value": 0.0,
         "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 2.0,
-        "freshness": 0.5,
+        "source_quality": 4.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
         "low_signal_penalty": 0.0,
-        "base_score": 43.5,
+        "base_score": 50.5,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 43.5
+        "final_score": 50.5
       },
-      "base_score": 43.5,
+      "base_score": 50.5,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 43.5,
-      "key": "493d82b55e174d968d4d78212976fb7b1cdd0ca877eb95773b22812e77c3e34d",
-      "importance": 43.5,
+      "score": 50.5,
+      "key": "83a7bb5cc00d4e2c036a3338b418d7905eb83e5703169d0437d5b807ba63893b",
+      "importance": 50.5,
       "editorial_value": 50.0,
       "topics": [
-        "business"
+        "chips",
+        "security_regulation"
       ],
       "audience_score": null,
       "tier": "A"
     },
     {
-      "region": "WORLD",
-      "title": "Anthropic Launches Claude \"One-Click Install\" Feature, Enabling Mass Production of Desktop Apps Without Writing Code - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sdUpJb1NOVkdLemZoSXUwM2ZseVZmMTJ1M2N5ZVphODNEZkdsVkc4N0ozQ2hkck5IcHpmQmVod2EzdkpXVEo3eDNvUklJd1AwNTJ4Tks5VndGa3ZVbTFwWUZraUFsUFNGXzVfUmVsRkphMlVZSEE?oc=5",
-      "desc": "Anthropic Launches Claude \"One-Click Install\" Feature, Enabling Mass Production of Desktop Apps Without Writing Code BigGo Finance",
-      "source": "BigGo Finance",
-      "time": 1796349960.0,
+      "region": "RUSSIA",
+      "title": "Не просто крупнейший завод по производству чипов, а самое большое здание в мире: Terafab будет выпускать 1 млн кремниевых пластин в месяц - iXBT.com",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMDdHSWxIdDhJYlNVaEkteDRMTmo4eERqXzJfdVhBSUN0b3RicFRCZlN5Y2N4dWxEM1A1RlFXSFJIWGd6Q04zRVNKMjhuMF80a1VQUC1Tb0RFUTZTTFlRbC1TUUVON3VXZ3kzZ2xvNjZCVUVoR1d2bFFTb0V1Q2ViSlFBVDZZWFRveThlendlV29pamVkUDV5eDJ1T0gzRzNxTzFZTXhCSjBBS0hiN2ctekhEc2djdTNHalhCN2EtdURaU25uRlBKWVhLOHlZUGtBSHVQMkR1ajhJQjE2RUx3TEpCWEtpN18yZ2ZTSTBPSjMtRkhPdWVrdjRQNzdpS3djSGdpLVpZONIBjAJBVV95cUxQSlRjRmxCWFBUWkFuUXhLTHZORTFOdDlYUVlLUlJZWFVTb042VW5fT1Z0RXQ5MzZxeVdLcVFzQV9td1c5ajRyLWx1TkpudnlkdVM2ci1rRFphZ2FHeFc4dVJ2aWVIbWllUHBMbDNmbjNWTEg1TS1nckNmeUJnak50c1pQR1ZsYWFTUHF2R0FZSUZEMUtOY2lmb2dHN0NpSHVQQ202YjBEWVh5UlRobDQxSTNhUnVLMkRfMzFYR2xSR0RySF8wUy1HZ2hMUTZOejAtOTkzMXlhbnF6ZVUzVjVNclRnT0JQdE5MZXRBN0FDY1I2U1NwMFp6MW1ia3YwTmI5WDZfNWRjWEJEaUpX?oc=5",
+      "desc": "Не просто крупнейший завод по производству чипов, а самое большое здание в мире: Terafab будет выпускать 1 млн кремниевых пластин в месяц iXBT.com",
+      "source": "iXBT.com",
+      "time": 1796370480.0,
       "_score_components": {
         "relevance": 12.0,
-        "ai_specificity": 3.0,
-        "impact": 7.0,
-        "event_concreteness": 13.0,
+        "ai_specificity": 5.5,
+        "impact": 8.0,
+        "event_concreteness": 12.5,
         "practical_value": 3.0,
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 2.0,
-        "freshness": 1.0,
+        "freshness": 2.0,
         "low_signal_penalty": 0.0,
-        "base_score": 43.0,
+        "base_score": 47.0,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 43.0
+        "final_score": 47.0
       },
-      "base_score": 43.0,
+      "base_score": 47.0,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 43.0,
-      "key": "354f3925f84c68eb037c217a246f7df84aa8606b8bca0337a319ac2d618f80ff",
-      "importance": 43.0,
+      "score": 47.0,
+      "key": "151f34a72f2243e6780e6168738f3bcbd3c45bdf433f9130fc1697126ce627f3",
+      "importance": 47.0,
       "editorial_value": 50.0,
       "topics": [
-        "models",
-        "tools"
+        "chips"
       ],
       "audience_score": null,
-      "tier": "A"
+      "tier": "A",
+      "russia_weight_bonus": 0.0
     },
     {
       "region": "WORLD",
@@ -1803,6 +1838,44 @@
     },
     {
       "region": "RUSSIA",
+      "title": "Нейроагенты спустя время: как они повлияли на найм, на стили программирования и на наш мозг",
+      "link": "https://habr.com/ru/companies/megafon/articles/1115586/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115586",
+      "desc": "Являясь активным коммерческим разработчиком уже около 10 лет, я неизбежно наблюдал за тем, как меняются инструменты разработки. От простых IDE, которые умели только запускать код и проверять синтаксис, до нынешних конструкций, где есть и утилиты, и расширения, и нейроагенты (термин «ИИ-агенты» я стараюсь не использовать, так как это скорее маркетинговый ход для оправдания Т9 на видеокартовых стероидах). Агенты вошли в разработку в 2024-м, прошло два года, и пока есть момент лёгкой нейростагнации, можно порефлексировать на тему, как они повлияли на процессы вокруг нас. На найм, на то, как мы работаем с кодом, и на наш мозг. Потому что у любого инструмента есть последствия использования. Статья выросла из внутреннего доклада, который я делал для коллег в OneFactor в активный период ввода нейроагентов в их процесс разработки. Здесь его текстовая версия: рынок и цифры, приёмы работы с агентом, которые прижились у меня спустя время (я показывал их вживую в Cursor), и мой способ не разучиться программировать. Эта статья будет интересна тем, кто хочет использовать нейроагентов в работе, потому что это уже неизбежно. А также тем, кто уже активно их использует, но не чувствует последствий их влияния, и тем, кто хочет разложить свои же мысли по полочкам в эту переломную эпоху IT-разработки. Небольшая оговорка по Шилдту. Эта статья — большая рефлексия со стороны наблюдателя, который видел и hype-train, когда все кричали, что эта технология изменит всё, и фаталистов, которые говорили, что всё, из профессии можно уходить, и «централистов», к которым по этой теме можно причислить и меня. Поэтому я взял научный подход, личный опыт и пачку источников (они будут в конце, как у любой уважаемой статьи). Разберём, что происходит от нейроурагана агентов, пока эту статью не написала за меня моим голосом моя цифровая копия. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1796370245.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 9.0,
+        "event_concreteness": 0.0,
+        "practical_value": 6.5,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 40.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 40.5
+      },
+      "base_score": 40.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 40.5,
+      "key": "8c9032b1924d1296fa8721b86721bee9d64380079f8bf60e1ec66654b6b4c03e",
+      "importance": 40.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents",
+        "tools"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
       "title": "От роботов-уборщиков до тарифного регулирования: как Татарстан внедряет ИИ в ЖКХ - KazanFirst",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONHl1WXoxeDUwb1lWdGV4TGxTMWpUcWRBOE1yRjBEQ1FvOEwwaXlTUVozbHVEandfaTdYRjFrZmtZNUU1eTVicHNRT0xwVG9zbnJYQTBhbHQyb25ObWhDNndKUFZPUEcwWUVmLTR3V3hfS3FPeWgtcnhEVm1Kd18wYVhINjVia1B0UVpnUlI3aTFoNVZZRWpoYUE5dnFUWmlrUFhnVWk1VmRzX09fdkZVNTBQd2dtZ9IBvgFBVV95cUxNSVpmeGtIR2wwYlM5YThTNnVsMUM4bzhJRmFkdEdDRlVaMjI1eG5NcjFfcjJwRmFMaTREVVlUSlRDVGF6RnBWMU5jQ0RlOHBGTmZZaVNOQjRNRnE5UmNHMFVGbmxrdS1tWTBKWnFrb3NtRHZvaGFzOVNIY2Z3OG9FZnRaYV9SZDdHYW9qMEExTENYLUxveTlnTUNZb3ZaRUNBNTA3SXIxTURRR0p1Nmg2NDJmT1huZzFvUF9nYzZB?oc=5",
       "desc": "От роботов-уборщиков до тарифного регулирования: как Татарстан внедряет ИИ в ЖКХ KazanFirst",
@@ -1817,19 +1890,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 1.5,
+        "freshness": 1.0,
         "low_signal_penalty": 0.0,
-        "base_score": 41.0,
+        "base_score": 40.5,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 41.0
+        "final_score": 40.5
       },
-      "base_score": 41.0,
+      "base_score": 40.5,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 41.0,
+      "score": 40.5,
       "key": "ee3ee2eefd53a8a48b497bed0153c3255d30f3905be7ef82ee2a90936979933f",
-      "importance": 41.0,
+      "importance": 40.5,
       "editorial_value": 50.0,
       "topics": [
         "robotics",
@@ -1914,43 +1987,6 @@
     },
     {
       "region": "RUSSIA",
-      "title": "Лондон намерен сформировать международную коалицию по регулированию ИИ - Бакинский рабочий",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeDBmUEFtNkpnSjFVY0hWSzNaak15dkVQdDR5SzlMX2NacFRTcVBlbTRDMi1TdE5pb3BFOWE5WC00QjNpaUFjRXRFQjcxSzdXdkN4a3U0eURtUThvOTNpMDQyQndpQXRMZ1JPbGVScUhNcHhOV25NVW5KbXRWOGhuYnpfMXVza0tEeVJYZUh1M1hEUkFFUEM5cDNkV0QwMkhiajljenhR?oc=5",
-      "desc": "Лондон намерен сформировать международную коалицию по регулированию ИИ Бакинский рабочий",
-      "source": "Бакинский рабочий",
-      "time": 1796367804.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 3.0,
-        "impact": 6.0,
-        "event_concreteness": 14.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 40.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 40.0
-      },
-      "base_score": 40.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 40.0,
-      "key": "9adbd403b7e8c24ca1fd603f426e466e41f832169dbce1d92c38728276c51c12",
-      "importance": 40.0,
-      "editorial_value": 46.0,
-      "topics": [
-        "security_regulation"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
       "title": "Закон об ИИ с 1 марта 2027 года: что он требует от бизнеса и за что штрафуют уже сейчас - Клерк.ру",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOMmZYMXZZUTVLVDU1cU9CUkZUNkRQYVItbkRhUElsRi12bG5QWnZ2VFROdWVGVF9tZGd3UE9KdzY3Tjd2bkxUMG93OWlHaUdPQTJ3?oc=5",
       "desc": "Закон об ИИ с 1 марта 2027 года: что он требует от бизнеса и за что штрафуют уже сейчас Клерк.ру",
@@ -1986,67 +2022,33 @@
       "audience_score": null,
       "tier": "A",
       "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "WORLD",
-      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake' - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMEVvMDUtQTBzSW1saVNiVDlaOExRY3AyaGphRldlZ3BRamRHX3g5U0tvNFlOMC1vOGw3WTAwLU01RUNKODdPMWtHNXIzZWRURVBDZkpJUXNLeGNFTGtfVnI1NnFoS2swWkhvRlhEZlhTMXhrNjFTREVYS0h3QUwtWVpTNNIBiAFBVV95cUxOdGl0cXRaZ0MyaHVCZUJ0V2FVZGRZd0RGdlVNSjZOVHBfcTVBRlJRNVFFTWctRFhudTNyczlFcG53S21WRUU5SkkzNktodUJsaVhtXzBxSGhKUk1STXJwaGRkRXBsT1dLamdlNDFHWklTNlltNHRfVVNtODQwaFcyWEV1NS03Mkkt?oc=5",
-      "desc": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake' CNBC",
-      "source": "CNBC",
-      "time": 1796328534.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 5.0,
-        "event_concreteness": 12.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 5.0,
-        "evidence": 1.0,
-        "freshness": 0.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 40.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 40.0
-      },
-      "base_score": 40.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 40.0,
-      "key": "7d4f486f13e109b89c360c9db63278bf1c0c0cc14934d694bbeed63fd74ee178",
-      "importance": 40.0,
-      "editorial_value": 50.0,
-      "topics": [],
-      "audience_score": null,
-      "tier": "A"
     }
   ],
   "health": {
-    "last_start_ts": 1796370811.2280996,
+    "last_start_ts": 1796371767.6309402,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796370811.2280996,
-    "last_success_ts": 1796370811.2280996,
-    "last_candidates": 0,
-    "last_published": 0,
+    "last_run_ts": 1796371767.6309402,
+    "last_success_ts": 1796371767.6309402,
+    "last_candidates": 18,
+    "last_published": 1,
     "queue_size": 17
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796374399.494596,
-      "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796370799.4945989
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796371796.4015698
     },
     "GROQ": {
-      "disabled_until": 1796457204.4639523,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796370804.463954
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796371760.939754
     },
     "OPENAI": {
-      "disabled_until": 1796457211.0763183,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796370811.0763197
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796371760.939754
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2054,9 +2056,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796374409.92585,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796370809.9258516
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796371760.939754
     }
   },
   "stories": {
@@ -2234,11 +2236,17 @@
       "desc": "Yandex Security (входит в Yandex B2B Tech) запустила Yandex AI Pentester — решение для непрерывного тестирования ИТ-инфраструктуры на...",
       "source": "CNews",
       "region": "RUSSIA"
+    },
+    "14bd9b9d6398597e6d688132cd57fc70003886ac23b1622f15b26a57db684fb1": {
+      "time": 1796371767,
+      "title": "Как мы ещё раз переписали платформу агентов Алисы AI и сократили время ожидания с секунды до 250 мс",
+      "desc": "Сложные режимы Алисы AI, такие как «Действуй!» и «Эксперт», не сводятся к одному вызову модели. За одним запросом может стоять целое дерево агентов, инструментов и моделей, которые работают в разных сервисах. Запрос может выполняться часами, и за это время может выйти релиз, оборваться соединение или упасть процесс. Если после сбоя всё начинается заново, пользователь ждёт ещё раз, а уже выполненные вызовы моделей приходится повторять. Меня зовут Алексей Логинов, и я ведущий разработчик в группе транспортной системы агентов Алисы. Мы делаем Agent Transport System (ATS) — платформу, через которую агенты, инструменты и модели надёжно общаются друг с другом. Первую версию мы собрали на Temporal продакшен. О ней я рассказывал в прошлой статье . Первая версия решала задачу восстановления, но у этого была цена. В нашем тесте агент вызывал всего один инструмент, который ничего не делал, а клиент ждал ответа около секунды. Когда мы переписали платформу, на том же тесте ожидание сократилось до 230–250 мс (p50–p90). Код агентов при переезде менять не пришлось. Расскажу, куда уходило это время, от каких гарантий Temporal мы смогли отказаться и как теперь восстанавливаем работу после сбоя. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "RUSSIA",
@@ -2256,130 +2264,10 @@
     "WORLD",
     "RUSSIA",
     "WORLD",
+    "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796128664,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": true,
-      "duration_sec": 63.26,
-      "candidates": 44,
-      "queue_before": 18,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 7,
-        "known_recent": 13,
-        "already_queued": 5,
-        "story_queue": 1,
-        "story_history": 3,
-        "added": 15,
-        "candidate_count": 44,
-        "admission_rate": 34.09,
-        "dominant_block": "known_recent",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 2,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 61,
-        "query_errors": 3,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 171,
-        "raw_items": 1066,
-        "source_counts": {
-          "TechCrunch AI": 2,
-          "VentureBeat AI": -1,
-          "The Verge AI": 1,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 0,
-          "Habr AI/News": 40,
-          "CNews": 78,
-          "Euronews": 50
-        },
-        "score_filtered": 964,
-        "quality_filtered": 46,
-        "story_dedup": 12,
-        "candidates": 44,
-        "candidate_rate": 0.0492,
-        "score_buckets": {
-          "0–39": 893,
-          "40–49": 114,
-          "50–59": 49,
-          "60–69": 10,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 3,
-          "7": 7,
-          "8": 5,
-          "9": 2,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796128947,
       "status": "OK",
@@ -21463,11 +21351,150 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1796371767,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 35.9,
+      "candidates": 18,
+      "queue_before": 15,
+      "queue_after": 17,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 3,
+        "known_recent": 0,
+        "already_queued": 11,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 3,
+        "candidate_count": 18,
+        "admission_rate": 16.67,
+        "dominant_block": "already_queued",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/companies/yandex/articles/1115528/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115528",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 8.67,
+          "bonus_total": 78.0,
+          "max_score": 10.0,
+          "high_fit_8_10": 3,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Показывает архитектурный паттерн для снижения latency в сложных агентских системах.",
+            "title": "Как мы ещё раз переписали платформу агентов Алисы AI и сократили время ожидания с секунды до 250 мс",
+            "final_score": 76.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 9,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 63,
+        "query_errors": 1,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 108,
+        "raw_items": 513,
+        "source_counts": {
+          "TechCrunch AI": 3,
+          "VentureBeat AI": -1,
+          "The Verge AI": 3,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 1,
+          "Ars Technica": 5,
+          "Habr AI/News": 40,
+          "CNews": 36,
+          "Euronews": 20
+        },
+        "score_filtered": 474,
+        "quality_filtered": 16,
+        "story_dedup": 5,
+        "candidates": 18,
+        "candidate_rate": 0.0444,
+        "score_buckets": {
+          "0–39": 431,
+          "40–49": 58,
+          "50–59": 20,
+          "60–69": 2,
+          "70–79": 2,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1,
+          "5": 0,
+          "6": 2,
+          "7": 1,
+          "8": 3,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1796369388.2666783,
-  "last_publish_ts": 1796369604.5297804,
+  "last_search_ts": 1796371767.6309402,
+  "last_publish_ts": 1796371767.6309402,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
