@@ -1381,7 +1381,8 @@
     "ab61f6d77f61c675a598547d1f6c94736387cc801ce5bbbf62bfe5f8e288965b": 1796394291,
     "09faec6fc0c5ed1840e13fceaca376a96a154be2506be4010675d9f1f7eaca9b": 1796395248,
     "9ed8770fa1fe1e05ca027398d01b60931f0bc09e1c3cf943594cd66e6bdc1f3d": 1796398839,
-    "5e1bd072d438db8de38d2783f4f8fbb6e17d4ca33101ed754f7edddb9df55e94": 1796402938
+    "5e1bd072d438db8de38d2783f4f8fbb6e17d4ca33101ed754f7edddb9df55e94": 1796402938,
+    "5933d4593008b07ba579ec9af4b3aee545e94b6a5df1e8acdc25696033c40a65": 1796403664
   },
   "known": {
     "5e1bd072d438db8de38d2783f4f8fbb6e17d4ca33101ed754f7edddb9df55e94": 1796400522.7906287,
@@ -2080,68 +2081,33 @@
       "audience_score": 5.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Государство вышло из амбициозного ИИ-проекта Касперской, куда вложило треть миллиарда",
-      "link": "https://www.cnews.ru/news/top/2026-12-04_gosudarstvo_vyshlo_iz_ambitsioznogo",
-      "desc": "Фонд НТИ вышел из капитала ООО «Виртуальные ассистенты», разработчика Open Source системы SOVA для разговорного ИИ. Доля госфонда в проекте достигала 49%, ее выкупили основатели компании, главные из которых — Наталья Касперская и Станислав Ашманов. Сумма сделки не разглашается, но за время владения долей Фонд НТИ направил в компанию сотни миллионов рублей из бюджета.",
-      "source": "CNews",
-      "time": 1796397540.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 9.0,
-        "event_concreteness": 14.0,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 5.0,
-        "evidence": 3.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 55.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 55.0
-      },
-      "base_score": 55.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 55.0,
-      "key": "5933d4593008b07ba579ec9af4b3aee545e94b6a5df1e8acdc25696033c40a65",
-      "importance": 55.0,
-      "editorial_value": 50.0,
-      "topics": [],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
     }
   ],
   "health": {
-    "last_start_ts": 1796403421.8563554,
+    "last_start_ts": 1796403664.180682,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796403421.8563554,
-    "last_success_ts": 1796403421.8563554,
+    "last_run_ts": 1796403664.180682,
+    "last_success_ts": 1796403664.180682,
     "last_candidates": 0,
-    "last_published": 0,
-    "queue_size": 19
+    "last_published": 1,
+    "queue_size": 18
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796407008.6533358,
-      "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796403408.6533382
+      "disabled_until": 1796407261.3335521,
+      "reason": "The read operation timed out",
+      "updated_at": 1796403661.3335547
     },
     "GROQ": {
-      "disabled_until": 1796407012.683873,
-      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796403412.6838748
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796403664.0289888
     },
     "OPENAI": {
-      "disabled_until": 1796489821.7402327,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796403421.7402341
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796403641.19871
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2149,9 +2115,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796407021.2442436,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796403421.2442455
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796403641.19871
     }
   },
   "stories": {
@@ -2448,11 +2414,17 @@
       "desc": "Привет, Хабр! Мы разработали собственную технологию оптического распознавания текста InfoWatch OCR, которая уже применяется в продуктах компании. Использование собственной технологии позволяет самостоятельно развивать функциональность распознавания, управлять её интеграцией и оптимизировать решение под требования заказчиков. Разработка получила официальную регистрацию как ПО в Роспатенте. Решение устраняет ограничения, связанные с невозможностью непосредственного текстового анализа информации, представленной в графическом виде, и предназначено для автоматического извлечения текстовой информации из изображений, скриншотов и сканированных документов с преобразованием графического представления текста в машиночитаемый вид. Технология уже применяется в продуктах компании по защите данных — InfoWatch Activity Monitor и модуле Data Discovery в составе InfoWatch Data Protector — для извлечения текста из скриншотов и электронных документов для последующей автоматизированной обработки. В основе InfoWatch OCR — собственный программный конвейер обработки изображений, объединяющий подготовку исходных данных, оптическое распознавание текста и последующую обработку результатов. Использование собственного конвейера повышает качество извлечения текста по сравнению со стандартными решениями OCR. Архитектура предусматривает использование локальных нейросетевых моделей и моделей с открытым исходным кодом — выбор зависит от доступных вычислительных ресурсов. Технология поддерживает вычисления на центральных (CPU) и графических (GPU) процессорах — это позволяет ускорять распознавание. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "5933d4593008b07ba579ec9af4b3aee545e94b6a5df1e8acdc25696033c40a65": {
+      "time": 1796403664,
+      "title": "Государство вышло из амбициозного ИИ-проекта Касперской, куда вложило треть миллиарда",
+      "desc": "Фонд НТИ вышел из капитала ООО «Виртуальные ассистенты», разработчика Open Source системы SOVA для разговорного ИИ. Доля госфонда в проекте достигала 49%, ее выкупили основатели компании, главные из которых — Наталья Касперская и Станислав Ашманов. Сумма сделки не разглашается, но за время владения долей Фонд НТИ направил в компанию сотни миллионов рублей из бюджета.",
+      "source": "CNews",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "RUSSIA",
@@ -2470,81 +2442,10 @@
     "WORLD",
     "WORLD",
     "WORLD",
+    "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796191783,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 31.35,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 18,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 13,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796192004,
       "status": "OK",
@@ -21867,11 +21768,99 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1796403664,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 26.56,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 18,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://www.cnews.ru/news/top/2026-12-04_gosudarstvo_vyshlo_iz_ambitsioznogo",
+            "image_url": "https://static.cnews.ru/img/news/2026/12/04/gemini_generated_image_4k7yq14k7yq14k7y_700.jpg",
+            "width": 700,
+            "height": 470,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 10.0,
+          "bonus_total": 30.0,
+          "max_score": 10.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 10.0,
+            "bonus": 30.0,
+            "reason": "Immediate change in funding and control of AI project, affecting strategic decisions.",
+            "title": "Государство вышло из амбициозного ИИ-проекта Касперской, куда вложило треть миллиарда",
+            "final_score": 85.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796402938.5452695,
-  "last_publish_ts": 1796402938.5452695,
+  "last_publish_ts": 1796403664.180682,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
