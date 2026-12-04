@@ -2025,19 +2025,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 40.5,
+        "base_score": 40.0,
         "audience_score": 6.0,
         "audience_bonus": 18.0,
-        "final_score": 58.5
+        "final_score": 58.0
       },
-      "base_score": 40.5,
+      "base_score": 40.0,
       "audience_bonus": 18.0,
       "score_stage": "final",
-      "score": 58.5,
+      "score": 58.0,
       "key": "325bce55df7ece0922a3e6bf3fd993a5f4fa275b7e5035b81dd80666c4715182",
-      "importance": 58.5,
+      "importance": 58.0,
       "editorial_value": 50.0,
       "topics": [],
       "audience_score": 6.0,
@@ -2159,30 +2159,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796398167.3336315,
+    "last_start_ts": 1796398633.4327867,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796398167.3336315,
-    "last_success_ts": 1796398167.3336315,
+    "last_run_ts": 1796398633.4327867,
+    "last_success_ts": 1796398633.4327867,
     "last_candidates": 0,
     "last_published": 0,
     "queue_size": 20
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796401730.3111856,
-      "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796398130.311188
+      "disabled_until": 1796402224.5357747,
+      "reason": "The read operation timed out",
+      "updated_at": 1796398624.5357773
     },
     "GROQ": {
-      "disabled_until": 1796401733.3887212,
+      "disabled_until": 1796402227.8506713,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796398133.3887231
+      "updated_at": 1796398627.8506732
     },
     "OPENAI": {
-      "disabled_until": 1796484567.1752915,
+      "disabled_until": 1796485033.2036602,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796398167.1752942
+      "updated_at": 1796398633.203662
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2190,9 +2190,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796401766.10815,
+      "disabled_until": 1796402232.6717367,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796398166.1081524
+      "updated_at": 1796398632.6717384
     }
   },
   "stories": {
@@ -2500,147 +2500,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1796154071,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 49.73,
-      "candidates": 56,
-      "queue_before": 19,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 12,
-        "known_recent": 12,
-        "already_queued": 10,
-        "story_queue": 3,
-        "story_history": 4,
-        "added": 15,
-        "candidate_count": 56,
-        "admission_rate": 26.79,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://cryptobriefing.com/openai-aws-expand-partnership-reinvent/",
-            "image_url": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/01114130/library-openai-and-aws-expand-partnership-at-re-invent-as-amazon-800x450.jpg",
-            "width": 800,
-            "height": 450,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 6.67,
-          "bonus_total": 60.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость пересмотра стратегии облачных затрат и инфраструктурной зависимости для AI-проектов.",
-            "title": "OpenAI and AWS expand partnership at re:Invent as Amazon’s $50 billion bet takes shape - Crypto Briefing",
-            "final_score": 69.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 61,
-        "query_errors": 3,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 177,
-        "raw_items": 1455,
-        "source_counts": {
-          "TechCrunch AI": 8,
-          "VentureBeat AI": -1,
-          "The Verge AI": 4,
-          "OpenAI News": 1,
-          "Google DeepMind": -1,
-          "Hugging Face": 2,
-          "Ars Technica": 8,
-          "Habr AI/News": 40,
-          "CNews": 64,
-          "Euronews": 50
-        },
-        "score_filtered": 1322,
-        "quality_filtered": 64,
-        "story_dedup": 13,
-        "candidates": 56,
-        "candidate_rate": 0.0438,
-        "score_buckets": {
-          "0–39": 1208,
-          "40–49": 178,
-          "50–59": 62,
-          "60–69": 7,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 1,
-          "5": 0,
-          "6": 7,
-          "7": 3,
-          "8": 6,
-          "9": 2,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 2,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796154580,
       "status": "OK",
@@ -21975,6 +21834,78 @@
         "GEMINI": {
           "blocked": true,
           "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
+    },
+    {
+      "ts": 1796398633,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 29.4,
+      "candidates": 0,
+      "queue_before": 20,
+      "queue_after": 20,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
         },
         "GROQ": {
           "blocked": true,
