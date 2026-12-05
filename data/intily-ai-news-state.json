@@ -1,6 +1,5 @@
 {
   "published": {
-    "3f84caf6d294ba3f1304dbdda3b529a6e9de3c566553c966a7776d0f0267543e": 1793902841,
     "a8d68aa9cdeeee919ea500a5d099fe24f4e8d30b74dad1540ffefcacfd741d47": 1793903564,
     "0cfdbca60f8844b60a9cc917e4cb65c81526db0ab9d506541e32905c33ee6394": 1793904523,
     "e6244c709c3c7c32b663e655573fc82112bd5782891e1c1f4859cb89b3fbd250": 1793905975,
@@ -1434,30 +1433,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796493885.4901052,
+    "last_start_ts": 1796494872.9191146,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796493885.4901052,
-    "last_success_ts": 1796493885.4901052,
-    "last_candidates": 24,
-    "last_published": 1,
+    "last_run_ts": 1796494872.9191146,
+    "last_success_ts": 1796494872.9191146,
+    "last_candidates": 23,
+    "last_published": 0,
     "queue_size": 1
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796493912.1290076
+      "disabled_until": 1796498460.9109554,
+      "reason": "The read operation timed out",
+      "updated_at": 1796494860.910958
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796411318.945084
+      "disabled_until": 1796498463.9206915,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796494863.9206939
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796411318.945084
+      "disabled_until": 1796581272.9180422,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1796494872.9180439
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1465,19 +1464,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796411318.945084
+      "disabled_until": 1796498471.914819,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796494871.914821
     }
   },
   "stories": {
-    "f39ac01e65b34081f16d32e9b5e81d900786e5eed1873fdfb5ac8bb8c43644e0": {
-      "time": 1796408442,
-      "title": "Google представила ИИ-редактор Pillowfort для создания игр без программирования - Компьютерра",
-      "desc": "Google представила ИИ-редактор Pillowfort для создания игр без программирования Компьютерра",
-      "source": "Компьютерра",
-      "region": "RUSSIA"
-    },
     "2c5b5822419b5d2b8542d63b9a868129fa1eded76954b9ca300c6eb1a0e7b1d7": {
       "time": 1796410132,
       "title": "Заливка на тридцать серверов с проверкой SHA-256: как я обходил ограничения SSH без терминала, bash и агентов",
@@ -1950,96 +1942,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1796289930,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 13.62,
-      "candidates": 0,
-      "queue_before": 15,
-      "queue_after": 14,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://neva.today/news/2026/12/3/808878",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 6.0,
-          "bonus_total": 54.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Практическая возможность внедрения готовых ИИ-решений для оптимизации бизнес-процессов с минимальными затратами на разработку.",
-            "title": "Сбер запустил второй сезон проекта по внедрению ИИ в бизнес-процессы компаний - Neva.Today",
-            "final_score": 75.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 4,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796291126,
       "status": "OK",
@@ -23113,10 +23015,131 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796494872,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": true,
+      "duration_sec": 72.9,
+      "candidates": 23,
+      "queue_before": 1,
+      "queue_after": 1,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 19,
+        "known_recent": 1,
+        "already_queued": 1,
+        "story_queue": 0,
+        "story_history": 2,
+        "added": 0,
+        "candidate_count": 23,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 55,
+        "query_errors": 9,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 65,
+        "raw_items": 746,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 1,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 21
+        },
+        "score_filtered": 703,
+        "quality_filtered": 15,
+        "story_dedup": 5,
+        "candidates": 23,
+        "candidate_rate": 0.0338,
+        "score_buckets": {
+          "0–39": 674,
+          "40–49": 44,
+          "50–59": 27,
+          "60–69": 1,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1796493885.4901052,
+  "last_search_ts": 1796494872.9191146,
   "last_publish_ts": 1796493885.4901052,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
