@@ -1,7 +1,5 @@
 {
   "published": {
-    "11be7083fa2cb2fb806f6c7f63cf7fdfce572292a2bad4b239d5fdc7ced170c4": 1793895887,
-    "71f3ac00ad8a802bb5e4abb4b9b50a378bc5bd82562ff9b26349f55208b13c24": 1793896367,
     "b77cc962ee5f817c31cfca4908989a8fce8933e1348c8eca507e5f4ead715b0f": 1793896849,
     "d9cfb7d0a8b3297ac3960cf56966638a9f646ffd3c79c3bb19d7a088b7d72250": 1793898284,
     "791f4ac7817fefc24603e81184387915584efbe10487955e22a9f65a0a30275d": 1793898526,
@@ -1391,12 +1389,12 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1796486681.2485774,
+    "last_start_ts": 1796488600.492126,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796486681.2485774,
-    "last_success_ts": 1796486681.2485774,
-    "last_candidates": 18,
+    "last_run_ts": 1796488600.492126,
+    "last_success_ts": 1796488600.492126,
+    "last_candidates": 19,
     "last_published": 0,
     "queue_size": 0
   },
@@ -1404,7 +1402,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1796486713.4767885
+      "updated_at": 1796488633.7464952
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1907,94 +1905,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796280321,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 9.38,
-      "candidates": 0,
-      "queue_before": 16,
-      "queue_after": 15,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://mashable.com/tech/google-says-first-autonomous-ai-cyberattack-has-happened",
-            "image_url": "https://helios-i.mashable.com/imagery/articles/00neVqrqKTmIcHtIaUsL81c/hero-image.fill.size_1200x675.v1795473976.jpg",
-            "width": 1200,
-            "height": 675,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 8.0,
-          "bonus_total": 48.0,
-          "max_score": 9.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 9.0,
-            "bonus": 27.0,
-            "reason": "Необходим немедленный пересмотр протоколов безопасности и внедрение ИИ-защиты для предотвращения автоматизированных взломов.",
-            "title": "Google says the first autonomous AI cyberattack has happened. Expect a lot more like it. - Mashable",
-            "final_score": 70.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 8,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796281763,
       "status": "OK",
@@ -22755,10 +22665,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796488600,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 33.28,
+      "candidates": 19,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 18,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 0,
+        "candidate_count": 19,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.0,
+          "bonus_total": 42.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 6.0,
+            "bonus": 18.0,
+            "reason": "Напоминает о необходимости жесткого фактчекинга при использовании LLM в рабочих процессах.",
+            "title": "Знаменитый закон Мёрфи применительно к ИИ",
+            "final_score": 73.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 64,
+        "raw_items": 804,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 22
+        },
+        "score_filtered": 763,
+        "quality_filtered": 22,
+        "story_dedup": 0,
+        "candidates": 19,
+        "candidate_rate": 0.0257,
+        "score_buckets": {
+          "0–39": 723,
+          "40–49": 62,
+          "50–59": 14,
+          "60–69": 5,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1796486681.2485774,
+  "last_search_ts": 1796488600.492126,
   "last_publish_ts": 1796485480.709932,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
