@@ -1,7 +1,5 @@
 {
   "published": {
-    "791f4ac7817fefc24603e81184387915584efbe10487955e22a9f65a0a30275d": 1793898526,
-    "8a6d69204f924aaf92a2804601296a3897d486e0b1ad16f4de906cee6a024445": 1793898774,
     "3f89692a7d4e87d0ba82595f020a57bc1df69f1632fb2bb126c3615a8a541963": 1793900447,
     "98c500d426d3d8d2d596321c64e3e2ff928c3ac806b4db978fd6764d7343c991": 1793900678,
     "3f84caf6d294ba3f1304dbdda3b529a6e9de3c566553c966a7776d0f0267543e": 1793902841,
@@ -1385,17 +1383,16 @@
     "a3a0bc3d078e5ea554f7b7f87699908ae47389279a47131353a5a5db219fd31d": 1796490282
   },
   "known": {
-    "638eecf1968902050078ea6b7935805da6481a479737dafc5ba87ee9c3abf0a7": 1796485480.709932,
     "09aa5c353761a78df2d495f90bee980c2603e8211a04b788912c79b2ce9f0f6e": 1796490041.068317,
     "a3a0bc3d078e5ea554f7b7f87699908ae47389279a47131353a5a5db219fd31d": 1796490282.162324
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1796490522.142031,
+    "last_start_ts": 1796490996.7768898,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796490522.142031,
-    "last_success_ts": 1796490522.142031,
+    "last_run_ts": 1796490996.7768898,
+    "last_success_ts": 1796490996.7768898,
     "last_candidates": 21,
     "last_published": 0,
     "queue_size": 0
@@ -1404,7 +1401,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1796490553.5655816
+      "updated_at": 1796491041.421602
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1907,96 +1904,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1796282964,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 26.56,
-      "candidates": 0,
-      "queue_before": 16,
-      "queue_after": 15,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "IMAGE_CANDIDATES_FAILED: html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_DIMENS": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "IMAGE_CANDIDATES_FAILED: html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_DIMENSIONS_INVALID | html_img:IMAGE_DIMENSIONS_INVALID | html_img:IMAGE_DIMENSIONS_INV"
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.67,
-          "bonus_total": 69.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Необходимость внедрения ИИ в операционку для сохранения конкурентоспособности в тендерном секторе.",
-            "title": "B2B-Center: 61% российских компаний экспериментируют с ИИ в закупках",
-            "final_score": 66.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 6,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796283449,
       "status": "OK",
@@ -22892,10 +22799,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796490996,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 44.68,
+      "candidates": 21,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 19,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 2,
+        "added": 0,
+        "candidate_count": 21,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.0,
+          "bonus_total": 42.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 6.0,
+            "bonus": 18.0,
+            "reason": "Понимание ограничений ИИ снижает риски принятия неверных бизнес-решений на основе сгенерированных данных.",
+            "title": "Знаменитый закон Мёрфи применительно к ИИ",
+            "final_score": 73.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 66,
+        "raw_items": 819,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 23
+        },
+        "score_filtered": 776,
+        "quality_filtered": 21,
+        "story_dedup": 1,
+        "candidates": 21,
+        "candidate_rate": 0.0279,
+        "score_buckets": {
+          "0–39": 739,
+          "40–49": 58,
+          "50–59": 18,
+          "60–69": 4,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1796490522.142031,
+  "last_search_ts": 1796490996.7768898,
   "last_publish_ts": 1796490282.162324,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
