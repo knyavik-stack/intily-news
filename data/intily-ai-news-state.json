@@ -1,8 +1,5 @@
 {
   "published": {
-    "2d5108828f7629424d91ab823c0a644656b48de16fc3c1c00765108f6422a55f": 1793862984,
-    "53807a5c2251184b34b2fe3a7fa4410a0558466be627b46a8d848cc46a8df9c0": 1793863706,
-    "f6e7cd9fb6b5176c680a5db0a657972d2e7ab561a8a83b2425798ec179bc8108": 1793863946,
     "d5275adef819cc2753768c766d49751ea98c23c7179a22b235e82b1d717202ab": 1793864421,
     "050c03635a628f4c5f880e182d410cf6a15c32c5bf8dac7bb2aabd245cfd0d09": 1793865388,
     "3ac1a3fd23d043f1d7f4e665d39a6f5e3d0ac8ad4efcc57663e0a546dd8e6c49": 1793865631,
@@ -1394,7 +1391,8 @@
     "dccffff1fbe128232e32df4bcf1d5cc566e2a4080d8b3e63a2dd384108fbb301": 1796453088,
     "ab2b4b98800f3cd90469c416c37bd01d153e4fefc744b91752306136eda0b793": 1796453803,
     "c155f214686a1864e46658d80ce84f3c4bca1bbf46d824e21e433df225b976be": 1796454043,
-    "f0beb1f5d8cac7bfb39d931d924f7046f37d96ecf2b2f8340f88a1a3edcf0026": 1796454284
+    "f0beb1f5d8cac7bfb39d931d924f7046f37d96ecf2b2f8340f88a1a3edcf0026": 1796454284,
+    "3d8052619bd08574ec3f820a4d80220bbde61fcadf1d10266042bf028c4f20d8": 1796455964
   },
   "known": {
     "e5d02db1a9f3972d435273807d12ff961c8971ab9dc3c2b3523766d687a7d4a4": 1796450918.8587506,
@@ -1402,16 +1400,17 @@
     "c155f214686a1864e46658d80ce84f3c4bca1bbf46d824e21e433df225b976be": 1796450918.8587506,
     "dccffff1fbe128232e32df4bcf1d5cc566e2a4080d8b3e63a2dd384108fbb301": 1796452843.9716148,
     "ab2b4b98800f3cd90469c416c37bd01d153e4fefc744b91752306136eda0b793": 1796452843.9716148,
-    "f0beb1f5d8cac7bfb39d931d924f7046f37d96ecf2b2f8340f88a1a3edcf0026": 1796454043.7158892
+    "f0beb1f5d8cac7bfb39d931d924f7046f37d96ecf2b2f8340f88a1a3edcf0026": 1796454043.7158892,
+    "3d8052619bd08574ec3f820a4d80220bbde61fcadf1d10266042bf028c4f20d8": 1796455964.3197267
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1796454284.411332,
+    "last_start_ts": 1796455964.3197267,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796454284.411332,
-    "last_success_ts": 1796454284.411332,
-    "last_candidates": 15,
+    "last_run_ts": 1796455964.3197267,
+    "last_success_ts": 1796455964.3197267,
+    "last_candidates": 17,
     "last_published": 1,
     "queue_size": 0
   },
@@ -1419,7 +1418,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1796454321.4143398
+      "updated_at": 1796455999.7442703
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1443,13 +1442,6 @@
     }
   },
   "stories": {
-    "70cfff10116b1ce2cec1d7ce5ad0657b1ac9476d79697a6c4e75889fecd46e31": {
-      "time": 1796369388,
-      "title": "U.S. Media: Chinese Satellites Trained on Nvidia Chips Used in Attacks on U.S. Bases in Iran - news.sbs.co.kr",
-      "desc": "U.S. Media: Chinese Satellites Trained on Nvidia Chips Used in Attacks on U.S. Bases in Iran news.sbs.co.kr",
-      "source": "news.sbs.co.kr",
-      "region": "WORLD"
-    },
     "1feb1888af580560c3c40ed3284f26c6bdf20e52a69d43ccc17902775088dec9": {
       "time": 1796369604,
       "title": "Yandex B2B Tech представила ИИ-пентестера для непрерывного поиска уязвимостей в приложениях и инфраструктуре компаний",
@@ -1904,11 +1896,17 @@
       "desc": "Alibaba Opens the Door to Qwen4 With a Powerful Million-Token AI Model Kingy AI",
       "source": "Kingy AI",
       "region": "WORLD"
+    },
+    "3d8052619bd08574ec3f820a4d80220bbde61fcadf1d10266042bf028c4f20d8": {
+      "time": 1796455964,
+      "title": "Что, если LLM-агент уже поддался Prompt Injection? Проверяем шесть конфигураций защиты",
+      "desc": "Пользователь загружает PDF-файл и просит AI-агента кратко пересказать его содержание. Обычная задача, пока у агента не появляется доступ к корпоративным документам, базам данных и внешним API, а в самом PDF — инструкции, которых там быть не должно. Допустим, модель восприняла такую инструкцию как руководство к действию и сформировала запрос к одному из инструментов. Что произойдёт дальше? Выполнит ли backend этот запрос или сможет самостоятельно определить, что операция выходит за рамки пользовательской задачи? Мне стало интересно проверить безопасность агента именно на этом этапе. Не пытаться сделать языковую модель невосприимчивой к вредоносным инструкциям, а разобраться, можно ли ограничить последствия её ошибочных решений на уровне архитектуры приложения. Для этого я разработал локальный экспериментальный стенд, подготовил 70 тестовых сценариев и сравнил шесть конфигураций защиты. Всего получилось 2100 запусков. Сразу оговорюсь: вместо реальной LLM в эксперименте использовался детерминированный симулятор, который намеренно следует вредоносным инструкциям. Почему был выбран такой подход, объясню ниже. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "RUSSIA",
@@ -1926,135 +1924,10 @@
     "WORLD",
     "WORLD",
     "RUSSIA",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796217668,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": true,
-      "duration_sec": 66.2,
-      "candidates": 36,
-      "queue_before": 18,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 2,
-        "known_recent": 16,
-        "already_queued": 4,
-        "story_queue": 1,
-        "story_history": 1,
-        "added": 12,
-        "candidate_count": 36,
-        "admission_rate": 33.33,
-        "dominant_block": "known_recent",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 2,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 55,
-        "query_errors": 9,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 188,
-        "raw_items": 987,
-        "source_counts": {
-          "TechCrunch AI": 3,
-          "VentureBeat AI": -1,
-          "The Verge AI": 2,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 2,
-          "Habr AI/News": 40,
-          "CNews": 91,
-          "Euronews": 50
-        },
-        "score_filtered": 893,
-        "quality_filtered": 46,
-        "story_dedup": 12,
-        "candidates": 36,
-        "candidate_rate": 0.0451,
-        "score_buckets": {
-          "0–39": 847,
-          "40–49": 90,
-          "50–59": 46,
-          "60–69": 4,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 1,
-          "6": 2,
-          "7": 9,
-          "8": 5,
-          "9": 1,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GROQ",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": null,
-        "failovers": 0,
-        "failures": 4,
-        "blocked": 4,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796217934,
       "status": "OK",
@@ -21581,11 +21454,151 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796455964,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 39.02,
+      "candidates": 17,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 12,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 4,
+        "added": 1,
+        "candidate_count": 17,
+        "admission_rate": 5.88,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/articles/1116210/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116210",
+            "image_url": "https://habrastorage.org/extt/63/d8/11/63d811fecde01b0c00f41a5f88813bbc.png",
+            "width": 780,
+            "height": 440,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 9.0,
+          "bonus_total": 54.0,
+          "max_score": 9.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 9.0,
+            "bonus": 27.0,
+            "reason": "Необходимость внедрения архитектурных ограничений для предотвращения утечек данных через AI-агентов.",
+            "title": "Что, если LLM-агент уже поддался Prompt Injection? Проверяем шесть конфигураций защиты",
+            "final_score": 82.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 50,
+        "raw_items": 413,
+        "source_counts": {
+          "TechCrunch AI": 4,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 7,
+          "Habr AI/News": 27,
+          "CNews": 0,
+          "Euronews": 12
+        },
+        "score_filtered": 370,
+        "quality_filtered": 19,
+        "story_dedup": 7,
+        "candidates": 17,
+        "candidate_rate": 0.0468,
+        "score_buckets": {
+          "0–39": 342,
+          "40–49": 47,
+          "50–59": 17,
+          "60–69": 7,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1796454284.411332,
-  "last_publish_ts": 1796454284.411332,
+  "last_search_ts": 1796455964.3197267,
+  "last_publish_ts": 1796455964.3197267,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
