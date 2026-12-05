@@ -1,6 +1,5 @@
 {
   "published": {
-    "3ac1a3fd23d043f1d7f4e665d39a6f5e3d0ac8ad4efcc57663e0a546dd8e6c49": 1793865631,
     "70b375f4f1b3970204cdeeca83e0a36caf8bb250271415b4a70db4d669e7c758": 1793867547,
     "cf5555d1f62a918d03eace5d0c19eec7976fed8baf6894158289241f2c879a86": 1793868269,
     "6586c4883409fa4e5eb7b4133008487883d80ca699e39a91b1784d10c9a5e3e4": 1793868984,
@@ -1391,31 +1390,31 @@
     "c155f214686a1864e46658d80ce84f3c4bca1bbf46d824e21e433df225b976be": 1796454043,
     "f0beb1f5d8cac7bfb39d931d924f7046f37d96ecf2b2f8340f88a1a3edcf0026": 1796454284,
     "3d8052619bd08574ec3f820a4d80220bbde61fcadf1d10266042bf028c4f20d8": 1796455964,
-    "e4edda3cdfcba2a87936ec1323797ec3d2280339ff0a04dc5216f6cc3f9d98f9": 1796456201
+    "e4edda3cdfcba2a87936ec1323797ec3d2280339ff0a04dc5216f6cc3f9d98f9": 1796456201,
+    "4cc33845cd8daf0e9a8616d4837d0b19e07c1be4203b948a21dab5c20a364bef": 1796458361
   },
   "known": {
-    "dccffff1fbe128232e32df4bcf1d5cc566e2a4080d8b3e63a2dd384108fbb301": 1796452843.9716148,
-    "ab2b4b98800f3cd90469c416c37bd01d153e4fefc744b91752306136eda0b793": 1796452843.9716148,
     "f0beb1f5d8cac7bfb39d931d924f7046f37d96ecf2b2f8340f88a1a3edcf0026": 1796454043.7158892,
     "3d8052619bd08574ec3f820a4d80220bbde61fcadf1d10266042bf028c4f20d8": 1796455964.3197267,
-    "e4edda3cdfcba2a87936ec1323797ec3d2280339ff0a04dc5216f6cc3f9d98f9": 1796456201.121799
+    "e4edda3cdfcba2a87936ec1323797ec3d2280339ff0a04dc5216f6cc3f9d98f9": 1796456201.121799,
+    "4cc33845cd8daf0e9a8616d4837d0b19e07c1be4203b948a21dab5c20a364bef": 1796458361.5184577
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1796457399.458444,
+    "last_start_ts": 1796458361.5184577,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796457399.458444,
-    "last_success_ts": 1796457399.458444,
-    "last_candidates": 15,
-    "last_published": 0,
+    "last_run_ts": 1796458361.5184577,
+    "last_success_ts": 1796458361.5184577,
+    "last_candidates": 17,
+    "last_published": 1,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1796457432.208255
+      "updated_at": 1796458401.791705
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1439,13 +1438,6 @@
     }
   },
   "stories": {
-    "14bd9b9d6398597e6d688132cd57fc70003886ac23b1622f15b26a57db684fb1": {
-      "time": 1796371767,
-      "title": "Как мы ещё раз переписали платформу агентов Алисы AI и сократили время ожидания с секунды до 250 мс",
-      "desc": "Сложные режимы Алисы AI, такие как «Действуй!» и «Эксперт», не сводятся к одному вызову модели. За одним запросом может стоять целое дерево агентов, инструментов и моделей, которые работают в разных сервисах. Запрос может выполняться часами, и за это время может выйти релиз, оборваться соединение или упасть процесс. Если после сбоя всё начинается заново, пользователь ждёт ещё раз, а уже выполненные вызовы моделей приходится повторять. Меня зовут Алексей Логинов, и я ведущий разработчик в группе транспортной системы агентов Алисы. Мы делаем Agent Transport System (ATS) — платформу, через которую агенты, инструменты и модели надёжно общаются друг с другом. Первую версию мы собрали на Temporal продакшен. О ней я рассказывал в прошлой статье . Первая версия решала задачу восстановления, но у этого была цена. В нашем тесте агент вызывал всего один инструмент, который ничего не делал, а клиент ждал ответа около секунды. Когда мы переписали платформу, на том же тесте ожидание сократилось до 230–250 мс (p50–p90). Код агентов при переезде менять не пришлось. Расскажу, куда уходило это время, от каких гарантий Temporal мы смогли отказаться и как теперь восстанавливаем работу после сбоя. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "83a7bb5cc00d4e2c036a3338b418d7905eb83e5703169d0437d5b807ba63893b": {
       "time": 1796372727,
       "title": "What’s next for Nvidia after Jensen Huang’s Senate grilling?",
@@ -1900,11 +1892,17 @@
       "desc": "Yandex B2B Tech представила ИИ-пентестера для непрерывного поиска уязвимостей в приложениях и инфраструктуре компаний prospect.com.ru",
       "source": "prospect.com.ru",
       "region": "RUSSIA"
+    },
+    "4cc33845cd8daf0e9a8616d4837d0b19e07c1be4203b948a21dab5c20a364bef": {
+      "time": 1796458361,
+      "title": "Can AI crack the internet? What Anthropic’s cryptography findings mean for online security - IOL",
+      "desc": "Can AI crack the internet? What Anthropic’s cryptography findings mean for online security IOL",
+      "source": "IOL",
+      "region": "WORLD"
     }
   },
   "publication_regions": [
     "WORLD",
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "WORLD",
@@ -1922,99 +1920,10 @@
     "RUSSIA",
     "WORLD",
     "RUSSIA",
-    "RUSSIA"
+    "RUSSIA",
+    "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1796220554,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 10.79,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 17,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://www.01net.it/sew-ai-and-nvidia-enter-into-strategic-partnership-to-accelerate-vertical-agentic-ai-for-energy-water-and-billions-of-people/",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 6.0,
-          "bonus_total": 18.0,
-          "max_score": 6.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 6.0,
-            "bonus": 18.0,
-            "reason": "Показывает вектор развития агентного ИИ в узких нишах инфраструктурного ПО, что важно для оценки конкурентной среды.",
-            "title": "SEW.AI and NVIDIA Enter into Strategic Partnership to Accelerate Vertical Agentic AI for Energy, Water, and Billions of People - 01net",
-            "final_score": 69.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796220794,
       "status": "OK",
@@ -21691,11 +21600,152 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796458361,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 41.94,
+      "candidates": 17,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 13,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 3,
+        "added": 1,
+        "candidate_count": 17,
+        "admission_rate": 5.88,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://iol.co.za/news/world/2026-12-05-can-ai-crack-the-internet-what-anthropics-cryptography-findings-mean-for-online-security/",
+            "image_url": "https://iol-prod.appspot.com/image/9497a52b7fd2ef6907d7d050660e4ff9e1367517/1000/jpeg",
+            "width": 1000,
+            "height": 528,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 9.0,
+          "bonus_total": 81.0,
+          "max_score": 9.0,
+          "high_fit_8_10": 3,
+          "last": {
+            "score": 9.0,
+            "bonus": 27.0,
+            "reason": "Необходим срочный аудит систем шифрования и безопасности данных из-за новых возможностей ИИ по анализу криптографии.",
+            "title": "Can AI crack the internet? What Anthropic’s cryptography findings mean for online security - IOL",
+            "final_score": 67.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 53,
+        "raw_items": 417,
+        "source_counts": {
+          "TechCrunch AI": 4,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 4,
+          "Habr AI/News": 32,
+          "CNews": 0,
+          "Euronews": 13
+        },
+        "score_filtered": 376,
+        "quality_filtered": 17,
+        "story_dedup": 7,
+        "candidates": 17,
+        "candidate_rate": 0.0467,
+        "score_buckets": {
+          "0–39": 347,
+          "40–49": 46,
+          "50–59": 16,
+          "60–69": 8,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 2,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1796457399.458444,
-  "last_publish_ts": 1796456201.121799,
+  "last_search_ts": 1796458361.5184577,
+  "last_publish_ts": 1796458361.5184577,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
