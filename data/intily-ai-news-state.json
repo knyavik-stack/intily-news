@@ -1367,7 +1367,6 @@
     "e4a3bbd265a65928846bcfb4a2e066eb20154edcca41eec616e3da9be9169e74": 1796579593
   },
   "known": {
-    "93bee826e7df379a75302eaa019f23b89779a6da9b3b4c29d1a9c858cfd67ed5": 1796577434.650717,
     "e77389901b92161b15f015e593b320f3a6674551ec6a9eb1dbebbb94e445f033": 1796578146.773223,
     "ed721d0838c27942a2154112fa1a4054277d08e8b2e6f668adc4713295d81d29": 1796578632.8733985,
     "e4a3bbd265a65928846bcfb4a2e066eb20154edcca41eec616e3da9be9169e74": 1796579593.7278864,
@@ -1412,30 +1411,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796582475.8941422,
+    "last_start_ts": 1796583242.0165355,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796582475.8941422,
-    "last_success_ts": 1796582475.8941422,
-    "last_candidates": 18,
+    "last_run_ts": 1796583242.0165355,
+    "last_success_ts": 1796583242.0165355,
+    "last_candidates": 19,
     "last_published": 0,
     "queue_size": 1
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796586112.7937865,
-      "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796582512.7937925
+      "disabled_until": 1796586812.3352852,
+      "reason": "The read operation timed out",
+      "updated_at": 1796583212.335288
     },
     "GROQ": {
-      "disabled_until": 1796586115.8050046,
+      "disabled_until": 1796586815.4541113,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796582515.8050063
+      "updated_at": 1796583215.4541135
     },
     "OPENAI": {
-      "disabled_until": 1796668937.2038217,
+      "disabled_until": 1796669642.0158823,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796582537.2038238
+      "updated_at": 1796583242.0158837
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1443,19 +1442,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796586136.140881,
+      "disabled_until": 1796586840.9977045,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796582536.140883
+      "updated_at": 1796583240.997706
     }
   },
   "stories": {
-    "80055829a621d9487265a6273869b67750169eb1b9f6113577ea1f7ee6186f51": {
-      "time": 1796496290,
-      "title": "Мы вас предупредили. OpenAI и Anthropic выступили с совместным заявлением — передовые модели нашли уязвимости в криптографии, защищающей интернет - prospect.com.ru",
-      "desc": "Мы вас предупредили. OpenAI и Anthropic выступили с совместным заявлением — передовые модели нашли уязвимости в криптографии, защищающей интернет prospect.com.ru",
-      "source": "prospect.com.ru",
-      "region": "RUSSIA"
-    },
     "7f86adeeb62f76acdead103e65d69c793b55dc9085815142f2cde31b30851dbd": {
       "time": 1796497244,
       "title": "OpenAI и Anthropic обнаружили уязвимости в основе систем защиты интернета. Компании ограничили доступ к результатам исследований - The Insider",
@@ -1823,96 +1815,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796379648,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 12.41,
-      "candidates": 0,
-      "queue_before": 17,
-      "queue_after": 16,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://habr.com/ru/companies/astralinux/articles/1115792/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115792",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.0,
-          "bonus_total": 63.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 6.0,
-            "bonus": 18.0,
-            "reason": "Позволяет оценить готовность отечественного стека к автоматизации эксплуатации, что важно для планирования инфраструктурных затрат.",
-            "title": "Вебинар: Как устранить серые зоны ИТ-инфраструктуры с новинками «Астра Мониторинга»",
-            "final_score": 70.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796381081,
       "status": "OK",
@@ -25128,10 +25030,131 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1796583242,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": true,
+      "duration_sec": 73.22,
+      "candidates": 19,
+      "queue_before": 1,
+      "queue_after": 1,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 13,
+        "known_recent": 1,
+        "already_queued": 1,
+        "story_queue": 0,
+        "story_history": 4,
+        "added": 0,
+        "candidate_count": 19,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 63,
+        "raw_items": 808,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 2,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 19
+        },
+        "score_filtered": 765,
+        "quality_filtered": 23,
+        "story_dedup": 1,
+        "candidates": 19,
+        "candidate_rate": 0.0255,
+        "score_buckets": {
+          "0–39": 732,
+          "40–49": 55,
+          "50–59": 19,
+          "60–69": 2,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1796582475.8941422,
+  "last_search_ts": 1796583242.0165355,
   "last_publish_ts": 1796579593.7278864,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
