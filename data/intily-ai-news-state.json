@@ -1,8 +1,5 @@
 {
   "published": {
-    "f19bea1469c094c1cbb3c2c646652b72b4d68021122ddea6683fd3c50a7fa6bc": 1793952519,
-    "5872688e1df2b7404ba5ae925e17fe059b6a848dd460892346d4a545525e7fc8": 1793952767,
-    "7dba5002de9d81642995e7fd8e62baf0fdd547435400984417c3fb34c8ce1581": 1793953004,
     "50f9a1d957c5610ada977092c5d9deb2e17e6066d29fb60d34e8d50fd19503f7": 1793953956,
     "43c91947e204a83baccafb1115ed93c5ac716019fcb7e7ba34a0f3284c7383a5": 1793954440,
     "33e6f7f947c0ad9375cb97be782cab9bcf669e45beb3ed619d90b28acb70ae28": 1793954920,
@@ -1385,27 +1382,29 @@
     "75e62201606f25b5a6ac6f53f445ff543ced5d18c4ec3bc464e8790af08fa188": 1796537836,
     "91db106e3d3d31559f9d4ec49dae7078460ecfc7973082992d8ee6db777ff717": 1796538309,
     "17713e0555a1f55c1bae4c005201f9a87ebf1c2872e89b2ef4d10dc4747ad6d3": 1796539033,
-    "b15db037c8e67e6a4df870750165ec400f6d0ac917123bb83a24da76ecdd7f99": 1796541912
+    "b15db037c8e67e6a4df870750165ec400f6d0ac917123bb83a24da76ecdd7f99": 1796541912,
+    "cc0a154ea046572c1bb3a3cb5b4055c5861a268b1c35c5ec4a08bb27c9d5a127": 1796545029
   },
   "known": {
-    "b15db037c8e67e6a4df870750165ec400f6d0ac917123bb83a24da76ecdd7f99": 1796541435.6093612
+    "b15db037c8e67e6a4df870750165ec400f6d0ac917123bb83a24da76ecdd7f99": 1796541435.6093612,
+    "cc0a154ea046572c1bb3a3cb5b4055c5861a268b1c35c5ec4a08bb27c9d5a127": 1796545029.6312504
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1796543590.433384,
+    "last_start_ts": 1796545029.6312504,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796543590.433384,
-    "last_success_ts": 1796543590.433384,
-    "last_candidates": 12,
-    "last_published": 0,
+    "last_run_ts": 1796545029.6312504,
+    "last_success_ts": 1796545029.6312504,
+    "last_candidates": 11,
+    "last_published": 1,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1796543627.07896
+      "updated_at": 1796545063.0044165
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1429,13 +1428,6 @@
     }
   },
   "stories": {
-    "4cc33845cd8daf0e9a8616d4837d0b19e07c1be4203b948a21dab5c20a364bef": {
-      "time": 1796458361,
-      "title": "Can AI crack the internet? What Anthropic’s cryptography findings mean for online security - IOL",
-      "desc": "Can AI crack the internet? What Anthropic’s cryptography findings mean for online security IOL",
-      "source": "IOL",
-      "region": "WORLD"
-    },
     "d24ed6e6ab3a2874ae1aaf8a4b2a05267a1616d146003ea9a8f53274ca7be169": {
       "time": 1796461237,
       "title": "Сбер на AI Journey: ИИ-агенты научились заключать сделки, а линейка роботов пополнилась тремя моделями - UzDaily",
@@ -1841,6 +1833,13 @@
       "desc": "Global Billionaire Ranks Hit Record 3,302 as AI Boom Lifts Wealth Dosya Haber",
       "source": "Dosya Haber",
       "region": "WORLD"
+    },
+    "cc0a154ea046572c1bb3a3cb5b4055c5861a268b1c35c5ec4a08bb27c9d5a127": {
+      "time": 1796545029,
+      "title": "А сэкономил ли я на нейросетях? Разбор стоимости создания SaaS приложения",
+      "desc": "Просьба уважаемых программистов не пинать ногами сильно, я просто экспериментировал и во всем виновата моя внутренняя жаба)) Весной этого года программист выкатил мне цену 12 000 долларов за SaaS приложение, которое будет работать как ускоритель индексации и магазин, на наши деньги почти миллион рублей. В принципе деньги были, но возник вопрос, а что если попробовать самому? Не то чтобы я суперспециалист. Это вообще не моё направление, я больше по СЕО продвижению, просто интересно стало. Цена вопроса – для меня достаточно ощутимая, а не получится – ну и ладно) И решил собрать нормальный рабочий инструмент как я хотел бы пользоваться, конечно часть идей была взята у других индексаторов, куда же без этого. Должен был получиться сервис для вебмастеров, с кабинетом, балансом и гарантией, максимально удобное. Чисто на нейросетях, код руками я сам не пишу. Начал я с товарища Дипсика. Я диктовал промпты, идею, механику, как всё должно работать. Он выкатил мне код, разместил на сервере, запустил – фигня! Удалил. Установил Клода от Антропик. Ну это конечно небо и земля. Рассказал в промте что хочу, функционал, детали. Подождал полчаса и получил в принципе прикольный продакшн. Но тогда я не захотел устанавливать клода на сервер и правил код через Путти. Типа пинг понга – он код дает – я ставлю, смотрю – не нравится – промт – правлю. И так долго, пока не получается то что я хочу. Иногда один кусок мучил несколько дней. Но это меня реально увлекло. Даже поесть не ходил бывало целый день. Пока делал сервис - похудел)) Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
@@ -1848,7 +1847,6 @@
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "RUSSIA",
@@ -1863,81 +1861,10 @@
     "RUSSIA",
     "WORLD",
     "WORLD",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796310585,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 26.79,
-      "candidates": 0,
-      "queue_before": 20,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796311053,
       "status": "OK",
@@ -23458,11 +23385,151 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796545029,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 36.98,
+      "candidates": 11,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 10,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 1,
+        "candidate_count": 11,
+        "admission_rate": 9.09,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/articles/1116462/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116462",
+            "image_url": "https://habrastorage.org/extt/57/a9/9d/57a99d43097c5bf7b283bc950b0bd33f.png",
+            "width": 2388,
+            "height": 1101,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.0,
+          "bonus_total": 48.0,
+          "max_score": 9.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Демонстрирует реальную возможность снижения затрат на разработку MVP через LLM-ассистентов.",
+            "title": "А сэкономил ли я на нейросетях? Разбор стоимости создания SaaS приложения",
+            "final_score": 69.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 39,
+        "raw_items": 371,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 23,
+          "CNews": 0,
+          "Euronews": 13
+        },
+        "score_filtered": 351,
+        "quality_filtered": 4,
+        "story_dedup": 5,
+        "candidates": 11,
+        "candidate_rate": 0.0331,
+        "score_buckets": {
+          "0–39": 326,
+          "40–49": 29,
+          "50–59": 15,
+          "60–69": 1,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1796543590.433384,
-  "last_publish_ts": 1796541912.266654,
+  "last_search_ts": 1796545029.6312504,
+  "last_publish_ts": 1796545029.6312504,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
