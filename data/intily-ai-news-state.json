@@ -1386,7 +1386,8 @@
     "6c02f23c1c683869ccc84e0ba20ab1d9213d9b80175dec2ac1160ee87764ef1c": 1796535678,
     "b473fe6685d13ff1d84976b7444f60ed02c81cd7068bdadd7460898529c7f973": 1796535914,
     "749449a7384392dce89844fbc6b25c876f0498b846d9a6131d4a6afbb226e7af": 1796536160,
-    "3be6532e120b28bf39da8f499e851dbae3ac4994d4d7ee334b51828d06a23563": 1796536631
+    "3be6532e120b28bf39da8f499e851dbae3ac4994d4d7ee334b51828d06a23563": 1796536631,
+    "01cf473f27697687d387b7567d57fe719cc1707fb12ffa61b1453ecd4f32bcb9": 1796536872
   },
   "known": {
     "3a56ac49a9340b2ff14a16d486fd6145d3250288f9651b54c18f3877dd939c92": 1796533516.4157934,
@@ -1403,43 +1404,6 @@
     "17713e0555a1f55c1bae4c005201f9a87ebf1c2872e89b2ef4d10dc4747ad6d3": 1796533516.4157934
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "Как мы встроили глобальный солвер приливов в PyTorch и поймали нейросеть на географическом читерстве",
-      "link": "https://habr.com/ru/articles/1116438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116438",
-      "desc": "В классическом ML всё просто: перемешал датасет, отложил 20% на тест — и считай метрики. Но при моделировании океана и в других задачах геофизики случайный сплит мгновенно приводит к утечке данных, а модные PINN-сети часто проигрывают старым добрым численным методам по скорости и стабильности. Рассказываю, как мы решали обратную задачу физики на стыке PyTorch и SciPy: поженили дифференцируемые солверы с градиентным спуском и настроили честную пространственно-временную валидацию. Архитектура подхода, разбор граблей и цифры, которые получились на практике. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796531875.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 10.0,
-        "event_concreteness": 13.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 47.5,
-        "audience_score": 6.0,
-        "audience_bonus": 18.0,
-        "final_score": 65.5
-      },
-      "base_score": 47.5,
-      "audience_bonus": 18.0,
-      "score_stage": "final",
-      "score": 65.5,
-      "key": "01cf473f27697687d387b7567d57fe719cc1707fb12ffa61b1453ecd4f32bcb9",
-      "importance": 65.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "security_regulation"
-      ],
-      "audience_score": 6.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
     {
       "region": "WORLD",
       "title": "Amazon Launches Ergo AI Model on Its Trainium3 Chips - Limapagi",
@@ -1590,20 +1554,20 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796536631.1689816,
+    "last_start_ts": 1796536872.5510914,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796536631.1689816,
-    "last_success_ts": 1796536631.1689816,
+    "last_run_ts": 1796536872.5510914,
+    "last_success_ts": 1796536872.5510914,
     "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 5
+    "queue_size": 4
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1796536634.0086794
+      "updated_at": 1796536874.3254714
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2074,11 +2038,17 @@
       "desc": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
       "source": "TechCrunch AI",
       "region": "WORLD"
+    },
+    "01cf473f27697687d387b7567d57fe719cc1707fb12ffa61b1453ecd4f32bcb9": {
+      "time": 1796536872,
+      "title": "Как мы встроили глобальный солвер приливов в PyTorch и поймали нейросеть на географическом читерстве",
+      "desc": "В классическом ML всё просто: перемешал датасет, отложил 20% на тест — и считай метрики. Но при моделировании океана и в других задачах геофизики случайный сплит мгновенно приводит к утечке данных, а модные PINN-сети часто проигрывают старым добрым численным методам по скорости и стабильности. Рассказываю, как мы решали обратную задачу физики на стыке PyTorch и SciPy: поженили дифференцируемые солверы с градиентным спуском и настроили честную пространственно-временную валидацию. Архитектура подхода, разбор граблей и цифры, которые получились на практике. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "RUSSIA",
@@ -2096,135 +2066,10 @@
     "WORLD",
     "WORLD",
     "WORLD",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796303118,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": true,
-      "duration_sec": 84.08,
-      "candidates": 47,
-      "queue_before": 19,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 8,
-        "known_recent": 19,
-        "already_queued": 7,
-        "story_queue": 2,
-        "story_history": 1,
-        "added": 10,
-        "candidate_count": 47,
-        "admission_rate": 21.28,
-        "dominant_block": "known_recent",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 62,
-        "query_errors": 2,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 204,
-        "raw_items": 1032,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 1,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 1,
-          "Ars Technica": 2,
-          "Habr AI/News": 40,
-          "CNews": 109,
-          "Euronews": 50
-        },
-        "score_filtered": 928,
-        "quality_filtered": 50,
-        "story_dedup": 7,
-        "candidates": 47,
-        "candidate_rate": 0.0568,
-        "score_buckets": {
-          "0–39": 872,
-          "40–49": 102,
-          "50–59": 49,
-          "60–69": 8,
-          "70–79": 1,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 1,
-          "5": 1,
-          "6": 3,
-          "7": 6,
-          "8": 7,
-          "9": 1,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GROQ",
-          "OPENROUTER",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": "OPENROUTER",
-        "failovers": 1,
-        "failures": 3,
-        "blocked": 3,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796304080,
       "status": "OK",
@@ -23358,11 +23203,101 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796536872,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 5.26,
+      "candidates": 0,
+      "queue_before": 5,
+      "queue_after": 4,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/articles/1116438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116438",
+            "image_url": "https://habrastorage.org/extt/e1/32/2d/e1322d104f3e59d4974add8882bb5fd9.png",
+            "width": 780,
+            "height": 440,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 6.0,
+          "bonus_total": 18.0,
+          "max_score": 6.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 6.0,
+            "bonus": 18.0,
+            "reason": "Повышает качество валидации моделей для узких задач физического моделирования.",
+            "title": "Как мы встроили глобальный солвер приливов в PyTorch и поймали нейросеть на географическом читерстве",
+            "final_score": 65.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796535678.1431777,
-  "last_publish_ts": 1796536631.1689816,
+  "last_publish_ts": 1796536872.5510914,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
