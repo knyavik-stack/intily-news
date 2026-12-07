@@ -1,6 +1,5 @@
 {
   "published": {
-    "4351ef00f6e14e835f2837dc1e4bb47ac31666920c87fdda8e512b70f708dfed": 1794054516,
     "8b132bdc7c9d39a3e0f4162395e81a2eea23b33e151dd9450e0c560f9ec5cedd": 1794054764,
     "c6f6da31a1e99fbf478eec467434c608a3c0aff82594c0b459f1a8e13340c196": 1794056200,
     "327490ead6f7da921cf6b02a5fc5f25a7bd61f421003568ff02a29e9624c01b3": 1794058844,
@@ -2125,30 +2124,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796646108.609991,
+    "last_start_ts": 1796646588.5639691,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796646108.609991,
-    "last_success_ts": 1796646108.609991,
-    "last_candidates": 30,
+    "last_run_ts": 1796646588.5639691,
+    "last_success_ts": 1796646588.5639691,
+    "last_candidates": 0,
     "last_published": 0,
     "queue_size": 20
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796649693.6940448,
+      "disabled_until": 1796650173.034025,
       "reason": "The read operation timed out",
-      "updated_at": 1796646093.6940475
+      "updated_at": 1796646573.0340278
     },
     "GROQ": {
-      "disabled_until": 1796649700.389139,
+      "disabled_until": 1796650176.6324246,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796646100.389141
+      "updated_at": 1796646576.6324267
     },
     "OPENAI": {
-      "disabled_until": 1796732508.4330451,
+      "disabled_until": 1796732988.3691452,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796646108.433047
+      "updated_at": 1796646588.3691466
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2156,9 +2155,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796649707.2023084,
+      "disabled_until": 1796650187.4557412,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796646107.20231
+      "updated_at": 1796646587.455743
     }
   },
   "stories": {
@@ -2536,82 +2535,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1796403879,
-      "status": "OK",
-      "business_result": "PUBLISH_FAILED",
-      "business_reason": "all_attempted_items_failed",
-      "searched": false,
-      "duration_sec": 17.33,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 18,
-      "published": 0,
-      "publish_attempts": 2,
-      "item_failures": 2,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GROQ",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": null,
-        "failovers": 0,
-        "failures": 3,
-        "blocked": 13,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796406044,
       "status": "OK",
@@ -26308,6 +26231,78 @@
         },
         "audience_stage": "post_editorial"
       },
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
+    },
+    {
+      "ts": 1796646588,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 35.98,
+      "candidates": 0,
+      "queue_before": 20,
+      "queue_after": 20,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 8,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
       "provider": {
         "attempts": [],
         "used": null,
