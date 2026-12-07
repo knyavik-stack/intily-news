@@ -2089,30 +2089,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796647038.2634022,
+    "last_start_ts": 1796647523.9756932,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796647038.2634022,
-    "last_success_ts": 1796647038.2634022,
+    "last_run_ts": 1796647523.9756932,
+    "last_success_ts": 1796647523.9756932,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 19
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796650635.1826923,
+      "disabled_until": 1796651111.885764,
       "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796647035.1826952
+      "updated_at": 1796647511.885766
     },
     "GROQ": {
-      "disabled_until": 1796650641.7715921,
+      "disabled_until": 1796651114.9808085,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796647041.7715945
+      "updated_at": 1796647514.9808104
     },
     "OPENAI": {
-      "disabled_until": 1796733452.2828538,
+      "disabled_until": 1796733923.8680859,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796647052.282856
+      "updated_at": 1796647523.8680875
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2120,26 +2120,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796650651.7577953,
+      "disabled_until": 1796651122.717785,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796647051.7577977
+      "updated_at": 1796647522.7177868
     }
   },
   "stories": {
-    "1814b75abe959fa38a84b719b827de8aa7b85081877ccd41cc2addc245d149bd": {
-      "time": 1796560870,
-      "title": "UK cannot pass a law to make AI risks go away, Business Secretary says - London Evening Standard",
-      "desc": "UK cannot pass a law to make AI risks go away, Business Secretary says London Evening Standard",
-      "source": "London Evening Standard",
-      "region": "WORLD"
-    },
-    "f5de0b7ea6fc625cf80f39f02bd70f91e50baef6e9ffbcade699670ae588be53": {
-      "time": 1796561119,
-      "title": "What Is an AI Agent Connector? Pipedream’s Breach, Explained - FourWeekMBA",
-      "desc": "What Is an AI Agent Connector? Pipedream’s Breach, Explained FourWeekMBA",
-      "source": "FourWeekMBA",
-      "region": "WORLD"
-    },
     "ee9d5da34fe50baaf2101038aeda721b668ddacff6746ad38e33b7d691423914": {
       "time": 1796561839,
       "title": "Google Antigravity: 5 млн пользователей в неделю, сброс лимитов Gemini и терминал с Git у облачных агентов - Comss",
@@ -2507,94 +2493,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796406291,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 7.81,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 18,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://habr.com/ru/companies/speshu_ai/articles/1116074/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116074",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 8.0,
-          "bonus_total": 48.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Позволяет внедрить локальный ИИ для защиты данных и снижения затрат на API.",
-            "title": "Скачать локальный ИИ: Ollama, LM Studio, Jan или llama.cpp. Что выбрать компании в 2027 году для внедрения ИИ",
-            "final_score": 71.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796407000,
       "status": "OK",
@@ -26232,6 +26130,78 @@
         "failovers": 0,
         "failures": 3,
         "blocked": 5,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
+    },
+    {
+      "ts": 1796647523,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 16.22,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 19,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 6,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
         "skipped_no_key": 0,
         "retries": 0
       },
