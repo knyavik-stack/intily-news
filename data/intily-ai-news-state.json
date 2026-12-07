@@ -1365,10 +1365,6 @@
     "c1f511a8ddeb3e2592069dead49143f0e30d636fbc53cef1f1c162a0d96be457": 1796653522
   },
   "known": {
-    "69b776c6c5f01bcfc1341c0ca86c2d7c09d47ba4243c1bd7331479b915c42d1d": 1796648724.6577566,
-    "8801d1d7c5d826e25c4fceeaab8342fde79e3ff08122fa4ae745a9ae9f8d1c69": 1796648724.6577566,
-    "0690df09a837e7bd8d0132c5edc01d5f31f65d7acf7dc40e3c89b5d23268373e": 1796648724.6577566,
-    "2831d7b7a39bfda950797b5f49e9792444cf0f907ba599e09c26192ce562d321": 1796648724.6577566,
     "c1f511a8ddeb3e2592069dead49143f0e30d636fbc53cef1f1c162a0d96be457": 1796650888.1211517,
     "bdd0c6dbc910c46cccd25bb51bc6aee27e662c3de3a9133cf0e524945c582c02": 1796650888.1211517,
     "7d0e5d5394887a2fe9cec560f6fe13107e6e49ba32ab3111ec60f34b1940f225": 1796650888.1211517,
@@ -1561,19 +1557,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 48.5,
+        "base_score": 48.0,
         "audience_score": 7.0,
         "audience_bonus": 21.0,
-        "final_score": 69.5
+        "final_score": 69.0
       },
-      "base_score": 48.5,
+      "base_score": 48.0,
       "audience_bonus": 21.0,
       "score_stage": "final",
-      "score": 69.5,
+      "score": 69.0,
       "key": "777614d7ea368cb10d25fee91feb900cd38dee2787a98c88f797a1b95cd76b85",
-      "importance": 69.5,
+      "importance": 69.0,
       "editorial_value": 50.0,
       "topics": [
         "agents"
@@ -2101,30 +2097,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796654037.1002324,
+    "last_start_ts": 1796654487.3260367,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796654037.1002324,
-    "last_success_ts": 1796654037.1002324,
+    "last_run_ts": 1796654487.3260367,
+    "last_success_ts": 1796654487.3260367,
     "last_candidates": 0,
     "last_published": 0,
     "queue_size": 19
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796657586.803986,
+      "disabled_until": 1796658076.7904356,
       "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796653986.803989
+      "updated_at": 1796654476.790438
     },
     "GROQ": {
-      "disabled_until": 1796657589.803029,
+      "disabled_until": 1796658081.0531955,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796653989.8030312
+      "updated_at": 1796654481.0531979
     },
     "OPENAI": {
-      "disabled_until": 1796740436.9496944,
+      "disabled_until": 1796740887.1359518,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796654036.9496968
+      "updated_at": 1796654487.1359537
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2132,9 +2128,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796657636.0221672,
+      "disabled_until": 1796658086.0851505,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796654036.022169
+      "updated_at": 1796654486.0851529
     }
   },
   "stories": {
@@ -2477,94 +2473,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796413482,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 6.37,
-      "candidates": 0,
-      "queue_before": 16,
-      "queue_after": 15,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "HTTP Error 400: Bad Request": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "HTTP Error 400: Bad Request"
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 10.0,
-          "bonus_total": 30.0,
-          "max_score": 10.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 10.0,
-            "bonus": 30.0,
-            "reason": "Необходим пересмотр инвестиционных стратегий и риск-менеджмента из-за коррекции сектора.",
-            "title": "OpenAI misses revenue target, triggering global AI stock selloff: Report - Business Standard",
-            "final_score": 71.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796413724,
       "status": "OK",
@@ -25974,6 +25882,78 @@
       "business_reason": "no_eligible_item",
       "searched": false,
       "duration_sec": 50.91,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 19,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 3,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
+    },
+    {
+      "ts": 1796654487,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 11.12,
       "candidates": 0,
       "queue_before": 19,
       "queue_after": 19,
