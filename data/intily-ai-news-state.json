@@ -1387,7 +1387,11 @@
     "1185744e02eb13873628a68c8c230187c3d20bec8aafc5f25862c2589b74ed3e": 1796657371.7993536,
     "0b2d03ea962f11fd6fd62521404615a0c050b1f55a30d203f86c6676fccce742": 1796657371.7993536,
     "7be6e6c03bbb7227e5c335c9d37255ccf7b6ac9daaee832d81847ec8aeec975d": 1796657371.7993536,
-    "4057fa0bf5d8fe693c2e5ca0af5be9b5e3f0d3b8690aaf592302e99aa2252070": 1796657371.7993536
+    "4057fa0bf5d8fe693c2e5ca0af5be9b5e3f0d3b8690aaf592302e99aa2252070": 1796657371.7993536,
+    "3046ef1eed6f8bfb917bd52e60267d21c2f0fb976ec003aedcb29cddca3f923f": 1796659283.8316128,
+    "7a627ddcf357f24228c2457834ba58644921171f34eab3efe7b8184f0659333a": 1796659283.8316128,
+    "473c5db71f2fba90ef462d1b1a0895d331448c397a36472c9aa8a8ef772d196c": 1796659283.8316128,
+    "021376e3c697dcf3e8eb304d6515bdd8639b6c49c9d7835ed160d0572e4b7f14": 1796659283.8316128
   },
   "queue": [
     {
@@ -1975,19 +1979,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 43.0,
+        "base_score": 42.5,
         "audience_score": 6.0,
         "audience_bonus": 18.0,
-        "final_score": 61.0
+        "final_score": 60.5
       },
-      "base_score": 43.0,
+      "base_score": 42.5,
       "audience_bonus": 18.0,
       "score_stage": "final",
-      "score": 61.0,
+      "score": 60.5,
       "key": "2e5af46c1ff38f9c36a22a073fb4734e1a3daba385b8222d1e81e45ce8081b08",
-      "importance": 61.0,
+      "importance": 60.5,
       "editorial_value": 50.0,
       "topics": [
         "chips"
@@ -2148,30 +2152,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796659013.8762164,
+    "last_start_ts": 1796659283.8316128,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796659013.8762164,
-    "last_success_ts": 1796659013.8762164,
-    "last_candidates": 0,
+    "last_run_ts": 1796659283.8316128,
+    "last_success_ts": 1796659283.8316128,
+    "last_candidates": 31,
     "last_published": 0,
     "queue_size": 20
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796662598.4996521,
+      "disabled_until": 1796662826.1112497,
       "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796658998.4996548
+      "updated_at": 1796659226.1112523
     },
     "GROQ": {
-      "disabled_until": 1796662602.1552444,
+      "disabled_until": 1796662830.1082652,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796659002.1552463
+      "updated_at": 1796659230.1082673
     },
     "OPENAI": {
-      "disabled_until": 1796745413.6048822,
+      "disabled_until": 1796745683.5611942,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796659013.604884
+      "updated_at": 1796659283.561196
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2179,9 +2183,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796662612.3417633,
+      "disabled_until": 1796662882.387987,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796659012.3417656
+      "updated_at": 1796659282.3879893
     }
   },
   "stories": {
@@ -2503,96 +2507,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796449254,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 19.51,
-      "candidates": 0,
-      "queue_before": 5,
-      "queue_after": 4,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://pasqualepillitteri.it/ru/news/39302/antigravity-novyj-interfejs-parallelnye-agenty",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.67,
-          "bonus_total": 69.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Позволяет кратно увеличить производительность при масштабировании ИИ-автоматизации в рабочих процессах.",
-            "title": "Google представила новый интерфейс Antigravity для работы с несколькими агентами параллельно - Pasquale Pillitteri",
-            "final_score": 67.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796449482,
       "status": "OK",
@@ -25967,10 +25881,131 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1796659283,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": true,
+      "duration_sec": 87.19,
+      "candidates": 31,
+      "queue_before": 20,
+      "queue_after": 20,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 5,
+        "known_recent": 14,
+        "already_queued": 7,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 4,
+        "candidate_count": 31,
+        "admission_rate": 12.9,
+        "dominant_block": "known_recent",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 33,
+        "query_errors": 31,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 190,
+        "raw_items": 844,
+        "source_counts": {
+          "TechCrunch AI": 4,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 5,
+          "Habr AI/News": 40,
+          "CNews": 90,
+          "Euronews": 50
+        },
+        "score_filtered": 774,
+        "quality_filtered": 35,
+        "story_dedup": 4,
+        "candidates": 31,
+        "candidate_rate": 0.0474,
+        "score_buckets": {
+          "0–39": 735,
+          "40–49": 71,
+          "50–59": 32,
+          "60–69": 5,
+          "70–79": 1,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1,
+          "6": 3,
+          "7": 5,
+          "8": 6,
+          "9": 0,
+          "10": 2
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1796657371.7993536,
+  "last_search_ts": 1796659283.8316128,
   "last_publish_ts": 1796653522.3298922,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
