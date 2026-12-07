@@ -2152,30 +2152,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796659979.523728,
+    "last_start_ts": 1796660235.621467,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796659979.523728,
-    "last_success_ts": 1796659979.523728,
+    "last_run_ts": 1796660235.621467,
+    "last_success_ts": 1796660235.621467,
     "last_candidates": 0,
     "last_published": 0,
     "queue_size": 20
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796663563.7471604,
+      "disabled_until": 1796663785.6336524,
       "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796659963.7471626
+      "updated_at": 1796660185.633655
     },
     "GROQ": {
-      "disabled_until": 1796663566.9519696,
-      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796659966.9519715
+      "disabled_until": 1796746590.6515627,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1796660190.6515648
     },
     "OPENAI": {
-      "disabled_until": 1796746379.167173,
+      "disabled_until": 1796746635.3450966,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796659979.1671743
+      "updated_at": 1796660235.3450985
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2183,26 +2183,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796663577.796846,
+      "disabled_until": 1796663834.4182603,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796659977.7968476
+      "updated_at": 1796660234.418262
     }
   },
   "stories": {
-    "2d807a64b5bdf7cf9b05b292121ac7308c64bd9b4e0230648b79d8ad0a9331cf": {
-      "time": 1796573607,
-      "title": "Palo Alto’s $4.5 Billion Bet on AI-Driven Cybersecurity - varindia",
-      "desc": "Palo Alto’s $4.5 Billion Bet on AI-Driven Cybersecurity varindia",
-      "source": "varindia",
-      "region": "WORLD"
-    },
-    "9412b3e5ae391e730c57a3634b8c1bfdef40a34dc8ba16e6d2fd344a9d94de2f": {
-      "time": 1796573831,
-      "title": "Nvidia unveils Kyber Galaxy AI computing system for space, with SpaceX launch planned for 2027 - Tech Edition",
-      "desc": "Nvidia unveils Kyber Galaxy AI computing system for space, with SpaceX launch planned for 2027 Tech Edition",
-      "source": "Tech Edition",
-      "region": "WORLD"
-    },
     "6c5125086b6518207489534dc0be35ea20b9d8b8638605eb8e263f6176f5a30b": {
       "time": 1796574076,
       "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions — chips later found in AI drones and cruise missiles, Jetson chips discovered in wreckage - Tom's Hardware",
@@ -2500,96 +2486,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796451165,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 9.22,
-      "candidates": 0,
-      "queue_before": 5,
-      "queue_after": 4,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-            "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-            "width": 1200,
-            "height": 675,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 6.0,
-          "bonus_total": 36.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Необходимость учитывать будущие регуляторные ограничения при планировании долгосрочной ИИ-стратегии.",
-            "title": "Anthropic investor calls for global AI regulations or risk extinction - BBC",
-            "final_score": 72.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796451396,
       "status": "OK",
@@ -25903,6 +25799,78 @@
         "GROQ": {
           "blocked": true,
           "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
+    },
+    {
+      "ts": 1796660235,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 51.06,
+      "candidates": 0,
+      "queue_before": 20,
+      "queue_after": 20,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         },
         "OPENAI": {
           "blocked": true,
