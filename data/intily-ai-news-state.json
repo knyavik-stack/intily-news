@@ -1416,10 +1416,10 @@
       ],
       "audience_score": 8.0,
       "tier": "A",
-      "last_failed_at": 1796730739,
+      "last_failed_at": 1796732428,
       "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
-      "failure_count": 2,
-      "next_retry_at": 1796731339
+      "failure_count": 3,
+      "next_retry_at": 1796733628
     },
     {
       "region": "RUSSIA",
@@ -1457,10 +1457,10 @@
       "audience_score": 6.0,
       "tier": "A",
       "russia_weight_bonus": 0.0,
-      "last_failed_at": 1796730739,
+      "last_failed_at": 1796732428,
       "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
-      "failure_count": 1,
-      "next_retry_at": 1796731039
+      "failure_count": 2,
+      "next_retry_at": 1796733028
     },
     {
       "region": "WORLD",
@@ -1830,44 +1830,6 @@
     },
     {
       "region": "RUSSIA",
-      "title": "SoloVoice AI: как я написал лёгкий шумодав на C# и ONNX, который вырезает голоса соседей по комнате в реальном времени",
-      "link": "https://habr.com/ru/articles/1117402/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117402",
-      "desc": "Обычные шумоподавители — встроенный Krisp в Discord, RNNoise или NVIDIA Broadcast — отлично справляются со стационарным шумом: гулом кулеров, стуком механической клавиатуры или шумом улицы. Но стоит кому-то заговорить в той же комнате, как алгоритмы бессильно пропускают чужую речь в микрофон. Для тех, кто живёт в общежитии или делит комнату с кем-то ещё, это превращается в постоянную проблему: в голосовом чате слышно чужие разговоры, крики или телевизор на фоне. Чтобы решить эту задачу без покупки нового микрофона и без тяжёлых нейросетей, сжирающих видеокарту, я собрал SoloVoice AI — бесплатную open-source утилиту для Windows на C# (.NET 8) и ONNX Runtime. Программа калибруется под конкретный голос за 12 секунд, работает с задержкой около 50 мс и нагружает процессор примерно на 2%. Исходный код и готовый установщик выложены на GitHub: github.com/YulianSer/SoloVoice-AI Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796728419.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 10.0,
-        "event_concreteness": 0.0,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 40.0,
-        "audience_score": 7.0,
-        "audience_bonus": 21.0,
-        "final_score": 61.0
-      },
-      "base_score": 40.0,
-      "audience_bonus": 21.0,
-      "score_stage": "final",
-      "score": 61.0,
-      "key": "a2fb0c9295b5df95de4e96b22ad4da3aa5f781bdd5710e74a275a8feb0f71ff3",
-      "importance": 61.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "chips",
-        "tools"
-      ],
-      "audience_score": 7.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
       "title": "Детекция разрыва угольных ленточных конвейеров",
       "link": "https://habr.com/ru/articles/1117204/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117204",
       "desc": "Лет 6 назад, начинался бум ИИ, который пытались внедрить везде. Доходило до смешного -на любую мелочь в процессе - покупали дорогой сервер с GPU и мониторингом то что мониторить могли простые датчики. У меня это вызывало улыбку - “вы еще на двери в супермаркете выделите сервер, поставьте ИИ, чтоб открывал и закрывал”. Или GPU с 12ГБ ОЗУ чтоб просто штрих код на кассе считывал после месячного обучения модели. То что можно на линии сделать за 20$ , пытались повесить на сервер, GPU, Нейросеть. Но компании (не от большого ума) за моду готовы были платить, а подрядчики - зарабатывать. Производительность труда - очень низкая, зато локальный ВВП - огромен. В то время я предлагал просто светить лазером на ленту, и оборванную красную линию в кадре - воспринимать как порыв - детекция. Даже в то время без ИИ - эта задача решалась в течении одного дня с OpenCV. Естественно это было проигнорировано - “ты ничего не понимаешь”. Там умные люди - вот щас модель обучат и все все увидят. Камеры/сервера/GPU/обучение - в итоге цена растет не только из за себестоимости, это + зарплата новым системным администраторам и прочим специалистам которые это будут обслуживать. Через 6 лет, в марте 2026 года, в Австралии появился - патент, с описанием такого дешевого лазерного детектора порывов на конвейерах. Подобные работы не являются прорывными, и следовательно кто то когда то может выйти на подобные решения и их запатентовать что и случилось. По этой причине я и начал публиковать все свои идеи в научных архивах. Это создает «уровень техники» (prior art) и гарантированно защищает идею от патентования другими лицами и не помешает выпускать тебе свои системы в будущем если до этого дойдёт. Читать далее",
@@ -1900,6 +1862,44 @@
         "chips",
         "models",
         "research"
+      ],
+      "audience_score": 7.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "SoloVoice AI: как я написал лёгкий шумодав на C# и ONNX, который вырезает голоса соседей по комнате в реальном времени",
+      "link": "https://habr.com/ru/articles/1117402/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117402",
+      "desc": "Обычные шумоподавители — встроенный Krisp в Discord, RNNoise или NVIDIA Broadcast — отлично справляются со стационарным шумом: гулом кулеров, стуком механической клавиатуры или шумом улицы. Но стоит кому-то заговорить в той же комнате, как алгоритмы бессильно пропускают чужую речь в микрофон. Для тех, кто живёт в общежитии или делит комнату с кем-то ещё, это превращается в постоянную проблему: в голосовом чате слышно чужие разговоры, крики или телевизор на фоне. Чтобы решить эту задачу без покупки нового микрофона и без тяжёлых нейросетей, сжирающих видеокарту, я собрал SoloVoice AI — бесплатную open-source утилиту для Windows на C# (.NET 8) и ONNX Runtime. Программа калибруется под конкретный голос за 12 секунд, работает с задержкой около 50 мс и нагружает процессор примерно на 2%. Исходный код и готовый установщик выложены на GitHub: github.com/YulianSer/SoloVoice-AI Читать далее",
+      "source": "Habr AI/News",
+      "time": 1796728419.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 10.0,
+        "event_concreteness": 0.0,
+        "practical_value": 5.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 1.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 39.5,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 60.5
+      },
+      "base_score": 39.5,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 60.5,
+      "key": "a2fb0c9295b5df95de4e96b22ad4da3aa5f781bdd5710e74a275a8feb0f71ff3",
+      "importance": 60.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "chips",
+        "tools"
       ],
       "audience_score": 7.0,
       "tier": "A",
@@ -2018,30 +2018,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796731949.1903992,
+    "last_start_ts": 1796732428.2661211,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796731949.1903992,
-    "last_success_ts": 1796731949.1903992,
+    "last_run_ts": 1796732428.2661211,
+    "last_success_ts": 1796732428.2661211,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 17
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796731961.2741127
+      "disabled_until": 1796736048.5349038,
+      "reason": "The read operation timed out",
+      "updated_at": 1796732448.5349064
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796730985.5373378
+      "disabled_until": 1796736051.754091,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796732451.7540925
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796730985.5373378
+      "disabled_until": 1796818856.0942283,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1796732456.0942297
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2049,9 +2049,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796730985.5373378
+      "disabled_until": 1796736055.1820812,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796732455.182084
     }
   },
   "stories": {
@@ -2254,147 +2254,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1796490282,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 42.05,
-      "candidates": 21,
-      "queue_before": 0,
-      "queue_after": 0,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 18,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 2,
-        "added": 1,
-        "candidate_count": 21,
-        "admission_rate": 4.76,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://bsinews.id/en/curtis-priem-nvidia-billion-stake",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 8.0,
-          "bonus_total": 72.0,
-          "max_score": 10.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 10.0,
-            "bonus": 30.0,
-            "reason": "Прямое влияние на стратегию удержания активов и оценку долгосрочной капитализации AI-бизнеса.",
-            "title": "Nvidia Cofounder Sold Stake Now Worth 450 Billion Dollars - bsinews.id",
-            "final_score": 72.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 65,
-        "raw_items": 822,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 1,
-          "OpenAI News": 0,
-          "Google DeepMind": -1,
-          "Hugging Face": 0,
-          "Ars Technica": 1,
-          "Habr AI/News": 40,
-          "CNews": 0,
-          "Euronews": 22
-        },
-        "score_filtered": 783,
-        "quality_filtered": 17,
-        "story_dedup": 1,
-        "candidates": 21,
-        "candidate_rate": 0.0277,
-        "score_buckets": {
-          "0–39": 737,
-          "40–49": 63,
-          "50–59": 18,
-          "60–69": 4,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 2,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796490522,
       "status": "OK",
@@ -24344,6 +24203,83 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1796732428,
+      "status": "OK",
+      "business_result": "PUBLISH_FAILED",
+      "business_reason": "all_attempted_items_failed",
+      "searched": false,
+      "duration_sec": 28.23,
+      "candidates": 0,
+      "queue_before": 17,
+      "queue_after": 17,
+      "published": 0,
+      "publish_attempts": 2,
+      "item_failures": 2,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 4,
+        "blocked": 12,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
