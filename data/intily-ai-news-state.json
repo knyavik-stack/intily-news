@@ -1,7 +1,5 @@
 {
   "published": {
-    "53e6af7d84799f0fb4d4000853007d7c30348f5a8a4fd4bc59d729e8a7a8d4e4": 1794132310,
-    "2d44d41dd9dc504298a0271a95f28c9ea50f5fc7b14909979e7e02e2c775f5fd": 1794133024,
     "4428b28ae52b523554e35cc5c364bad9a017aa4ffdba51900fccc1e654ba5c95": 1794135665,
     "521bb36cd6c6d22f2af694fd6cd3c83f1110edb08d965502ade4a3f4f398d01e": 1794141183,
     "6215b05ff3d4ffe6179ee4adf073cd1fb84a7ccf3c271738eb0b0f929f5631c6": 1794143580,
@@ -1365,15 +1363,6 @@
     "b68bb7098d6fcf41b17576eb5505b9b20569dedc486cbe09e75a9ad1dd8f3905": 1796724279
   },
   "known": {
-    "12c451109341cc3b4580e29312a34eb08b218b228a014f92acb38b8301530ada": 1796719471.3044844,
-    "c0f0582604f1e32c0f60221cd04a59e5ebda93a1ddab9e8e02b5948381346b58": 1796719471.3044844,
-    "cb09281d9043c04aefcb9b25b89008c3bf39e725b548dd4d4c1bcc292c6a74cc": 1796719471.3044844,
-    "6b1a2a03de26685d55ae458da9fbde26ca93cf1efe5b1059c70bd6dc989eac3d": 1796719471.3044844,
-    "1f80386fec5140cb916afc6c0f618282a9cd5b682be8c43e1c36a50209df580d": 1796719471.3044844,
-    "8fbbb9f955793bec6b3798f58ceb7eb0ed5d63dc69c264f93ca86aab0fefede1": 1796719471.3044844,
-    "995733fc3df37862155596ecd56f55fbe9074cb504aa0bd370574bc8655e9a51": 1796719471.3044844,
-    "a23163a4820d62c79d7974a59e91d453818fed0b9b8c530fe69f0ca980dda97e": 1796719471.3044844,
-    "3fc5c3ab938fcae6015be6bb643cdbd40d38a04051fb5d107694e5ce99fd42a9": 1796719471.3044844,
     "4548f279b9bdc892f8bd1642f5ca2058a7f0908b0f81e0d25a515b09f051a727": 1796721872.35576,
     "b68bb7098d6fcf41b17576eb5505b9b20569dedc486cbe09e75a9ad1dd8f3905": 1796721872.35576,
     "718b5db79dbcc314deae7262fc8259eea59d81516db874cf41f602945b6ef43e": 1796721872.35576,
@@ -1847,19 +1836,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 44.0,
+        "base_score": 43.5,
         "audience_score": 5.0,
         "audience_bonus": 15.0,
-        "final_score": 59.0
+        "final_score": 58.5
       },
-      "base_score": 44.0,
+      "base_score": 43.5,
       "audience_bonus": 15.0,
       "score_stage": "final",
-      "score": 59.0,
+      "score": 58.5,
       "key": "7bdc6eac1a7d4e7ae9f6b5c0593524050151763b7ec585165f335f1098dfc815",
-      "importance": 59.0,
+      "importance": 58.5,
       "editorial_value": 50.0,
       "topics": [
         "business"
@@ -2017,13 +2006,13 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796724279.506578,
+    "last_start_ts": 1796725234.812455,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796724279.506578,
-    "last_success_ts": 1796724279.506578,
+    "last_run_ts": 1796725234.812455,
+    "last_success_ts": 1796725234.812455,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 17
   },
   "providers": {
@@ -2033,14 +2022,14 @@
       "updated_at": 1796724302.3502178
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796724303.66079
+      "disabled_until": 1796728825.867933,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796725225.8679354
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796717301.9190607
+      "disabled_until": 1796811634.7080257,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1796725234.7080271
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2048,19 +2037,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796717301.9190607
+      "disabled_until": 1796728833.5976243,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796725233.5976264
     }
   },
   "stories": {
-    "f7a03611a4981bbc2138bed63f084f866413f737e9e4fdc29ad6996c601741a7": {
-      "time": 1796638633,
-      "title": "Купил по API модель на 400B, а отвечает мелкая в кривом INT4: как криптографически поймать подмену LLM",
-      "desc": "Платите API-провайдеру за флагманскую LLM на сотни миллиардов параметров, а под нагрузкой роутер тихо подсовывает младшую модель или кривой INT4 — и вы оплачиваете чужую экономию своими рисками. Показываю, как с открытым протоколом PoME криптографически поймать подмену без потерь скорости в vLLM и даже с ноутбука без GPU. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "6cc9abc3a945655071487d4e5d69207fbcbb92988f2a32ac2b8dab220eb71264": {
       "time": 1796638876,
       "title": "AI Gateway в эксплуатации: где теряются секунды между чатом и моделью",
@@ -2225,147 +2207,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796479239,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 54.99,
-      "candidates": 15,
-      "queue_before": 1,
-      "queue_after": 0,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 14,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 1,
-        "added": 0,
-        "candidate_count": 15,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://digg.com/ai/4eodk4tg",
-            "image_url": "https://digg.com/ai/4eodk4tg/opengraph-image?6a9dc854e855d953",
-            "width": 1200,
-            "height": 630,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.33,
-          "bonus_total": 66.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость пересмотра протоколов безопасности при использовании сторонних AI-сервисов для защиты корпоративных данных.",
-            "title": "Perplexity says it blocked an AI attacker that left its own files wide open - Digg",
-            "final_score": 66.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 61,
-        "query_errors": 3,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 63,
-        "raw_items": 479,
-        "source_counts": {
-          "TechCrunch AI": 0,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": -1,
-          "Hugging Face": 0,
-          "Ars Technica": 1,
-          "Habr AI/News": 40,
-          "CNews": 0,
-          "Euronews": 22
-        },
-        "score_filtered": 442,
-        "quality_filtered": 21,
-        "story_dedup": 1,
-        "candidates": 15,
-        "candidate_rate": 0.0361,
-        "score_buckets": {
-          "0–39": 409,
-          "40–49": 54,
-          "50–59": 13,
-          "60–69": 3,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 1,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 2,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796480923,
       "status": "OK",
@@ -24726,6 +24567,78 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1796725234,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 11.15,
+      "candidates": 0,
+      "queue_before": 17,
+      "queue_after": 17,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 3,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
