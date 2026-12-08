@@ -1,6 +1,5 @@
 {
   "published": {
-    "070f4298b295cb23920eec609469fb946d68dc04e8d715b6ff1aa939263ad213": 1794149343,
     "3dd8c042868bfd85f8ce2533ca8625289fcdde0cdb0dc281a2f3a3ae730ad7a3": 1794150540,
     "4e759b2a5f49ed1bcd8fe02ddf8b9c577d250008a9574fa04513a1341bb3ff1e": 1794155584,
     "566188d49fc611a6579e3e7403608112a7bcb70155ff8043201767b00795492d": 1794159179,
@@ -1368,17 +1367,6 @@
     "57adcbd434c59e2ae5fa4ce1cd5e6f664945a89e394afb42ceb1baedd6498f42": 1796740581
   },
   "known": {
-    "4ac6f539294ba5dea58a47da16636519cd7be6941c31d52bf2ffce9d98b11df1": 1796736298.8225486,
-    "aab78831f8c04058196897bcfed31994d0156c28ff4a2752b1e6418d61b46d29": 1796736298.8225486,
-    "859d27471bc7defad2d7ea168ecd123540d8b73b5097ef1de8e00eadb140ccdd": 1796736298.8225486,
-    "a806264daa6b29dec5ac1af284a1ea89e24302f70cf66da55ca16954f8fba563": 1796736298.8225486,
-    "0c4bc2ad4ae38a275eb246b2a91426ec5b832dfcebdf0944a07e23f1e0077271": 1796736298.8225486,
-    "3eab47a416109b7ec08da76010839529bbdea0b7a10dbbd4334c56c14a98c370": 1796736298.8225486,
-    "b808c2250e2a22e050898a3e70ae4af8029c3a300952cf2f45b2a2362e093454": 1796736298.8225486,
-    "e284687ddd13711ed7f21eeb16acd435c25357678499f923052a04072cb788f8": 1796736298.8225486,
-    "5aa37e0cda57f36aef14b0c478e2d9d94745eeb196f8e9f12168bd70f399a3ac": 1796736298.8225486,
-    "4af956967dcdd97b9a169ef55668a68a0ead484edd3bc1f604dfe6d3683fd464": 1796736298.8225486,
-    "46961f704fa8f7996781e8e4435c5fab29403b343f4ac2f21758911a727451b7": 1796736298.8225486,
     "9c3552c0d535fc61dde872454958a5b9847d4c46ee4a89df9c055c6d1408b2db": 1796738181.4117088,
     "23123c49eb25540b4dae65392c9bf1b3bfdfdb58cb3af8baad3f3d5c82cebdb9": 1796738181.4117088,
     "7fcb1a7742aac92791e5e1dac7fc602ef3bf03d9fdbf2b80edfc36ae8929df18": 1796738181.4117088,
@@ -1447,10 +1435,10 @@
       "audience_score": 7.0,
       "tier": "A",
       "russia_weight_bonus": 0.0,
-      "last_failed_at": 1796739866,
-      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
-      "failure_count": 7,
-      "next_retry_at": 1796759066
+      "last_failed_at": 1796741786,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | OPENROUTER: OPENROUTER_EMPTY_OR_INVALID_CONTENT | OPENAI: OPENAI_HTTP_429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/bill",
+      "failure_count": 8,
+      "next_retry_at": 1796763386
     },
     {
       "region": "RUSSIA",
@@ -1489,10 +1477,10 @@
       "audience_score": 8.0,
       "tier": "A",
       "russia_weight_bonus": 0.0,
-      "last_failed_at": 1796739866,
+      "last_failed_at": 1796741786,
       "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
-      "failure_count": 6,
-      "next_retry_at": 1796749466
+      "failure_count": 7,
+      "next_retry_at": 1796760986
     },
     {
       "region": "RUSSIA",
@@ -2133,13 +2121,13 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796740581.520797,
+    "last_start_ts": 1796741786.7575462,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796740581.520797,
-    "last_success_ts": 1796740581.520797,
-    "last_candidates": 51,
-    "last_published": 1,
+    "last_run_ts": 1796741786.7575462,
+    "last_success_ts": 1796741786.7575462,
+    "last_candidates": 0,
+    "last_published": 0,
     "queue_size": 19
   },
   "providers": {
@@ -2149,14 +2137,14 @@
       "updated_at": 1796740616.1472323
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796740620.3979115
+      "disabled_until": 1796745390.1524174,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796741790.1524196
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796740581.288494
+      "disabled_until": 1796828215.7451653,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1796741815.7451673
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2164,9 +2152,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796740581.288494
+      "disabled_until": 1796745414.4815032,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796741814.4815056
     }
   },
   "stories": {
@@ -2369,147 +2357,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796498442,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 37.66,
-      "candidates": 28,
-      "queue_before": 2,
-      "queue_after": 5,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 21,
-        "known_recent": 0,
-        "already_queued": 2,
-        "story_queue": 0,
-        "story_history": 1,
-        "added": 4,
-        "candidate_count": 28,
-        "admission_rate": 14.29,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://pasqualepillitteri.it/ru/news/39656/anthropic-openai-uyazvimosti-kriptografii-interneta",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 6.0,
-          "bonus_total": 54.0,
-          "max_score": 9.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 9.0,
-            "bonus": 27.0,
-            "reason": "Необходим немедленный аудит систем шифрования и пересмотр протоколов безопасности данных из-за риска компрометации ключей.",
-            "title": "Anthropic и OpenAI подтвердили уязвимости в криптографии интернета - Pasquale Pillitteri",
-            "final_score": 70.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 62,
-        "query_errors": 2,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 63,
-        "raw_items": 878,
-        "source_counts": {
-          "TechCrunch AI": 2,
-          "VentureBeat AI": -1,
-          "The Verge AI": 1,
-          "OpenAI News": 1,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 1,
-          "Habr AI/News": 40,
-          "CNews": 0,
-          "Euronews": 18
-        },
-        "score_filtered": 822,
-        "quality_filtered": 20,
-        "story_dedup": 8,
-        "candidates": 28,
-        "candidate_rate": 0.0344,
-        "score_buckets": {
-          "0–39": 788,
-          "40–49": 54,
-          "50–59": 35,
-          "60–69": 1,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 1,
-          "8": 0,
-          "9": 1,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 2,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796499408,
       "status": "OK",
@@ -24038,6 +23885,83 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1796741786,
+      "status": "OK",
+      "business_result": "PUBLISH_FAILED",
+      "business_reason": "all_attempted_items_failed",
+      "searched": false,
+      "duration_sec": 29.47,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 19,
+      "published": 0,
+      "publish_attempts": 2,
+      "item_failures": 2,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GROQ",
+          "OPENROUTER",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": "OPENROUTER",
+        "failovers": 1,
+        "failures": 3,
+        "blocked": 11,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
