@@ -1361,7 +1361,8 @@
     "8fbbb9f955793bec6b3798f58ceb7eb0ed5d63dc69c264f93ca86aab0fefede1": 1796723550,
     "6b1a2a03de26685d55ae458da9fbde26ca93cf1efe5b1059c70bd6dc989eac3d": 1796723792,
     "b68bb7098d6fcf41b17576eb5505b9b20569dedc486cbe09e75a9ad1dd8f3905": 1796724279,
-    "0f8cea1d5cdf463159df37068da19043293be9403314b2188fb51d6def2794e0": 1796725720
+    "0f8cea1d5cdf463159df37068da19043293be9403314b2188fb51d6def2794e0": 1796725720,
+    "e67f094df5a9ed55f3a8302f6b4055f8bd43918be1a795a8e30ed6c3315d0706": 1796725959
   },
   "known": {
     "4548f279b9bdc892f8bd1642f5ca2058a7f0908b0f81e0d25a515b09f051a727": 1796721872.35576,
@@ -1450,6 +1451,41 @@
       "topics": [
         "agents"
       ],
+      "audience_score": 6.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Exeplant fabricaONE.AI представила новую версию ExeReport 2.2",
+      "link": "https://www.cnews.ru/news/line/2026-12-08_exeplant_fabricaoneai_predstavila",
+      "desc": "Exeplant fabricaONE.AI (акционер — ГК Softline) выпустила новую версию ExeReport 2.2. В новой версии разработчики сфокусировались...",
+      "source": "CNews",
+      "time": 1796724360.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 7.0,
+        "event_concreteness": 11.5,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 5.0,
+        "evidence": 2.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 48.0,
+        "audience_score": 6.0,
+        "audience_bonus": 18.0,
+        "final_score": 66.0
+      },
+      "base_score": 48.0,
+      "audience_bonus": 18.0,
+      "score_stage": "final",
+      "score": 66.0,
+      "key": "e8e035bbd887992c3ce68ddd77c65a59f31201684537a48ba47b03bfdba7030f",
+      "importance": 66.0,
+      "editorial_value": 50.0,
+      "topics": [],
       "audience_score": 6.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
@@ -1765,19 +1801,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 41.0,
+        "base_score": 40.5,
         "audience_score": 7.0,
         "audience_bonus": 21.0,
-        "final_score": 62.0
+        "final_score": 61.5
       },
-      "base_score": 41.0,
+      "base_score": 40.5,
       "audience_bonus": 21.0,
       "score_stage": "final",
-      "score": 62.0,
+      "score": 61.5,
       "key": "cb48a9cba1bd29a6d07903da892b38db94682e24aaf35066646827988ded0ef8",
-      "importance": 62.0,
+      "importance": 61.5,
       "editorial_value": 50.0,
       "topics": [
         "research"
@@ -1936,80 +1972,6 @@
     },
     {
       "region": "RUSSIA",
-      "title": "Когда память агента не влезает в окно: RLM в Hermes на практике",
-      "link": "https://habr.com/ru/articles/1117344/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117344",
-      "desc": "Под прошлой статьёй про память агента мне задали очень правильный вопрос. Как агенту ответить на «Какой проект мы делали полгода назад и на чём закончили?», если в запросе нет ни названия, ни общих сущностей, кроме слова «проект»? Наивный поиск, хоть по словам, хоть по векторам, вывалит модели всё подряд. И это «всё» может просто не влезть в окно. Честный ответ: искать лучше — только половина дела. Вторая половина — перестать тащить найденное в контекст. Найденное нужно положить рядом с моделью и дать ей разбирать его кодом. Примерно так, как разработчик не делает SELECT * по таблице на миллион строк, чтобы потом читать выдачу глазами, а пишет запрос. У этого подхода есть имя — RLM, Recursive Language Models. Статья из MIT про него принята на NeurIPS 2026, который как раз идёт в Сиднее, а Prime Intellect ещё в январе назвала RLM «парадигмой 2026 года» . Я с лета живу с RLM в своей агентной системе на Hermes Agent. Ниже — что пишут авторы, как это устроено в Hermes, что я настроил сверх коробочных дефолтов, где грабли и как понять в цифрах, нужно ли это вам. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796724405.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 9.0,
-        "event_concreteness": 12.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 49.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 49.0
-      },
-      "base_score": 49.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 49.0,
-      "key": "e67f094df5a9ed55f3a8302f6b4055f8bd43918be1a795a8e30ed6c3315d0706",
-      "importance": 49.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "models",
-        "security_regulation"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Exeplant fabricaONE.AI представила новую версию ExeReport 2.2",
-      "link": "https://www.cnews.ru/news/line/2026-12-08_exeplant_fabricaoneai_predstavila",
-      "desc": "Exeplant fabricaONE.AI (акционер — ГК Softline) выпустила новую версию ExeReport 2.2. В новой версии разработчики сфокусировались...",
-      "source": "CNews",
-      "time": 1796724360.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 7.0,
-        "event_concreteness": 11.5,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 5.0,
-        "evidence": 2.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 48.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 48.0
-      },
-      "base_score": 48.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 48.0,
-      "key": "e8e035bbd887992c3ce68ddd77c65a59f31201684537a48ba47b03bfdba7030f",
-      "importance": 48.0,
-      "editorial_value": 50.0,
-      "topics": [],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
       "title": "Нейросети за мгновение создали сверхъемкие HDD на 60 ТБ. У людей на это уходят годы",
       "link": "https://www.cnews.ru/news/top/2026-12-08_nejroseti_za_mgnovenie_sozdali",
       "desc": "Инженеры задействовали ИИ, на который уходят почти все мировые запасы RAM и SSD, для создания жестких дисков повышенной емкости. Результат оказался очень быстрым – благодаря ИИ появилась возможность начать выпуск HDD объемом 60 ТБ и более. Нейросети подобрали новые материалы для пластин жестких дисков, что и помогло нарастить их емкость. Проблема их медленной работы пока не решена.",
@@ -2082,20 +2044,20 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796725720.1561828,
+    "last_start_ts": 1796725959.0330296,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796725720.1561828,
-    "last_success_ts": 1796725720.1561828,
-    "last_candidates": 23,
+    "last_run_ts": 1796725959.0330296,
+    "last_success_ts": 1796725959.0330296,
+    "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 19
+    "queue_size": 18
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1796725752.6557345
+      "updated_at": 1796725958.7844145
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2258,12 +2220,19 @@
       "desc": "МТС Web Services (MWS), входит в ПАО «МТС», представила обновленную версию интеграционной платформы MWS Octapi. Она позволяет...",
       "source": "CNews",
       "region": "RUSSIA"
+    },
+    "e67f094df5a9ed55f3a8302f6b4055f8bd43918be1a795a8e30ed6c3315d0706": {
+      "time": 1796725959,
+      "title": "Когда память агента не влезает в окно: RLM в Hermes на практике",
+      "desc": "Под прошлой статьёй про память агента мне задали очень правильный вопрос. Как агенту ответить на «Какой проект мы делали полгода назад и на чём закончили?», если в запросе нет ни названия, ни общих сущностей, кроме слова «проект»? Наивный поиск, хоть по словам, хоть по векторам, вывалит модели всё подряд. И это «всё» может просто не влезть в окно. Честный ответ: искать лучше — только половина дела. Вторая половина — перестать тащить найденное в контекст. Найденное нужно положить рядом с моделью и дать ей разбирать его кодом. Примерно так, как разработчик не делает SELECT * по таблице на миллион строк, чтобы потом читать выдачу глазами, а пишет запрос. У этого подхода есть имя — RLM, Recursive Language Models. Статья из MIT про него принята на NeurIPS 2026, который как раз идёт в Сиднее, а Prime Intellect ещё в январе назвала RLM «парадигмой 2026 года» . Я с лета живу с RLM в своей агентной системе на Hermes Agent. Ниже — что пишут авторы, как это устроено в Hermes, что я настроил сверх коробочных дефолтов, где грабли и как понять в цифрах, нужно ли это вам. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "WORLD",
     "RUSSIA",
     "WORLD",
+    "RUSSIA",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
@@ -2283,94 +2252,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796481165,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 8.65,
-      "candidates": 0,
-      "queue_before": 4,
-      "queue_after": 3,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://cryptobriefing.com/amazon-ergo-ai-model-trainium-nvidia/",
-            "image_url": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/05090551/library-amazon-unveils-ergo-a-trillion-parameter-ai-model-built-.jpg",
-            "width": 1280,
-            "height": 720,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.0,
-          "bonus_total": 42.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Снижение зависимости от Nvidia и переход на собственные чипы AWS напрямую влияют на архитектурные решения и затраты на облачную инфраструктуру.",
-            "title": "Amazon unveils Ergo, a trillion-parameter AI model built on its own Trainium chips - Crypto Briefing",
-            "final_score": 68.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 2,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796481410,
       "status": "OK",
@@ -24715,11 +24596,99 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796725959,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 22.53,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 18,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 1,
+          "fallback_reasons": {
+            "IMAGE_CANDIDATES_FAILED: html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_DIMENS": 1
+          },
+          "sources": {},
+          "last": {
+            "status": "fallback_text",
+            "method": null,
+            "source_url": null,
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": "IMAGE_CANDIDATES_FAILED: html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_CONTENT_TYPE_INVALID | html_img:IMAGE_DIMENSIONS_INVALID | html_img:IMAGE_DIMENSIONS_INVALID | html_img:IMAGE_DIMENSIONS_INV"
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.0,
+          "bonus_total": 42.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 6.0,
+            "bonus": 18.0,
+            "reason": "Полезно для автоматизации отчетности на производстве, но требует внедрения в специфический стек.",
+            "title": "Exeplant fabricaONE.AI представила новую версию ExeReport 2.2",
+            "final_score": 66.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 2,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796725720.1561828,
-  "last_publish_ts": 1796725720.1561828,
+  "last_publish_ts": 1796725959.0330296,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
