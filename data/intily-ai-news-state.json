@@ -1,6 +1,5 @@
 {
   "published": {
-    "4251500d2abfcb7b31e203133941e637506467d55c3e191f8b2df6c4ba02ed43": 1794131344,
     "ddc11da9170d88d6e9395be6d832421ae1b4c91b4f03d5700e7123131d7db3fa": 1794131584,
     "53e6af7d84799f0fb4d4000853007d7c30348f5a8a4fd4bc59d729e8a7a8d4e4": 1794132310,
     "2d44d41dd9dc504298a0271a95f28c9ea50f5fc7b14909979e7e02e2c775f5fd": 1794133024,
@@ -1361,7 +1360,8 @@
     "12c451109341cc3b4580e29312a34eb08b218b228a014f92acb38b8301530ada": 1796721872,
     "4548f279b9bdc892f8bd1642f5ca2058a7f0908b0f81e0d25a515b09f051a727": 1796722121,
     "c0f0582604f1e32c0f60221cd04a59e5ebda93a1ddab9e8e02b5948381346b58": 1796722597,
-    "cb09281d9043c04aefcb9b25b89008c3bf39e725b548dd4d4c1bcc292c6a74cc": 1796723312
+    "cb09281d9043c04aefcb9b25b89008c3bf39e725b548dd4d4c1bcc292c6a74cc": 1796723312,
+    "8fbbb9f955793bec6b3798f58ceb7eb0ed5d63dc69c264f93ca86aab0fefede1": 1796723550
   },
   "known": {
     "12c451109341cc3b4580e29312a34eb08b218b228a014f92acb38b8301530ada": 1796719471.3044844,
@@ -1934,62 +1934,23 @@
       "audience_score": 4.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Как создать свой MCP сервер",
-      "link": "https://habr.com/ru/companies/bothub/articles/1117258/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117258",
-      "desc": "У любой большой языковой модели есть ограничение — модель много знает, но у неё нет доступа к вашим вещам. К вашим заметкам, файлам, базе задач, внутреннему API или вообще внешним сервисам, может вы хотите чтобы ИИ-агент вам заказывал еду. Для этого многие часто используют MCP — Model Context Protocol. Он уже стал де-факто стандартом, через который LLM-приложения цепляются к внешним данным, API и любым функциям. В ноябре 2024 года Anthropic открыла протокол Model Context Protocol (MCP), призванный закрыть именно эту дыру. Идея состоит в том, чтобы был один стандарт, по которому любое LLM-приложение подключается к любым внешним инструментам и данным. За два года MCP из эксперимента вырос в фактический стандарт индустрии — его поддерживают Claude Desktop, Claude Code, Cursor, десятки IDE и агентных фреймворков, а серверов под протокол написаны уже десятки тысяч. В этой статье мы разберем MCP непосредственно на практике. Мы напишем свой локальный MCP-сервер на Python, что позволит любому ИИ-агенту читать и сохранять заметки через него. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796718651.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 10.0,
-        "event_concreteness": 12.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 46.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 46.5
-      },
-      "base_score": 46.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 46.5,
-      "key": "8fbbb9f955793bec6b3798f58ceb7eb0ed5d63dc69c264f93ca86aab0fefede1",
-      "importance": 46.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "models",
-        "tools"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
     }
   ],
   "health": {
-    "last_start_ts": 1796723312.8902156,
+    "last_start_ts": 1796723550.160317,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796723312.8902156,
-    "last_success_ts": 1796723312.8902156,
+    "last_run_ts": 1796723550.160317,
+    "last_success_ts": 1796723550.160317,
     "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 16
+    "queue_size": 15
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1796723316.7843626
+      "updated_at": 1796723549.9929063
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2013,13 +1974,6 @@
     }
   },
   "stories": {
-    "55e50d9a3804ffa061cf9355a09b7220cc71c18535d98c426c5c8865850d960d": {
-      "time": 1796636962,
-      "title": "В России запустили производство лидаров для робототехники и автоматизации производства",
-      "desc": "Помочь мобильному роботу ориентироваться на большом складе, измерить объем зерна или руды в хранилище, построить...",
-      "source": "CNews",
-      "region": "RUSSIA"
-    },
     "f7a03611a4981bbc2138bed63f084f866413f737e9e4fdc29ad6996c601741a7": {
       "time": 1796638633,
       "title": "Купил по API модель на 400B, а отвечает мелкая в кривом INT4: как криптографически поймать подмену LLM",
@@ -2145,16 +2099,23 @@
       "desc": "ASINT (Agentic Security Initiative Neuro-symbolic Tester) — наш анализатор агентных приложений, то есть кода, который создает LLM-агентов, управляет их взаимодействием или вызывает их как инструменты. Название отсылает к OWASP Agentic Security Initiative — рабочей группе, выпустившей OWASP Top 10 for Agentic Applications 2026 . Слово «нейро-символический» описывает устройство сканера: формальные слои анализатора обеспечивают воспроизводимость сканирования, а слой языковой модели реализует проверку полученных результатов и дополняет детектирование там, где привычные формальные методы недостаточно хороши. Я Даниил Слюсарь, в Позитиве руковожу разработкой анализатора защищенности веб-приложений PT Application Inspector и динамического анализатора PT BlackBox. В этой статье подробно разберу, как работает ASINT и как его использовать в составе PT Application Inspector начиная с версии 6.4. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "8fbbb9f955793bec6b3798f58ceb7eb0ed5d63dc69c264f93ca86aab0fefede1": {
+      "time": 1796723550,
+      "title": "Как создать свой MCP сервер",
+      "desc": "У любой большой языковой модели есть ограничение — модель много знает, но у неё нет доступа к вашим вещам. К вашим заметкам, файлам, базе задач, внутреннему API или вообще внешним сервисам, может вы хотите чтобы ИИ-агент вам заказывал еду. Для этого многие часто используют MCP — Model Context Protocol. Он уже стал де-факто стандартом, через который LLM-приложения цепляются к внешним данным, API и любым функциям. В ноябре 2024 года Anthropic открыла протокол Model Context Protocol (MCP), призванный закрыть именно эту дыру. Идея состоит в том, чтобы был один стандарт, по которому любое LLM-приложение подключается к любым внешним инструментам и данным. За два года MCP из эксперимента вырос в фактический стандарт индустрии — его поддерживают Claude Desktop, Claude Code, Cursor, десятки IDE и агентных фреймворков, а серверов под протокол написаны уже десятки тысяч. В этой статье мы разберем MCP непосредственно на практике. Мы напишем свой локальный MCP-сервер на Python, что позволит любому ИИ-агенту читать и сохранять заметки через него. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "WORLD",
+    "RUSSIA",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
@@ -2170,147 +2131,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796478041,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 37.33,
-      "candidates": 16,
-      "queue_before": 3,
-      "queue_after": 3,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 12,
-        "known_recent": 0,
-        "already_queued": 2,
-        "story_queue": 0,
-        "story_history": 1,
-        "added": 1,
-        "candidate_count": 16,
-        "admission_rate": 6.25,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "HTTP Error 403: Forbidden": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "HTTP Error 403: Forbidden"
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.33,
-          "bonus_total": 66.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Масштабирование производства подложек сигнализирует о сохранении высокой стоимости и дефицита GPU в ближайшие годы.",
-            "title": "Nvidia supplier Ibiden plans four AI substrate plants worth $12.5 billion - MLQ.ai",
-            "final_score": 65.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 59,
-        "query_errors": 5,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 62,
-        "raw_items": 507,
-        "source_counts": {
-          "TechCrunch AI": 0,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": -1,
-          "Hugging Face": 0,
-          "Ars Technica": 1,
-          "Habr AI/News": 40,
-          "CNews": 0,
-          "Euronews": 21
-        },
-        "score_filtered": 471,
-        "quality_filtered": 19,
-        "story_dedup": 1,
-        "candidates": 16,
-        "candidate_rate": 0.036,
-        "score_buckets": {
-          "0–39": 446,
-          "40–49": 44,
-          "50–59": 14,
-          "60–69": 3,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 2,
-          "8": 1,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 2,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796478524,
       "status": "OK",
@@ -24672,11 +24492,99 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796723550,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 3.07,
+      "candidates": 0,
+      "queue_before": 16,
+      "queue_after": 15,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/companies/bothub/articles/1117258/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117258",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 9.0,
+          "bonus_total": 27.0,
+          "max_score": 9.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 9.0,
+            "bonus": 27.0,
+            "reason": "Внедрение MCP позволяет радикально повысить эффективность ИИ-агентов, автоматизируя доступ к внутренним корпоративным данным.",
+            "title": "Как создать свой MCP сервер",
+            "final_score": 73.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796721872.35576,
-  "last_publish_ts": 1796723312.8902156,
+  "last_publish_ts": 1796723550.160317,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
