@@ -1360,27 +1360,10 @@
     "2be13cf19a939e656e682da014ef402e3840ca6774a5e49b6e074aacf40e6b78": 1796816476,
     "cb63e2925b1e3506cbdac35d87572840da47cd94881503d5a7ecccf1eed28cbd": 1796817421,
     "372338a0ffedb9f1d858a533fca3c7130bb88a3ec75cdb0feb006551acc01f0a": 1796822983,
-    "3386551896dba131d34c5337e7f42d302a8b7f87b6adab368ee513ee9aebe89f": 1796824879
+    "3386551896dba131d34c5337e7f42d302a8b7f87b6adab368ee513ee9aebe89f": 1796824879,
+    "526495bbf2fb8af265ef950404dcdea782adc36ec080f3fa2d70f226b94c8ded": 1796825827
   },
   "known": {
-    "579e264dab32aa1ea34c1c36f2c47aa57b284d140835f4b8008e8c897b5556ed": 1796820347.4253056,
-    "526495bbf2fb8af265ef950404dcdea782adc36ec080f3fa2d70f226b94c8ded": 1796820347.4253056,
-    "66cb96fa1df9b7d32a28ab472ac5f254a74e045ef8e6c86b14e06596b8d3741d": 1796820347.4253056,
-    "dbaec081e56ca82c295997f0355a64286e8f2245af61976049b5f2a3f5272dd4": 1796820347.4253056,
-    "0150780e6c7ff5ac4a2b1dc562d326b07ae065215262facd671b95478b0f61f3": 1796820347.4253056,
-    "6ce008e3857d26d403b5c7184942453859fc2faa5b24ec8365dfb714a831762d": 1796820347.4253056,
-    "229d1c6efb090b84253b4b2e322461a3d88e9b5082965c2ab9e83b16d30ee7b2": 1796820347.4253056,
-    "9325ed8be5f7df85e6cf98813d59a1684373d61b76aefa086008d6fcf77ad9db": 1796820347.4253056,
-    "0dce25c9c6a9d853be53716224536a5b968c73b124d23cc0ef6a69161933875f": 1796820347.4253056,
-    "40a4d031f42c4984d149858ebea3a6f47ec8c8c5412269158992cd92e394f0d8": 1796820347.4253056,
-    "afa51b343318228b6b2973d6397c4258dc68aa52285f0c46edce5f21456ff183": 1796820347.4253056,
-    "0337aca0cab238a4cf84cc753d0dc96e7e5e492a6ac65c8be7b680a1a7cb73f4": 1796820347.4253056,
-    "a7ccd5c38a51cb140080735ca89b1752fe3e7b6e323ef0f1271e45b7d7187825": 1796820347.4253056,
-    "bc91e18aead85ead5fdae55d4ec02c0f98e87f186a4e54aab31aa6080e396841": 1796820347.4253056,
-    "dad3f4a25476b1e52b6759549d5605bfd1699287c4d8b1a4cde1e8ca99be1fab": 1796820347.4253056,
-    "010958adf671deedb0399de918b378755f0aff7ab2d8d6df0a6ce4b5275e5e83": 1796820347.4253056,
-    "58dc7538840fbd37f7fe4fa8eb0e52c6c86a89360a3dcf7c78cb1f684a120ba8": 1796820347.4253056,
-    "27da5f4c07ea9257be545a44bd8e60a9f900c0175bddc26c51ffb36e8ac7a896": 1796820347.4253056,
     "372338a0ffedb9f1d858a533fca3c7130bb88a3ec75cdb0feb006551acc01f0a": 1796822266.6243775,
     "74f5a9607489574534511f8820a0039473319cd4b8f52c032a5e21c58023efd1": 1796822266.6243775,
     "c056a4d96a007a68826bf1f82762cd09013e773f752f550fa1bee6208a06fce5": 1796822266.6243775,
@@ -1420,48 +1403,6 @@
     "a75ceaf00656ac35f03a63c08c7dcc9eb64e0193fed5e048fe6a458e7ab611b6": 1796824392.695188
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "Мы заставили 12 нейросетей написать ботов для StarCraft II без SDK и свели их в турнире",
-      "link": "https://habr.com/ru/articles/1117984/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117984",
-      "desc": "Обычно тесты «LLM играет в StarCraft II» выглядят примерно так: модель подключают прямо к матчу, раз в несколько секунд скармливают ей текстовую сводку экрана и просят выбрать команду из списка. Проблема в том, что потом трудно разобрать, кто вообще выиграл партию: сама нейросеть или скриптовый контроллер, который за ней подчищает микроконтроль и стройку. Мы решили проверить другой сценарий. Дали двенадцати языковым моделям пустой шаблон бота, отрезали интернет, выбросили из окружения python-sc2 и вообще любые игровые SDK, оставили голый Python 3.12 со стандартной библиотекой и прогнали каждую модель через 18 тренировочных матчей против шести сильных open-source ботов. После игры модель читала отчёт по телеметрии и могла переписать код. Во время самого матча нейросеть не вызывалась ни разу — играл только её Python-скрипт. Затем все 12 замороженных ботов отыграли круговой BO3-турнир друг против друга: 66 серий, 144 зачётные партии и ни одного технического поражения в финале. Заодно сломалась пара очевидных ожиданий. Турнир выиграл Gemini 4 Neon (11–0 в сериях, 22–2 по картам) с ботом на 1 735 строк, но тренировку с большим отрывом забрал GPT-6.2 Astra (14 побед при 1 поражении), у которого весь бот уложился в 104 строки и одну правку кода. DeepSeek V4.1 Flash на тренировке не выиграл вообще ничего (0–2–15), зато в BO3 всухую обыграл 2:0 Gemini 4 Hydrogen , который закончил турнир вторым. А в дерби моделей Anthropic младший Claude Sonnet 5.5 обыграл старшего Claude Opus 5.5 2:0 — и причина прямо видна в последней правке Опуса. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796820018.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 13.0,
-        "event_concreteness": 17.5,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 54.5,
-        "audience_score": 8.0,
-        "audience_bonus": 24.0,
-        "final_score": 78.5
-      },
-      "base_score": 54.5,
-      "audience_bonus": 24.0,
-      "score_stage": "final",
-      "score": 78.5,
-      "key": "526495bbf2fb8af265ef950404dcdea782adc36ec080f3fa2d70f226b94c8ded",
-      "importance": 78.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "models",
-        "security_regulation"
-      ],
-      "audience_score": 8.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0,
-      "last_failed_at": 1796825107,
-      "last_failure": "AI_PROVIDERS_UNAVAILABLE | OPENROUTER: OPENROUTER_EMPTY_OR_INVALID_CONTENT | OPENAI: OPENAI_HTTP_429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/bill",
-      "failure_count": 2,
-      "next_retry_at": 1796825707
-    },
     {
       "region": "RUSSIA",
       "title": "«Сбер», «К2Тех» и «ЛогЛаб» связали ИИ-агентов разных отечественных платформ для автоматизации бизнес-процессов",
@@ -2113,30 +2054,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796825107.4619815,
+    "last_start_ts": 1796825827.6325881,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796825107.4619815,
-    "last_success_ts": 1796825107.4619815,
+    "last_run_ts": 1796825827.6325881,
+    "last_success_ts": 1796825827.6325881,
     "last_candidates": 0,
-    "last_published": 0,
-    "queue_size": 18
+    "last_published": 1,
+    "queue_size": 17
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796828727.6982849,
-      "reason": "The read operation timed out",
-      "updated_at": 1796825127.6982872
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796825829.7667756
     },
     "GROQ": {
-      "disabled_until": 1796828731.021722,
-      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796825131.0217242
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796825827.3468566
     },
     "OPENAI": {
-      "disabled_until": 1796911577.2903314,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796825177.290333
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796825827.3468566
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2144,9 +2085,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796828776.3721192,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796825176.3721209
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796825827.3468566
     }
   },
   "stories": {
@@ -2429,15 +2370,22 @@
       "desc": "Друзья, всем привет! На связи Ольга Попова, ИИ-евангелист Лаборатории искусственного интеллекта Департамента больших данных Россельхозбанка. Октябрь показал: главная тема индустрии не новые LLM, а стремительная эволюция ИИ-агентов. Они уже пишут код, работают с корпоративными системами, ищут уязвимости и становятся автономными цифровыми сотрудниками. Но вместе с этим бизнес начинает жестче считать ROI внедрений, а вопросы безопасности и контроля выходят на первый план. Собрала для вас главные тренды месяца, добавила инсайты от коллег из Лаборатории ИИ и предлагаю обсудить, где сегодня проходит ваша личная граница доверия к нейросетям. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "526495bbf2fb8af265ef950404dcdea782adc36ec080f3fa2d70f226b94c8ded": {
+      "time": 1796825827,
+      "title": "Мы заставили 12 нейросетей написать ботов для StarCraft II без SDK и свели их в турнире",
+      "desc": "Обычно тесты «LLM играет в StarCraft II» выглядят примерно так: модель подключают прямо к матчу, раз в несколько секунд скармливают ей текстовую сводку экрана и просят выбрать команду из списка. Проблема в том, что потом трудно разобрать, кто вообще выиграл партию: сама нейросеть или скриптовый контроллер, который за ней подчищает микроконтроль и стройку. Мы решили проверить другой сценарий. Дали двенадцати языковым моделям пустой шаблон бота, отрезали интернет, выбросили из окружения python-sc2 и вообще любые игровые SDK, оставили голый Python 3.12 со стандартной библиотекой и прогнали каждую модель через 18 тренировочных матчей против шести сильных open-source ботов. После игры модель читала отчёт по телеметрии и могла переписать код. Во время самого матча нейросеть не вызывалась ни разу — играл только её Python-скрипт. Затем все 12 замороженных ботов отыграли круговой BO3-турнир друг против друга: 66 серий, 144 зачётные партии и ни одного технического поражения в финале. Заодно сломалась пара очевидных ожиданий. Турнир выиграл Gemini 4 Neon (11–0 в сериях, 22–2 по картам) с ботом на 1 735 строк, но тренировку с большим отрывом забрал GPT-6.2 Astra (14 побед при 1 поражении), у которого весь бот уложился в 104 строки и одну правку кода. DeepSeek V4.1 Flash на тренировке не выиграл вообще ничего (0–2–15), зато в BO3 всухую обыграл 2:0 Gemini 4 Hydrogen , который закончил турнир вторым. А в дерби моделей Anthropic младший Claude Sonnet 5.5 обыграл старшего Claude Opus 5.5 2:0 — и причина прямо видна в последней правке Опуса. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "RUSSIA",
     "WORLD",
+    "RUSSIA",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
@@ -2454,94 +2402,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796584876,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 5.89,
-      "candidates": 0,
-      "queue_before": 2,
-      "queue_after": 1,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/articles/1116608/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116608",
-            "image_url": "https://habrastorage.org/extt/00/45/37/0045373647a38995de8decc1bb16e8eb.webp",
-            "width": 305,
-            "height": 236,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 8.0,
-          "bonus_total": 24.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Критическая необходимость внедрения обязательного фактчекинга в пайплайны работы с LLM для предотвращения юридических и операционных рисков.",
-            "title": "Почему LLM так уверенно врут",
-            "final_score": 69.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796586315,
       "status": "OK",
@@ -22224,11 +22084,101 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1796825827,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 6.85,
+      "candidates": 0,
+      "queue_before": 18,
+      "queue_after": 17,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/articles/1117984/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117984",
+            "image_url": "https://habrastorage.org/extt/ee/7f/fb/ee7ffb7913b52a9a15acd855f2188967.png",
+            "width": 1960,
+            "height": 1590,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 7.0,
+          "bonus_total": 21.0,
+          "max_score": 7.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Демонстрирует реальную способность LLM к автономному написанию сложного кода без SDK, что важно для автоматизации разработки.",
+            "title": "Мы заставили 12 нейросетей написать ботов для StarCraft II без SDK и свели их в турнире",
+            "final_score": 75.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796824392.695188,
-  "last_publish_ts": 1796824879.0952137,
+  "last_publish_ts": 1796825827.6325881,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
