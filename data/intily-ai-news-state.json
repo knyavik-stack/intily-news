@@ -1359,7 +1359,8 @@
     "4860c0e4d84bccaa37b6a6d2b54460918bdb0b55f1dac3072076cc454a6a32f4": 1796810911,
     "71df72cf241279fa9a769b8ab540172acde2942298261c96cf0853803c4a89f2": 1796814309,
     "2be13cf19a939e656e682da014ef402e3840ca6774a5e49b6e074aacf40e6b78": 1796816476,
-    "cb63e2925b1e3506cbdac35d87572840da47cd94881503d5a7ecccf1eed28cbd": 1796817421
+    "cb63e2925b1e3506cbdac35d87572840da47cd94881503d5a7ecccf1eed28cbd": 1796817421,
+    "372338a0ffedb9f1d858a533fca3c7130bb88a3ec75cdb0feb006551acc01f0a": 1796822983
   },
   "known": {
     "f390b4170d6a4e3c0556c7b3d68059c68ab3161729b1a66c740f2fd1e30d37c4": 1796818149.199225,
@@ -1457,7 +1458,11 @@
       ],
       "audience_score": 8.0,
       "tier": "A",
-      "russia_weight_bonus": 0.0
+      "russia_weight_bonus": 0.0,
+      "last_failed_at": 1796822983,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1796823283
     },
     {
       "region": "RUSSIA",
@@ -2138,74 +2143,33 @@
       "audience_score": 4.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "[Перевод] Kubernetes для ИИ-агентов: Agent Substrate сохраняет простаивающие сессии в снимок и освобождает worker-поды",
-      "link": "https://habr.com/ru/companies/vktech/articles/1117926/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117926",
-      "desc": "ИИ-агенты большую часть времени простаивают: ждут промпта от человека, результата инструмента или ответа модели. Kubernetes для такого не создавался. Если запускать по поду на сессию, память занята сессиями, которые ничего не делают. Если удалять поды между ходами, каждый ход начинается с холодного старта в несколько секунд и заканчивается потерей состояния агента. Постобучение с RL упирается в ту же проблему. Agent Substrate передан в Cloud Native Computing Foundation (CNCF) Sandbox. Это open source-среда выполнения с усиленной защитой и моделью нулевого доверия (Zero Trust) для агентов в песочницах. Её спроектировали для безопасного запуска миллионов агентов и инструментов с плотностью в 10 раз выше, чем у стандартных контейнеров. Agent Substrate мультиплексирует множество сессий на небольшом пуле worker-подов. Простаивающие сессии он сохраняет в снимок вместе с памятью и файловой системой, а когда приходит следующий запрос, восстанавливает их на свободном Worker. Агентная инфраструктура дробится на проприетарные среды выполнения в обход Kubernetes, поэтому NVIDIA вносит вклад в upstream, чтобы эта работа оставалась открытой. Команда VK Tech перевела статью о том, для каких рабочих нагрузок подходит Agent Substrate, что разрабатывается в upstream и как проект работает с KAI Scheduler и NVIDIA Dynamo в DSX AI Factory Platform . Статья пригодится тем, кто строит в Kubernetes платформы для агентов, ассистентов для написания кода или RL-среды. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796814537.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 12.0,
-        "event_concreteness": 13.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 52.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 52.5
-      },
-      "base_score": 52.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 52.5,
-      "key": "372338a0ffedb9f1d858a533fca3c7130bb88a3ec75cdb0feb006551acc01f0a",
-      "importance": 52.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "chips",
-        "models",
-        "security_regulation",
-        "tools"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
     }
   ],
   "health": {
-    "last_start_ts": 1796822490.798969,
+    "last_start_ts": 1796822983.6716874,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796822490.798969,
-    "last_success_ts": 1796822490.798969,
+    "last_run_ts": 1796822983.6716874,
+    "last_success_ts": 1796822983.6716874,
     "last_candidates": 0,
-    "last_published": 0,
-    "queue_size": 20
+    "last_published": 1,
+    "queue_size": 19
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796826071.4090207,
+      "disabled_until": 1796826544.8058672,
       "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796822471.4090235
+      "updated_at": 1796822944.8058698
     },
     "GROQ": {
-      "disabled_until": 1796826078.7873328,
+      "disabled_until": 1796826547.2453716,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796822478.787335
+      "updated_at": 1796822947.245374
     },
     "OPENAI": {
-      "disabled_until": 1796908890.4977074,
+      "disabled_until": 1796909393.8092575,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796822490.4977093
+      "updated_at": 1796822993.8092594
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2213,19 +2177,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796826089.0906813,
+      "disabled_until": 1796826593.00191,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796822489.0906837
+      "updated_at": 1796822993.0019124
     }
   },
   "stories": {
-    "4ac6f539294ba5dea58a47da16636519cd7be6941c31d52bf2ffce9d98b11df1": {
-      "time": 1796736548,
-      "title": "Вторая молодость китайских весов Picooc S3 Lite. Мигрируем на локальную open-source прошивку",
-      "desc": "Вторая жизнь для десятилетних весов Picooc S3 Lite. Отвязка от облака и миграция на локальную open-source прошивку В РФ и СНГ умные весы Picooc в свое время продавались массово, и у многих дома до сих пор лежит модель S3 Lite. Покупали ее скорее всего ради встроенного Wi-Fi, чтобы просто встать утром на стекло и уйти, не доставая телефон. Работало все более менее, но в последнее время родное приложение постоянно глючит, выгрузка на серверы производителя отваливается, а синхронизация с Google Fit и Fitbit сломалась окончательно. В итоге отличное железо с точными тензодатчиками либо портит нервы, либо отправляется на барахолку. Чтобы не плодить электронный мусор и не покупать новые Bluetooth-весы (которым нужен телефон рядом или отдельный BLE-прокси), я взял да и переписал прошивку встроенного в весы ESP8266EX. Называется это у меня LibreS3Lite и лежит на Github. Работает это так. Весы просыпаются на четырех обычных батарейках AAA, за счет статического IP и кэширования канала роутера цепляются к Wi-Fi примерно за 1.2 секунды, отправляют сырой замер по MQTT (с автообнаружением для Home Assistant) или через JSON Webhook и сразу засыпают обратно. Если домашний роутер в этот момент перезагружается, до 64 взвешиваний сохраняются во внутренней памяти LittleFS и улетают позже. Заводскую калибровку я не трогал вообще, за нее отвечает непонятный мне весовой контроллер Holtek со своей EEPROM. Старая добрая ESP8266 общается с ним по обычному UART0 (9600 8N1 если что). Прошивка не превращает весы в обычную тыкву взвешивалку без половины функций. Удалось локально восстановить все 10 метрик состава тела, включая процент жира, мышц, скелетных мышц, воды, костную массу, белок, висцеральный жир, базовый метаболизм и метаболический возраст. Все 10 показателей сходятся с родным приложением до 0.1% и 1 ккал. Считать их можно либо питоновским скриптом, либо прямо внутри Home Assistant нативными шаблонами Jinja2. В связке с HA работает автоопределение членов семьи по весу и импедансу. Если вес у двух людей похожий или встал гость, на телефон прилетает уведомление с кнопками выбора, кому записать замер. Ну а для тех, кому привычнее смотреть графики на смартфоне, есть синхронизация с Android Health Connect и Google Fit (через openScale sync) и с Apple Health (через Быстрые команды). Кнопка сброса на дне весов тоже осталась при деле, при зажатии она поднимает точку доступа для настройки и обновления прошивки через браузер. Важно: перед прошивкой лучше снять полный дамп родной флеш-памяти. И да, на борту чип EON EN25Q32, поэтому шить esptool.py нужно с флагом -fm dout. Весь код и обвязка для НА лежат на GitHub: https://github.com/steanlab/LibreS3Lite Разбор железа и инструкцию см. на Hackaday.io: https://hackaday.io/project/207586-libres3lite-open-firmware-for-picooc-s3-lite Если у кого-то в кладовке все еще лежат такие же S3 Lite, самое время их доставать для второго рождения Подарить старым весам новую жизнь",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "57adcbd434c59e2ae5fa4ce1cd5e6f664945a89e394afb42ceb1baedd6498f42": {
       "time": 1796740581,
       "title": "Пароли, passkeys, дипфейки и ИИ-агенты: глобальное состояние аутентификации в 2026 году",
@@ -2491,10 +2448,16 @@
       "desc": "Anthropic приняла решение запретить пользователям задействовать модель Claude для исследования уязвимостей в широко распространённых стандартах шифрования. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "372338a0ffedb9f1d858a533fca3c7130bb88a3ec75cdb0feb006551acc01f0a": {
+      "time": 1796822983,
+      "title": "[Перевод] Kubernetes для ИИ-агентов: Agent Substrate сохраняет простаивающие сессии в снимок и освобождает worker-поды",
+      "desc": "ИИ-агенты большую часть времени простаивают: ждут промпта от человека, результата инструмента или ответа модели. Kubernetes для такого не создавался. Если запускать по поду на сессию, память занята сессиями, которые ничего не делают. Если удалять поды между ходами, каждый ход начинается с холодного старта в несколько секунд и заканчивается потерей состояния агента. Постобучение с RL упирается в ту же проблему. Agent Substrate передан в Cloud Native Computing Foundation (CNCF) Sandbox. Это open source-среда выполнения с усиленной защитой и моделью нулевого доверия (Zero Trust) для агентов в песочницах. Её спроектировали для безопасного запуска миллионов агентов и инструментов с плотностью в 10 раз выше, чем у стандартных контейнеров. Agent Substrate мультиплексирует множество сессий на небольшом пуле worker-подов. Простаивающие сессии он сохраняет в снимок вместе с памятью и файловой системой, а когда приходит следующий запрос, восстанавливает их на свободном Worker. Агентная инфраструктура дробится на проприетарные среды выполнения в обход Kubernetes, поэтому NVIDIA вносит вклад в upstream, чтобы эта работа оставалась открытой. Команда VK Tech перевела статью о том, для каких рабочих нагрузок подходит Agent Substrate, что разрабатывается в upstream и как проект работает с KAI Scheduler и NVIDIA Dynamo в DSX AI Factory Platform . Статья пригодится тем, кто строит в Kubernetes платформы для агентов, ассистентов для написания кода или RL-среды. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "WORLD",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
@@ -2502,6 +2465,7 @@
     "WORLD",
     "RUSSIA",
     "WORLD",
+    "RUSSIA",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
@@ -2516,136 +2480,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796580307,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "admission_blocked_published_key",
-      "searched": true,
-      "duration_sec": 36.73,
-      "candidates": 18,
-      "queue_before": 0,
-      "queue_after": 0,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 13,
-        "known_recent": 1,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 4,
-        "added": 0,
-        "candidate_count": 18,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.0,
-          "bonus_total": 42.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходим аудит текущих систем безопасности и криптографических протоколов из-за риска компрометации данных.",
-            "title": "OpenAI и Anthropic нашли слабые места в криптографии мировой сети",
-            "final_score": 75.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 65,
-        "raw_items": 807,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 1,
-          "OpenAI News": 0,
-          "Google DeepMind": -1,
-          "Hugging Face": 0,
-          "Ars Technica": 2,
-          "Habr AI/News": 40,
-          "CNews": 0,
-          "Euronews": 21
-        },
-        "score_filtered": 765,
-        "quality_filtered": 23,
-        "story_dedup": 1,
-        "candidates": 18,
-        "candidate_rate": 0.0243,
-        "score_buckets": {
-          "0–39": 730,
-          "40–49": 57,
-          "50–59": 18,
-          "60–69": 2,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 1,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796582475,
       "status": "OK",
@@ -22411,11 +22245,102 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1796822983,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 53.25,
+      "candidates": 0,
+      "queue_before": 20,
+      "queue_after": 19,
+      "published": 1,
+      "publish_attempts": 2,
+      "item_failures": 1,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/articles/1117984/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117984",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 8.0,
+          "bonus_total": 24.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Готовое open-source решение для плотного хостинга агентов в K8s — прямой путь к снижению инфраструктурных затрат и упрощению операций для платформ с LLM-агентами.",
+            "title": "[Перевод] Kubernetes для ИИ-агентов: Agent Substrate сохраняет простаивающие сессии в снимок и освобождает worker-поды",
+            "final_score": 76.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 2,
+        "blocked": 6,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796822266.6243775,
-  "last_publish_ts": 1796817421.564102,
+  "last_publish_ts": 1796822983.6716874,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
