@@ -1,6 +1,5 @@
 {
   "published": {
-    "01c6f4fd27b613cfe598a40c51faa95a6775298b374cf5f98d7128d9bd7a9c1f": 1794336775,
     "6e2d07340b223dc14a5e3078f4f51c0b783b06092f0ec051d2f0be0731462d93": 1794337018,
     "e20bb0b62ce9a7f768cef69855a655c82a9ac7225313e625311e53641ac04228": 1794337255,
     "a27eeb10cb0aed49fcb52f7f4037380af2535dd2f918ad33ef190d23e2ed7417": 1794338450,
@@ -1328,7 +1327,8 @@
     "8793de66f3597c0c4a228174a30906610291a31502e41659c73cdf58fc0f0311": 1796894041,
     "971cfb8e474d5b12d3ca81694d6473b13d9fccad147ee1a43aa76e70df29afb9": 1796908391,
     "607bf3d04826aed1ca00fff8179ec31ed43b81019e315914dc734a548abc1ca1": 1796927122,
-    "1b05a4d03f23e068935d6d96420348cae55d918e05ef2af251b7fcb0bb8d4654": 1796928556
+    "1b05a4d03f23e068935d6d96420348cae55d918e05ef2af251b7fcb0bb8d4654": 1796928556,
+    "160cf3338152fc69fab561006b2ec8053ed3adf29afd50b1a9de021cdacff4c9": 1796928797
   },
   "known": {
     "8ecfdc2d744994143080e1f0e121efe619c022041b310b3369a2862be537e2ac": 1796923998.1055295,
@@ -1725,6 +1725,45 @@
     },
     {
       "region": "RUSSIA",
+      "title": "Как не спалить свой IP перед AI-провайдерами: гонка DNS, AnyConnect и две сессии WFP",
+      "link": "https://habr.com/ru/articles/1118526/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118526",
+      "desc": "Туннель поднят, IP-чекер показывает зарубежный адрес, а AI-провайдеры и часть зарубежных сервисов всё равно видят домашний регион. Рядом на том же ноутбуке крутится корпоративный AnyConnect, и переключение маршрутов грозит либо сломать рабочую сеть, либо слить домашний IP через браузер или CLI-агента. Для работы с зарубежными AI-провайдерами нужен один постоянный адрес выхода: сами площадки ограничивают доступ по региону и блокируют аккаунты при смене страны входа, поэтому одна случайная утечка домашнего IP может стоить доступа. Отдельно выматывало раздельное туннелирование на клиенте: перед запуском нового инструмента приходилось выяснять его эндпоинты и править списки на ноутбуке. Не открылся сайт: бросаешь задачу, лезешь в правила, переподключаешься. Читать: SMHNR, NRPT и две сессии WFP",
+      "source": "Habr AI/News",
+      "time": 1796915111.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 10.0,
+        "event_concreteness": 13.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 46.5,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 70.5
+      },
+      "base_score": 46.5,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 70.5,
+      "key": "8e99a66ed35eb3b8dd9038c2195d6c441badd37e81baf903806127a248c7d0d2",
+      "importance": 70.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents",
+        "security_regulation",
+        "tools"
+      ],
+      "audience_score": 8.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
       "title": "Как я менеджер паролей сделал и при чём тут habr‑random‑coffee bot",
       "link": "https://habr.com/ru/articles/1118420/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118420",
       "desc": "Если ты читаешь это, значит, ты знаешь, что такое встречи в RandomCoffee_Habr_bot . В случае если вдруг нет, то он помогает различным специалистам в it расширить круг профессиональных знакомств. И вот на одной такой встрече с собеседником, который представился руководителем разработки, или как‑то так, в одном из крупных ритейлеров, зашел разговор об обучении программированию и оценке своего уровня. ... ... В ходе беседы подняли тему AI в разработке. Прозвучала мысль, что, если сейчас продолжать углубляться в то как писать код руками, а не при помощи Агентов, то можно оказаться за бортом. Эта беседа зацепила меня, я давно хотел понять на практике, как использовать LLM ... Читать далее",
@@ -1950,84 +1989,6 @@
       "russia_weight_bonus": 0.0
     },
     {
-      "region": "RUSSIA",
-      "title": "Gemini превращается в цифрового коллегу: Google запустила ИИ-агентов для бизнеса - prospect.com.ru",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMWxkTlJSNGt5X0w3dUxIV2JNT0NvXzRMVkpnOHYxNFgxRjRZNHFZbC1kSXdtbjQya1VKUW1paDNSNGJob3VwbEVxZ3d5eFVsdHBfSUUyMHVBdlRzaXF3TENhcnA2aWV3R2xZN2ljaDNfYjlsRXFOWTZreXJJUXRLUHlrcFZOQXpkekFVSW1uNzItajloQlkxbHZsTGVTbzNKUHVoNDY1aU9DWmZROTV2ank4Y1MzaGtEQVBhcWtYdTVxeEU?oc=5",
-      "desc": "Gemini превращается в цифрового коллегу: Google запустила ИИ-агентов для бизнеса prospect.com.ru",
-      "source": "prospect.com.ru",
-      "time": 1796928172.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 10.0,
-        "event_concreteness": 13.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 48.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 48.5
-      },
-      "base_score": 48.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 48.5,
-      "key": "160cf3338152fc69fab561006b2ec8053ed3adf29afd50b1a9de021cdacff4c9",
-      "importance": 48.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "business",
-        "models"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Как не спалить свой IP перед AI-провайдерами: гонка DNS, AnyConnect и две сессии WFP",
-      "link": "https://habr.com/ru/articles/1118526/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118526",
-      "desc": "Туннель поднят, IP-чекер показывает зарубежный адрес, а AI-провайдеры и часть зарубежных сервисов всё равно видят домашний регион. Рядом на том же ноутбуке крутится корпоративный AnyConnect, и переключение маршрутов грозит либо сломать рабочую сеть, либо слить домашний IP через браузер или CLI-агента. Для работы с зарубежными AI-провайдерами нужен один постоянный адрес выхода: сами площадки ограничивают доступ по региону и блокируют аккаунты при смене страны входа, поэтому одна случайная утечка домашнего IP может стоить доступа. Отдельно выматывало раздельное туннелирование на клиенте: перед запуском нового инструмента приходилось выяснять его эндпоинты и править списки на ноутбуке. Не открылся сайт: бросаешь задачу, лезешь в правила, переподключаешься. Читать: SMHNR, NRPT и две сессии WFP",
-      "source": "Habr AI/News",
-      "time": 1796915111.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 10.0,
-        "event_concreteness": 13.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 46.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 46.5
-      },
-      "base_score": 46.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 46.5,
-      "key": "8e99a66ed35eb3b8dd9038c2195d6c441badd37e81baf903806127a248c7d0d2",
-      "importance": 46.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "security_regulation",
-        "tools"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
       "region": "WORLD",
       "title": "Microsoft Asks Congress For An AI Safety Law That Favors The AI Leaders - Forbes",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT2Vmb2djeDRKaXljdmd1OTBGVjdQckxoelhkMWhiQS1UOWlUT3h0cERXelZLbjJZQ3N3Nmdva0NTeVhDaXlqUDJsbXRzTU93emd5ZEF3dzUzZkxhU1ZuM0pYcTBmZEJZV3RibW03Y21zTy1kYmhIWGRyTjhxRmhtUmxJR1VCVVRuVHp6WTQyM0xWQ3pkTzdjUnBfYmI2eWdQZnFVQXJUaURnRklZV0ZRbG1aazVPdnhRZUVrbnl3ZFk?oc=5",
@@ -2103,20 +2064,20 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796928556.3187737,
+    "last_start_ts": 1796928797.351301,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796928556.3187737,
-    "last_success_ts": 1796928556.3187737,
-    "last_candidates": 42,
+    "last_run_ts": 1796928797.351301,
+    "last_success_ts": 1796928797.351301,
+    "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 19
+    "queue_size": 18
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1796928600.2158332
+      "updated_at": 1796928797.0948029
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2272,11 +2233,17 @@
       "desc": "Google Expands Gemini Agent Worldwide And Launches Task-Handling 'Minis' For Businesses ETV Bharat",
       "source": "ETV Bharat",
       "region": "WORLD"
+    },
+    "160cf3338152fc69fab561006b2ec8053ed3adf29afd50b1a9de021cdacff4c9": {
+      "time": 1796928797,
+      "title": "Gemini превращается в цифрового коллегу: Google запустила ИИ-агентов для бизнеса - prospect.com.ru",
+      "desc": "Gemini превращается в цифрового коллегу: Google запустила ИИ-агентов для бизнеса prospect.com.ru",
+      "source": "prospect.com.ru",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "WORLD",
-    "WORLD",
     "RUSSIA",
     "RUSSIA",
     "WORLD",
@@ -2294,97 +2261,10 @@
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796723550,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 3.07,
-      "candidates": 0,
-      "queue_before": 16,
-      "queue_after": 15,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://habr.com/ru/companies/bothub/articles/1117258/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117258",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 9.0,
-          "bonus_total": 27.0,
-          "max_score": 9.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 9.0,
-            "bonus": 27.0,
-            "reason": "Внедрение MCP позволяет радикально повысить эффективность ИИ-агентов, автоматизируя доступ к внутренним корпоративным данным.",
-            "title": "Как создать свой MCP сервер",
-            "final_score": 73.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796723792,
       "status": "OK",
@@ -21625,11 +21505,99 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796928797,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 15.17,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 18,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/articles/1118526/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118526",
+            "image_url": "https://habrastorage.org/extt/6e/4a/45/6e4a458f96cf7b0f3855d2e29eb1683f.jpg",
+            "width": 1200,
+            "height": 600,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.5,
+          "bonus_total": 51.0,
+          "max_score": 9.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Критически важно для предотвращения блокировок рабочих аккаунтов при использовании AI-инструментов из РФ.",
+            "title": "Как не спалить свой IP перед AI-провайдерами: гонка DNS, AnyConnect и две сессии WFP",
+            "final_score": 70.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 2,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796928556.3187737,
-  "last_publish_ts": 1796928556.3187737,
+  "last_publish_ts": 1796928797.351301,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
