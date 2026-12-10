@@ -1,6 +1,5 @@
 {
   "published": {
-    "6e2d07340b223dc14a5e3078f4f51c0b783b06092f0ec051d2f0be0731462d93": 1794337018,
     "e20bb0b62ce9a7f768cef69855a655c82a9ac7225313e625311e53641ac04228": 1794337255,
     "a27eeb10cb0aed49fcb52f7f4037380af2535dd2f918ad33ef190d23e2ed7417": 1794338450,
     "68ebd3e1fce49708513a38df09d82bc919eb11b70b1a6801044e007d7a6d9e35": 1794340375,
@@ -2007,21 +2006,21 @@
         "freshness": 1.0,
         "low_signal_penalty": 0.0,
         "base_score": 44.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 44.0
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 65.0
       },
       "base_score": 44.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 44.0,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 65.0,
       "key": "8a3f21cbe8cf5151e6c17c6433a87dfa496973e102a9e181b59d7d12d18f1b98",
-      "importance": 44.0,
+      "importance": 65.0,
       "editorial_value": 50.0,
       "topics": [
         "security_regulation"
       ],
-      "audience_score": null,
+      "audience_score": 7.0,
       "tier": "A"
     },
     {
@@ -2064,30 +2063,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796928797.351301,
+    "last_start_ts": 1796929059.6348155,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796928797.351301,
-    "last_success_ts": 1796928797.351301,
+    "last_run_ts": 1796929059.6348155,
+    "last_success_ts": 1796929059.6348155,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 18
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796928797.0948029
+      "disabled_until": 1796932649.4618142,
+      "reason": "The read operation timed out",
+      "updated_at": 1796929049.461817
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796927112.310348
+      "disabled_until": 1797015454.741306,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1796929054.7413085
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796927112.310348
+      "disabled_until": 1797015459.3406186,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1796929059.3406205
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2095,9 +2094,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796927112.310348
+      "disabled_until": 1796932658.2728875,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796929058.2728894
     }
   },
   "stories": {
@@ -2265,147 +2264,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796723792,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 58.18,
-      "candidates": 24,
-      "queue_before": 15,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 5,
-        "known_recent": 5,
-        "already_queued": 9,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 5,
-        "candidate_count": 24,
-        "admission_rate": 20.83,
-        "dominant_block": "already_queued",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/companies/pvs-studio/articles/1117270/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117270",
-            "image_url": "https://habrastorage.org/extt/af/c2/5e/afc25ecf3a514a8dc9198a4ea243921b.png",
-            "width": 1600,
-            "height": 902,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.33,
-          "bonus_total": 66.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость пересмотра стека безопасности для предотвращения критических уязвимостей, генерируемых ИИ-агентами.",
-            "title": "Почему компании продолжают платить за статический анализ в эпоху AI?",
-            "final_score": 70.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 5,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 62,
-        "query_errors": 2,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 141,
-        "raw_items": 689,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 1,
-          "Ars Technica": 3,
-          "Habr AI/News": 40,
-          "CNews": 59,
-          "Euronews": 37
-        },
-        "score_filtered": 641,
-        "quality_filtered": 21,
-        "story_dedup": 3,
-        "candidates": 24,
-        "candidate_rate": 0.0438,
-        "score_buckets": {
-          "0–39": 590,
-          "40–49": 71,
-          "50–59": 26,
-          "60–69": 0,
-          "70–79": 2,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 1,
-          "5": 1,
-          "6": 2,
-          "7": 5,
-          "8": 6,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 2,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796724279,
       "status": "OK",
@@ -21591,6 +21449,84 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1796929059,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 30.8,
+      "candidates": 0,
+      "queue_before": 18,
+      "queue_after": 18,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 7.0,
+          "bonus_total": 21.0,
+          "max_score": 7.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Регуляторные изменения могут повлиять на стратегию продукта и соблюдение требований",
+            "title": "Microsoft Asks Congress For An AI Safety Law That Favors The AI Leaders - Forbes",
+            "final_score": 65.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
