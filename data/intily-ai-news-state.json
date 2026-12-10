@@ -1383,7 +1383,11 @@
     "fa0bdffdb9d5528ced11a6a2f7eb366073938f78c2fd7fbc8f4bcd8789543b24": 1796879112.3614774,
     "3d642e7f9cc359f69ebe6ee5c6041eb03079c69674e05dcdc587a0a9a350284e": 1796879112.3614774,
     "18f0c97724e5f62c156464e35a86678ed6f4f60eab62975817d4415a0c5e4154": 1796879112.3614774,
-    "87233e6dfd6548bd8e2b8365d20969139b1615ba70ea2efb077aa52a79b1978e": 1796879112.3614774
+    "87233e6dfd6548bd8e2b8365d20969139b1615ba70ea2efb077aa52a79b1978e": 1796879112.3614774,
+    "0aa394edd3984f490fbca15b87ccdc0f8951bb70ce38713c8331d7e088264087": 1796881277.6191907,
+    "e700a768aedd9e11329da38889251317de59bd423822c13c1bb0d0f3cfbd8443": 1796881277.6191907,
+    "4a783913a08ff455c0336e6b3ec9b4f4d99dd6d17df6c2735123dc3117afe2c3": 1796881277.6191907,
+    "cfcb5b9cbe9d8ff4abc7354ac35ce295ad44f624240a5661ad6b8aaefc0495df": 1796881277.6191907
   },
   "queue": [
     {
@@ -1421,7 +1425,11 @@
         "security_regulation"
       ],
       "audience_score": 8.0,
-      "tier": "A"
+      "tier": "A",
+      "last_failed_at": 1796881277,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1796881577
     },
     {
       "region": "WORLD",
@@ -1439,25 +1447,29 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 47.5,
+        "base_score": 47.0,
         "audience_score": 8.0,
         "audience_bonus": 24.0,
-        "final_score": 71.5
+        "final_score": 71.0
       },
-      "base_score": 47.5,
+      "base_score": 47.0,
       "audience_bonus": 24.0,
       "score_stage": "final",
-      "score": 71.5,
+      "score": 71.0,
       "key": "abfc962a8f738632aa2aebf07b734ef87ac0b6892ee46453de7fa2218714c799",
-      "importance": 71.5,
+      "importance": 71.0,
       "editorial_value": 50.0,
       "topics": [
         "business"
       ],
       "audience_score": 8.0,
-      "tier": "A"
+      "tier": "A",
+      "last_failed_at": 1796881277,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1796881577
     },
     {
       "region": "RUSSIA",
@@ -1497,6 +1509,42 @@
       "audience_score": 8.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "WORLD",
+      "title": "Broadcom AI Chip Revenue Jumps 245%, Offers Upbeat Outlook Despite Nvidia Turmoil - Seoul Economic Daily",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSzFiRjBBODZwenA5M0JMSTI4X2ljYm9mN1BFbmJCS1Z5Ni1zUVlBWlFYcUlEakIxWVNDU0RITWstSGxycnNGYlg3VHVqeWFJYXNKQ01BTnMyOHBMMkRxRkQwOFZmWGo3WVVKSGhoc1ZGdG9PVnNfcHJETWlGTWRrVXNURzR5SlE1aFJ3SkpIM3AtalRRUndLMEN2U04?oc=5",
+      "desc": "Broadcom AI Chip Revenue Jumps 245%, Offers Upbeat Outlook Despite Nvidia Turmoil Seoul Economic Daily",
+      "source": "Seoul Economic Daily",
+      "time": 1796853424.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 9.0,
+        "event_concreteness": 13.5,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 45.5,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 69.5
+      },
+      "base_score": 45.5,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 69.5,
+      "key": "92cdaa13af5dcc5d36fed366bbef6a786b556995ce6dabde88cc8575c328a79a",
+      "importance": 69.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "chips"
+      ],
+      "audience_score": 8.0,
+      "tier": "A"
     },
     {
       "region": "WORLD",
@@ -1611,43 +1659,6 @@
       "tier": "A"
     },
     {
-      "region": "WORLD",
-      "title": "Google DeepMind Launches Cancer Research Fellowship for AI Agents - The Tech Buzz",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYTd5c3RTaUh4aEx0WlFGcVVTVEtwNy1VRmluRlhwZFF4dnc2NFcxbUpVQlMtQjBWOFRkdkpiajZkUkJ4WmRUbVFhMjZvZkx3QWI2MlF6aVpjNTE1b0hBdkgybEE4bm9BemZ5LWV4TTRjZG1xUVFxUjJ0U19NM0FtdmxfRTQ1MHlXYWQ5SzI5TFFlaDE5LXlIdXZsOXVjcTg?oc=5",
-      "desc": "Google DeepMind Launches Cancer Research Fellowship for AI Agents The Tech Buzz",
-      "source": "The Tech Buzz",
-      "time": 1796837828.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 10.0,
-        "event_concreteness": 14.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 0.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 44.0,
-        "audience_score": 6.0,
-        "audience_bonus": 18.0,
-        "final_score": 62.0
-      },
-      "base_score": 44.0,
-      "audience_bonus": 18.0,
-      "score_stage": "final",
-      "score": 62.0,
-      "key": "3f567edec5307fc5d4342832d3507f220c6161665b3ed03bdd2760ce1dc266d6",
-      "importance": 62.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "research"
-      ],
-      "audience_score": 6.0,
-      "tier": "A"
-    },
-    {
       "region": "RUSSIA",
       "title": "Программирование в тумане 2",
       "link": "https://habr.com/ru/articles/1118174/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118174",
@@ -1666,57 +1677,58 @@
         "freshness": 0.5,
         "low_signal_penalty": 0.0,
         "base_score": 46.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 46.5
+        "audience_score": 5.0,
+        "audience_bonus": 15.0,
+        "final_score": 61.5
       },
       "base_score": 46.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 46.5,
+      "audience_bonus": 15.0,
+      "score_stage": "final",
+      "score": 61.5,
       "key": "6ecf1a5762d12cdfd02fc1dad1ae3f3ae8588d0d9cb303c0dfa80a46e933d800",
-      "importance": 46.5,
+      "importance": 61.5,
       "editorial_value": 50.0,
       "topics": [
         "security_regulation",
         "tools"
       ],
-      "audience_score": null,
+      "audience_score": 5.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
     },
     {
       "region": "WORLD",
-      "title": "Broadcom AI Chip Revenue Jumps 245%, Offers Upbeat Outlook Despite Nvidia Turmoil - Seoul Economic Daily",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSzFiRjBBODZwenA5M0JMSTI4X2ljYm9mN1BFbmJCS1Z5Ni1zUVlBWlFYcUlEakIxWVNDU0RITWstSGxycnNGYlg3VHVqeWFJYXNKQ01BTnMyOHBMMkRxRkQwOFZmWGo3WVVKSGhoc1ZGdG9PVnNfcHJETWlGTWRrVXNURzR5SlE1aFJ3SkpIM3AtalRRUndLMEN2U04?oc=5",
-      "desc": "Broadcom AI Chip Revenue Jumps 245%, Offers Upbeat Outlook Despite Nvidia Turmoil Seoul Economic Daily",
-      "source": "Seoul Economic Daily",
-      "time": 1796853424.0,
+      "title": "Financial controls, China losses, investor lawsuits: Nvidia details 11 risks in delayed SEC filing - Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQXNVOVIyNU1NNl9QN0xVWVpOWFVaYkdRdGdPTTVteExtV1cySjNhWW5DdmVaNkN5cXEzSEthX2ZnMzRXSG50RTZUMFRIT0FUOGprWVFocmRlcEFwTlRCc0tfdVZEUVJING8wYmxhWU1aajY3U0s2NW40NG9EMDN6dnd5Mm9aTS1YS3J2S0U5WFU3Z0tObG1Yd2EyU1diUXBaUE0xQ0ZTVnVjcUVqUjRuYjg5d192Rktja3dMQVpSdzBJcWExRlF6eHhoclpieUlMNF95ZDVQSdIB3AFBVV95cUxPYU5ibEtjNlFPZm54bUlZNnRQZWNNMFJBT0xRajJIOEoxOGp2WWNpQ0xsYW9fOXRuTFVHVkhySUJPQ1RrbXMxbmVnR2R6Nm4wbk9FYWtPemxhVWgtUjB2dWhTUGJpckZVdjd2T1VKWlJTUnpGaWFnbUdpSWt0VkRLZE40N0JsR1FpWExwLVkzZlpvOEJJalhaRFR6OEJJUUtILTNDUWVwVFJfWFVHT2k4azh6XzhmRG1OdFNJZjNXWGlUQTI2aVZfSVo0NV85V3hfc2lzYnVZdk1KeHVR?oc=5",
+      "desc": "Financial controls, China losses, investor lawsuits: Nvidia details 11 risks in delayed SEC filing Firstpost",
+      "source": "Firstpost",
+      "time": 1796877747.0,
       "_score_components": {
         "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 9.0,
-        "event_concreteness": 13.5,
-        "practical_value": 3.0,
+        "ai_specificity": 5.5,
+        "impact": 8.0,
+        "event_concreteness": 15.5,
+        "practical_value": 0.0,
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 0.5,
+        "freshness": 2.0,
         "low_signal_penalty": 0.0,
-        "base_score": 45.5,
+        "base_score": 46.0,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 45.5
+        "final_score": 46.0
       },
-      "base_score": 45.5,
+      "base_score": 46.0,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 45.5,
-      "key": "92cdaa13af5dcc5d36fed366bbef6a786b556995ce6dabde88cc8575c328a79a",
-      "importance": 45.5,
+      "score": 46.0,
+      "key": "0aa394edd3984f490fbca15b87ccdc0f8951bb70ce38713c8331d7e088264087",
+      "importance": 46.0,
       "editorial_value": 50.0,
       "topics": [
-        "chips"
+        "chips",
+        "security_regulation"
       ],
       "audience_score": null,
       "tier": "A"
@@ -1759,6 +1771,43 @@
     },
     {
       "region": "WORLD",
+      "title": "UAE introduces new AI law: What federal entities can and cannot do under the rules - Gulf Business",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ3N0bXR6bjJ1NGh3Ujh4OThzRDBibzhNNFVGQWpRenkzQUVxaEh2Ml9aLUxQMzNGTkZqNzA1VHhzaG5MLTdGRUt3d3ZiTkVWZHdndnZxOXd1M1hBa09ab3hUNFJkYk9RaDVhYW1Oa2Y0S0xrNHlNNmthNFRvWDEzbFl2bUNQYkZ5VFk3QU9OSnduVkUtekR1cUpVcFRmNFYwQUs0MXVvX0g4SVJicVJZM3NxaXljS3VKR3c?oc=5",
+      "desc": "UAE introduces new AI law: What federal entities can and cannot do under the rules Gulf Business",
+      "source": "Gulf Business",
+      "time": 1796880793.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 7.0,
+        "event_concreteness": 12.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 44.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 44.5
+      },
+      "base_score": 44.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 44.5,
+      "key": "e700a768aedd9e11329da38889251317de59bd423822c13c1bb0d0f3cfbd8443",
+      "importance": 44.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "business",
+        "security_regulation"
+      ],
+      "audience_score": null,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
       "title": "Anthropic makes Claude Security Center generally available on Claude Enterprise - Crypto Briefing",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTnhubGJXOFdxQm1zcTYwN3lZanpTNnU3WlAxLWtIaE5WQXBrMUJsb0JYaDl3SUQwUUg1Nk5ra0hFd2oxMWJUT1VfdXkwZXhHalFXdldBNnpaVG5sd2ZFNWR3TWxwaGdOSV9SdlhrZFF0dWFjeW5XLTk5VUFsZDRUVXRHMnlGSTNj?oc=5",
       "desc": "Anthropic makes Claude Security Center generally available on Claude Enterprise Crypto Briefing",
@@ -1794,6 +1843,41 @@
       ],
       "audience_score": null,
       "tier": "A"
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Представлен локальный спортивный ИИ-тренер Kinetic AI",
+      "link": "https://habr.com/ru/articles/1118188/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118188",
+      "desc": "Разработчик Om Kute представил проект локального спортивного ИИ-тренера под названием Kinetic AI . Сервис анализирует тренировки человека по видео или через веб-камеру в реальном времени, считает повторения, отслеживает движения тела, измеряет амплитуду и выдаёт рекомендации по улучшению спортивных упражнений. Решение создано с использованием Next.js, TypeScript и MediaPipe Pose Landmarker. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1796879290.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 7.0,
+        "event_concreteness": 10.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 43.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 43.5
+      },
+      "base_score": 43.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 43.5,
+      "key": "4a783913a08ff455c0336e6b3ec9b4f4d99dd6d17df6c2735123dc3117afe2c3",
+      "importance": 43.5,
+      "editorial_value": 50.0,
+      "topics": [],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
     },
     {
       "region": "RUSSIA",
@@ -1908,6 +1992,43 @@
     },
     {
       "region": "WORLD",
+      "title": "Anthropic Launches Explore to Help Users Discover and Remix Claude Tools - SSBCrack",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVdoaFo2Q1RWajhvU2pYRDZlaXNKdFVpVTltZEZfLS1VUXZtcjZweXl2RWJqWjB5Zm84QWd2czR4THB1dlZ5aTZMbmh4WVRLdWNURmpHdG1UU3d0T3dhZWgyNXd3LU94cGViSGc2TTBfV2p0djBGdGNuekVzSVA2bFRwajZfZ1hQRXRVYzltQ3J4OW1nSkZYOUl5TkROT00z?oc=5",
+      "desc": "Anthropic Launches Explore to Help Users Discover and Remix Claude Tools SSBCrack",
+      "source": "SSBCrack",
+      "time": 1796859010.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 9.0,
+        "event_concreteness": 14.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 43.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 43.0
+      },
+      "base_score": 43.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 43.0,
+      "key": "cfcb5b9cbe9d8ff4abc7354ac35ce295ad44f624240a5661ad6b8aaefc0495df",
+      "importance": 43.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "models",
+        "tools"
+      ],
+      "audience_score": null,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
       "title": "Microsoft Bosses Warn of Escalating AI Risks and Call for Urgent Laws - Sydney Times",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONzdZYlljWHNVMTlpSlo5RTNSVHVjNEpQTEZLdGI2ZUhoalRJWXlTc2RVZFF6NkZqTWtpZWJXNDJkQmVYRkFSdnBpeTJKVFQwazJMeEFjdVo4TUNKaDZBODVZR05wZjlDRjV0VHRqT1FrMmd4RUFBTmhLcE5ZQzRmSFZ0U096aUY2dkpiZWtxM05UQnNXQ3czd0QyQ1IyUWZtSC0xbWVZZWhxamFmMTZPUFRFTFVaQUhnNDJzTmpB?oc=5",
       "desc": "Microsoft Bosses Warn of Escalating AI Risks and Call for Urgent Laws Sydney Times",
@@ -1944,30 +2065,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796880799.514983,
+    "last_start_ts": 1796881277.6191907,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796880799.514983,
-    "last_success_ts": 1796880799.514983,
-    "last_candidates": 0,
-    "last_published": 1,
-    "queue_size": 15
+    "last_run_ts": 1796881277.6191907,
+    "last_success_ts": 1796881277.6191907,
+    "last_candidates": 29,
+    "last_published": 0,
+    "queue_size": 18
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796880807.1565616
+      "disabled_until": 1796884925.5723825,
+      "reason": "The read operation timed out",
+      "updated_at": 1796881325.5723858
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796845749.4604027
+      "disabled_until": 1796884928.7174046,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796881328.7174075
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796845749.4604027
+      "disabled_until": 1796967743.6384704,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1796881343.638472
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1975,19 +2096,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796845749.4604027
+      "disabled_until": 1796884942.6009774,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796881342.600979
     }
   },
   "stories": {
-    "ac088c3adf985f5c3136bde580fe7998c65cf4510df4e158ba3df1a0c50868ed": {
-      "time": 1796794596,
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "desc": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
-      "source": "The Verge AI",
-      "region": "WORLD"
-    },
     "47d993b6d45d5bad39fad2f01e37b767ce6a031c1c853c2763dbb9a902b74f35": {
       "time": 1796795324,
       "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow - BBC",
@@ -2348,84 +2462,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1796645394,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 34.41,
-      "candidates": 0,
-      "queue_before": 20,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 10.0,
-          "bonus_total": 30.0,
-          "max_score": 10.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 10.0,
-            "bonus": 30.0,
-            "reason": "Adjust token monitoring to cut costs.",
-            "title": "Лимиты Claude Code сгорают не на код. 186 прогонов: минус 37% расхода при том же качестве",
-            "final_score": 75.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 9,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796646108,
       "status": "OK",
@@ -21756,10 +21792,142 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1796881277,
+      "status": "OK",
+      "business_result": "PUBLISH_FAILED",
+      "business_reason": "all_attempted_items_failed",
+      "searched": true,
+      "duration_sec": 76.44,
+      "candidates": 29,
+      "queue_before": 14,
+      "queue_after": 18,
+      "published": 0,
+      "publish_attempts": 2,
+      "item_failures": 2,
+      "admission": {
+        "published_key": 4,
+        "known_recent": 6,
+        "already_queued": 12,
+        "story_queue": 0,
+        "story_history": 3,
+        "added": 4,
+        "candidate_count": 29,
+        "admission_rate": 13.79,
+        "dominant_block": "already_queued",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 6.5,
+          "bonus_total": 39.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Необходимость пересмотра стратегии закупок и инфраструктурных рисков из-за появления реальных альтернатив Nvidia.",
+            "title": "Broadcom AI Chip Revenue Jumps 245%, Offers Upbeat Outlook Despite Nvidia Turmoil - Seoul Economic Daily",
+            "final_score": 69.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 10,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 57,
+        "query_errors": 7,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 83,
+        "raw_items": 630,
+        "source_counts": {
+          "TechCrunch AI": 11,
+          "VentureBeat AI": -1,
+          "The Verge AI": 2,
+          "OpenAI News": 1,
+          "Google DeepMind": 0,
+          "Hugging Face": 1,
+          "Ars Technica": 11,
+          "Habr AI/News": 29,
+          "CNews": 14,
+          "Euronews": 14
+        },
+        "score_filtered": 574,
+        "quality_filtered": 21,
+        "story_dedup": 6,
+        "candidates": 29,
+        "candidate_rate": 0.053,
+        "score_buckets": {
+          "0–39": 525,
+          "40–49": 65,
+          "50–59": 39,
+          "60–69": 1,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 1,
+          "7": 2,
+          "8": 3,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 4,
+        "blocked": 12,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1796879112.3614774,
+  "last_search_ts": 1796881277.6191907,
   "last_publish_ts": 1796880799.514983,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
