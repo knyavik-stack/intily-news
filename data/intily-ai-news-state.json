@@ -1,6 +1,5 @@
 {
   "published": {
-    "5d342885e60e3fd5e0ff4cb8e002269713c4ac2954997e78926938e5a4a308e7": 1794301011,
     "601fec3e7dc24601c12173295928c968aafdb3d2e328c538e4ab9f88e84d684f": 1794304140,
     "6197f8013b23defc70cf5421a54fc66f0b29fd1cbb700fc477a302ed14dbccb8": 1794304863,
     "94f7841b0417ebcccb952e0ec09d0bf851544b47b6336df3d61e2c9ebda029c8": 1794305096,
@@ -2074,30 +2073,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796892836.3242211,
+    "last_start_ts": 1796893039.4501157,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796892836.3242211,
-    "last_success_ts": 1796892836.3242211,
+    "last_run_ts": 1796893039.4501157,
+    "last_success_ts": 1796893039.4501157,
     "last_candidates": 0,
     "last_published": 0,
     "queue_size": 19
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796896385.708083,
+      "disabled_until": 1796896627.7875276,
       "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796892785.708085
+      "updated_at": 1796893027.7875297
     },
     "GROQ": {
-      "disabled_until": 1796896388.8302243,
+      "disabled_until": 1796896630.9372401,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796892788.8302267
+      "updated_at": 1796893030.937242
     },
     "OPENAI": {
-      "disabled_until": 1796979236.174699,
+      "disabled_until": 1796979439.297433,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796892836.174701
+      "updated_at": 1796893039.297434
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2105,9 +2104,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796896435.1093981,
+      "disabled_until": 1796896638.6228871,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796892835.1093998
+      "updated_at": 1796893038.6228893
     }
   },
   "stories": {
@@ -2422,127 +2421,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796654999,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": true,
-      "duration_sec": 80.2,
-      "candidates": 37,
-      "queue_before": 19,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 7,
-        "known_recent": 6,
-        "already_queued": 7,
-        "story_queue": 1,
-        "story_history": 3,
-        "added": 13,
-        "candidate_count": 37,
-        "admission_rate": 35.14,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 2,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 60,
-        "query_errors": 4,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 182,
-        "raw_items": 1181,
-        "source_counts": {
-          "TechCrunch AI": 3,
-          "VentureBeat AI": -1,
-          "The Verge AI": 1,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 4,
-          "Habr AI/News": 40,
-          "CNews": 84,
-          "Euronews": 50
-        },
-        "score_filtered": 1097,
-        "quality_filtered": 42,
-        "story_dedup": 5,
-        "candidates": 37,
-        "candidate_rate": 0.037,
-        "score_buckets": {
-          "0–39": 1021,
-          "40–49": 117,
-          "50–59": 36,
-          "60–69": 4,
-          "70–79": 3,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 1,
-          "6": 3,
-          "7": 5,
-          "8": 6,
-          "9": 0,
-          "10": 1
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796655933,
       "status": "OK",
@@ -21901,6 +21779,78 @@
       "business_reason": "no_eligible_item",
       "searched": false,
       "duration_sec": 51.36,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 19,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 6,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
+    },
+    {
+      "ts": 1796893039,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 12.56,
       "candidates": 0,
       "queue_before": 19,
       "queue_after": 19,
