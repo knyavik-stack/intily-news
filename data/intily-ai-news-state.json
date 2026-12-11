@@ -1,6 +1,5 @@
 {
   "published": {
-    "9f6719bccff670ebf4b1048c52bef5c106386a57bc51c2e9097cee4bb948b2b4": 1794393415,
     "9120c7561c172055e4f8c53a4906fdd871e54651eea84de0d7923ecd8703e0bb": 1794394141,
     "ddd5d450fcf16bd808f0de1e6a433acb9667715cbc26155b2d30a305d78d08c0": 1794395819,
     "c14be1a105dc2d337d35e6084ce3c87211df6f190366aec90320b0c7f02b3c02": 1794396784,
@@ -1633,19 +1632,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 40.0,
+        "base_score": 39.5,
         "audience_score": 8.0,
         "audience_bonus": 24.0,
-        "final_score": 64.0
+        "final_score": 63.5
       },
-      "base_score": 40.0,
+      "base_score": 39.5,
       "audience_bonus": 24.0,
       "score_stage": "final",
-      "score": 64.0,
+      "score": 63.5,
       "key": "cb24381c50bd84ca58c77ca8a7e329bd0d5e05c5fa10dd19eb658f47757dc67f",
-      "importance": 64.0,
+      "importance": 63.5,
       "editorial_value": 50.0,
       "topics": [
         "chips"
@@ -1879,30 +1878,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796985202.3131785,
+    "last_start_ts": 1796985436.418716,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796985202.3131785,
-    "last_success_ts": 1796985202.3131785,
+    "last_run_ts": 1796985436.418716,
+    "last_success_ts": 1796985436.418716,
     "last_candidates": 0,
     "last_published": 0,
     "queue_size": 15
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796988790.758222,
+      "disabled_until": 1796989029.318495,
       "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796985190.758224
+      "updated_at": 1796985429.318497
     },
     "GROQ": {
-      "disabled_until": 1796988793.9188898,
+      "disabled_until": 1796989032.5317762,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796985193.9188914
+      "updated_at": 1796985432.5317786
     },
     "OPENAI": {
-      "disabled_until": 1797071602.1288538,
+      "disabled_until": 1797071836.2621253,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796985202.1288555
+      "updated_at": 1796985436.2621274
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1910,9 +1909,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796988801.1321084,
+      "disabled_until": 1796989035.4284546,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796985201.1321106
+      "updated_at": 1796985435.428457
     }
   },
   "stories": {
@@ -2087,138 +2086,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796747065,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": true,
-      "duration_sec": 114.25,
-      "candidates": 53,
-      "queue_before": 18,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 10,
-        "known_recent": 15,
-        "already_queued": 6,
-        "story_queue": 2,
-        "story_history": 0,
-        "added": 20,
-        "candidate_count": 53,
-        "admission_rate": 37.74,
-        "dominant_block": "known_recent",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 8.0,
-          "bonus_total": 24.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Прямое влияние на архитектуру безопасности: нужен срочный аудит MFA, внедрение passkeys и управление доступом ИИ-агентов — иначе риск полной компрометации инфраструктуры.",
-            "title": "Пароли, passkeys, дипфейки и ИИ-агенты: глобальное состояние аутентификации в 2026 году",
-            "final_score": 84.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 2,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 219,
-        "raw_items": 1517,
-        "source_counts": {
-          "TechCrunch AI": 7,
-          "VentureBeat AI": -1,
-          "The Verge AI": 3,
-          "OpenAI News": 1,
-          "Google DeepMind": -1,
-          "Hugging Face": 0,
-          "Ars Technica": 4,
-          "Habr AI/News": 40,
-          "CNews": 114,
-          "Euronews": 50
-        },
-        "score_filtered": 1395,
-        "quality_filtered": 56,
-        "story_dedup": 13,
-        "candidates": 53,
-        "candidate_rate": 0.0408,
-        "score_buckets": {
-          "0–39": 1313,
-          "40–49": 134,
-          "50–59": 67,
-          "60–69": 2,
-          "70–79": 1,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 1,
-          "4": 0,
-          "5": 0,
-          "6": 8,
-          "7": 5,
-          "8": 4,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GROQ",
-          "OPENROUTER",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": "OPENROUTER",
-        "failovers": 1,
-        "failures": 3,
-        "blocked": 7,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796747557,
       "status": "OK",
@@ -21337,6 +21204,78 @@
       "business_reason": "no_eligible_item",
       "searched": false,
       "duration_sec": 12.31,
+      "candidates": 0,
+      "queue_before": 15,
+      "queue_after": 15,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 5,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
+    },
+    {
+      "ts": 1796985436,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 7.88,
       "candidates": 0,
       "queue_before": 15,
       "queue_after": 15,
