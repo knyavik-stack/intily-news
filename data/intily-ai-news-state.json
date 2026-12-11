@@ -1,6 +1,5 @@
 {
   "published": {
-    "41afab0f28e46c8e145778bd2c91c2c61550475f24474be2339d62db91e829d7": 1794403721,
     "db480bc4330bd493647d1d4d4560998899b38ca112bda219247853c90aef154d": 1794404440,
     "97c7ae33dc13a9654a56d2da81c6bdf6873c23845a980d482f41e8e06ba8c9d8": 1794404683,
     "5a876260392e05147d34ca195c33c5211f27dca0e3bdb9c1a33d9ae14c59bf69": 1794404922,
@@ -1310,13 +1309,10 @@
     "a2a21aa9e1f4bb912059f4e998d67e0ca56216cd016c2abea6618b62a75e3230": 1796992395,
     "fa5c77a1e17d632667bd2d428d25e59ab7ebfb1df21ca21cc94166c1039e98f0": 1796993127,
     "de3baaef149b65fb11b9cdf75da7c73e2d3eabb42693c9570e2d22b4ea3e20f0": 1796993341,
-    "675e137c674c054ed4bb44d6ba3a4d7c0827441776cbafea8967ec0e24ab97b5": 1796995269
+    "675e137c674c054ed4bb44d6ba3a4d7c0827441776cbafea8967ec0e24ab97b5": 1796995269,
+    "ef8f5074bad85f35eea0df5c2127d0a7e78089b0651b8d65c470972f241c2c16": 1796996004
   },
   "known": {
-    "c4cfa5b85c74512c861f41ad1e6fffd527c9f7b71f01cf64d50fbd4401d29339": 1796990268.3272657,
-    "c550c29552aad4beed0f07852da04ebc8742c5187f24615eb5d5834e4c06d90c": 1796990268.3272657,
-    "23a06d031092e2521d22a2c82401a8f915bf9e6a2b922400964fedecd7689240": 1796990268.3272657,
-    "b10f3c93cef77126fb49e2c17aa6eb5c14d3bcc8becfb83abaf10466632cde17": 1796990268.3272657,
     "a2a21aa9e1f4bb912059f4e998d67e0ca56216cd016c2abea6618b62a75e3230": 1796992152.6861584,
     "de3baaef149b65fb11b9cdf75da7c73e2d3eabb42693c9570e2d22b4ea3e20f0": 1796992152.6861584,
     "53a1455940d9d2f37aecf85830271198e89d7687f0ca8319189dcd5cae0de548": 1796992152.6861584,
@@ -1337,45 +1333,6 @@
     "19ead685a658602910ba261ea4ff99aaa7cfd807d26f2af3ecdf2b1192ac614b": 1796995269.6154232
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте",
-      "link": "https://habr.com/ru/articles/1118924/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118924",
-      "desc": "Qwen4-35B-A3B вышла 4 декабря. A3B означает три миллиарда активных параметров на токен. Наш локальный агент на Qwen3.6-35B-A3B ищет по документам и отвечает по-русски. Хотел понять, пора ли менять модель. За ночь замерил скорость в двух движках на одной карте и проверил, откуда в ответах иероглифы. В llama.cpp при одном запросе за раз Qwen4 выдаёт 171 токен/с против 233 у Qwen3.6. Qwen4 в vLLM с официальными весами FP8 при 16 параллельных запросах выдаёт 1647 токенов/с, почти вдвое больше лучшего результата с GGUF. Иероглифы, похоже, идут от модели. При рекомендованной температуре t = 0,7 они встречались в 3–7% ответов. Запрет через logit_bias (настройку вероятности выбора токенов) убрал иероглифы (6 из 200 ответов → 0 из 200). Скорость почти та же. Качество агента я здесь не мерил. Стенд GGUF - формат файлов весов. Q5_K_M и Q8_0 - кванты (сжатые веса). MTP предсказывает несколько токенов за шаг. GPU RTX PRO 6000 Blackwell, 96 ГБ; драйвер 580.126.09, CUDA 13.0 llama.cpp ghcr.io/ggml-org/llama.cpp:server-cuda , build 13043 (6606b17dd) vLLM vllm/vllm-openai:qwen4 , 0.1.dev26393+gf247de72b Qwen4 GGUF: сторонний Q5_K_M и официальный Q8_0 (с MTP и без); vLLM: официальный FP8 Qwen3.6 Q5 GGUF, та же, что у нас в работе Карту делил с другим сервисом. vLLM получил 61% памяти, llama.cpp - общий контекст 163 840 токенов на 16 слотов. Кэш начал промптов (prefix cache) и рассуждения (thinking) выключил. По три повтора при c = 1, 4 и 16 одновременных запросах. Короткий промпт - 55 токенов на входе, ответ упирается в лимит 128 токенов. Длинный промпт - ~8 тыс. токенов на входе. Модель извлекает данные и выдаёт 29–35 токенов. 1. Скорость llama.cpp Короткий промпт, суммарная скорость в токенах/с. Модель c = 1 c = 4 c = 16 Qwen3.6 Q5 232,8 504,4 877,4 Qwen4 Q5_K_M 170,7 396,9 739,9 Qwen4 Q8_0 166,4 389,5 725,9 Qwen4 Q8_0 + MTP 186,2 390,0 645,3 Длинный промпт, TTFT p95 (95-й процентиль времени до первого токена), мс. Модель c = 1 c = 4 c = 16 Qwen3.6 Q5 575 1 974 8 154 Qwen4 Q5_K_M 757 2 634 10 247 Qwen4 Q8_0 755 2 629 10 207 Qwen4 Q8_0 + MTP 867 3 036 12 024 Qwen4 Q5_K_M генерирует на 16–27% медленнее Qwen3.6. На длинном промпте TTFT p95 выше на 25–33%. В задержку входит префилл (обработка входа перед генерацией). Подо Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796986802.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 14.0,
-        "event_concreteness": 13.5,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 52.0,
-        "audience_score": 7.0,
-        "audience_bonus": 21.0,
-        "final_score": 73.0
-      },
-      "base_score": 52.0,
-      "audience_bonus": 21.0,
-      "score_stage": "final",
-      "score": 73.0,
-      "key": "ef8f5074bad85f35eea0df5c2127d0a7e78089b0651b8d65c470972f241c2c16",
-      "importance": 73.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "chips",
-        "models"
-      ],
-      "audience_score": 7.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
     {
       "region": "RUSSIA",
       "title": "[Перевод] Пул-реквесты: что в них действительно полезно",
@@ -1712,41 +1669,6 @@
       "tier": "A"
     },
     {
-      "region": "RUSSIA",
-      "title": "VK разработала ИИ-хакера для поиска уязвимостей в своих продуктах - Kommersant",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84WWQ0WDZXYl9mWV82Z3JLWkplalZITERwTWpvNUh1Qm1ER0U2ZHktekhSclk1ODR1YzBtU3BsMEVQOFhPQUxiTHBDaFdSUQ?oc=5",
-      "desc": "VK разработала ИИ-хакера для поиска уязвимостей в своих продуктах Kommersant",
-      "source": "Kommersant",
-      "time": 1796985000.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 8.0,
-        "event_concreteness": 15.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 47.0,
-        "audience_score": 7.0,
-        "audience_bonus": 21.0,
-        "final_score": 68.0
-      },
-      "base_score": 47.0,
-      "audience_bonus": 21.0,
-      "score_stage": "final",
-      "score": 68.0,
-      "key": "f6e188b6f3d28aaa5a9cdf46e3a347c5c74672ee1b0cc3f88525d94f6506617e",
-      "importance": 68.0,
-      "editorial_value": 50.0,
-      "topics": [],
-      "audience_score": 7.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
       "region": "WORLD",
       "title": "Google launches Gemini Transcribe AI models with support for up to 93 languages - The Times of India",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLVNOcTdPeFVVTkY5Z1dwLUctUXBMSnhYaF9fYkZWZUVrY2NSbzlMNHhzb3dtNzZfMkFvS2NtdERoY1BES3hpVW1qNGJneS1iNlNfWEFKaUYydkVzS1BneVdDRnRyTVYyNVpXZnppS1U5WEdCNzdzWXFQd1RlMnVhWDVWV1NSVkk5d2V5MXFyQ05YTklaTmhwOG13Q2Job014aUJNb0x5QTIyY0ltUGNvakNHQ1hnQmt6SXRQQ2QxZE1xVjhQOV82TmN2akk1b2RibnZQd0ZDdVliUzBtbWo2bWxiNVp1Z0hGZFNkZjRCV2poNTZNd1dGNmZ30gH6AUFVX3lxTE8tU05xN094VVVORjlnV3AtRy1RcExKeFhoX19iRlZlRWtjY1JvOUw0eHNvd203Nl8yQW9LY210RGhjUERLeGlVbWo0Ymd5LWI2U19YQUppRjJ2RXNLUGd5V0NGdHJNVjI1WldmemlLVTlYR0I3N3NZcVB3VGUydWFYNVZXU1JWSTl3ZXkxcXJDTlhOSVpOaHA4bXdDYmhvTXhpQk1vTHlBMjJjSW1QY29qQ0dDWGdCa3pJdFBDZDFkTXFWOFA5XzZOY3ZqSTVvZGJudlB3RkN1WWJTMG1tajZtbGI1WnVnSEZkU2RmNEJXamg1Nk13V0Y2Znc?oc=5",
@@ -1784,6 +1706,41 @@
     },
     {
       "region": "RUSSIA",
+      "title": "VK разработала ИИ-хакера для поиска уязвимостей в своих продуктах - Kommersant",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84WWQ0WDZXYl9mWV82Z3JLWkplalZITERwTWpvNUh1Qm1ER0U2ZHktekhSclk1ODR1YzBtU3BsMEVQOFhPQUxiTHBDaFdSUQ?oc=5",
+      "desc": "VK разработала ИИ-хакера для поиска уязвимостей в своих продуктах Kommersant",
+      "source": "Kommersant",
+      "time": 1796985000.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 8.0,
+        "event_concreteness": 15.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 46.5,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 67.5
+      },
+      "base_score": 46.5,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 67.5,
+      "key": "f6e188b6f3d28aaa5a9cdf46e3a347c5c74672ee1b0cc3f88525d94f6506617e",
+      "importance": 67.5,
+      "editorial_value": 50.0,
+      "topics": [],
+      "audience_score": 7.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
       "title": "«Яндекс» обновил «Переводчик» и добавил изучение английского с «Алисой AI»",
       "link": "https://habr.com/ru/articles/1118766/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118766",
       "desc": "«Яндекс» представил обновлённую версию «Переводчика». Сервис стал точнее передавать смысл иностранных текстов, учитывать контекст и распознавать устойчивые выражения. Для этого компания разработала собственные компактные языковые модели, обученные с нуля. В «Переводчике» также появился чат с «Алисой AI» — например, в нём можно глубже изучить английский язык или попросить нейросеть написать на нём деловое письмо с учётом профессиональной лексики, рассказали Хабру в пресс‑службе компании. Читать далее",
@@ -1814,6 +1771,78 @@
       "editorial_value": 50.0,
       "topics": [],
       "audience_score": 5.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "«Колди» внедрила ИИ-агентов для контроля строительства и прогнозирования сроков",
+      "link": "https://www.cnews.ru/news/line/2026-12-11_koldi_vnedrila_ii-agentov",
+      "desc": "В рамках стратегичесткого партнерства со Сбербанком девелопер «Колди» интегрировал ИИ-агентов в управление...",
+      "source": "CNews",
+      "time": 1796976360.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 7.0,
+        "event_concreteness": 15.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 5.0,
+        "evidence": 1.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 44.0,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 65.0
+      },
+      "base_score": 44.0,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 65.0,
+      "key": "297f8650dc14f0c4593ae0d0bb3b1ab2c25fb9e5cef02b2a20525c05a7c582ea",
+      "importance": 65.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents"
+      ],
+      "audience_score": 7.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "VK сообщила об апробации самообучающейся ИИ-системы для постоянного поиска уязвимостей ПО - The World Inform",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPel9PRm8tSGN6LTRGLVZuajNhRlJXSDFCcEUyVzItVlRfbEpJaUtWd1lkbTZUYmdMVllaUzlUWWtjVmFlRFdOS2puTXk0U1BaYzYtbjgzT2c5NndtS2RfUGdmbHpyb3hWbVpZS2hBRnNJNFJ3YU13YXIzNTI2YjRIQ3VWT3ZIR0M3ZXVaMHF0UkFNaFFCdkNBZVNtWEJNM1ZkYlJFS3AzSllGQmZhNVpOd0FtV01WTGFoT1Ywdl9EV20ybkF1b0JpRmNJRUtxNU1pdUpZ?oc=5",
+      "desc": "VK сообщила об апробации самообучающейся ИИ-системы для постоянного поиска уязвимостей ПО The World Inform",
+      "source": "The World Inform",
+      "time": 1796994367.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 8.0,
+        "event_concreteness": 15.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 43.0,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 64.0
+      },
+      "base_score": 43.0,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 64.0,
+      "key": "0d1e3137878a2a5abdac22373ac24be6afbd6c5674cdfe9fcc5e1afa51e158d0",
+      "importance": 64.0,
+      "editorial_value": 50.0,
+      "topics": [],
+      "audience_score": 7.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
     },
@@ -1927,78 +1956,6 @@
     },
     {
       "region": "RUSSIA",
-      "title": "«Колди» внедрила ИИ-агентов для контроля строительства и прогнозирования сроков",
-      "link": "https://www.cnews.ru/news/line/2026-12-11_koldi_vnedrila_ii-agentov",
-      "desc": "В рамках стратегичесткого партнерства со Сбербанком девелопер «Колди» интегрировал ИИ-агентов в управление...",
-      "source": "CNews",
-      "time": 1796976360.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 3.0,
-        "impact": 7.0,
-        "event_concreteness": 15.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 5.0,
-        "evidence": 1.0,
-        "freshness": 1.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 44.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 44.0
-      },
-      "base_score": 44.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 44.0,
-      "key": "297f8650dc14f0c4593ae0d0bb3b1ab2c25fb9e5cef02b2a20525c05a7c582ea",
-      "importance": 44.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "VK сообщила об апробации самообучающейся ИИ-системы для постоянного поиска уязвимостей ПО - The World Inform",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPel9PRm8tSGN6LTRGLVZuajNhRlJXSDFCcEUyVzItVlRfbEpJaUtWd1lkbTZUYmdMVllaUzlUWWtjVmFlRFdOS2puTXk0U1BaYzYtbjgzT2c5NndtS2RfUGdmbHpyb3hWbVpZS2hBRnNJNFJ3YU13YXIzNTI2YjRIQ3VWT3ZIR0M3ZXVaMHF0UkFNaFFCdkNBZVNtWEJNM1ZkYlJFS3AzSllGQmZhNVpOd0FtV01WTGFoT1Ywdl9EV20ybkF1b0JpRmNJRUtxNU1pdUpZ?oc=5",
-      "desc": "VK сообщила об апробации самообучающейся ИИ-системы для постоянного поиска уязвимостей ПО The World Inform",
-      "source": "The World Inform",
-      "time": 1796994367.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 3.0,
-        "impact": 8.0,
-        "event_concreteness": 15.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 43.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 43.0
-      },
-      "base_score": 43.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 43.0,
-      "key": "0d1e3137878a2a5abdac22373ac24be6afbd6c5674cdfe9fcc5e1afa51e158d0",
-      "importance": 43.0,
-      "editorial_value": 49.0,
-      "topics": [],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
       "title": "3Logic Group представила ИИ-серверы Crusader на Intel Xeon 6 в формате 2U",
       "link": "https://www.cnews.ru/news/line/2026-12-11_3logic_group_predstavila_ii-servery",
       "desc": "Компания 3Logic Group, дистрибьютор комплектующих и ИТ-решений, объявила о расширении линейки серверов собственного...",
@@ -2013,19 +1970,19 @@
         "novelty": 0.0,
         "source_quality": 5.0,
         "evidence": 1.0,
-        "freshness": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 40.5,
+        "base_score": 40.0,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 40.5
+        "final_score": 40.0
       },
-      "base_score": 40.5,
+      "base_score": 40.0,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 40.5,
+      "score": 40.0,
       "key": "19ead685a658602910ba261ea4ff99aaa7cfd807d26f2af3ecdf2b1192ac614b",
-      "importance": 40.5,
+      "importance": 40.0,
       "editorial_value": 50.0,
       "topics": [],
       "audience_score": null,
@@ -2034,30 +1991,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796995542.3886716,
+    "last_start_ts": 1796996004.6443887,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796995542.3886716,
-    "last_success_ts": 1796995542.3886716,
+    "last_run_ts": 1796996004.6443887,
+    "last_success_ts": 1796996004.6443887,
     "last_candidates": 0,
-    "last_published": 0,
-    "queue_size": 19
+    "last_published": 1,
+    "queue_size": 18
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796999134.8535106,
-      "reason": "The read operation timed out",
-      "updated_at": 1796995534.853513
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796996012.201579
     },
     "GROQ": {
-      "disabled_until": 1796999138.0994735,
-      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796995538.0994754
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796995985.0792732
     },
     "OPENAI": {
-      "disabled_until": 1797081942.2258098,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796995542.2258117
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796995985.0792732
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2065,9 +2022,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796999141.2052407,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796995541.2052429
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1796995985.0792732
     }
   },
   "stories": {
@@ -2245,11 +2202,17 @@
       "desc": "Привет, Хабр! Меня зовут Андрей Калинин, я директор по искусственному интеллекту ГК InfoWatch. В последние пару недель вы могли замечать новости про возможное наступление цифрового коллапса из-за того, что ИИ добрались и до шифрования, на котором держится очень и очень многое в современной сети. Одни эксперты прогнозируют к февралю–марту 2027 очередной цифровой апокалипсис, другие настроены более оптимистично. В целом, с оценкой роста угрозы можно согласиться, но вот конкретную цифру эффективности эксплуатации уязвимостей сложно комментировать без методики расчёта. Само по себе отсутствие защиты от неизвестной уязвимости — не новая проблема: zero-day существовали задолго до массового распространения искусственного интеллекта. Принципиальное изменение заключается в другом: ИИ ускоряет поиск уязвимостей, разработку и адаптацию эксплойтов под конкретную инфраструктуру, подготовку атак, одновременно снижая порог входа для злоумышленников. Операции, которые раньше требовали значительных ресурсов и высокой квалификации, теперь стало проще автоматизировать и масштабировать. При этом риски связаны не только с самими атаками, но и с ускорением работ по обеспечению защиты. Поскольку ИИ приводит к резкому росту числа обнаруживаемых уязвимостей, организации вынуждены быстрее выпускать и устанавливать большое количество исправлений. А процессы тестирования и безопасного внедрения не всегда успевают за этой скоростью. Здесь показательна серия технологических сбоев в США в ноябре этого года: официальные представители связывали инциденты с установкой исправлений и модернизацией систем, а со скоординированной кибератакой. По сообщениям в СМИ, на закрытых брифингах в Конгрессе США также обсуждалось, что отчасти эта гонка была вызвана уязвимостями, обнаруженными с помощью ИИ. У отдельных инцидентов были разные технические причины, но общий вывод очевиден: ошибка или недостаточно проверенное изменение способны сами стать источником масштабного сбоя. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "ef8f5074bad85f35eea0df5c2127d0a7e78089b0651b8d65c470972f241c2c16": {
+      "time": 1796996004,
+      "title": "Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте",
+      "desc": "Qwen4-35B-A3B вышла 4 декабря. A3B означает три миллиарда активных параметров на токен. Наш локальный агент на Qwen3.6-35B-A3B ищет по документам и отвечает по-русски. Хотел понять, пора ли менять модель. За ночь замерил скорость в двух движках на одной карте и проверил, откуда в ответах иероглифы. В llama.cpp при одном запросе за раз Qwen4 выдаёт 171 токен/с против 233 у Qwen3.6. Qwen4 в vLLM с официальными весами FP8 при 16 параллельных запросах выдаёт 1647 токенов/с, почти вдвое больше лучшего результата с GGUF. Иероглифы, похоже, идут от модели. При рекомендованной температуре t = 0,7 они встречались в 3–7% ответов. Запрет через logit_bias (настройку вероятности выбора токенов) убрал иероглифы (6 из 200 ответов → 0 из 200). Скорость почти та же. Качество агента я здесь не мерил. Стенд GGUF - формат файлов весов. Q5_K_M и Q8_0 - кванты (сжатые веса). MTP предсказывает несколько токенов за шаг. GPU RTX PRO 6000 Blackwell, 96 ГБ; драйвер 580.126.09, CUDA 13.0 llama.cpp ghcr.io/ggml-org/llama.cpp:server-cuda , build 13043 (6606b17dd) vLLM vllm/vllm-openai:qwen4 , 0.1.dev26393+gf247de72b Qwen4 GGUF: сторонний Q5_K_M и официальный Q8_0 (с MTP и без); vLLM: официальный FP8 Qwen3.6 Q5 GGUF, та же, что у нас в работе Карту делил с другим сервисом. vLLM получил 61% памяти, llama.cpp - общий контекст 163 840 токенов на 16 слотов. Кэш начал промптов (prefix cache) и рассуждения (thinking) выключил. По три повтора при c = 1, 4 и 16 одновременных запросах. Короткий промпт - 55 токенов на входе, ответ упирается в лимит 128 токенов. Длинный промпт - ~8 тыс. токенов на входе. Модель извлекает данные и выдаёт 29–35 токенов. 1. Скорость llama.cpp Короткий промпт, суммарная скорость в токенах/с. Модель c = 1 c = 4 c = 16 Qwen3.6 Q5 232,8 504,4 877,4 Qwen4 Q5_K_M 170,7 396,9 739,9 Qwen4 Q8_0 166,4 389,5 725,9 Qwen4 Q8_0 + MTP 186,2 390,0 645,3 Длинный промпт, TTFT p95 (95-й процентиль времени до первого токена), мс. Модель c = 1 c = 4 c = 16 Qwen3.6 Q5 575 1 974 8 154 Qwen4 Q5_K_M 757 2 634 10 247 Qwen4 Q8_0 755 2 629 10 207 Qwen4 Q8_0 + MTP 867 3 036 12 024 Qwen4 Q5_K_M генерирует на 16–27% медленнее Qwen3.6. На длинном промпте TTFT p95 выше на 25–33%. В задержку входит префилл (обработка входа перед генерацией). Подо Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "WORLD",
-    "WORLD",
     "RUSSIA",
     "RUSSIA",
     "WORLD",
@@ -2267,99 +2230,10 @@
     "RUSSIA",
     "WORLD",
     "WORLD",
+    "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796759790,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 6.39,
-      "candidates": 0,
-      "queue_before": 14,
-      "queue_after": 13,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://iphoneislam.com/en/2026/12/apple-considers-app-store-for-ai-agents/174966",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 7.0,
-          "bonus_total": 21.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Необходимость пересмотра стратегии дистрибуции ИИ-продуктов под требования экосистемы Apple.",
-            "title": "Apple is considering launching an AI agent store to protect its billions. - آي-فون إسلام",
-            "final_score": 69.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796792668,
       "status": "OK",
@@ -21471,11 +21345,101 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1796996004,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 31.33,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 18,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/articles/1118924/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118924",
+            "image_url": "https://habrastorage.org/extt/8f/b9/29/8fb929dbd0c2f9884fa75553b143b722.jpeg",
+            "width": 1344,
+            "height": 756,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 7.0,
+          "bonus_total": 63.0,
+          "max_score": 7.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Позволяет оптимизировать выбор движка и избежать багов с иероглифами при внедрении новой модели в локальный стек.",
+            "title": "Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте",
+            "final_score": 73.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1796995269.6154232,
-  "last_publish_ts": 1796995269.6154232,
+  "last_publish_ts": 1796996004.6443887,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
