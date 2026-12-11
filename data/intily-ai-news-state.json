@@ -1320,6 +1320,45 @@
   },
   "queue": [
     {
+      "region": "RUSSIA",
+      "title": "Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте",
+      "link": "https://habr.com/ru/articles/1118924/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118924",
+      "desc": "Qwen4-35B-A3B вышла 4 декабря. A3B означает три миллиарда активных параметров на токен. Наш локальный агент на Qwen3.6-35B-A3B ищет по документам и отвечает по-русски. Хотел понять, пора ли менять модель. За ночь замерил скорость в двух движках на одной карте и проверил, откуда в ответах иероглифы. В llama.cpp при одном запросе за раз Qwen4 выдаёт 171 токен/с против 233 у Qwen3.6. Qwen4 в vLLM с официальными весами FP8 при 16 параллельных запросах выдаёт 1647 токенов/с, почти вдвое больше лучшего результата с GGUF. Иероглифы, похоже, идут от модели. При рекомендованной температуре t = 0,7 они встречались в 3–7% ответов. Запрет через logit_bias (настройку вероятности выбора токенов) убрал иероглифы (6 из 200 ответов → 0 из 200). Скорость почти та же. Качество агента я здесь не мерил. Стенд GGUF - формат файлов весов. Q5_K_M и Q8_0 - кванты (сжатые веса). MTP предсказывает несколько токенов за шаг. GPU RTX PRO 6000 Blackwell, 96 ГБ; драйвер 580.126.09, CUDA 13.0 llama.cpp ghcr.io/ggml-org/llama.cpp:server-cuda , build 13043 (6606b17dd) vLLM vllm/vllm-openai:qwen4 , 0.1.dev26393+gf247de72b Qwen4 GGUF: сторонний Q5_K_M и официальный Q8_0 (с MTP и без); vLLM: официальный FP8 Qwen3.6 Q5 GGUF, та же, что у нас в работе Карту делил с другим сервисом. vLLM получил 61% памяти, llama.cpp - общий контекст 163 840 токенов на 16 слотов. Кэш начал промптов (prefix cache) и рассуждения (thinking) выключил. По три повтора при c = 1, 4 и 16 одновременных запросах. Короткий промпт - 55 токенов на входе, ответ упирается в лимит 128 токенов. Длинный промпт - ~8 тыс. токенов на входе. Модель извлекает данные и выдаёт 29–35 токенов. 1. Скорость llama.cpp Короткий промпт, суммарная скорость в токенах/с. Модель c = 1 c = 4 c = 16 Qwen3.6 Q5 232,8 504,4 877,4 Qwen4 Q5_K_M 170,7 396,9 739,9 Qwen4 Q8_0 166,4 389,5 725,9 Qwen4 Q8_0 + MTP 186,2 390,0 645,3 Длинный промпт, TTFT p95 (95-й процентиль времени до первого токена), мс. Модель c = 1 c = 4 c = 16 Qwen3.6 Q5 575 1 974 8 154 Qwen4 Q5_K_M 757 2 634 10 247 Qwen4 Q8_0 755 2 629 10 207 Qwen4 Q8_0 + MTP 867 3 036 12 024 Qwen4 Q5_K_M генерирует на 16–27% медленнее Qwen3.6. На длинном промпте TTFT p95 выше на 25–33%. В задержку входит префилл (обработка входа перед генерацией). Подо Читать далее",
+      "source": "Habr AI/News",
+      "time": 1796986802.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 14.0,
+        "event_concreteness": 13.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 52.5,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 73.5
+      },
+      "base_score": 52.5,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 73.5,
+      "key": "ef8f5074bad85f35eea0df5c2127d0a7e78089b0651b8d65c470972f241c2c16",
+      "importance": 73.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents",
+        "chips",
+        "models"
+      ],
+      "audience_score": 7.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
       "region": "WORLD",
       "title": "Nvidia chief pledges new safeguards to prevent AI chips reaching China",
       "link": "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china",
@@ -1523,19 +1562,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 1.5,
+        "freshness": 1.0,
         "low_signal_penalty": 0.0,
-        "base_score": 53.0,
+        "base_score": 52.5,
         "audience_score": 5.0,
         "audience_bonus": 15.0,
-        "final_score": 68.0
+        "final_score": 67.5
       },
-      "base_score": 53.0,
+      "base_score": 52.5,
       "audience_bonus": 15.0,
       "score_stage": "final",
-      "score": 68.0,
+      "score": 67.5,
       "key": "464d307b455436a16f26d0acd61e73e72def8a94c170451bb341bf2ea65a8121",
-      "importance": 68.0,
+      "importance": 67.5,
       "editorial_value": 50.0,
       "topics": [],
       "audience_score": 5.0,
@@ -1648,45 +1687,6 @@
         "chips"
       ],
       "audience_score": 3.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте",
-      "link": "https://habr.com/ru/articles/1118924/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118924",
-      "desc": "Qwen4-35B-A3B вышла 4 декабря. A3B означает три миллиарда активных параметров на токен. Наш локальный агент на Qwen3.6-35B-A3B ищет по документам и отвечает по-русски. Хотел понять, пора ли менять модель. За ночь замерил скорость в двух движках на одной карте и проверил, откуда в ответах иероглифы. В llama.cpp при одном запросе за раз Qwen4 выдаёт 171 токен/с против 233 у Qwen3.6. Qwen4 в vLLM с официальными весами FP8 при 16 параллельных запросах выдаёт 1647 токенов/с, почти вдвое больше лучшего результата с GGUF. Иероглифы, похоже, идут от модели. При рекомендованной температуре t = 0,7 они встречались в 3–7% ответов. Запрет через logit_bias (настройку вероятности выбора токенов) убрал иероглифы (6 из 200 ответов → 0 из 200). Скорость почти та же. Качество агента я здесь не мерил. Стенд GGUF - формат файлов весов. Q5_K_M и Q8_0 - кванты (сжатые веса). MTP предсказывает несколько токенов за шаг. GPU RTX PRO 6000 Blackwell, 96 ГБ; драйвер 580.126.09, CUDA 13.0 llama.cpp ghcr.io/ggml-org/llama.cpp:server-cuda , build 13043 (6606b17dd) vLLM vllm/vllm-openai:qwen4 , 0.1.dev26393+gf247de72b Qwen4 GGUF: сторонний Q5_K_M и официальный Q8_0 (с MTP и без); vLLM: официальный FP8 Qwen3.6 Q5 GGUF, та же, что у нас в работе Карту делил с другим сервисом. vLLM получил 61% памяти, llama.cpp - общий контекст 163 840 токенов на 16 слотов. Кэш начал промптов (prefix cache) и рассуждения (thinking) выключил. По три повтора при c = 1, 4 и 16 одновременных запросах. Короткий промпт - 55 токенов на входе, ответ упирается в лимит 128 токенов. Длинный промпт - ~8 тыс. токенов на входе. Модель извлекает данные и выдаёт 29–35 токенов. 1. Скорость llama.cpp Короткий промпт, суммарная скорость в токенах/с. Модель c = 1 c = 4 c = 16 Qwen3.6 Q5 232,8 504,4 877,4 Qwen4 Q5_K_M 170,7 396,9 739,9 Qwen4 Q8_0 166,4 389,5 725,9 Qwen4 Q8_0 + MTP 186,2 390,0 645,3 Длинный промпт, TTFT p95 (95-й процентиль времени до первого токена), мс. Модель c = 1 c = 4 c = 16 Qwen3.6 Q5 575 1 974 8 154 Qwen4 Q5_K_M 757 2 634 10 247 Qwen4 Q8_0 755 2 629 10 207 Qwen4 Q8_0 + MTP 867 3 036 12 024 Qwen4 Q5_K_M генерирует на 16–27% медленнее Qwen3.6. На длинном промпте TTFT p95 выше на 25–33%. В задержку входит префилл (обработка входа перед генерацией). Подо Читать далее",
-      "source": "Habr AI/News",
-      "time": 1796986802.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 14.0,
-        "event_concreteness": 13.5,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 52.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 52.5
-      },
-      "base_score": 52.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 52.5,
-      "key": "ef8f5074bad85f35eea0df5c2127d0a7e78089b0651b8d65c470972f241c2c16",
-      "importance": 52.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "chips",
-        "models"
-      ],
-      "audience_score": null,
       "tier": "A",
       "russia_weight_bonus": 0.0
     },
@@ -1877,30 +1877,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796988084.1964207,
+    "last_start_ts": 1796988601.888758,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796988084.1964207,
-    "last_success_ts": 1796988084.1964207,
-    "last_candidates": 16,
+    "last_run_ts": 1796988601.888758,
+    "last_success_ts": 1796988601.888758,
+    "last_candidates": 0,
     "last_published": 0,
     "queue_size": 15
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796991670.8703094,
+      "disabled_until": 1796992150.068688,
       "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796988070.8703113
+      "updated_at": 1796988550.0686908
     },
     "GROQ": {
-      "disabled_until": 1796991674.7009206,
+      "disabled_until": 1796992152.9936876,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796988074.7009223
+      "updated_at": 1796988552.9936898
     },
     "OPENAI": {
-      "disabled_until": 1797074484.079443,
+      "disabled_until": 1797075001.7205606,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796988084.079445
+      "updated_at": 1796988601.720563
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1908,9 +1908,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796991683.0317514,
+      "disabled_until": 1796992200.9761393,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796988083.0317533
+      "updated_at": 1796988600.976141
     }
   },
   "stories": {
@@ -2085,132 +2085,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796751148,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": true,
-      "duration_sec": 61.59,
-      "candidates": 60,
-      "queue_before": 17,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 10,
-        "known_recent": 23,
-        "already_queued": 5,
-        "story_queue": 2,
-        "story_history": 0,
-        "added": 20,
-        "candidate_count": 60,
-        "admission_rate": 33.33,
-        "dominant_block": "known_recent",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 219,
-        "raw_items": 1568,
-        "source_counts": {
-          "TechCrunch AI": 9,
-          "VentureBeat AI": -1,
-          "The Verge AI": 4,
-          "OpenAI News": 0,
-          "Google DeepMind": 1,
-          "Hugging Face": 0,
-          "Ars Technica": 7,
-          "Habr AI/News": 40,
-          "CNews": 108,
-          "Euronews": 50
-        },
-        "score_filtered": 1431,
-        "quality_filtered": 62,
-        "story_dedup": 15,
-        "candidates": 60,
-        "candidate_rate": 0.0445,
-        "score_buckets": {
-          "0–39": 1344,
-          "40–49": 144,
-          "50–59": 77,
-          "60–69": 3,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 1,
-          "4": 0,
-          "5": 0,
-          "6": 7,
-          "7": 5,
-          "8": 4,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GROQ",
-          "OPENROUTER",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": "OPENROUTER",
-        "failovers": 1,
-        "failures": 3,
-        "blocked": 3,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796752129,
       "status": "OK",
@@ -21340,6 +21214,84 @@
         },
         "audience_stage": "post_editorial"
       },
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
+    },
+    {
+      "ts": 1796988601,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 54.19,
+      "candidates": 0,
+      "queue_before": 15,
+      "queue_after": 15,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 7.0,
+          "bonus_total": 21.0,
+          "max_score": 7.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Бенчмарк показывает регресс скорости в llama.cpp и проблему с иероглифами, важно для принятия решения о миграции продакшн-агента на Qwen4.",
+            "title": "Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте",
+            "final_score": 73.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 5,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
       "provider": {
         "attempts": [],
         "used": null,
