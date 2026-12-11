@@ -1,7 +1,5 @@
 {
   "published": {
-    "9390a2af3f1a67f3e7b9eeb57584444b4aaf2fb088a1d5cb74b24787ccf3854c": 1794387657,
-    "893fff402ab21ea252cc16bc73b823fa8e3be3f1cc41309037b057b34a5e1a64": 1794387898,
     "7887a98041ba45f92be177de283093ddb8cc6f2c760d293b8bb7005cfdaf142d": 1794388142,
     "443fc6e3f2166a36625aa0634aa310c5c005abca02ae4b51a4c3afc0793255c4": 1794389097,
     "b1755bb8ee863e256abad31b2f66144cc1ad9ce196433b88f611f522c2dac8d8": 1794389337,
@@ -1715,19 +1713,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 41.0,
+        "base_score": 40.5,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 41.0
+        "final_score": 40.5
       },
-      "base_score": 41.0,
+      "base_score": 40.5,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 41.0,
+      "score": 40.5,
       "key": "34e7edef23de27a91472e28fbf3cf1e926951fd72ed504051af32bea380c70df",
-      "importance": 41.0,
+      "importance": 40.5,
       "editorial_value": 50.0,
       "topics": [
         "security_regulation"
@@ -1776,13 +1774,13 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796979484.4831188,
+    "last_start_ts": 1796979929.0174565,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796979484.4831188,
-    "last_success_ts": 1796979484.4831188,
-    "last_candidates": 20,
-    "last_published": 1,
+    "last_run_ts": 1796979929.0174565,
+    "last_success_ts": 1796979929.0174565,
+    "last_candidates": 0,
+    "last_published": 0,
     "queue_size": 12
   },
   "providers": {
@@ -1797,9 +1795,9 @@
       "updated_at": 1796979465.6380112
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796979428.4653983
+      "disabled_until": 1797066328.944339,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1796979928.944341
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1807,19 +1805,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1796979484.3861907
+      "disabled_until": 1796983527.765684,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1796979927.7656865
     }
   },
   "stories": {
-    "370e54da8e9818f23b1e7a46f0311a63ba7eeccf1f58ce90a76799a9dfd4828d": {
-      "time": 1796893267,
-      "title": "Anthropic: атака на эллиптические кривые, разработанная ИИ, может обойтись в миллиарды - Cryptopolitan",
-      "desc": "Anthropic: атака на эллиптические кривые, разработанная ИИ, может обойтись в миллиарды Cryptopolitan",
-      "source": "Cryptopolitan",
-      "region": "RUSSIA"
-    },
     "8793de66f3597c0c4a228174a30906610291a31502e41659c73cdf58fc0f0311": {
       "time": 1796894041,
       "title": "От теории пучков к рекомендательным системам: экспериментируем с LightGCN",
@@ -1984,132 +1975,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796738181,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": true,
-      "duration_sec": 52.86,
-      "candidates": 42,
-      "queue_before": 19,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 8,
-        "known_recent": 17,
-        "already_queued": 10,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 7,
-        "candidate_count": 42,
-        "admission_rate": 16.67,
-        "dominant_block": "known_recent",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 62,
-        "query_errors": 2,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 200,
-        "raw_items": 1236,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 1,
-          "OpenAI News": 1,
-          "Google DeepMind": -1,
-          "Hugging Face": 0,
-          "Ars Technica": 1,
-          "Habr AI/News": 40,
-          "CNews": 106,
-          "Euronews": 50
-        },
-        "score_filtered": 1144,
-        "quality_filtered": 39,
-        "story_dedup": 11,
-        "candidates": 42,
-        "candidate_rate": 0.0405,
-        "score_buckets": {
-          "0–39": 1090,
-          "40–49": 91,
-          "50–59": 51,
-          "60–69": 4,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 1,
-          "4": 1,
-          "5": 1,
-          "6": 6,
-          "7": 6,
-          "8": 4,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GROQ",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": null,
-        "failovers": 0,
-        "failures": 4,
-        "blocked": 4,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796738957,
       "status": "OK",
@@ -21437,6 +21302,78 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1796979929,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 24.03,
+      "candidates": 0,
+      "queue_before": 12,
+      "queue_after": 12,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 6,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
