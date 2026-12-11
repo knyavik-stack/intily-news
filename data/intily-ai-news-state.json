@@ -1310,7 +1310,8 @@
     "6711057ed9c16493ad8f3105830e2736ff1a1eb0c4a535b015d16ba2077f3e68": 1796999835,
     "50bb11478479d12761f724d1b4fee27887d009966df3f5db817bf63776cd0c86": 1797001028,
     "244a4cad5f5934b05a6c2bb446e1c694febcb0edf8b20bcd265b7bf0766fc836": 1797001502,
-    "8e39ac12dcac0b9bf650029f6edd4f2e86b847a0e141a31408a41d0009435bc0": 1797003946
+    "8e39ac12dcac0b9bf650029f6edd4f2e86b847a0e141a31408a41d0009435bc0": 1797003946,
+    "869959be2dda689b8e708bc3a01bfe9e4064888ea9b2abe75d6d051e75ab0ae0": 1797005590
   },
   "known": {
     "8e39ac12dcac0b9bf650029f6edd4f2e86b847a0e141a31408a41d0009435bc0": 1797001502.0728617,
@@ -1371,7 +1372,11 @@
       ],
       "audience_score": 9.0,
       "tier": "A",
-      "russia_weight_bonus": 0.0
+      "russia_weight_bonus": 0.0,
+      "last_failed_at": 1797005590,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1797005890
     },
     {
       "region": "RUSSIA",
@@ -1896,19 +1901,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 43.5,
+        "base_score": 43.0,
         "audience_score": 6.0,
         "audience_bonus": 18.0,
-        "final_score": 61.5
+        "final_score": 61.0
       },
-      "base_score": 43.5,
+      "base_score": 43.0,
       "audience_bonus": 18.0,
       "score_stage": "final",
-      "score": 61.5,
+      "score": 61.0,
       "key": "c5777f1a8f2931978990ee401413a4165858bb85e537e5684fb47a9b3f152127",
-      "importance": 61.5,
+      "importance": 61.0,
       "editorial_value": 50.0,
       "topics": [],
       "audience_score": 6.0,
@@ -1986,71 +1991,33 @@
       "audience_score": 5.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Как перестать тратить ресурсы на несостоятельный ИИ-пилот: 12 признаков для вызова «панели управления» ходом событий",
-      "link": "https://habr.com/ru/companies/cloud_ru/articles/1117906/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117906",
-      "desc": "На демо ИИ-агент успешно решает задачи, но на этапе пилота результаты оказываются скромнее ожидаемых: возникают сбои, сотрудники тратят время на проверки и исправления, растут расходы на инфраструктуру. Вместо обещанной экономии компания получает дополнительные затраты. Команда каждый раз пытается спасти пилот: пробует новые модели, дорабатывает инструменты — и все время кажется, что до успеха остался один шаг. Чтобы понять, когда пришла пора остановиться, еще до начала испытаний стоит сформулировать для проекта kill criteria — признаки, при которых нужно задуматься о дальнейшем ходе событий. Собрала эти признаки и варианты действий при их обнаружении в этой статье. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1797001994.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 9.0,
-        "event_concreteness": 10.5,
-        "practical_value": 6.5,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 51.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 51.0
-      },
-      "base_score": 51.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 51.0,
-      "key": "869959be2dda689b8e708bc3a01bfe9e4064888ea9b2abe75d6d051e75ab0ae0",
-      "importance": 51.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "tools"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
     }
   ],
   "health": {
-    "last_start_ts": 1797005382.7290034,
+    "last_start_ts": 1797005590.8734035,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797005382.7290034,
-    "last_success_ts": 1797005382.7290034,
+    "last_run_ts": 1797005590.8734035,
+    "last_success_ts": 1797005590.8734035,
     "last_candidates": 0,
-    "last_published": 0,
-    "queue_size": 19
+    "last_published": 1,
+    "queue_size": 18
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1797008976.6683404,
+      "disabled_until": 1797009213.8843265,
       "reason": "The read operation timed out",
-      "updated_at": 1797005376.6683433
+      "updated_at": 1797005613.8843286
     },
     "GROQ": {
-      "disabled_until": 1797008979.8233538,
+      "disabled_until": 1797009215.9218314,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1797005379.8233557
+      "updated_at": 1797005615.9218328
     },
     "OPENAI": {
-      "disabled_until": 1797091782.6070051,
+      "disabled_until": 1797092024.3224194,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1797005382.607007
+      "updated_at": 1797005624.3224206
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2058,9 +2025,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1797008981.6093607,
+      "disabled_until": 1797009223.8369992,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1797005381.6093624
+      "updated_at": 1797005623.8370013
     }
   },
   "stories": {
@@ -2301,12 +2268,18 @@
       "desc": "Lawmakers say Jensen Huang should not be Nvidia CEO after another closed-door hearing — House Permanent Select Committee on Intelligence reps ‘saddened’ and ‘concerned’ by answers to questions on national security, Alice Huang Tom's Hardware",
       "source": "Tom's Hardware",
       "region": "WORLD"
+    },
+    "869959be2dda689b8e708bc3a01bfe9e4064888ea9b2abe75d6d051e75ab0ae0": {
+      "time": 1797005590,
+      "title": "Как перестать тратить ресурсы на несостоятельный ИИ-пилот: 12 признаков для вызова «панели управления» ходом событий",
+      "desc": "На демо ИИ-агент успешно решает задачи, но на этапе пилота результаты оказываются скромнее ожидаемых: возникают сбои, сотрудники тратят время на проверки и исправления, растут расходы на инфраструктуру. Вместо обещанной экономии компания получает дополнительные затраты. Команда каждый раз пытается спасти пилот: пробует новые модели, дорабатывает инструменты — и все время кажется, что до успеха остался один шаг. Чтобы понять, когда пришла пора остановиться, еще до начала испытаний стоит сформулировать для проекта kill criteria — признаки, при которых нужно задуматься о дальнейшем ходе событий. Собрала эти признаки и варианты действий при их обнаружении в этой статье. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "WORLD",
     "WORLD",
-    "WORLD",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
@@ -2323,99 +2296,10 @@
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796798433,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 17.48,
-      "candidates": 0,
-      "queue_before": 16,
-      "queue_after": 15,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-            "image_url": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
-            "width": 1200,
-            "height": 907,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.33,
-          "bonus_total": 66.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость пересмотра протоколов безопасности и аудита автономных систем из-за потери прозрачности их коммуникации.",
-            "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-            "final_score": 74.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 4,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796798916,
       "status": "OK",
@@ -21553,11 +21437,104 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1797005590,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 35.99,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 18,
+      "published": 1,
+      "publish_attempts": 2,
+      "item_failures": 1,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/articles/1119020/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119020",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 9.0,
+          "bonus_total": 27.0,
+          "max_score": 9.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 9.0,
+            "bonus": 27.0,
+            "reason": "Позволяет сэкономить бюджет, предотвращая бесконечное финансирование убыточных ИИ-экспериментов.",
+            "title": "Как перестать тратить ресурсы на несостоятельный ИИ-пилот: 12 признаков для вызова «панели управления» ходом событий",
+            "final_score": 78.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 4,
+        "blocked": 4,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1797003946.671992,
-  "last_publish_ts": 1797003946.671992,
+  "last_publish_ts": 1797005590.8734035,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
