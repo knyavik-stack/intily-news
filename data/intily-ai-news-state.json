@@ -1317,7 +1317,6 @@
     "00eec0cd1fa02f7ba767d3d97118e55d55e9d6532e5e7613f184a250d3c1217b": 1796979484
   },
   "known": {
-    "b0e69f66108651e94b8655f5bc1bb6e726021ac3687f1f9f272cf13f0d7b6958": 1796974861.0679302,
     "00eec0cd1fa02f7ba767d3d97118e55d55e9d6532e5e7613f184a250d3c1217b": 1796977269.5576634,
     "fa5c77a1e17d632667bd2d428d25e59ab7ebfb1df21ca21cc94166c1039e98f0": 1796977269.5576634,
     "3dd2cdbbede909e1caf1f77f7133c523ca9b6dbadea7997ef1a9767f3cef598a": 1796977269.5576634,
@@ -1344,19 +1343,19 @@
         "novelty": 0.0,
         "source_quality": 4.0,
         "evidence": 2.0,
-        "freshness": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 50.5,
+        "base_score": 50.0,
         "audience_score": 8.0,
         "audience_bonus": 24.0,
-        "final_score": 74.5
+        "final_score": 74.0
       },
-      "base_score": 50.5,
+      "base_score": 50.0,
       "audience_bonus": 24.0,
       "score_stage": "final",
-      "score": 74.5,
+      "score": 74.0,
       "key": "fa5c77a1e17d632667bd2d428d25e59ab7ebfb1df21ca21cc94166c1039e98f0",
-      "importance": 74.5,
+      "importance": 74.0,
       "editorial_value": 50.0,
       "topics": [
         "chips",
@@ -1598,19 +1597,19 @@
         "novelty": 0.0,
         "source_quality": 5.0,
         "evidence": 2.0,
-        "freshness": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 49.0,
+        "base_score": 48.5,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 49.0
+        "final_score": 48.5
       },
-      "base_score": 49.0,
+      "base_score": 48.5,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 49.0,
+      "score": 48.5,
       "key": "3dd2cdbbede909e1caf1f77f7133c523ca9b6dbadea7997ef1a9767f3cef598a",
-      "importance": 49.0,
+      "importance": 48.5,
       "editorial_value": 50.0,
       "topics": [
         "agents",
@@ -1773,30 +1772,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796980193.7564957,
+    "last_start_ts": 1796980923.6723957,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796980193.7564957,
-    "last_success_ts": 1796980193.7564957,
+    "last_run_ts": 1796980923.6723957,
+    "last_success_ts": 1796980923.6723957,
     "last_candidates": 0,
     "last_published": 0,
     "queue_size": 12
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796983759.4044864,
-      "reason": "The read operation timed out",
-      "updated_at": 1796980159.4044907
+      "disabled_until": 1796984468.731298,
+      "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
+      "updated_at": 1796980868.7313
     },
     "GROQ": {
-      "disabled_until": 1796983762.4976258,
+      "disabled_until": 1796984471.8046894,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796980162.4976275
+      "updated_at": 1796980871.8046916
     },
     "OPENAI": {
-      "disabled_until": 1797066593.7063692,
+      "disabled_until": 1797067323.5758507,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796980193.70637
+      "updated_at": 1796980923.5758526
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1804,19 +1803,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796983793.2646968,
+      "disabled_until": 1796984522.9310858,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796980193.2646992
+      "updated_at": 1796980922.9310877
     }
   },
   "stories": {
-    "8793de66f3597c0c4a228174a30906610291a31502e41659c73cdf58fc0f0311": {
-      "time": 1796894041,
-      "title": "От теории пучков к рекомендательным системам: экспериментируем с LightGCN",
-      "desc": "Привет, Хабр! Мы — студенты мастерской по сервисам и платформам ИИ Инженерно-математической школы НИУ ВШЭ и VK Ксения Белькова, Тимур Лиджиев и Мария Стеблий. В этой статье расскажем о нашем исследовательском проекте «Пучки на графах в рекомендательных системах», над которым работали под руководством Александра Тараканова, исследователя AI VK и доцента ФКН НИУ ВШЭ. Графовые нейронные сети хорошо вписываются в задачи рекомендательных систем: взаимодействия пользователей с фильмами, товарами или видеороликами естественным образом представляются в виде двудольного графа. Распространяя информацию по его рёбрам, можно обучать эмбеддинги пользователей и объектов, учитывающие историю взаимодействий. Один из способов развивать такие модели — менять механизм передачи информации между вершинами (message passing). В рамках подхода Message Passing Neural Networks (Gilmer et al., 2017) сообщения могут зависеть не только от представлений вершин, но и от характеристик соединяющих их рёбер. Математический аппарат для построения графовых нейросетей с обучаемой геометрией взаимодействий предлагает теория клеточных пучков. Об этом подходе подробно пишут авторы Sheaf Neural Networks и Neural Sheaf Diffusion . Но обязательно ли менять механизм распространения информации? Что, если оставить графовую нейросеть в исходном виде, а геометрические преобразования использовать только на этапе оценки совместимости пользователя и объекта? В качестве базовой модели мы взяли LightGCN, реализовали несколько вариантов функции оценки и сравнили их на четырёх популярных датасетах. Забегая вперёд, скажу, что универсального победителя мы не нашли, но обнаружили интересные различия в качестве ранжирования и охвате каталога. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "971cfb8e474d5b12d3ca81694d6473b13d9fccad147ee1a43aa76e70df29afb9": {
       "time": 1796908391,
       "title": "Кто разрешил агенту этот вызов и где его след? Шлюз для MCP в Kubernetes",
@@ -1974,83 +1966,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796739393,
-      "status": "OK",
-      "business_result": "PUBLISH_FAILED",
-      "business_reason": "all_attempted_items_failed",
-      "searched": false,
-      "duration_sec": 18.31,
-      "candidates": 0,
-      "queue_before": 20,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 2,
-      "item_failures": 2,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GROQ",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": null,
-        "failovers": 0,
-        "failures": 4,
-        "blocked": 12,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796739866,
       "status": "OK",
@@ -21356,6 +21271,78 @@
         "GEMINI": {
           "blocked": true,
           "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
+    },
+    {
+      "ts": 1796980923,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 55.72,
+      "candidates": 0,
+      "queue_before": 12,
+      "queue_after": 12,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 6,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
         },
         "GROQ": {
           "blocked": true,
