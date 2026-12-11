@@ -1,6 +1,5 @@
 {
   "published": {
-    "c14be1a105dc2d337d35e6084ce3c87211df6f190366aec90320b0c7f02b3c02": 1794396784,
     "4f83ff280002ff46c4fa3c23ad6b35c49cbf01ad11fb8a4aae541e29225c7d65": 1794398219,
     "41afab0f28e46c8e145778bd2c91c2c61550475f24474be2339d62db91e829d7": 1794403721,
     "db480bc4330bd493647d1d4d4560998899b38ca112bda219247853c90aef154d": 1794404440,
@@ -1310,10 +1309,6 @@
     "54c439b8eaef148b722972432898e9106f9058e85e7d99248622dbc91cd9b503": 1796984475
   },
   "known": {
-    "54c439b8eaef148b722972432898e9106f9058e85e7d99248622dbc91cd9b503": 1796983787.1313286,
-    "6711057ed9c16493ad8f3105830e2736ff1a1eb0c4a535b015d16ba2077f3e68": 1796983787.1313286,
-    "7759d07eb8a3a8c3bb34e1e10800b88c6c4a50e705f22bb8876c678a656958fc": 1796983787.1313286,
-    "065c04bf2c9e61b3f8a777cb00b345b71d714ffc2550e2497242b7b589c735bb": 1796983787.1313286,
     "c5777f1a8f2931978990ee401413a4165858bb85e537e5684fb47a9b3f152127": 1796985919.4047437,
     "ef8f5074bad85f35eea0df5c2127d0a7e78089b0651b8d65c470972f241c2c16": 1796988084.1964207,
     "6bb5d6b77a28c6f42392911b7f57ab917adc272931ccba42bf2c4d37bf5e04d0": 1796988084.1964207
@@ -1877,30 +1872,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1796988601.888758,
+    "last_start_ts": 1796989778.1953082,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1796988601.888758,
-    "last_success_ts": 1796988601.888758,
+    "last_run_ts": 1796989778.1953082,
+    "last_success_ts": 1796989778.1953082,
     "last_candidates": 0,
     "last_published": 0,
     "queue_size": 15
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1796992150.068688,
+      "disabled_until": 1796993348.4742966,
       "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1796988550.0686908
+      "updated_at": 1796989748.4742992
     },
     "GROQ": {
-      "disabled_until": 1796992152.9936876,
+      "disabled_until": 1796993351.862501,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796988552.9936898
+      "updated_at": 1796989751.8625038
     },
     "OPENAI": {
-      "disabled_until": 1797075001.7205606,
+      "disabled_until": 1797076178.0652835,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1796988601.720563
+      "updated_at": 1796989778.0652854
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1908,9 +1903,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1796992200.9761393,
+      "disabled_until": 1796993377.213594,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1796988600.976141
+      "updated_at": 1796989777.2135959
     }
   },
   "stories": {
@@ -2085,78 +2080,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796752129,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 17.95,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 19,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796752859,
       "status": "OK",
@@ -21284,6 +21207,78 @@
             "title": "Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте",
             "final_score": 73.5
           }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 5,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
+    },
+    {
+      "ts": 1796989778,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 30.99,
+      "candidates": 0,
+      "queue_before": 15,
+      "queue_after": 15,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
         },
         "queue_score_audit": {
           "pre_ai_below_final_threshold": 5,
