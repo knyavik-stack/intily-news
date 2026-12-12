@@ -1552,30 +1552,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1797082384.1334383,
+    "last_start_ts": 1797082902.3232815,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797082384.1334383,
-    "last_success_ts": 1797082384.1334383,
-    "last_candidates": 21,
-    "last_published": 1,
+    "last_run_ts": 1797082902.3232815,
+    "last_success_ts": 1797082902.3232815,
+    "last_candidates": 0,
+    "last_published": 0,
     "queue_size": 6
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797082421.7465777
+      "disabled_until": 1797086488.8034754,
+      "reason": "The read operation timed out",
+      "updated_at": 1797082888.8034782
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797055748.3240843
+      "disabled_until": 1797086490.6593175,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1797082890.6593199
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797055748.3240843
+      "disabled_until": 1797169302.3125813,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1797082902.3125837
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1583,19 +1583,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797055748.3240843
+      "disabled_until": 1797086500.81262,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1797082900.812622
     }
   },
   "stories": {
-    "ef8f5074bad85f35eea0df5c2127d0a7e78089b0651b8d65c470972f241c2c16": {
-      "time": 1796996004,
-      "title": "Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте",
-      "desc": "Qwen4-35B-A3B вышла 4 декабря. A3B означает три миллиарда активных параметров на токен. Наш локальный агент на Qwen3.6-35B-A3B ищет по документам и отвечает по-русски. Хотел понять, пора ли менять модель. За ночь замерил скорость в двух движках на одной карте и проверил, откуда в ответах иероглифы. В llama.cpp при одном запросе за раз Qwen4 выдаёт 171 токен/с против 233 у Qwen3.6. Qwen4 в vLLM с официальными весами FP8 при 16 параллельных запросах выдаёт 1647 токенов/с, почти вдвое больше лучшего результата с GGUF. Иероглифы, похоже, идут от модели. При рекомендованной температуре t = 0,7 они встречались в 3–7% ответов. Запрет через logit_bias (настройку вероятности выбора токенов) убрал иероглифы (6 из 200 ответов → 0 из 200). Скорость почти та же. Качество агента я здесь не мерил. Стенд GGUF - формат файлов весов. Q5_K_M и Q8_0 - кванты (сжатые веса). MTP предсказывает несколько токенов за шаг. GPU RTX PRO 6000 Blackwell, 96 ГБ; драйвер 580.126.09, CUDA 13.0 llama.cpp ghcr.io/ggml-org/llama.cpp:server-cuda , build 13043 (6606b17dd) vLLM vllm/vllm-openai:qwen4 , 0.1.dev26393+gf247de72b Qwen4 GGUF: сторонний Q5_K_M и официальный Q8_0 (с MTP и без); vLLM: официальный FP8 Qwen3.6 Q5 GGUF, та же, что у нас в работе Карту делил с другим сервисом. vLLM получил 61% памяти, llama.cpp - общий контекст 163 840 токенов на 16 слотов. Кэш начал промптов (prefix cache) и рассуждения (thinking) выключил. По три повтора при c = 1, 4 и 16 одновременных запросах. Короткий промпт - 55 токенов на входе, ответ упирается в лимит 128 токенов. Длинный промпт - ~8 тыс. токенов на входе. Модель извлекает данные и выдаёт 29–35 токенов. 1. Скорость llama.cpp Короткий промпт, суммарная скорость в токенах/с. Модель c = 1 c = 4 c = 16 Qwen3.6 Q5 232,8 504,4 877,4 Qwen4 Q5_K_M 170,7 396,9 739,9 Qwen4 Q8_0 166,4 389,5 725,9 Qwen4 Q8_0 + MTP 186,2 390,0 645,3 Длинный промпт, TTFT p95 (95-й процентиль времени до первого токена), мс. Модель c = 1 c = 4 c = 16 Qwen3.6 Q5 575 1 974 8 154 Qwen4 Q5_K_M 757 2 634 10 247 Qwen4 Q8_0 755 2 629 10 207 Qwen4 Q8_0 + MTP 867 3 036 12 024 Qwen4 Q5_K_M генерирует на 16–27% медленнее Qwen3.6. На длинном промпте TTFT p95 выше на 25–33%. В задержку входит префилл (обработка входа перед генерацией). Подо Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "53a1455940d9d2f37aecf85830271198e89d7687f0ca8319189dcd5cae0de548": {
       "time": 1796996712,
       "title": "[Перевод] Пул-реквесты: что в них действительно полезно",
@@ -2110,78 +2103,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1796882489,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 15.92,
-      "candidates": 0,
-      "queue_before": 16,
-      "queue_after": 16,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 7,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796883445,
       "status": "OK",
@@ -22357,6 +22278,78 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1797082902,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 33.59,
+      "candidates": 0,
+      "queue_before": 6,
+      "queue_after": 6,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
