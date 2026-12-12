@@ -1,6 +1,5 @@
 {
   "published": {
-    "c5c99c6338667deedb88cf5fe5e41249cd3b7c0449850263409ae2ebcdf52c10": 1794492992,
     "a02f95b0ed015216291b90151917bbd3ac3350877415317989589ae0a1a1b4ab": 1794494913,
     "e25ca5b453d8d66599f148b28c18b06d5b198556998654cd92003d5f43d65ec3": 1794495172,
     "40e96e8fb5a45a22b81417aaa9b4c5e62fbceb4b328a5b879d954015f6186f6c": 1794495650,
@@ -1321,7 +1320,8 @@
     "82c54b613b5f2cabe29625c894aaa799bf43057d3dd009f49a83f89ac6aec07e": 1797081683,
     "72df83d75294c7f1013d70e73cea144c6c19a78171bcc3e5e6907b573b6df3e0": 1797082384,
     "d5508ea199823514e60750a56d9b232cc0b69af5cd3cee3423216d9f7db1b17c": 1797083586,
-    "b0b73f5bd8fb0c51fa0fcb0a93eafe0a8c47b151042b6686d45c0e6414c90e65": 1797084543
+    "b0b73f5bd8fb0c51fa0fcb0a93eafe0a8c47b151042b6686d45c0e6414c90e65": 1797084543,
+    "7b4a2c5d7bba4778d53578a83b8d4e3f7d34bedd613788803df0ae1a541140fe": 1797085271
   },
   "known": {
     "e18db8bc7556dd67e7559c85df07ff7d4339ab305b7894a7df61028a2c95fc4d": 1797080233.5811167,
@@ -1514,58 +1514,23 @@
       ],
       "audience_score": 5.0,
       "tier": "A"
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Амодеи выступил против разработки новых моделей ИИ, если они представляют угрозу - prospect.com.ru",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOTZiQlJUbjA2VVJzd3Z2Z3JEd2hzdmpEQlRoTFk0ZzNsSnBHWHBLd1o1WHBwcU9RNGg2amkyQXZGRjBTTnBwRHU2Wkw4LWF4SWNkT09WMHlGU1ZKTVVqSllZVWFjSkdHZXlWRlFYRVltU2ZMT0JCTnc5RjRqclBwQVg2eEk5S1NRQ2pSZXpYLXB3OXFCbFc2YXhrdVA0dzBCOVl0VDJLY0ViRDlUenpndFBSOG90akxiLVl2YU02X1E?oc=5",
-      "desc": "Амодеи выступил против разработки новых моделей ИИ, если они представляют угрозу prospect.com.ru",
-      "source": "prospect.com.ru",
-      "time": 1797084047.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 7.0,
-        "event_concreteness": 10.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 42.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 42.5
-      },
-      "base_score": 42.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 42.5,
-      "key": "7b4a2c5d7bba4778d53578a83b8d4e3f7d34bedd613788803df0ae1a541140fe",
-      "importance": 42.5,
-      "editorial_value": 50.0,
-      "topics": [],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
     }
   ],
   "health": {
-    "last_start_ts": 1797084543.405729,
+    "last_start_ts": 1797085271.627463,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797084543.405729,
-    "last_success_ts": 1797084543.405729,
-    "last_candidates": 20,
+    "last_run_ts": 1797085271.627463,
+    "last_success_ts": 1797085271.627463,
+    "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 6
+    "queue_size": 5
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797084586.4541807
+      "updated_at": 1797085271.6105137
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2085,10 +2050,16 @@
       "desc": "Китайские слова в ответах Qwen4 мы заметили, когда начали тестировать её непосредственно через веб-интерфейс. Никакого поиска, просто общение через API, обычной библиотечкой от OpenAI. Выглядело это так: ...опускается ниже точки росы**warmого室内空气的. Представь обычную **鞋ную коробку** (обувную). Сверьте最终的 суммы: ... Можно демонтировать без危害 | Модель на полуслове переходит на китайский, иногда на английский. Квантизация? Движок? Сначала думали как раз, что проблема в квантизации или в движке. Это были просто гипотезы, их надо было проверить. Стенд тот же, что в статье про скорость ( https://habr.com/ru/articles/1118924/ ): одна RTX PRO 6000, llama.cpp и vLLM. Взял 20 синтетических русских промптов. В наборе короткие вопросы вроде «Почему зимой образуется конденсат на окне?», длинный документ, принудительный вызов поиска и таблица Markdown. Детектор ищет иероглифы CJK, кану, хангыль, U+FFFD и управляющие символы. Квант, MTP, KV-кэш? KV-кэш хранит расчёты для предыдущих токенов. В llama.cpp при t = 0 перебрал 2 × 2 × 2 варианта (Q5_K_M / Q8_0, MTP вкл/выкл, KV f16 / q8_0). Иероглифы были в 4 из 160 ответов, максимум в одном на вариант. Встречались и с официальным Q8 без MTP и с f16 KV, так что дело не в этих настройках. Движок? При t = 0 в vLLM с FP8 и llama.cpp с Q8_0 по 0 из 60 ответов с иероглифами. При t = 0 сбой редкий. Семплинг (выбор следующего токена). Карточка Qwen4 рекомендует t = 0,7, top_p 0,8, top_k 20, presence_penalty 1,5. Там же предупреждают, что высокий presence_penalty (штраф за уже использованные токены) может смешивать языки. Модель Семплинг С иероглифами Qwen4 Q5_K_M t 0,7, presence 1,5 5 / 60 Qwen4 Q5_K_M t 0,7, presence 0 3 / 60 Qwen3.6 Q5 t 0,7, presence 0 0 / 60 В сумме у Qwen4 при t = 0 вышло 4 из 280 (1,4%), при t = 0,7 - 14 из 320 (4,4%). По тесту Фишера p = 0,052. При смене presence_penalty явной разницы не увидел (p = 0,72). Иероглифы были только в свободном тексте. Похоже, дело в весах Qwen4, а температура лишь делает сбой заметнее. Повода для issue в llama.cpp не вижу. Официальные веса при t = 0,7 не проверял. У Qwen3.6 всего 60 ответов. Разница 14/320 против 0/60 статистически незначима (p = 0,14). Из-за повторов промптов p-значения описательные. Судя по отзывам, такое бывает и в ответах на немецком и других языках. Есть даже корректирующая LoRA, надстройка над весами ([обзор ( https://pasqualepillitteri.it/en/news/40280/qwen4-35b-mixed-languages-lora-fix ), обсуждение ). Эти цифры я не проверял. Удивило, что новая вроде модель так себя ведёт, довольно-таки нестабильно. Запрет токенов Идея запретить токены довольно известная, я подсматривал, как это делают в индустрии. Дообучение не рассматривали: зачем, смысла нет. Первые идеи были две: фильтр ответа и Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "7b4a2c5d7bba4778d53578a83b8d4e3f7d34bedd613788803df0ae1a541140fe": {
+      "time": 1797085271,
+      "title": "Амодеи выступил против разработки новых моделей ИИ, если они представляют угрозу - prospect.com.ru",
+      "desc": "Амодеи выступил против разработки новых моделей ИИ, если они представляют угрозу prospect.com.ru",
+      "source": "prospect.com.ru",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "WORLD",
@@ -2107,92 +2078,10 @@
     "WORLD",
     "WORLD",
     "WORLD",
+    "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796884651,
-      "status": "OK",
-      "business_result": "PUBLISH_FAILED",
-      "business_reason": "all_attempted_items_failed",
-      "searched": false,
-      "duration_sec": 55.04,
-      "candidates": 0,
-      "queue_before": 14,
-      "queue_after": 14,
-      "published": 0,
-      "publish_attempts": 2,
-      "item_failures": 2,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 6.5,
-          "bonus_total": 39.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Упрощение интеграции Claude в Enterprise-инфраструктуру снижает порог входа для внедрения LLM в бизнес-процессы.",
-            "title": "punctua Secures Funding Led By Lightspeed With Anthropic Participation To Deploy Claude AI Across Large Enterprises - Pulse 2.0",
-            "final_score": 64.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GROQ",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": null,
-        "failovers": 0,
-        "failures": 4,
-        "blocked": 12,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796884899,
       "status": "OK",
@@ -22360,11 +22249,99 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797085271,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 4.19,
+      "candidates": 0,
+      "queue_before": 6,
+      "queue_after": 5,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 1,
+          "fallback_reasons": {
+            "HTTP Error 403: Forbidden": 1
+          },
+          "sources": {},
+          "last": {
+            "status": "fallback_text",
+            "method": null,
+            "source_url": null,
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": "HTTP Error 403: Forbidden"
+          }
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 6.0,
+          "bonus_total": 18.0,
+          "max_score": 6.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 6.0,
+            "bonus": 18.0,
+            "reason": "Повышение регуляторных рисков требует учета комплаенса при планировании долгосрочной стратегии разработки.",
+            "title": "Амодеи выступил против разработки новых моделей ИИ, если они представляют угрозу - prospect.com.ru",
+            "final_score": 60.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1797084543.405729,
-  "last_publish_ts": 1797084543.405729,
+  "last_publish_ts": 1797085271.627463,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
