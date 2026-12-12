@@ -1369,7 +1369,11 @@
       ],
       "audience_score": 7.0,
       "tier": "A",
-      "russia_weight_bonus": 0.0
+      "russia_weight_bonus": 0.0,
+      "last_failed_at": 1797055026,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1797055326
     },
     {
       "region": "RUSSIA",
@@ -1404,7 +1408,11 @@
       "topics": [],
       "audience_score": 8.0,
       "tier": "A",
-      "russia_weight_bonus": 0.0
+      "russia_weight_bonus": 0.0,
+      "last_failed_at": 1797055026,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1797055326
     },
     {
       "region": "WORLD",
@@ -1556,30 +1564,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1797054547.681465,
+    "last_start_ts": 1797055026.0042727,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797054547.681465,
-    "last_success_ts": 1797054547.681465,
+    "last_run_ts": 1797055026.0042727,
+    "last_success_ts": 1797055026.0042727,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 6
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797054552.7588892
+      "disabled_until": 1797058646.0742252,
+      "reason": "The read operation timed out",
+      "updated_at": 1797055046.0742278
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797006788.4459453
+      "disabled_until": 1797058649.2716124,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1797055049.2716143
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797006788.4459453
+      "disabled_until": 1797141494.0998528,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1797055094.0998547
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1587,19 +1595,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797006788.4459453
+      "disabled_until": 1797058693.2238214,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1797055093.2238233
     }
   },
   "stories": {
-    "8ae5e3e5a6a738a2e76dda2da9a7e6f95d0eaa3cf15d2bb8a8004ffcf41e72c1": {
-      "time": 1796968181,
-      "title": "Как появление ИИ-агентов в организациях повлияет на развитие менеджмента?",
-      "desc": "Агент - это тот, кто действует по поручению другого лица. В этом смысле ИИ-агент достаточно хорошо вписывается в распространённую сегодня систему управления по поручениям. Между ИИ-агентом и сотрудником организации есть принципиальное различие. Человек является самостоятельным субъектом с собственными целями, интересами, представлениями о происходящем и основаниями для выбора своих действий. Через участие в общей работе человек одновременно решает собственные жизненные задачи. ИИ-агент собственной субъектностью в этом смысле не обладает. Цель ему задаётся извне. Он способен самостоятельно выбирать способы её достижения, формировать промежуточные задачи, оценивать альтернативы и корректировать свои действия. Но эта самостоятельность носит функциональный характер. Использование ИИ-агентов снимает две связанные между собой проблемы, рассматриваемые в агентской теории: расхождение личных интересов принципала и агента и необходимость согласования этих интересов. Остальные проблемы сохраняются. Здесь возникает интересный момент. В системе управления по поручениям руководитель рассматривает сотрудника прежде всего как исполнителя поставленных им задач. Самостоятельность сотрудника востребована преимущественно в выборе способов исполнения поручения (но и этого порой могут лишать), а наличие у него собственных целей часто воспринимается как дополнительная управленческая сложность. Руководителю приходится мотивировать сотрудника, убеждать его, контролировать, преодолевать сопротивление. Значительная часть этих усилий связана с противоречием между субъектной природой человека и отводимой ему ролью исполнителя. ИИ-агент по своей природе гораздо лучше соответствует этой роли. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "37963541935522ae7a34f01c03bbb782f7792ff9432c511276e8c1ba4639499f": {
       "time": 1796968888,
       "title": "The AI Safety Conversation Just Got Louder: Why Now Is the Time to Harden Security, Migrate Encryption, and Revisit Insurance - The National Law Review",
@@ -2009,78 +2010,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796820594,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 41.84,
-      "candidates": 0,
-      "queue_before": 20,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796822266,
       "status": "OK",
@@ -21349,6 +21278,83 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1797055026,
+      "status": "OK",
+      "business_result": "PUBLISH_FAILED",
+      "business_reason": "all_attempted_items_failed",
+      "searched": false,
+      "duration_sec": 68.14,
+      "candidates": 0,
+      "queue_before": 6,
+      "queue_after": 6,
+      "published": 0,
+      "publish_attempts": 2,
+      "item_failures": 2,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 4,
+        "blocked": 12,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
