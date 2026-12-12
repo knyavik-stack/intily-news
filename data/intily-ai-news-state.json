@@ -1,6 +1,5 @@
 {
   "published": {
-    "54545a4027d0a3e12d441b96b5264324ede3c1a1eb7769972f9d6e49e3c87c57": 1794480534,
     "b90906720ed3f0c4c2f095e136ae10a43a5dbb2807dfd6ce7c0d7d9da52b7668": 1794481235,
     "7687e6e2fe51cdfa929b7dad320e5e91d1b8c00f29723202b479a5369402a142": 1794481473,
     "6690411cf8d3eb757dd8102cfb1ec2ca2da62baaf0715fb83d746ad3f9586112": 1794481950,
@@ -1332,20 +1331,20 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797072062.0784156,
+    "last_start_ts": 1797072548.8299475,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797072062.0784156,
-    "last_success_ts": 1797072062.0784156,
+    "last_run_ts": 1797072548.8299475,
+    "last_success_ts": 1797072548.8299475,
     "last_candidates": 17,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797072103.5731647
+      "updated_at": 1797072584.1822834
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1855,96 +1854,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796839026,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 13.98,
-      "candidates": 0,
-      "queue_before": 17,
-      "queue_after": 16,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "HTTP Error 400: Bad Request": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "HTTP Error 400: Bad Request"
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 8.0,
-          "bonus_total": 24.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость пересмотра стратегии кибербезопасности и инвестиций в ИИ-защиту из-за ужесточения регуляторики.",
-            "title": "UK unveils cyber defence plan amid AI and Iranian hacking threats",
-            "final_score": 71.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796840230,
       "status": "OK",
@@ -21968,10 +21877,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797072548,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 35.4,
+      "candidates": 17,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 15,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 2,
+        "added": 0,
+        "candidate_count": 17,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 6.0,
+          "bonus_total": 36.0,
+          "max_score": 7.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 5.0,
+            "bonus": 15.0,
+            "reason": "Новость носит общеинформационный характер для космической отрасли и не требует немедленных действий от AI-специалистов.",
+            "title": "НАСА и Итальянское космическое агентство договорились о создании и запуске жилого модуля для лунной базы",
+            "final_score": 65.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 60,
+        "raw_items": 431,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 18
+        },
+        "score_filtered": 392,
+        "quality_filtered": 18,
+        "story_dedup": 4,
+        "candidates": 17,
+        "candidate_rate": 0.0458,
+        "score_buckets": {
+          "0–39": 366,
+          "40–49": 44,
+          "50–59": 19,
+          "60–69": 2,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797072062.0784156,
+  "last_search_ts": 1797072548.8299475,
   "last_publish_ts": 1797072062.0784156,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
