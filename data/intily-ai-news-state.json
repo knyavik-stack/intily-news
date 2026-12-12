@@ -1317,28 +1317,30 @@
     "60ac6f576ac262f55535e20386a2953031dd45e55ffb3434c4649d7a31c0f125": 1797067269,
     "fcaae33ca3164a3657252ad9da130ac587bef81c899002b5f35b7a7c15956213": 1797067748,
     "cb2294dce90c15798cef384e78977306798a8e990e944ff2ad85c0ef46c0b737": 1797070864,
-    "95d6512d142a05c6c4db20e578d3de880b6346b22e48d22da7583cc3b4b3158f": 1797072062
+    "95d6512d142a05c6c4db20e578d3de880b6346b22e48d22da7583cc3b4b3158f": 1797072062,
+    "55e025243b9ab934c7b4605a670f7b43dc24bf3ac25005f735937600777c564d": 1797074705
   },
   "known": {
     "cb2294dce90c15798cef384e78977306798a8e990e944ff2ad85c0ef46c0b737": 1797070864.1406572,
-    "95d6512d142a05c6c4db20e578d3de880b6346b22e48d22da7583cc3b4b3158f": 1797072062.0784156
+    "95d6512d142a05c6c4db20e578d3de880b6346b22e48d22da7583cc3b4b3158f": 1797072062.0784156,
+    "55e025243b9ab934c7b4605a670f7b43dc24bf3ac25005f735937600777c564d": 1797074705.0477867
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797074223.3773592,
+    "last_start_ts": 1797074705.0477867,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797074223.3773592,
-    "last_success_ts": 1797074223.3773592,
-    "last_candidates": 17,
-    "last_published": 0,
+    "last_run_ts": 1797074705.0477867,
+    "last_success_ts": 1797074705.0477867,
+    "last_candidates": 18,
+    "last_published": 1,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797074255.5045478
+      "updated_at": 1797074741.9610555
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1823,11 +1825,17 @@
       "desc": "Реальные функции нашей космической стратегии и замер оптимизации генератора кандидатов В космической стратегии капитан постоянно выбирает между несколькими разумными действиями. Можно улучшить шахту, но ей потребуется энергия. Можно построить транспорт, но тогда не хватит ресурсов на исследование. Можно заработать на пирате, но свободный боевой отряд уже нужен для другой задачи. В нашей космической стратегии работают 15 NPC-капитанов, и каждый управляет отдельным игровым аккаунтом с планетами, запасами, очередями и флотом. Систему написал наш разработчик NPC Савелий. Повседневные решения экономики принимает собственный Utility AI на Go, то есть обычные вычисления на CPU с функциями, проверками и оценками полезности. Языковая модель подключается к диалогам и разбору просьб игроков и не вызывается для каждого решения «какую шахту улучшить». Рассмотрим реальные функции из нашего проекта. Они отделяют допустимость от полезности, задают характер капитана и дают исполнимый список действий. Затем мы разбираем небольшой эксперимент с производительностью. На синтетическом входе из 512 миссий переиспользование индекса сократило медиану расчета с 10,35 до 3,41 мс, а на малом входе результат заметно скромнее. Фрагменты взяты из нашего кода, ревизия 058453a. Контекст вокруг отдельных выражений сокращен и явно отмечен. Экспериментальная оптимизация сделана для этой статьи в отдельном стенде и в работающий сервис не выкатывалась. Секретов, доступов и данных игроков в примерах нет. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "55e025243b9ab934c7b4605a670f7b43dc24bf3ac25005f735937600777c564d": {
+      "time": 1797074705,
+      "title": "Инстанциация. Как AI порождает экономику воображения",
+      "desc": "Эссе о человеческом воображении, инженерии и экономике воплощения. Термин инстанциация (англ. instantiation , от лат. instantia ) означает воплощение, создание конкретного экземпляра. За ним угадывается старый философский вопрос: каким образом абстрактная, всеобщая идея-универсалия обретает конкретное, единичное существование? Это мост между средневековой метафизикой и современным кодом. В объектно-ориентированном программировании у этого образа есть точный смысл — момент, когда абстрактная модель (класс) порождает работающую сущность (экземпляр) в оперативной памяти. А что, если перенести этот принцип из мира битов в мир атомов? Между человеческим замыслом и его воплощением всегда стояла стена. Чтобы идея стала вещью или работающей системой, требовался долгий путь — месяцы и годы труда, согласований и борьбы с неподатливым материалом. С появлением AI эта дистанция начинает стремительно сокращаться. Язык, который раньше служил для описания мира и координации людей, становится инструментом прямого исполнения. Текст, набранный в окне чата, может превратиться в работающий код, чертёж, стратегию или команду для робота. Мы вступаем в эпоху, когда всё чаще можно поручить машине не отдельные операции, а воплощение самого замысла. Инстанциация — это процесс, в котором замысел, выраженный в словах, порождает работающий результат. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "WORLD",
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "WORLD",
@@ -1845,99 +1853,10 @@
     "RUSSIA",
     "RUSSIA",
     "WORLD",
+    "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1796841920,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 12.81,
-      "candidates": 0,
-      "queue_before": 14,
-      "queue_after": 13,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "HTTP Error 403: Forbidden": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "HTTP Error 403: Forbidden"
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.33,
-          "bonus_total": 66.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость учета регуляторных рисков при разработке и внедрении ИИ-решений.",
-            "title": "Microsoft asks Congress for an AI safety law with power to halt releases - Gagadget.com",
-            "final_score": 70.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 2,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796844316,
       "status": "OK",
@@ -22030,11 +21949,152 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797074705,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 37.55,
+      "candidates": 18,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 15,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 2,
+        "added": 1,
+        "candidate_count": 18,
+        "admission_rate": 5.56,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/articles/1119222/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119222",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 6.0,
+          "bonus_total": 54.0,
+          "max_score": 7.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Понимание концепции инстанциации позволяет быстрее внедрять AI в пайплайны разработки, сокращая Time-to-Market.",
+            "title": "Инстанциация. Как AI порождает экономику воображения",
+            "final_score": 61.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 61,
+        "raw_items": 435,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 19
+        },
+        "score_filtered": 398,
+        "quality_filtered": 15,
+        "story_dedup": 4,
+        "candidates": 18,
+        "candidate_rate": 0.0481,
+        "score_buckets": {
+          "0–39": 369,
+          "40–49": 44,
+          "50–59": 20,
+          "60–69": 2,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 2,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797074223.3773592,
-  "last_publish_ts": 1797072062.0784156,
+  "last_search_ts": 1797074705.0477867,
+  "last_publish_ts": 1797074705.0477867,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
