@@ -1324,8 +1324,6 @@
     "cb2294dce90c15798cef384e78977306798a8e990e944ff2ad85c0ef46c0b737": 1797070864
   },
   "known": {
-    "03f9a775d228fe9df16a17b73e0829283c9f9ec3237f7ec929fbfdd0da92c418": 1797066312.2022018,
-    "54a2e8a67159536ddbcab06b9e1e957b57d3d7e3b5e5ed48fe1408ff5492931a": 1797066312.2022018,
     "4300ed6e09931cd97d3d73bc63b787ab88ceb4eff6e07580cb7b3a8a9a89fe3e": 1797066540.7315168,
     "60ac6f576ac262f55535e20386a2953031dd45e55ffb3434c4649d7a31c0f125": 1797067269.1423185,
     "fcaae33ca3164a3657252ad9da130ac587bef81c899002b5f35b7a7c15956213": 1797067748.5964537,
@@ -1333,12 +1331,12 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797071343.0891936,
+    "last_start_ts": 1797071829.6166098,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797071343.0891936,
-    "last_success_ts": 1797071343.0891936,
-    "last_candidates": 16,
+    "last_run_ts": 1797071829.6166098,
+    "last_success_ts": 1797071829.6166098,
+    "last_candidates": 17,
     "last_published": 0,
     "queue_size": 0
   },
@@ -1346,7 +1344,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797071381.822906
+      "updated_at": 1797071862.532169
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1849,94 +1847,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1796838090,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 28.88,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 18,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/companies/selectel/articles/1118032/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118032",
-            "image_url": "https://habrastorage.org/extt/21/5e/c5/215ec52d13a5cc1617096a9dd20edc05.jpeg",
-            "width": 1198,
-            "height": 674,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 8.0,
-          "bonus_total": 48.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Снижение затрат на видеопродакшн за счет увеличения длительности генерации и синхронизации звука.",
-            "title": "HappyWan от Alibaba — видеомодель с клипами до 45 секунд",
-            "final_score": 74.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1796838545,
       "status": "OK",
@@ -21869,10 +21779,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797071829,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 32.97,
+      "candidates": 17,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 15,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 2,
+        "added": 0,
+        "candidate_count": 17,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 6.0,
+          "bonus_total": 36.0,
+          "max_score": 7.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 5.0,
+            "bonus": 15.0,
+            "reason": "Новость дает понимание долгосрочного вектора госзаказов, но не требует немедленных изменений в текущих AI-проектах.",
+            "title": "НАСА и Итальянское космическое агентство договорились о создании и запуске жилого модуля для лунной базы",
+            "final_score": 65.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 61,
+        "query_errors": 3,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 59,
+        "raw_items": 409,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 38,
+          "CNews": 0,
+          "Euronews": 18
+        },
+        "score_filtered": 371,
+        "quality_filtered": 17,
+        "story_dedup": 4,
+        "candidates": 17,
+        "candidate_rate": 0.0486,
+        "score_buckets": {
+          "0–39": 350,
+          "40–49": 38,
+          "50–59": 19,
+          "60–69": 2,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797071343.0891936,
+  "last_search_ts": 1797071829.6166098,
   "last_publish_ts": 1797070864.1406572,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
