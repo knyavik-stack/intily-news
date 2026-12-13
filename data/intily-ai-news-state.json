@@ -1317,27 +1317,29 @@
     "fa2e7159236c4bdea39d922a21c0310fd71b0626c4fa80f807254cecb7fd3810": 1797145494,
     "22515457c4d650a20c46b64c26ac2ebca6c4f1d083b5cf6d4966a2f3e1f8fcd3": 1797145730,
     "5b1a153a13d35f5cfd778ba68a67f1d9f0189bc1aba04d000211b6a52fbadb82": 1797145970,
-    "bc3a9d4911bd67b374d4eef9383017c46a4a9da68174bce38b5cbe9ea0442ea6": 1797147886
+    "bc3a9d4911bd67b374d4eef9383017c46a4a9da68174bce38b5cbe9ea0442ea6": 1797147886,
+    "e47d56bdec9651a1cfbfe0e3280057e2cb586919f04a0534158cc55ae3a955b1": 1797149093
   },
   "known": {
-    "bc3a9d4911bd67b374d4eef9383017c46a4a9da68174bce38b5cbe9ea0442ea6": 1797147886.037841
+    "bc3a9d4911bd67b374d4eef9383017c46a4a9da68174bce38b5cbe9ea0442ea6": 1797147886.037841,
+    "e47d56bdec9651a1cfbfe0e3280057e2cb586919f04a0534158cc55ae3a955b1": 1797149093.4896262
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797148856.5224185,
+    "last_start_ts": 1797149093.4896262,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797148856.5224185,
-    "last_success_ts": 1797148856.5224185,
-    "last_candidates": 12,
-    "last_published": 0,
+    "last_run_ts": 1797149093.4896262,
+    "last_success_ts": 1797149093.4896262,
+    "last_candidates": 13,
+    "last_published": 1,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797148887.7276237
+      "updated_at": 1797149132.2243593
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1773,10 +1775,16 @@
       "desc": "Carney sets out up to C$1.6 billion Cohere investment in Canada’s AI sovereignty agenda Superpower Daily",
       "source": "Superpower Daily",
       "region": "WORLD"
+    },
+    "e47d56bdec9651a1cfbfe0e3280057e2cb586919f04a0534158cc55ae3a955b1": {
+      "time": 1797149093,
+      "title": "Meta Benchmark Finds AI Agents Reach Expert Results in 3.4% of Trials - www.tokenpost.com",
+      "desc": "Meta Benchmark Finds AI Agents Reach Expert Results in 3.4% of Trials www.tokenpost.com",
+      "source": "www.tokenpost.com",
+      "region": "WORLD"
     }
   },
   "publication_regions": [
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "WORLD",
@@ -1795,87 +1803,10 @@
     "RUSSIA",
     "WORLD",
     "RUSSIA",
+    "WORLD",
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1796921359,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 11.79,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 19,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 10.0,
-          "bonus_total": 30.0,
-          "max_score": 10.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 10.0,
-            "bonus": 30.0,
-            "reason": "Новый инструмент ускорит бизнес-автоматизацию",
-            "title": "Google Expands Gemini Agent Worldwide And Launches Task-Handling 'Minis' For Businesses - ETV Bharat",
-            "final_score": 81.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796923998,
       "status": "OK",
@@ -23238,11 +23169,152 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797149093,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 40.01,
+      "candidates": 13,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 11,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 1,
+        "candidate_count": 13,
+        "admission_rate": 7.69,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://www.tokenpost.com/news/technology/74081",
+            "image_url": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/84b7eee2468ae67b19e62c76f9f795e4a3e556ce19e53f2cc3fd73c4270e80f7.webp",
+            "width": 1600,
+            "height": 900,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 7.67,
+          "bonus_total": 69.0,
+          "max_score": 10.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Позволяет реалистично оценить риски внедрения AI-агентов и избежать неоправданных инвестиций в сырые технологии.",
+            "title": "Meta Benchmark Finds AI Agents Reach Expert Results in 3.4% of Trials - www.tokenpost.com",
+            "final_score": 63.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 32,
+        "raw_items": 376,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 22,
+          "CNews": 0,
+          "Euronews": 9
+        },
+        "score_filtered": 352,
+        "quality_filtered": 11,
+        "story_dedup": 0,
+        "candidates": 13,
+        "candidate_rate": 0.0378,
+        "score_buckets": {
+          "0–39": 335,
+          "40–49": 28,
+          "50–59": 12,
+          "60–69": 1,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 2,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797148856.5224185,
-  "last_publish_ts": 1797147886.037841,
+  "last_search_ts": 1797149093.4896262,
+  "last_publish_ts": 1797149093.4896262,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
