@@ -1,8 +1,5 @@
 {
   "published": {
-    "d9d8f6fc3dc694c669e108bd36f562a7e706f552aec81ad080145df836bdae7f": 1794579196,
-    "9717374c01164fab7f37166a1fb09698ff68a9da33eb6d1f7d4746b3bd64ed91": 1794579395,
-    "dbbba2252d4355beb7e7b492345cd4022bd3591711ee961592395feeb2d9bd14": 1794579636,
     "d67e2da8f6dd939efb58876937d141ba024bd45dd9e53c5f9a0a2cbe2c10f78e": 1794584198,
     "23509d7a084d46977e70ee2ee60d713225d913f479b9f3606d3dcff65e96f091": 1794585157,
     "42bbc5306c336b084c855f56209223a041586a06e2b7ba848ad293c6a9576e6e": 1794585396,
@@ -1317,7 +1314,8 @@
     "d210bd094502506e5f50b1c63ae6e4fad07b25df1db0f5a776de34d39de12ff8": 1797168054,
     "6c4dc508f1c6d1612943c38c31cb5a2e42604fbd5045898c6468ec7eddefa406": 1797169977,
     "29c9709250d7cddf8cd84277a6cd033c538441db1f27fc6c395fff98e13a9011": 1797170455,
-    "09ca7fbd02a5cb9bb12998abdbb0a6b149f952c39aa679f4a333248088f7f169": 1797170693
+    "09ca7fbd02a5cb9bb12998abdbb0a6b149f952c39aa679f4a333248088f7f169": 1797170693,
+    "bc5929e3a9f6eab7c1772048e48773646c93f6c3de2517beffc315e119db2ae1": 1797171658
   },
   "known": {
     "11be954d97866ce75699419efdf80172592d55d93193bbce145c9029557989d7": 1797166376.3122876,
@@ -1325,24 +1323,25 @@
     "4af2ac23b653ba6134a15e8db08b8507b9873f8e36575f42233aa1f5a715a3de": 1797166858.9458282,
     "6c4dc508f1c6d1612943c38c31cb5a2e42604fbd5045898c6468ec7eddefa406": 1797169977.2888656,
     "29c9709250d7cddf8cd84277a6cd033c538441db1f27fc6c395fff98e13a9011": 1797169977.2888656,
-    "09ca7fbd02a5cb9bb12998abdbb0a6b149f952c39aa679f4a333248088f7f169": 1797170455.7024906
+    "09ca7fbd02a5cb9bb12998abdbb0a6b149f952c39aa679f4a333248088f7f169": 1797170455.7024906,
+    "bc5929e3a9f6eab7c1772048e48773646c93f6c3de2517beffc315e119db2ae1": 1797171658.8966787
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797170929.5330672,
+    "last_start_ts": 1797171658.8966787,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797170929.5330672,
-    "last_success_ts": 1797170929.5330672,
-    "last_candidates": 19,
-    "last_published": 0,
+    "last_run_ts": 1797171658.8966787,
+    "last_success_ts": 1797171658.8966787,
+    "last_candidates": 20,
+    "last_published": 1,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797170962.7378955
+      "updated_at": 1797171694.6433632
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1366,13 +1365,6 @@
     }
   },
   "stories": {
-    "b0b73f5bd8fb0c51fa0fcb0a93eafe0a8c47b151042b6686d45c0e6414c90e65": {
-      "time": 1797084543,
-      "title": "Qwen4 вставляет иероглифы в русский текст. Нашёл причину и убрал одним параметром",
-      "desc": "Китайские слова в ответах Qwen4 мы заметили, когда начали тестировать её непосредственно через веб-интерфейс. Никакого поиска, просто общение через API, обычной библиотечкой от OpenAI. Выглядело это так: ...опускается ниже точки росы**warmого室内空气的. Представь обычную **鞋ную коробку** (обувную). Сверьте最终的 суммы: ... Можно демонтировать без危害 | Модель на полуслове переходит на китайский, иногда на английский. Квантизация? Движок? Сначала думали как раз, что проблема в квантизации или в движке. Это были просто гипотезы, их надо было проверить. Стенд тот же, что в статье про скорость ( https://habr.com/ru/articles/1118924/ ): одна RTX PRO 6000, llama.cpp и vLLM. Взял 20 синтетических русских промптов. В наборе короткие вопросы вроде «Почему зимой образуется конденсат на окне?», длинный документ, принудительный вызов поиска и таблица Markdown. Детектор ищет иероглифы CJK, кану, хангыль, U+FFFD и управляющие символы. Квант, MTP, KV-кэш? KV-кэш хранит расчёты для предыдущих токенов. В llama.cpp при t = 0 перебрал 2 × 2 × 2 варианта (Q5_K_M / Q8_0, MTP вкл/выкл, KV f16 / q8_0). Иероглифы были в 4 из 160 ответов, максимум в одном на вариант. Встречались и с официальным Q8 без MTP и с f16 KV, так что дело не в этих настройках. Движок? При t = 0 в vLLM с FP8 и llama.cpp с Q8_0 по 0 из 60 ответов с иероглифами. При t = 0 сбой редкий. Семплинг (выбор следующего токена). Карточка Qwen4 рекомендует t = 0,7, top_p 0,8, top_k 20, presence_penalty 1,5. Там же предупреждают, что высокий presence_penalty (штраф за уже использованные токены) может смешивать языки. Модель Семплинг С иероглифами Qwen4 Q5_K_M t 0,7, presence 1,5 5 / 60 Qwen4 Q5_K_M t 0,7, presence 0 3 / 60 Qwen3.6 Q5 t 0,7, presence 0 0 / 60 В сумме у Qwen4 при t = 0 вышло 4 из 280 (1,4%), при t = 0,7 - 14 из 320 (4,4%). По тесту Фишера p = 0,052. При смене presence_penalty явной разницы не увидел (p = 0,72). Иероглифы были только в свободном тексте. Похоже, дело в весах Qwen4, а температура лишь делает сбой заметнее. Повода для issue в llama.cpp не вижу. Официальные веса при t = 0,7 не проверял. У Qwen3.6 всего 60 ответов. Разница 14/320 против 0/60 статистически незначима (p = 0,14). Из-за повторов промптов p-значения описательные. Судя по отзывам, такое бывает и в ответах на немецком и других языках. Есть даже корректирующая LoRA, надстройка над весами ([обзор ( https://pasqualepillitteri.it/en/news/40280/qwen4-35b-mixed-languages-lora-fix ), обсуждение ). Эти цифры я не проверял. Удивило, что новая вроде модель так себя ведёт, довольно-таки нестабильно. Запрет токенов Идея запретить токены довольно известная, я подсматривал, как это делают в индустрии. Дообучение не рассматривали: зачем, смысла нет. Первые идеи были две: фильтр ответа и Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "7b4a2c5d7bba4778d53578a83b8d4e3f7d34bedd613788803df0ae1a541140fe": {
       "time": 1797085271,
       "title": "Амодеи выступил против разработки новых моделей ИИ, если они представляют угрозу - prospect.com.ru",
@@ -1778,10 +1770,16 @@
       "desc": "Tracebit’s game decoys slowed AI agents and cut completed attack objectives by 21% Superpower Daily",
       "source": "Superpower Daily",
       "region": "WORLD"
+    },
+    "bc5929e3a9f6eab7c1772048e48773646c93f6c3de2517beffc315e119db2ae1": {
+      "time": 1797171658,
+      "title": "OpenAI Releases 12 Math Proofs Challenging Anthropic Claims - BeritaJejaring.co.id",
+      "desc": "OpenAI Releases 12 Math Proofs Challenging Anthropic Claims BeritaJejaring.co.id",
+      "source": "BeritaJejaring.co.id",
+      "region": "WORLD"
     }
   },
   "publication_regions": [
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "WORLD",
@@ -1797,145 +1795,13 @@
     "WORLD",
     "RUSSIA",
     "RUSSIA",
+    "WORLD",
     "WORLD",
     "WORLD",
     "WORLD",
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1796972482,
-      "status": "OK",
-      "business_result": "PUBLISH_FAILED",
-      "business_reason": "all_attempted_items_failed",
-      "searched": true,
-      "duration_sec": 80.34,
-      "candidates": 12,
-      "queue_before": 8,
-      "queue_after": 10,
-      "published": 0,
-      "publish_attempts": 2,
-      "item_failures": 2,
-      "admission": {
-        "published_key": 7,
-        "known_recent": 0,
-        "already_queued": 3,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 2,
-        "candidate_count": 12,
-        "admission_rate": 16.67,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 8.0,
-          "bonus_total": 48.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Новые доступные GPU снижают затраты и повышают производительность.",
-            "title": "NVIDIA возвращает в производство видеокарты GeForce RTX 3070 Ti на фоне дефицита чипов",
-            "final_score": 81.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 2,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 43,
-        "query_errors": 21,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 83,
-        "raw_items": 388,
-        "source_counts": {
-          "TechCrunch AI": 3,
-          "VentureBeat AI": -1,
-          "The Verge AI": 3,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 1,
-          "Ars Technica": 4,
-          "Habr AI/News": 40,
-          "CNews": 24,
-          "Euronews": 8
-        },
-        "score_filtered": 351,
-        "quality_filtered": 24,
-        "story_dedup": 1,
-        "candidates": 12,
-        "candidate_rate": 0.0393,
-        "score_buckets": {
-          "0–39": 326,
-          "40–49": 48,
-          "50–59": 10,
-          "60–69": 4,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 1,
-          "4": 0,
-          "5": 1,
-          "6": 0,
-          "7": 0,
-          "8": 5,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GROQ",
-          "GROQ",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": "GROQ",
-        "failovers": 1,
-        "failures": 4,
-        "blocked": 13,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1796972961,
       "status": "OK",
@@ -24097,11 +23963,152 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797171658,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 36.77,
+      "candidates": 20,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 17,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 2,
+        "added": 1,
+        "candidate_count": 20,
+        "admission_rate": 5.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://beritajejaring.co.id/en/openai-releases-mathematical-proofs",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 7.0,
+          "bonus_total": 63.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 6.0,
+            "bonus": 18.0,
+            "reason": "Необходимость критического подхода к выбору LLM для бизнеса через собственные тесты, а не маркетинговые заявления вендоров.",
+            "title": "OpenAI Releases 12 Math Proofs Challenging Anthropic Claims - BeritaJejaring.co.id",
+            "final_score": 58.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 58,
+        "query_errors": 6,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 64,
+        "raw_items": 675,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 23
+        },
+        "score_filtered": 643,
+        "quality_filtered": 10,
+        "story_dedup": 2,
+        "candidates": 20,
+        "candidate_rate": 0.0327,
+        "score_buckets": {
+          "0–39": 614,
+          "40–49": 37,
+          "50–59": 23,
+          "60–69": 1,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 2,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797170929.5330672,
-  "last_publish_ts": 1797170693.0618691,
+  "last_search_ts": 1797171658.8966787,
+  "last_publish_ts": 1797171658.8966787,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
