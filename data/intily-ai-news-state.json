@@ -1,6 +1,5 @@
 {
   "published": {
-    "30c2e019fe483c9091b9a64d07919d2ac650ebfc09d6f88868d0cc88f3589d8d": 1794756502,
     "dc49839528758626cb3d65b82ed353830df19829a483696991afa606ee5fa70e": 1794758178,
     "b1bbd5698daac63ad81c2a74e3738aca3f24f40452d9a3d64284a95740c9ebbf": 1794766339,
     "6bf3cea5c1bcb135008477adab26f2339047c8a4187b9812c73e5a1daa809257": 1794766822,
@@ -1340,17 +1339,6 @@
     "f81605a000a2e04a38be6d1cf8066111784979c0f2c0d776a79aa917e3473756": 1797348297
   },
   "known": {
-    "742d0020b8bc77e62cc936c2eddcf5997d29b79bd43df23e5a6830c62a1119a6": 1797343265.4788377,
-    "698a890b28d6f943c2d53d4d8554bb5e9488fa91808a9f29153370b7214bcfa9": 1797343265.4788377,
-    "ff2f8a0c1e0a7a6bd817b0bbc6991f63c549d225b4d23f4f1ba8ab8dc1349df0": 1797343265.4788377,
-    "13d2528e7c24f451159076285f3b39b1b9163be8b44744990bdb52d576814398": 1797343265.4788377,
-    "c96517e40a9785f79479986ea9c2070eb1ca70bd3680a9f4cc26740c73e434eb": 1797343265.4788377,
-    "3b686bb77a5c9c5039fd1e5b2b71ce959eb296260756f2d533c94dab0ad7ded2": 1797343265.4788377,
-    "fde9de7eb929976868677999458985d49912419fcebb616cf0a21dd638412045": 1797343265.4788377,
-    "47b1cdc7274b7735bf478415fea1709072176c7366c24fcd8f77a3a7cdac447c": 1797343265.4788377,
-    "88740f461e4e4746e3247ec6035a131489991afd9a344539ed89a717b65f7b66": 1797343265.4788377,
-    "72daa1a6146ec518f878912786ff38e3502d7e10abeea815a9c3348b4fbd3c99": 1797343265.4788377,
-    "f0b025e676a2d9196943169a7b68ef344714f21b813acef9a9d95d74cb98925e": 1797343265.4788377,
     "ac291112ab3d93f2b79450dca57a54ea7a5d3d523f6c3e5e30ce9dfd46eba50b": 1797345173.7064605,
     "eb0451cd123ab720588dbaf1455ecf5db61b816a1f28e1ae237622debfd8c9cc": 1797345173.7064605,
     "49999443747477ed6013416d8466d1798a5bcd4b20410ce9b87dbe088187e8a0": 1797345173.7064605,
@@ -1389,26 +1377,30 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 42.5,
+        "base_score": 42.0,
         "audience_score": 8.0,
         "audience_bonus": 24.0,
-        "final_score": 66.5
+        "final_score": 66.0
       },
-      "base_score": 42.5,
+      "base_score": 42.0,
       "audience_bonus": 24.0,
       "score_stage": "final",
-      "score": 66.5,
+      "score": 66.0,
       "key": "379f64ac2e45e0c2e8665b5930f05d116b981f3bfb2169ff2472aeac6d1a9336",
-      "importance": 66.5,
+      "importance": 66.0,
       "editorial_value": 50.0,
       "topics": [
         "agents",
         "business"
       ],
       "audience_score": 8.0,
-      "tier": "A"
+      "tier": "A",
+      "last_failed_at": 1797349011,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1797349311
     },
     {
       "region": "RUSSIA",
@@ -1447,10 +1439,10 @@
       "audience_score": 7.0,
       "tier": "A",
       "russia_weight_bonus": 0.0,
-      "last_failed_at": 1797341344,
+      "last_failed_at": 1797349011,
       "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
-      "failure_count": 1,
-      "next_retry_at": 1797341644
+      "failure_count": 2,
+      "next_retry_at": 1797349611
     },
     {
       "region": "RUSSIA",
@@ -1968,30 +1960,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1797348297.750237,
+    "last_start_ts": 1797349011.029626,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797348297.750237,
-    "last_success_ts": 1797348297.750237,
+    "last_run_ts": 1797349011.029626,
+    "last_success_ts": 1797349011.029626,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 16
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797348308.6467395
+      "disabled_until": 1797352611.3378892,
+      "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
+      "updated_at": 1797349011.3378913
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797346613.9756422
+      "disabled_until": 1797352614.5172462,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1797349014.5172489
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797346613.9756422
+      "disabled_until": 1797435459.2264707,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1797349059.2264721
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1999,19 +1991,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797346613.9756422
+      "disabled_until": 1797352658.1014888,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1797349058.101491
     }
   },
   "stories": {
-    "ab3daabe187960395edbc16eebeaafc3fa49cdfaa78134cadc3abecbead42da7": {
-      "time": 1797261905,
-      "title": "Русский рекордный вычислитель — 100 квадриллионов операций. Почему он не заменит процессоры Intel",
-      "desc": "Недавно были представлены сразу две российские разработки. Сбер анонсировал оптоэлектронный тензорный процессор на интегральной фотонике с производительностью 1 трлн операций в секунду (1 TOPS). НЦФМ Росатома заявил о создании фотонного сопроцессора, выполняющего более 10¹⁷ операций в секунду (10 в 17-й степени — это 100 000 TOPS или 100 POPS). Оптимистичные новости, но не стоит выбрасывать процессоры Intel и платы Nvidia. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "86319b844f2082cb626411ed74001243c57d0c2b81e8f18c38f97fc0e6cdb077": {
       "time": 1797262621,
       "title": "CIRG: как мир готовится к «прорыву» ИИ в криптоанализе",
@@ -2533,94 +2518,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1797104469,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 2.91,
-      "candidates": 0,
-      "queue_before": 2,
-      "queue_after": 1,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "HTTP Error 403: Forbidden": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "HTTP Error 403: Forbidden"
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 10.0,
-          "bonus_total": 30.0,
-          "max_score": 10.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 10.0,
-            "bonus": 30.0,
-            "reason": "Необходимость пересмотра инвестиционной стратегии и оценки рисков из-за изменения рыночной капитализации ключевых ИИ-игроков.",
-            "title": "Anthropic Stock in Focus as OpenAI Launches GPT-6.3 Astra and Nasdaq 100 Inclusion Nears - Benzinga",
-            "final_score": 70.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797105419,
       "status": "OK",
@@ -24813,6 +24710,83 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1797349011,
+      "status": "OK",
+      "business_result": "PUBLISH_FAILED",
+      "business_reason": "all_attempted_items_failed",
+      "searched": false,
+      "duration_sec": 48.4,
+      "candidates": 0,
+      "queue_before": 16,
+      "queue_after": 16,
+      "published": 0,
+      "publish_attempts": 2,
+      "item_failures": 2,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 4,
+        "blocked": 12,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
