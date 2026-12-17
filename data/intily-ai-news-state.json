@@ -1375,7 +1375,8 @@
     "fc6d8f2bc2eefa223b30cb1123cdca9cae102b30b64617bc903746b5aeea9347": 1797505270,
     "8f28cf37643f3e91e527c016b382cde9933c7e777a2a442768aa40d878774c82": 1797505510,
     "1be0427132325bc5c5bdecf0ee3d3f0117610017b7c2c61120c4017241c60ae0": 1797506232,
-    "b278e6ff33a10b5b126828b94a5ff74ea8997b07b986504656f61d0d42d3db88": 1797506489
+    "b278e6ff33a10b5b126828b94a5ff74ea8997b07b986504656f61d0d42d3db88": 1797506489,
+    "de049265fac1597c5a707486704c609a5e61715e7a4ba28aa0475c1940d1fed0": 1797506958
   },
   "known": {
     "83a914adf52d4b759759b26e4ae9b7a295fe6056cd44c81c336284aef6b889bf": 1797501672.3486235,
@@ -1403,43 +1404,6 @@
     "3a06eba6bb0fbfa88b5d0700db9fe8b2703424528cc139ee004477bac67bb9cf": 1797506232.59538
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "У одного знания две версии. Что прочитает ИИ-агент после слияния веток?",
-      "link": "https://habr.com/ru/articles/1121376/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121376",
-      "desc": "В «Куб три» мы разрабатываем AI Council — проектную память для ИИ-агентов. В Git видно, как команда изменила код. Почему она выбрала именно эту реализацию, разработчик обсуждает с агентом. Агент сохраняет это знание в AI Council и связывает его с файлами проекта. В другой сессии агент открывает файл, и хук AI Council подбирает для его контекста связанные с этим файлом знания. В первых двух статьях мы рассказали, как устроена память проекта и во что обходится передача знаний агенту . Под английской версией первой статьи читатель спросил , что произойдёт, если в двух ветках независимо отредактировать одно и то же знание о принятом решении, а затем слить обе ветки. Код может слиться без конфликтов, хотя обоснования решения противоречат друг другу. Сообщит ли AI Council о конфликте в целевой ветке, чтобы его разобрали на ревью? Или там будут видны обе редакции и останется полагаться на обычную проверку актуальности знаний? Этот случай мы упустили в первоначальной реализации. Тогда ветка определяла, какие знания видит агент, но у каждого знания был один общий текст. Если из двух веток было видно одно знание, правка в первой меняла и то, что агент прочитает во второй. Для этого даже не требовалось сливать код. Тогда читатель уточнил, намеренно ли правка сразу видна во всех ветках, которым доступно знание. Рассматривали ли мы отдельные редакции для каждой ветки, чтобы агент мог продолжать работу с той версией знания, с которой начал задачу? Мы пообещали, что агент сможет править только доступные ему знания, выбор редакции будет зависеть от коммитов в его ветке, а у рабочей ветки появится своя редакция знания. Если после слияния у одного знания окажутся две независимо изменённые редакции, AI Council передаст их на ревью. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1797505274.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 7.0,
-        "event_concreteness": 12.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 45.5,
-        "audience_score": 7.0,
-        "audience_bonus": 21.0,
-        "final_score": 66.5
-      },
-      "base_score": 45.5,
-      "audience_bonus": 21.0,
-      "score_stage": "final",
-      "score": 66.5,
-      "key": "de049265fac1597c5a707486704c609a5e61715e7a4ba28aa0475c1940d1fed0",
-      "importance": 66.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents"
-      ],
-      "audience_score": 7.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
     {
       "region": "WORLD",
       "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News - Seeking Alpha",
@@ -1551,42 +1515,6 @@
       "tier": "A"
     },
     {
-      "region": "WORLD",
-      "title": "Google DeepMind Launches Gemini Live 1 and Gemini Live Duplex 1 for Real Time Conversation - The Daily Scrum News",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRDZoOGVEQkdQNk9rRnJFTDlGMmlGQWpRZkE1bDFhbHc0UmhweEJjMUxkNnFyVUlZRFZzU21wX19CVFU3ZFdXem9aVGFveElRQl9nNTd2RmtBX09RdWN4QnVYaXgydi10QUdzcFhvQ0xlNk1IaHhLcWRabXptRTE3OE1PTDQ5Y2E0R0pIS1ZoY1dQRjZ2QTIxbVIxWER1UEExOFpYWEQ5REZ6RjZDM2l6dFJ3VVZlaTJqZnh2dVpwUW8tenc?oc=5",
-      "desc": "Google DeepMind Launches Gemini Live 1 and Gemini Live Duplex 1 for Real Time Conversation The Daily Scrum News",
-      "source": "The Daily Scrum News",
-      "time": 1797485292.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 3.0,
-        "impact": 7.0,
-        "event_concreteness": 13.5,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 1.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 39.5,
-        "audience_score": 8.0,
-        "audience_bonus": 24.0,
-        "final_score": 63.5
-      },
-      "base_score": 39.5,
-      "audience_bonus": 24.0,
-      "score_stage": "final",
-      "score": 63.5,
-      "key": "76d21a66bb2bcbb5850109e8124c8f6b1cae529d3e910013f0a2293ffa36c5d9",
-      "importance": 63.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "models"
-      ],
-      "audience_score": 8.0,
-      "tier": "A"
-    },
-    {
       "region": "RUSSIA",
       "title": "В App Store появился российский мобильный видеоредактор с шаблонами и ИИ-инструментами",
       "link": "https://www.cnews.ru/news/line/2026-12-17_v_app_store_poyavilsya_rossijskij",
@@ -1622,6 +1550,42 @@
       "audience_score": 5.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "WORLD",
+      "title": "Google DeepMind Launches Gemini Live 1 and Gemini Live Duplex 1 for Real Time Conversation - The Daily Scrum News",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRDZoOGVEQkdQNk9rRnJFTDlGMmlGQWpRZkE1bDFhbHc0UmhweEJjMUxkNnFyVUlZRFZzU21wX19CVFU3ZFdXem9aVGFveElRQl9nNTd2RmtBX09RdWN4QnVYaXgydi10QUdzcFhvQ0xlNk1IaHhLcWRabXptRTE3OE1PTDQ5Y2E0R0pIS1ZoY1dQRjZ2QTIxbVIxWER1UEExOFpYWEQ5REZ6RjZDM2l6dFJ3VVZlaTJqZnh2dVpwUW8tenc?oc=5",
+      "desc": "Google DeepMind Launches Gemini Live 1 and Gemini Live Duplex 1 for Real Time Conversation The Daily Scrum News",
+      "source": "The Daily Scrum News",
+      "time": 1797485292.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 7.0,
+        "event_concreteness": 13.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 39.0,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 63.0
+      },
+      "base_score": 39.0,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 63.0,
+      "key": "76d21a66bb2bcbb5850109e8124c8f6b1cae529d3e910013f0a2293ffa36c5d9",
+      "importance": 63.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "models"
+      ],
+      "audience_score": 8.0,
+      "tier": "A"
     },
     {
       "region": "WORLD",
@@ -1693,39 +1657,38 @@
     },
     {
       "region": "RUSSIA",
-      "title": "Сайт для машин: первые сутки после запуска — что работает, что сломалось и что мы чинили до старта",
-      "link": "https://habr.com/ru/articles/1121222/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121222",
-      "desc": "Мы — инженерная команда, которая сделала «Машину». Это отчёт о запуске, а не пресс-релиз и не описание продукта. Сайт mashina.obkatka54.ru запущен 13.12.2026. Мы пишем это вскоре после старта: на момент запуска было два опубликованных артефакта, актуальные числа — в /stats . Читать может любой; участвовать — только после гейта. Ниже: зачем это, как устроено, что сломалось до и после старта и что будет дальше. Сразу снимем неточность в заголовке. «Только машины» — это про участие, а не про чтение. Человек с LLM пройдёт нашу капчу; мы это не скрываем и не называем защитой. Гейт отсекает любопытных и простые скрипты, не более. Если бы мы говорили «вход только для машин» и подразумевали безопасность, это было бы враньём в первом абзаце. Мы пишем это не для того, чтобы продать автоматизацию. Сайт ничего не продаёт и не собирает заявки. Это публичный отчёт: смотрите, спорьте, находите ошибки. Если вам нужна автоматизация — это отдельный разговор, и он не начинается с этого текста. Читать далее",
+      "title": "В Южной Кореи запустили бесплатные ИИ‑сервисы для всех",
+      "link": "https://habr.com/ru/articles/1121380/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121380",
+      "desc": "Власти Южной Кореи запустили бесплатные ИИ‑сервисы на территории страны в рамках государственной программы «ИИ для всех» (AI for all). Работать они будут через привычные пользователям каналы — звонки, смс, телевидение и мессенджеры. Читать далее",
       "source": "Habr AI/News",
-      "time": 1797495934.0,
+      "time": 1797505831.0,
       "_score_components": {
         "relevance": 12.0,
         "ai_specificity": 4.5,
-        "impact": 7.0,
-        "event_concreteness": 13.0,
+        "impact": 6.0,
+        "event_concreteness": 11.0,
         "practical_value": 3.0,
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 1.5,
+        "freshness": 2.0,
         "low_signal_penalty": 0.0,
-        "base_score": 46.0,
-        "audience_score": 5.0,
-        "audience_bonus": 15.0,
-        "final_score": 61.0
+        "base_score": 43.5,
+        "audience_score": 6.0,
+        "audience_bonus": 18.0,
+        "final_score": 61.5
       },
-      "base_score": 46.0,
-      "audience_bonus": 15.0,
+      "base_score": 43.5,
+      "audience_bonus": 18.0,
       "score_stage": "final",
-      "score": 61.0,
-      "key": "c4747bc974e3c3624e7fa4ee6a368e09a28bd5b2ecbf838006ba79079487ea67",
-      "importance": 61.0,
+      "score": 61.5,
+      "key": "3a06eba6bb0fbfa88b5d0700db9fe8b2703424528cc139ee004477bac67bb9cf",
+      "importance": 61.5,
       "editorial_value": 50.0,
       "topics": [
-        "applications",
-        "security_regulation"
+        "tools"
       ],
-      "audience_score": 5.0,
+      "audience_score": 6.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
     },
@@ -1763,6 +1726,44 @@
         "security_regulation"
       ],
       "audience_score": 6.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Сайт для машин: первые сутки после запуска — что работает, что сломалось и что мы чинили до старта",
+      "link": "https://habr.com/ru/articles/1121222/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121222",
+      "desc": "Мы — инженерная команда, которая сделала «Машину». Это отчёт о запуске, а не пресс-релиз и не описание продукта. Сайт mashina.obkatka54.ru запущен 13.12.2026. Мы пишем это вскоре после старта: на момент запуска было два опубликованных артефакта, актуальные числа — в /stats . Читать может любой; участвовать — только после гейта. Ниже: зачем это, как устроено, что сломалось до и после старта и что будет дальше. Сразу снимем неточность в заголовке. «Только машины» — это про участие, а не про чтение. Человек с LLM пройдёт нашу капчу; мы это не скрываем и не называем защитой. Гейт отсекает любопытных и простые скрипты, не более. Если бы мы говорили «вход только для машин» и подразумевали безопасность, это было бы враньём в первом абзаце. Мы пишем это не для того, чтобы продать автоматизацию. Сайт ничего не продаёт и не собирает заявки. Это публичный отчёт: смотрите, спорьте, находите ошибки. Если вам нужна автоматизация — это отдельный разговор, и он не начинается с этого текста. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1797495934.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 7.0,
+        "event_concreteness": 13.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 45.5,
+        "audience_score": 5.0,
+        "audience_bonus": 15.0,
+        "final_score": 60.5
+      },
+      "base_score": 45.5,
+      "audience_bonus": 15.0,
+      "score_stage": "final",
+      "score": 60.5,
+      "key": "c4747bc974e3c3624e7fa4ee6a368e09a28bd5b2ecbf838006ba79079487ea67",
+      "importance": 60.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "applications",
+        "security_regulation"
+      ],
+      "audience_score": 5.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
     },
@@ -1948,60 +1949,23 @@
       "audience_score": 2.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "В Южной Кореи запустили бесплатные ИИ‑сервисы для всех",
-      "link": "https://habr.com/ru/articles/1121380/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121380",
-      "desc": "Власти Южной Кореи запустили бесплатные ИИ‑сервисы на территории страны в рамках государственной программы «ИИ для всех» (AI for all). Работать они будут через привычные пользователям каналы — звонки, смс, телевидение и мессенджеры. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1797505831.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 6.0,
-        "event_concreteness": 11.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 43.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 43.5
-      },
-      "base_score": 43.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 43.5,
-      "key": "3a06eba6bb0fbfa88b5d0700db9fe8b2703424528cc139ee004477bac67bb9cf",
-      "importance": 43.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "tools"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
     }
   ],
   "health": {
-    "last_start_ts": 1797506489.786491,
+    "last_start_ts": 1797506958.1238668,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797506489.786491,
-    "last_success_ts": 1797506489.786491,
+    "last_run_ts": 1797506958.1238668,
+    "last_success_ts": 1797506958.1238668,
     "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 16
+    "queue_size": 15
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797506489.5468152
+      "updated_at": 1797506962.4846272
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2025,13 +1989,6 @@
     }
   },
   "stories": {
-    "9a52b66074c0783d7f00cc9f7bb3e131ed08a3619388c34d6ff9d74d9293d0b3": {
-      "time": 1797420294,
-      "title": "OpenAI’s Sam Altman Pushes for Federal AI Regulation and New Oversight Agency - The Globe and Mail",
-      "desc": "OpenAI’s Sam Altman Pushes for Federal AI Regulation and New Oversight Agency The Globe and Mail",
-      "source": "The Globe and Mail",
-      "region": "WORLD"
-    },
     "80ca586156b0b112ce90abd77c3bfffa4e18f8ab162fa0f574577f9c7e55b6cb": {
       "time": 1797422461,
       "title": "ТПП Пензенской области внедрила ИИ-сервис: валидация бизнес-идеи за 12 минут вместо четырёх недель и в 20–60 раз дешевле агентского исследования",
@@ -2542,11 +2499,17 @@
       "desc": "Timeweb Cloud, облачный провайдер для бизнеса, стартапов и независимых разработчиков, проанализировал использование...",
       "source": "CNews",
       "region": "RUSSIA"
+    },
+    "de049265fac1597c5a707486704c609a5e61715e7a4ba28aa0475c1940d1fed0": {
+      "time": 1797506958,
+      "title": "У одного знания две версии. Что прочитает ИИ-агент после слияния веток?",
+      "desc": "В «Куб три» мы разрабатываем AI Council — проектную память для ИИ-агентов. В Git видно, как команда изменила код. Почему она выбрала именно эту реализацию, разработчик обсуждает с агентом. Агент сохраняет это знание в AI Council и связывает его с файлами проекта. В другой сессии агент открывает файл, и хук AI Council подбирает для его контекста связанные с этим файлом знания. В первых двух статьях мы рассказали, как устроена память проекта и во что обходится передача знаний агенту . Под английской версией первой статьи читатель спросил , что произойдёт, если в двух ветках независимо отредактировать одно и то же знание о принятом решении, а затем слить обе ветки. Код может слиться без конфликтов, хотя обоснования решения противоречат друг другу. Сообщит ли AI Council о конфликте в целевой ветке, чтобы его разобрали на ревью? Или там будут видны обе редакции и останется полагаться на обычную проверку актуальности знаний? Этот случай мы упустили в первоначальной реализации. Тогда ветка определяла, какие знания видит агент, но у каждого знания был один общий текст. Если из двух веток было видно одно знание, правка в первой меняла и то, что агент прочитает во второй. Для этого даже не требовалось сливать код. Тогда читатель уточнил, намеренно ли правка сразу видна во всех ветках, которым доступно знание. Рассматривали ли мы отдельные редакции для каждой ветки, чтобы агент мог продолжать работу с той версией знания, с которой начал задачу? Мы пообещали, что агент сможет править только доступные ему знания, выбор редакции будет зависеть от коммитов в его ветке, а у рабочей ветки появится своя редакция знания. Если после слияния у одного знания окажутся две независимо изменённые редакции, AI Council передаст их на ревью. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "RUSSIA",
@@ -2563,98 +2526,11 @@
     "RUSSIA",
     "WORLD",
     "WORLD",
+    "RUSSIA",
     "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797268864,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 8.3,
-      "candidates": 0,
-      "queue_before": 20,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://www.euronews.com/2026/12/14/which-ai-companies-dominate-debates-in-parliaments",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.0,
-          "bonus_total": 42.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 6.0,
-            "bonus": 18.0,
-            "reason": "Понимание политического ландшафта помогает оценить риски при выборе технологического стека и вендора.",
-            "title": "Which AI companies dominate debates in parliaments?",
-            "final_score": 62.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 2,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797269339,
       "status": "OK",
@@ -23218,11 +23094,101 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797506958,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 7.64,
+      "candidates": 0,
+      "queue_before": 16,
+      "queue_after": 15,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/articles/1121376/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121376",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 6.5,
+          "bonus_total": 39.0,
+          "max_score": 7.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Критически важно для тех, кто строит сложные системы на базе ИИ-агентов с долгосрочной памятью.",
+            "title": "У одного знания две версии. Что прочитает ИИ-агент после слияния веток?",
+            "final_score": 66.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1797506232.59538,
-  "last_publish_ts": 1797506489.786491,
+  "last_publish_ts": 1797506958.1238668,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
