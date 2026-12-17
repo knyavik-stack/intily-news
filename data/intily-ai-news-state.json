@@ -1,6 +1,5 @@
 {
   "published": {
-    "aaa52dba64755d8c1879859f191529d53910ad7b8407245db24041155dc9b57c": 1794894762,
     "965b614e4309a7c37fe57fc1bcf44f730410f3a976450a95cfed39a080cc255b": 1794894995,
     "8a3ebb1e1717ca421874d7c34bfff73fb241eb772c625b0a3ae897c3de52a868": 1794895237,
     "cb328adaefd3356b16ec0869932f2da72a630af59511b4ea0d7fea897e238f9f": 1794895962,
@@ -1372,7 +1371,8 @@
     "53ec25799811ed2e8ec201b826e092e29c5717697699244f5ae06fffaeb25566": 1797450554,
     "743ca5699160b32bff09bdad4151bca21f66a8156d0a4232faaad9b6d9264c67": 1797450805,
     "124914cb13780e8916673181f45b9356923cfbda32362e06f918a59a03bfcb79": 1797451044,
-    "633a8e1aa66cfc4780ec5482aaaf6ecf3e2ad2a2dba4c40dd3daa838f11566ec": 1797484643
+    "633a8e1aa66cfc4780ec5482aaaf6ecf3e2ad2a2dba4c40dd3daa838f11566ec": 1797484643,
+    "ea91ae3ca9722bcfc968bb90ca88b604947d3ecf3fb0dccc7513851de1527062": 1797486805
   },
   "known": {
     "633a8e1aa66cfc4780ec5482aaaf6ecf3e2ad2a2dba4c40dd3daa838f11566ec": 1797484643.6456795,
@@ -1398,79 +1398,83 @@
     "13b12135f39a6667c321766bb4bfe814c308201e8cba029c2b9f65b88897f5fc": 1797484643.6456795,
     "b1d2162d81e9b143a05ae6208fd6265e4d8190107cde14bff8a0e9b317668abc": 1797484643.6456795,
     "a1a3008a16a28d5b313dba4bd64fd752438dc4803e3ca9a1e5b8793241d661a3": 1797484643.6456795,
-    "0bf255593a143db591fa46831e5f362f8f3e392f9b1d680271135324d1702419": 1797484643.6456795
+    "0bf255593a143db591fa46831e5f362f8f3e392f9b1d680271135324d1702419": 1797484643.6456795,
+    "76d21a66bb2bcbb5850109e8124c8f6b1cae529d3e910013f0a2293ffa36c5d9": 1797486805.8908906,
+    "556a234a78444997afe13975570196716c38715093abe8400fa3841859d24416": 1797486805.8908906
   },
   "queue": [
     {
       "region": "RUSSIA",
-      "title": "Как устроен OpenAI Skydive и почему будущее за рилтайм агентами",
-      "link": "https://habr.com/ru/articles/1121004/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121004",
-      "desc": "OpenAI только что громко выпустили Skydive. Теперь вы можете управлять своим маком голосом в реальном времени. Новшество в том, что всё происходит гораздо быстрее, чем раньше. Вы ещё объясняете, насколько крупнее нужно сделать заголовок, а у вас уже меняется размер шрифта. Можно сказать “ещё чуть-чуть, ещё чуть-чуть, ой, стоп, верни обратно”, и это работает. На практике пользоваться Skydive в разы быстрее, чем всем, что до этого было в computer use. Меня зовут Борис Цейтлин, возможно вы знаете меня по каналу Борис Опять. Так совпало, что мы в Steelman Labs последние полгода занимались как раз тем, что делали computer use в реальном времени. Буквально за четыре дня до Skydive мы выпустили в open-source Dexter-1 – vision-language-action модель, которая управляет мышкой и бьет рекорды по скорости на бенчмарках ComponentBench и HardBench. Вы уж извините, я её тут немного порекламирую. Естественно, мне было очень интересно, как они сделали Skydive. Читать далее",
+      "title": "Как мы автоматизировали развертывание Kubernetes на виртуальных машинах",
+      "link": "https://habr.com/ru/companies/dbraincloud/articles/1120880/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120880",
+      "desc": "Раньше, чтобы развернуть Kubernetes-кластер на виртуальных машинах, нужно было выполнить несколько отдельных действий: подготовить конфигурационные файлы, настроить параметры в репозиториях, запустить GitLab CI pipeline, а после развертывания вручную зарегистрировать кластер в управляющей консоли. Мы в dBrain.cloud объединили этот процесс в один пользовательский сценарий. Теперь создать новый Kubernetes-кластер на виртуальных машинах можно непосредственно из UI управляющего кластера: выбрать параметры виртуальной инфраструктуры, задать настройки развертывания и нажать Create. В статье расскажем, как устроен этот сценарий, что изменилось в интерфейсе и как AI-агенты помогли нам ускорить разработку интеграции с VMware vSphere. Читать далее",
       "source": "Habr AI/News",
-      "time": 1797457778.0,
+      "time": 1797483953.0,
       "_score_components": {
         "relevance": 12.0,
         "ai_specificity": 6.0,
-        "impact": 14.0,
-        "event_concreteness": 16.0,
-        "practical_value": 0.0,
+        "impact": 9.0,
+        "event_concreteness": 11.0,
+        "practical_value": 8.0,
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 0.5,
+        "freshness": 2.0,
         "low_signal_penalty": 0.0,
-        "base_score": 53.5,
-        "audience_score": 8.0,
-        "audience_bonus": 24.0,
-        "final_score": 77.5
+        "base_score": 53.0,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 74.0
       },
-      "base_score": 53.5,
-      "audience_bonus": 24.0,
+      "base_score": 53.0,
+      "audience_bonus": 21.0,
       "score_stage": "final",
-      "score": 77.5,
-      "key": "ea91ae3ca9722bcfc968bb90ca88b604947d3ecf3fb0dccc7513851de1527062",
-      "importance": 77.5,
+      "score": 74.0,
+      "key": "aeff42093c0e0af330005645e37d9d4015e67490fc90fd310100f8df71762fe3",
+      "importance": 74.0,
       "editorial_value": 50.0,
       "topics": [
-        "agents",
-        "models"
+        "agents"
       ],
-      "audience_score": 8.0,
+      "audience_score": 7.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
     },
     {
       "region": "WORLD",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "desc": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "source": "Ars Technica",
-      "time": 1797443350.0,
+      "title": "Anthropic Launches Beta of \"Model Router\" That Automatically Selects AI Models Based on Use Case for Enterprises - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lZnFvZ1JqNEtBODlja0F2QUZKR3haQm5YbUtzV3BaUkc0aHkzZ3czejQwOHkybEJ2dmRjT0R1c3FXNzd3V3RFOC1RNHQzYndnTGpHTnJxMTNnZ3ZjSHNQakMtcFljaE1WNmJYcFhtNkxJRWx4OUE?oc=5",
+      "desc": "Anthropic Launches Beta of \"Model Router\" That Automatically Selects AI Models Based on Use Case for Enterprises BigGo Finance",
+      "source": "BigGo Finance",
+      "time": 1797467160.0,
       "_score_components": {
         "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 9.0,
-        "event_concreteness": 13.5,
+        "ai_specificity": 5.5,
+        "impact": 10.0,
+        "event_concreteness": 13.0,
         "practical_value": 3.0,
         "novelty": 0.0,
         "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 0.5,
+        "evidence": 2.0,
+        "freshness": 1.0,
         "low_signal_penalty": 0.0,
-        "base_score": 45.5,
-        "audience_score": 7.0,
-        "audience_bonus": 21.0,
-        "final_score": 66.5
+        "base_score": 48.5,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 72.5
       },
-      "base_score": 45.5,
-      "audience_bonus": 21.0,
+      "base_score": 48.5,
+      "audience_bonus": 24.0,
       "score_stage": "final",
-      "score": 66.5,
-      "key": "ad0391852d695c72c6ee273e933add66c554d9a48b0f664e366150bbe2dab0c5",
-      "importance": 66.5,
+      "score": 72.5,
+      "key": "477839c8196b2a97d43cc8bd67d6d409fcdb9cd79bdb74c1d8e7b8470ffa643e",
+      "importance": 72.5,
       "editorial_value": 50.0,
-      "topics": [],
-      "audience_score": 7.0,
+      "topics": [
+        "business",
+        "models"
+      ],
+      "audience_score": 8.0,
       "tier": "A"
     },
     {
@@ -1511,80 +1515,6 @@
       "russia_weight_bonus": 0.0
     },
     {
-      "region": "RUSSIA",
-      "title": "Как мы автоматизировали развертывание Kubernetes на виртуальных машинах",
-      "link": "https://habr.com/ru/companies/dbraincloud/articles/1120880/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120880",
-      "desc": "Раньше, чтобы развернуть Kubernetes-кластер на виртуальных машинах, нужно было выполнить несколько отдельных действий: подготовить конфигурационные файлы, настроить параметры в репозиториях, запустить GitLab CI pipeline, а после развертывания вручную зарегистрировать кластер в управляющей консоли. Мы в dBrain.cloud объединили этот процесс в один пользовательский сценарий. Теперь создать новый Kubernetes-кластер на виртуальных машинах можно непосредственно из UI управляющего кластера: выбрать параметры виртуальной инфраструктуры, задать настройки развертывания и нажать Create. В статье расскажем, как устроен этот сценарий, что изменилось в интерфейсе и как AI-агенты помогли нам ускорить разработку интеграции с VMware vSphere. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1797483953.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 9.0,
-        "event_concreteness": 11.0,
-        "practical_value": 8.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 53.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 53.0
-      },
-      "base_score": 53.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 53.0,
-      "key": "aeff42093c0e0af330005645e37d9d4015e67490fc90fd310100f8df71762fe3",
-      "importance": 53.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "WORLD",
-      "title": "Anthropic Launches Beta of \"Model Router\" That Automatically Selects AI Models Based on Use Case for Enterprises - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lZnFvZ1JqNEtBODlja0F2QUZKR3haQm5YbUtzV3BaUkc0aHkzZ3czejQwOHkybEJ2dmRjT0R1c3FXNzd3V3RFOC1RNHQzYndnTGpHTnJxMTNnZ3ZjSHNQakMtcFljaE1WNmJYcFhtNkxJRWx4OUE?oc=5",
-      "desc": "Anthropic Launches Beta of \"Model Router\" That Automatically Selects AI Models Based on Use Case for Enterprises BigGo Finance",
-      "source": "BigGo Finance",
-      "time": 1797467160.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 10.0,
-        "event_concreteness": 13.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 2.0,
-        "freshness": 1.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 48.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 48.5
-      },
-      "base_score": 48.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 48.5,
-      "key": "477839c8196b2a97d43cc8bd67d6d409fcdb9cd79bdb74c1d8e7b8470ffa643e",
-      "importance": 48.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "business",
-        "models"
-      ],
-      "audience_score": null,
-      "tier": "A"
-    },
-    {
       "region": "WORLD",
       "title": "News | Four states file lawsuit to halt work on ‘high-risk AI models’ - CoStar",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNG5ZMVZZTDBJczhCRmZqbEpnaUhKZDhUZDByeFpYcDZ2aFBfXzZQNjBTT3R6V19raVNKTEFJZWxSVWo3MFp5cWRWQ0NWcld5NkZYekZldUdsRGpMbHRHa25GcEgxSTRhZ3pSblEwOXJfM1g3S0V1NDYzV1dtT3Q4aVo2SXM0TU81cFBlVjVvSmk5OWZHTHZIYmVWUU00TVNJWXJWUA?oc=5",
@@ -1600,19 +1530,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 48.0,
+        "base_score": 47.5,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 48.0
+        "final_score": 47.5
       },
-      "base_score": 48.0,
+      "base_score": 47.5,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 48.0,
+      "score": 47.5,
       "key": "ad1d231b4973ec911b327e5d5f34ec714e0b68a16cf40d5ea94c566f5d0662d5",
-      "importance": 48.0,
+      "importance": 47.5,
       "editorial_value": 50.0,
       "topics": [
         "models",
@@ -2057,56 +1987,92 @@
     },
     {
       "region": "WORLD",
-      "title": "Articul8 AI Launches Bivia Bits to Bring Evidence-Backed AI Decisions into Everyday Enterprise Workflows - The Manila Times",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNYzl2dTFfSWFBbllrNmJxQnhpRHM0VFBqQ19ObkRMb0t3bEc2b1lJMWI0VlRYV20wd09ueTFhOVJfRzRtVVBPcllpc0xwX2NJRzZxV2JUY1Q1RHcwcGEzTjd3Zzl4a3BZQl9FNTFZT3Nhc1doNmhOM2hJVE5ZZVRxV2lFcEdXTjBzMUdsM0FRVkJicWl0c1d4LUxGQ1hWQmhKN0hqb0ZIdGdYekMxLU80azNKeFZkZE1SazRENUMzZmlWOXB6dXVGYm9mOWdPVkZGcXJobXJwS2pYTnh6dTdxT25QZUQ0NG42X0hRaUg3YXRjWTZhNlRhanUxV3dwZUZmdjNIY0JWeWZId9IBjwJBVV95cUxNOTlydUZkV1JzVlktWjFfc3VkUDdEZW1OVlRKSWhsWUh2ekMxR2d4TG1PNjRFNXFnaERFNE96cUlObHBYeVdrNXFxTkNvME5KRWNVQ29pMVI3TTRpb2FDdFVqbkpCdUdaSjZhUmY3dE5FaEJxXzVYazY5Mzh1X3E2b0RxM21tTnNZZVlBekZMVmNGY1RmTlZ0QlRCUTljSlo4ODZUYlAxSl9Tb05JYUVSVHR2LTRSYVdoWW1MbjB5YUxPZTJzWDhHNmxTa0tiZU1WOUdjbGdkMzB3eGpfZmtyOVk5WVF3VjB3UVU1S2xsZmRLMm1iRWpQaUxvc29vel9VWE5ZbHhZMjZnTkVVQ2ln?oc=5",
-      "desc": "Articul8 AI Launches Bivia Bits to Bring Evidence-Backed AI Decisions into Everyday Enterprise Workflows The Manila Times",
-      "source": "The Manila Times",
-      "time": 1797442444.0,
+      "title": "Google DeepMind Launches Gemini Live 1 and Gemini Live Duplex 1 for Real Time Conversation - The Daily Scrum News",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRDZoOGVEQkdQNk9rRnJFTDlGMmlGQWpRZkE1bDFhbHc0UmhweEJjMUxkNnFyVUlZRFZzU21wX19CVFU3ZFdXem9aVGFveElRQl9nNTd2RmtBX09RdWN4QnVYaXgydi10QUdzcFhvQ0xlNk1IaHhLcWRabXptRTE3OE1PTDQ5Y2E0R0pIS1ZoY1dQRjZ2QTIxbVIxWER1UEExOFpYWEQ5REZ6RjZDM2l6dFJ3VVZlaTJqZnh2dVpwUW8tenc?oc=5",
+      "desc": "Google DeepMind Launches Gemini Live 1 and Gemini Live Duplex 1 for Real Time Conversation The Daily Scrum News",
+      "source": "The Daily Scrum News",
+      "time": 1797485292.0,
       "_score_components": {
         "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 4.0,
-        "event_concreteness": 10.5,
-        "practical_value": 5.0,
+        "ai_specificity": 3.0,
+        "impact": 7.0,
+        "event_concreteness": 13.5,
+        "practical_value": 0.0,
         "novelty": 0.0,
         "source_quality": 2.0,
-        "evidence": 2.0,
-        "freshness": 0.5,
+        "evidence": 1.0,
+        "freshness": 2.0,
         "low_signal_penalty": 0.0,
-        "base_score": 41.5,
+        "base_score": 40.5,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 41.5
+        "final_score": 40.5
       },
-      "base_score": 41.5,
+      "base_score": 40.5,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 41.5,
-      "key": "8791b25031dc37c3d9db38628f1479651b05f9ec145cda11821139c0e5473de0",
-      "importance": 41.5,
-      "editorial_value": 50.0,
+      "score": 40.5,
+      "key": "76d21a66bb2bcbb5850109e8124c8f6b1cae529d3e910013f0a2293ffa36c5d9",
+      "importance": 40.5,
+      "editorial_value": 46.5,
       "topics": [
-        "business"
+        "models"
+      ],
+      "audience_score": null,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
+      "title": "G20 exposes global divide over AI regulation - Social News XYZ",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaWRSZHR1SW5BWTlBYnVfRUR6Ukx3LWFveU1MVEttSThPdk5XOWY2bFhWcEplLXg5YzlYZWw1N2VJU0pQbmtZNWt4Y1RzSy1rZ1FoUWt3OE5qTTBGMWtOUTlQZFJ4X1dOQVF5eEZLWUZFaUhxS253MXRPNnNPaVZtTl9jRzFmVmJhNTJv0gGLAUFVX3lxTE5pZFJkdHVJbkFZOUFidV9FRHpSTHctYW95TUxUS21JOE92Tlc5ZjZsWFZwSmUteDljOVhlbDU3ZUlTSlBua1k1a3hjVHNLLWtnUWhRa3c4TmpNMEYxa05ROVBkUnhfV05BUXl4RktZRkVpSHFLbncxdE82c09pVm1OX2NHMWZWYmE1Mm8?oc=5",
+      "desc": "G20 exposes global divide over AI regulation Social News XYZ",
+      "source": "Social News XYZ",
+      "time": 1797484141.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 6.0,
+        "event_concreteness": 14.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 40.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 40.5
+      },
+      "base_score": 40.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 40.5,
+      "key": "556a234a78444997afe13975570196716c38715093abe8400fa3841859d24416",
+      "importance": 40.5,
+      "editorial_value": 46.5,
+      "topics": [
+        "security_regulation"
       ],
       "audience_score": null,
       "tier": "A"
     }
   ],
   "health": {
-    "last_start_ts": 1797484643.6456795,
+    "last_start_ts": 1797486805.8908906,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797484643.6456795,
-    "last_success_ts": 1797484643.6456795,
-    "last_candidates": 39,
+    "last_run_ts": 1797486805.8908906,
+    "last_success_ts": 1797486805.8908906,
+    "last_candidates": 36,
     "last_published": 1,
-    "queue_size": 19
+    "queue_size": 18
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797484677.3535945
+      "updated_at": 1797486841.691214
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2130,13 +2096,6 @@
     }
   },
   "stories": {
-    "b22b9c4edd6474ccc87c70645a0241f2670d295b05cec22be264d0f114ae58dc": {
-      "time": 1797398938,
-      "title": "Anthropic призывает принять законы, обязывающие внедрять независимых оценщиков ИИ в компании-разработчики - Unite.AI",
-      "desc": "Anthropic призывает принять законы, обязывающие внедрять независимых оценщиков ИИ в компании-разработчики Unite.AI",
-      "source": "Unite.AI",
-      "region": "RUSSIA"
-    },
     "1b55ee2dec9f7cd0d2fd952035ffdb508ee4bdb335db87f3ad82fe84786c6db8": {
       "time": 1797401582,
       "title": "Sandflow выпустила семейство локальных моделей Dust для генерации 3D‑объектов кодом",
@@ -2626,13 +2585,19 @@
       "desc": "Привет, Хабр. Мне 15 лет, и я решил проверить, реально ли собрать с нуля небольшой B2B-сервис с легальным приёмом оплат, настроить эквайринг и довести всё до рабочего релиза. Сделал проект «Отзыв30» — Telegram-бота, который собирает отзывы заведения и трёх конкурентов за последние 30 дней с 2ГИС и Яндекс Карт, прогоняет через нейросеть и выдаёт короткую сводку в чат, а чек НПД отправляется туда же отдельным сообщением. По логам моего пайплайна и статистике использования API на разработку, итерации и отладку ушло около 2,5 миллиардов токенов DeepSeek (в основном за счёт многократных прогонов контекста проекта через агентов). Ниже — про стек, работу с двумя специализированными агентами, отказ от первоначальной модели с автоответами и подключение ЮKassa в 15 лет. Стек и почему разовые «билеты», а не подписка с автоответами Под капотом всё максимально прагматично: бэкенд и бот написаны на Python ( aiogram ) , база данных — SQLite (на старте хватает с запасом), лендинг — чистый HTML/CSS/JS за Nginx на VPS. Изначально я планировал делать сервис по подписке с тремя тарифами: Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "ea91ae3ca9722bcfc968bb90ca88b604947d3ecf3fb0dccc7513851de1527062": {
+      "time": 1797486805,
+      "title": "Как устроен OpenAI Skydive и почему будущее за рилтайм агентами",
+      "desc": "OpenAI только что громко выпустили Skydive. Теперь вы можете управлять своим маком голосом в реальном времени. Новшество в том, что всё происходит гораздо быстрее, чем раньше. Вы ещё объясняете, насколько крупнее нужно сделать заголовок, а у вас уже меняется размер шрифта. Можно сказать “ещё чуть-чуть, ещё чуть-чуть, ой, стоп, верни обратно”, и это работает. На практике пользоваться Skydive в разы быстрее, чем всем, что до этого было в computer use. Меня зовут Борис Цейтлин, возможно вы знаете меня по каналу Борис Опять. Так совпало, что мы в Steelman Labs последние полгода занимались как раз тем, что делали computer use в реальном времени. Буквально за четыре дня до Skydive мы выпустили в open-source Dexter-1 – vision-language-action модель, которая управляет мышкой и бьет рекорды по скорости на бенчмарках ComponentBench и HardBench. Вы уж извините, я её тут немного порекламирую. Естественно, мне было очень интересно, как они сделали Skydive. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "WORLD",
     "WORLD",
     "WORLD",
-    "WORLD",
     "RUSSIA",
     "RUSSIA",
     "WORLD",
@@ -2646,101 +2611,12 @@
     "RUSSIA",
     "RUSSIA",
     "WORLD",
+    "RUSSIA",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797242236,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 29.9,
-      "candidates": 0,
-      "queue_before": 15,
-      "queue_after": 14,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://www.itp.net/ai-automation/huawei-cloud-launches-agentarts-at-gitex-global-2026-helping-governments-and-enterprises-build-run-and-govern-ai-agents",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 5.67,
-          "bonus_total": 51.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Необходимость оценки интеграции платформы в корпоративную инфраструктуру для автоматизации бизнес-процессов.",
-            "title": "Huawei Cloud Launches AgentArts at GITEX Global 2026 Helping Governments and Enterprises Build, Run and Govern AI Agents - ITP.net",
-            "final_score": 68.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 2,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797244853,
       "status": "OK",
@@ -23306,11 +23182,150 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797486805,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 43.32,
+      "candidates": 36,
+      "queue_before": 17,
+      "queue_after": 18,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 6,
+        "known_recent": 5,
+        "already_queued": 15,
+        "story_queue": 2,
+        "story_history": 6,
+        "added": 2,
+        "candidate_count": 36,
+        "admission_rate": 5.56,
+        "dominant_block": "already_queued",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/articles/1121004/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121004",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 7.67,
+          "bonus_total": 69.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Необходимость пересмотра стратегии автоматизации рабочих процессов из-за появления высокоскоростных ИИ-агентов.",
+            "title": "Как устроен OpenAI Skydive и почему будущее за рилтайм агентами",
+            "final_score": 77.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 15,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 76,
+        "raw_items": 739,
+        "source_counts": {
+          "TechCrunch AI": 9,
+          "VentureBeat AI": -1,
+          "The Verge AI": 2,
+          "OpenAI News": 0,
+          "Google DeepMind": 1,
+          "Hugging Face": 0,
+          "Ars Technica": 2,
+          "Habr AI/News": 40,
+          "CNews": 8,
+          "Euronews": 14
+        },
+        "score_filtered": 661,
+        "quality_filtered": 25,
+        "story_dedup": 17,
+        "candidates": 36,
+        "candidate_rate": 0.0543,
+        "score_buckets": {
+          "0–39": 620,
+          "40–49": 66,
+          "50–59": 48,
+          "60–69": 5,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 1,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797484643.6456795,
-  "last_publish_ts": 1797484643.6456795,
+  "last_search_ts": 1797486805.8908906,
+  "last_publish_ts": 1797486805.8908906,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
