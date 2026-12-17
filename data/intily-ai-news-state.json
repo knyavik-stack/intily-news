@@ -1,6 +1,5 @@
 {
   "published": {
-    "5d39b03b19436f64443fd6f7b78a72e749a0d4629068a1429ee4b32cdbd1ed15": 1794913951,
     "238451ae0f420709a8b199fa1e8a5222967b6dadc5de4d1b0cf6432b1b17a5ed": 1794915872,
     "5807793eafd4c432cd0aa81a0139499758f634cd0bdc915e1c4f449c944bd6a3": 1794916120,
     "aa372c19029dd89d62f0c268ae4cb0fa12ee56ec6726d81fd921685c93821936": 1794916855,
@@ -1374,7 +1373,8 @@
     "461c649d555da2813bf13a1856dc79a8a50e60ee49e07d163a8e284f47c5975e": 1797504556,
     "41f1440d3a4dc85320fd58a3851a493d0d16ad8029549729ca0a3f6c94aab9bd": 1797505037,
     "fc6d8f2bc2eefa223b30cb1123cdca9cae102b30b64617bc903746b5aeea9347": 1797505270,
-    "8f28cf37643f3e91e527c016b382cde9933c7e777a2a442768aa40d878774c82": 1797505510
+    "8f28cf37643f3e91e527c016b382cde9933c7e777a2a442768aa40d878774c82": 1797505510,
+    "1be0427132325bc5c5bdecf0ee3d3f0117610017b7c2c61120c4017241c60ae0": 1797506232
   },
   "known": {
     "83a914adf52d4b759759b26e4ae9b7a295fe6056cd44c81c336284aef6b889bf": 1797501672.3486235,
@@ -1396,85 +1396,12 @@
     "993436cea84edde7851608f04343a43dbbcbb7821a171cd157e474c316c9f9bf": 1797504078.926855,
     "0b7030b6efb3b34288797b84c36a8f3702f2ffdcaa40d00cb4e22385620b7d15": 1797504078.926855,
     "d4e0fc9d11b833450f7fed30704fed0fb2c849f41db776e749959fd0f1cde82a": 1797504078.926855,
-    "556a234a78444997afe13975570196716c38715093abe8400fa3841859d24416": 1797504078.926855
+    "556a234a78444997afe13975570196716c38715093abe8400fa3841859d24416": 1797504078.926855,
+    "b278e6ff33a10b5b126828b94a5ff74ea8997b07b986504656f61d0d42d3db88": 1797506232.59538,
+    "de049265fac1597c5a707486704c609a5e61715e7a4ba28aa0475c1940d1fed0": 1797506232.59538,
+    "3a06eba6bb0fbfa88b5d0700db9fe8b2703424528cc139ee004477bac67bb9cf": 1797506232.59538
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B (Sana-DiT + DC-AE) без предобученных весов. Часть 1",
-      "link": "https://habr.com/ru/articles/1119578/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119578",
-      "desc": "Когда речь заходит о создании генеративных моделей изображений (Text-to-Image), мы привыкли видеть гигантские пайплайны уровня FLUX или Stable Diffusion на миллиарды параметров, где обучение с нуля измеряется месяцами на кластерах из сотен H100. Однако в задачах генерации изображений, как и в сверхмалых языковых моделях, работают те же принципы уплотнения ёмкости: отказ от универсальности «нарисуй всё на свете» в пользу узкого визуального домена и чистого русскоязычного словаря позволяет собрать 100% независимый стек с нуля буквально за сутки на одной GPU В продолжение цикла об обучении компактных моделей с нуля ( Обучаем LLM с нуля ч.1 и Обучаем LLM с нуля ч.2 ) в этой статье я поделюсь собственной практикой построения реального визуального пайплайна: от отбора домена данных для обучения и обучения собственного русского токенизатора до тренировки автоэнкодера глубокого сжатия, текстового энкодера, генератора на базе Rectified Flow и оптимизатора Muon. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1797503757.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 9.0,
-        "event_concreteness": 10.5,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 44.5,
-        "audience_score": 7.0,
-        "audience_bonus": 21.0,
-        "final_score": 65.5
-      },
-      "base_score": 44.5,
-      "audience_bonus": 21.0,
-      "score_stage": "final",
-      "score": 65.5,
-      "key": "1be0427132325bc5c5bdecf0ee3d3f0117610017b7c2c61120c4017241c60ae0",
-      "importance": 65.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "chips",
-        "models"
-      ],
-      "audience_score": 7.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "От HR до продакта: как я заставил ИИ решать мои проблемы",
-      "link": "https://habr.com/ru/articles/1121214/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121214",
-      "desc": "Эволюция файла мира: от простого промпта до двух YAML‑файлов и LLM с GLM Привет, Хабр! Меня зовут Никита. По профессии я HR‑специалист — точнее, уже был: сферу прихватила та самая «оптимизация расходов». Я не стал повторять атаку на перенасыщенный рынок, а взял осознанную паузу: решаю финансовые и семейные вопросы, перебиваюсь подработками разного рода и живу с мыслью, которую сложно оспорить, — в ногу со временем обязаны идти все. Вопрос лишь в том, кто успеет первым. Себе ответ я уже нашёл: успеет тот, кто не ждёт, пока перемены дойдут до него, а идёт им навстречу сам. Мой маршрут — из HR в продакт: раньше я подбирал людей под задачи, теперь хочу ставить их сам и доводить до результата. Для разгона купил на Степике платный курс — микс из продакта, бизнес‑анализа и ИИ. Честно: большая часть материала до меня не доехала, просто не про мои задачи. Но в главе про промпты буквально пара строк попала в цель и дала идею: не изучать нейросети по программе, а проверить на деле — на настоящей задаче. Задачу подсказало хобби. Я больше десяти лет играю в D&D — всегда игроком, ГМом ни разу. Зато опытный игрок знает: канон мира расползается после пары сессий, если за ним не следить. Всё сложилось: проверить нейросеть на настоящей задаче — и заодно построить мир, который не расползётся. Так началась текстовая ролевая игра, где ГМом стала LLM, а я остался игроком. Дальше всё раскрутилось само: игра выросла из простого промпта в систему из двух YAML‑файлов суммарным объёмом под 230 КБ, двух моделей в связке и оркестратора — всё это без бюджета, без команды и без технического бэкграунда. А по дороге я на собственной шкуре получил ответ на вопрос, который мучает всех, кто кормит LLM большим миром: почему она всё забывает и что с этим делать. Этим ответом и делюсь — под катом вся эволюция формата файла мира, ошибки на каждом шаге и выводы. Эта статья — первый публичный шаг нового пути. А что дальше?",
-      "source": "Habr AI/News",
-      "time": 1797495250.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 6.0,
-        "event_concreteness": 12.0,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 47.5,
-        "audience_score": 6.0,
-        "audience_bonus": 18.0,
-        "final_score": 65.5
-      },
-      "base_score": 47.5,
-      "audience_bonus": 18.0,
-      "score_stage": "final",
-      "score": 65.5,
-      "key": "31bff7184eb9d840277467c3f93ce03b66abd6e50f9b86e688011fda6b1b3443",
-      "importance": 65.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "business",
-        "tools"
-      ],
-      "audience_score": 6.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
     {
       "region": "WORLD",
       "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News - Seeking Alpha",
@@ -1510,6 +1437,44 @@
       ],
       "audience_score": 8.0,
       "tier": "A"
+    },
+    {
+      "region": "RUSSIA",
+      "title": "От HR до продакта: как я заставил ИИ решать мои проблемы",
+      "link": "https://habr.com/ru/articles/1121214/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121214",
+      "desc": "Эволюция файла мира: от простого промпта до двух YAML‑файлов и LLM с GLM Привет, Хабр! Меня зовут Никита. По профессии я HR‑специалист — точнее, уже был: сферу прихватила та самая «оптимизация расходов». Я не стал повторять атаку на перенасыщенный рынок, а взял осознанную паузу: решаю финансовые и семейные вопросы, перебиваюсь подработками разного рода и живу с мыслью, которую сложно оспорить, — в ногу со временем обязаны идти все. Вопрос лишь в том, кто успеет первым. Себе ответ я уже нашёл: успеет тот, кто не ждёт, пока перемены дойдут до него, а идёт им навстречу сам. Мой маршрут — из HR в продакт: раньше я подбирал людей под задачи, теперь хочу ставить их сам и доводить до результата. Для разгона купил на Степике платный курс — микс из продакта, бизнес‑анализа и ИИ. Честно: большая часть материала до меня не доехала, просто не про мои задачи. Но в главе про промпты буквально пара строк попала в цель и дала идею: не изучать нейросети по программе, а проверить на деле — на настоящей задаче. Задачу подсказало хобби. Я больше десяти лет играю в D&D — всегда игроком, ГМом ни разу. Зато опытный игрок знает: канон мира расползается после пары сессий, если за ним не следить. Всё сложилось: проверить нейросеть на настоящей задаче — и заодно построить мир, который не расползётся. Так началась текстовая ролевая игра, где ГМом стала LLM, а я остался игроком. Дальше всё раскрутилось само: игра выросла из простого промпта в систему из двух YAML‑файлов суммарным объёмом под 230 КБ, двух моделей в связке и оркестратора — всё это без бюджета, без команды и без технического бэкграунда. А по дороге я на собственной шкуре получил ответ на вопрос, который мучает всех, кто кормит LLM большим миром: почему она всё забывает и что с этим делать. Этим ответом и делюсь — под катом вся эволюция формата файла мира, ошибки на каждом шаге и выводы. Эта статья — первый публичный шаг нового пути. А что дальше?",
+      "source": "Habr AI/News",
+      "time": 1797495250.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 6.0,
+        "event_concreteness": 12.0,
+        "practical_value": 5.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 47.0,
+        "audience_score": 6.0,
+        "audience_bonus": 18.0,
+        "final_score": 65.0
+      },
+      "base_score": 47.0,
+      "audience_bonus": 18.0,
+      "score_stage": "final",
+      "score": 65.0,
+      "key": "31bff7184eb9d840277467c3f93ce03b66abd6e50f9b86e688011fda6b1b3443",
+      "importance": 65.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "business",
+        "tools"
+      ],
+      "audience_score": 6.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
     },
     {
       "region": "WORLD",
@@ -1622,40 +1587,6 @@
     },
     {
       "region": "WORLD",
-      "title": "Alphabet's Google To Pay $1 Billion, Let Schools Limit AI In Searches - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTJWT3U2X0ZQWkRtNTh6dWJSRF9GZjlOQmRDYnduRXgxdXhxcWJzY3pGaGZqd3pQb0xSZ1A5dWg2SzZRUVdpd1NjeTdiTm1Yd3dDSUFPWVNWNHF4eW5lcGRyQmRwRzVIWjk4dGZ0SDhNMmtyUWZXV0VGNVdGMUJaOHZkMW1CWHpXVndyaVlWMURTdXhxMnZod1NlU21wOWM4Y25UdXJpbW9LWkVYQVZwVVFqdw?oc=5",
-      "desc": "Alphabet's Google To Pay $1 Billion, Let Schools Limit AI In Searches NDTV Profit",
-      "source": "NDTV Profit",
-      "time": 1797484161.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 3.0,
-        "impact": 9.0,
-        "event_concreteness": 13.5,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 1.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 41.5,
-        "audience_score": 7.0,
-        "audience_bonus": 21.0,
-        "final_score": 62.5
-      },
-      "base_score": 41.5,
-      "audience_bonus": 21.0,
-      "score_stage": "final",
-      "score": 62.5,
-      "key": "54de18908b5950952a1de9ef88bd8c25db08c510e154368c4c7d2691a3ee5b55",
-      "importance": 62.5,
-      "editorial_value": 50.0,
-      "topics": [],
-      "audience_score": 7.0,
-      "tier": "A"
-    },
-    {
-      "region": "WORLD",
       "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks - AOL.com",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQnRPV2RORGxveko2YW9nT2VzZV9kZFFoM2pHRUI4MkVzbmtOYU1ZVGlfaVdYWmk4WVAxZkkxeFh5TzYzQzltSWtPb1FtaXpzYjNqN0lLUGNYX2h6eGxxZnNzazBLcHd3X1ZBQ0tkeTVqSUJBS0tOaHNUdmp6cmZzdQ?oc=5",
       "desc": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks AOL.com",
@@ -1683,6 +1614,40 @@
       "score": 62.5,
       "key": "5a7bc8454525dd46802b1a905cf59dd7d8259900184327e73c0034651c3de5d7",
       "importance": 62.5,
+      "editorial_value": 50.0,
+      "topics": [],
+      "audience_score": 7.0,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
+      "title": "Alphabet's Google To Pay $1 Billion, Let Schools Limit AI In Searches - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTJWT3U2X0ZQWkRtNTh6dWJSRF9GZjlOQmRDYnduRXgxdXhxcWJzY3pGaGZqd3pQb0xSZ1A5dWg2SzZRUVdpd1NjeTdiTm1Yd3dDSUFPWVNWNHF4eW5lcGRyQmRwRzVIWjk4dGZ0SDhNMmtyUWZXV0VGNVdGMUJaOHZkMW1CWHpXVndyaVlWMURTdXhxMnZod1NlU21wOWM4Y25UdXJpbW9LWkVYQVZwVVFqdw?oc=5",
+      "desc": "Alphabet's Google To Pay $1 Billion, Let Schools Limit AI In Searches NDTV Profit",
+      "source": "NDTV Profit",
+      "time": 1797484161.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 9.0,
+        "event_concreteness": 13.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 41.0,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 62.0
+      },
+      "base_score": 41.0,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 62.0,
+      "key": "54de18908b5950952a1de9ef88bd8c25db08c510e154368c4c7d2691a3ee5b55",
+      "importance": 62.0,
       "editorial_value": 50.0,
       "topics": [],
       "audience_score": 7.0,
@@ -1945,23 +1910,134 @@
       "audience_score": 2.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Timeweb Cloud: бизнес увеличил потребление ИИ на 47%, сократив расходы на 32%",
+      "link": "https://www.cnews.ru/news/line/2026-12-17_timeweb_cloud_biznes_uvelichil",
+      "desc": "Timeweb Cloud, облачный провайдер для бизнеса, стартапов и независимых разработчиков, проанализировал использование...",
+      "source": "CNews",
+      "time": 1797505800.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 6.0,
+        "event_concreteness": 11.5,
+        "practical_value": 5.0,
+        "novelty": 0.0,
+        "source_quality": 5.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 47.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 47.0
+      },
+      "base_score": 47.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 47.0,
+      "key": "b278e6ff33a10b5b126828b94a5ff74ea8997b07b986504656f61d0d42d3db88",
+      "importance": 47.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "business"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "У одного знания две версии. Что прочитает ИИ-агент после слияния веток?",
+      "link": "https://habr.com/ru/articles/1121376/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121376",
+      "desc": "В «Куб три» мы разрабатываем AI Council — проектную память для ИИ-агентов. В Git видно, как команда изменила код. Почему она выбрала именно эту реализацию, разработчик обсуждает с агентом. Агент сохраняет это знание в AI Council и связывает его с файлами проекта. В другой сессии агент открывает файл, и хук AI Council подбирает для его контекста связанные с этим файлом знания. В первых двух статьях мы рассказали, как устроена память проекта и во что обходится передача знаний агенту . Под английской версией первой статьи читатель спросил , что произойдёт, если в двух ветках независимо отредактировать одно и то же знание о принятом решении, а затем слить обе ветки. Код может слиться без конфликтов, хотя обоснования решения противоречат друг другу. Сообщит ли AI Council о конфликте в целевой ветке, чтобы его разобрали на ревью? Или там будут видны обе редакции и останется полагаться на обычную проверку актуальности знаний? Этот случай мы упустили в первоначальной реализации. Тогда ветка определяла, какие знания видит агент, но у каждого знания был один общий текст. Если из двух веток было видно одно знание, правка в первой меняла и то, что агент прочитает во второй. Для этого даже не требовалось сливать код. Тогда читатель уточнил, намеренно ли правка сразу видна во всех ветках, которым доступно знание. Рассматривали ли мы отдельные редакции для каждой ветки, чтобы агент мог продолжать работу с той версией знания, с которой начал задачу? Мы пообещали, что агент сможет править только доступные ему знания, выбор редакции будет зависеть от коммитов в его ветке, а у рабочей ветки появится своя редакция знания. Если после слияния у одного знания окажутся две независимо изменённые редакции, AI Council передаст их на ревью. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1797505274.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 7.0,
+        "event_concreteness": 12.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 45.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 45.5
+      },
+      "base_score": 45.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 45.5,
+      "key": "de049265fac1597c5a707486704c609a5e61715e7a4ba28aa0475c1940d1fed0",
+      "importance": 45.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "В Южной Кореи запустили бесплатные ИИ‑сервисы для всех",
+      "link": "https://habr.com/ru/articles/1121380/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121380",
+      "desc": "Власти Южной Кореи запустили бесплатные ИИ‑сервисы на территории страны в рамках государственной программы «ИИ для всех» (AI for all). Работать они будут через привычные пользователям каналы — звонки, смс, телевидение и мессенджеры. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1797505831.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 6.0,
+        "event_concreteness": 11.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 43.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 43.5
+      },
+      "base_score": 43.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 43.5,
+      "key": "3a06eba6bb0fbfa88b5d0700db9fe8b2703424528cc139ee004477bac67bb9cf",
+      "importance": 43.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "tools"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
     }
   ],
   "health": {
-    "last_start_ts": 1797505510.6350508,
+    "last_start_ts": 1797506232.59538,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797505510.6350508,
-    "last_success_ts": 1797505510.6350508,
-    "last_candidates": 0,
+    "last_run_ts": 1797506232.59538,
+    "last_success_ts": 1797506232.59538,
+    "last_candidates": 34,
     "last_published": 1,
-    "queue_size": 15
+    "queue_size": 17
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797505513.5022554
+      "updated_at": 1797506279.1756234
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2488,13 +2564,19 @@
       "desc": "LLM API Provider n1n Launches Unified Gateway With Single-Key Access to 500+ AI Models The Detroit News",
       "source": "The Detroit News",
       "region": "WORLD"
+    },
+    "1be0427132325bc5c5bdecf0ee3d3f0117610017b7c2c61120c4017241c60ae0": {
+      "time": 1797506232,
+      "title": "Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B (Sana-DiT + DC-AE) без предобученных весов. Часть 1",
+      "desc": "Когда речь заходит о создании генеративных моделей изображений (Text-to-Image), мы привыкли видеть гигантские пайплайны уровня FLUX или Stable Diffusion на миллиарды параметров, где обучение с нуля измеряется месяцами на кластерах из сотен H100. Однако в задачах генерации изображений, как и в сверхмалых языковых моделях, работают те же принципы уплотнения ёмкости: отказ от универсальности «нарисуй всё на свете» в пользу узкого визуального домена и чистого русскоязычного словаря позволяет собрать 100% независимый стек с нуля буквально за сутки на одной GPU В продолжение цикла об обучении компактных моделей с нуля ( Обучаем LLM с нуля ч.1 и Обучаем LLM с нуля ч.2 ) в этой статье я поделюсь собственной практикой построения реального визуального пайплайна: от отбора домена данных для обучения и обучения собственного русского токенизатора до тренировки автоэнкодера глубокого сжатия, текстового энкодера, генератора на базе Rectified Flow и оптимизатора Muon. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "RUSSIA",
@@ -2510,99 +2592,10 @@
     "WORLD",
     "RUSSIA",
     "WORLD",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797267424,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 17.21,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 17,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "HTTP Error 403: Forbidden": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "HTTP Error 403: Forbidden"
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.0,
-          "bonus_total": 63.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Дефицит GPU и рост цен на облачные мощности напрямую влияют на бюджеты и архитектуру любых ИИ-проектов.",
-            "title": "Amazon Down on Nvidia Chips With 2 Million GPU Order - GuruFocus",
-            "final_score": 70.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797268608,
       "status": "OK",
@@ -23159,11 +23152,152 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797506232,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 47.42,
+      "candidates": 34,
+      "queue_before": 15,
+      "queue_after": 17,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 15,
+        "known_recent": 6,
+        "already_queued": 4,
+        "story_queue": 1,
+        "story_history": 5,
+        "added": 3,
+        "candidate_count": 34,
+        "admission_rate": 8.82,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/articles/1119578/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119578",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 7.67,
+          "bonus_total": 69.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Позволяет бизнесу снизить зависимость от тяжелых западных моделей и внедрять кастомные генеративные решения с низким порогом входа.",
+            "title": "Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B (Sana-DiT + DC-AE) без предобученных весов. Часть 1",
+            "final_score": 68.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 3,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 63,
+        "query_errors": 1,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 163,
+        "raw_items": 737,
+        "source_counts": {
+          "TechCrunch AI": 3,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 1,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 39,
+          "CNews": 78,
+          "Euronews": 42
+        },
+        "score_filtered": 665,
+        "quality_filtered": 30,
+        "story_dedup": 8,
+        "candidates": 34,
+        "candidate_rate": 0.0592,
+        "score_buckets": {
+          "0–39": 620,
+          "40–49": 73,
+          "50–59": 39,
+          "60–69": 4,
+          "70–79": 1,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 0,
+          "5": 4,
+          "6": 3,
+          "7": 4,
+          "8": 3,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 2,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797504078.926855,
-  "last_publish_ts": 1797505510.6350508,
+  "last_search_ts": 1797506232.59538,
+  "last_publish_ts": 1797506232.59538,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
