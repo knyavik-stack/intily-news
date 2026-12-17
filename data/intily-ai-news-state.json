@@ -1373,7 +1373,8 @@
     "fb98b6565fa336ede812b10a79577cc8a5765cf5141b2fe0385a8e8d4c31af22": 1797515352,
     "c362cfe0f9c69a823913b7077ddd0922ce7068e973d07d7a4923b4533c27a148": 1797516802,
     "e96f19e2baca59fb1855064e42fa13e96c81c7d596f4f7a5b6640cbb18185d72": 1797518237,
-    "993436cea84edde7851608f04343a43dbbcbb7821a171cd157e474c316c9f9bf": 1797519434
+    "993436cea84edde7851608f04343a43dbbcbb7821a171cd157e474c316c9f9bf": 1797519434,
+    "2413b3966534326f4a9c55cddfaebe136416f149099ca3a5cf314ff9475a96dc": 1797519929
   },
   "known": {
     "fb98b6565fa336ede812b10a79577cc8a5765cf5141b2fe0385a8e8d4c31af22": 1797515352.3245878,
@@ -1476,6 +1477,44 @@
         "tools"
       ],
       "audience_score": 6.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Почему сжатие LLM не всегда ускоряет инференс и что с этим делать",
+      "link": "https://habr.com/ru/companies/ru_mts/articles/1121490/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121490",
+      "desc": "Большие языковые модели требуют много памяти и вычислительных ресурсов. Сжатие помогает снизить эти требования, но результат не всегда совпадает с ожиданиями: модель может стать заметно меньше, а скорость генерации почти не изменится. Иногда дополнительные операции даже делают её медленнее. Откуда возникает этот разрыв? Почему простого удаления весов недостаточно? И что можно сделать, если дообучение большой модели обходится слишком дорого? Об этом расскажет Стаматис Лефкиммиатис, руководитель Центра фундаментальных исследований MWS AI. Он объяснит, как работают основные методы сжатия, и подробно разберёт подходы, которые его команда исследует в научных работах MASA, CoSpaDi, ROCKET, COMPOT и GeoPair — про матричные разложения и разреженные словари. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1797517662.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 4.0,
+        "event_concreteness": 13.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 43.5,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 64.5
+      },
+      "base_score": 43.5,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 64.5,
+      "key": "4b30c6d60fcc8c6444a717ee46e1d281b9ec6279f03e31847284771f7c08536c",
+      "importance": 64.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "models",
+        "research"
+      ],
+      "audience_score": 7.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
     },
@@ -2025,97 +2064,23 @@
       "audience_score": 2.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Почему сжатие LLM не всегда ускоряет инференс и что с этим делать",
-      "link": "https://habr.com/ru/companies/ru_mts/articles/1121490/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121490",
-      "desc": "Большие языковые модели требуют много памяти и вычислительных ресурсов. Сжатие помогает снизить эти требования, но результат не всегда совпадает с ожиданиями: модель может стать заметно меньше, а скорость генерации почти не изменится. Иногда дополнительные операции даже делают её медленнее. Откуда возникает этот разрыв? Почему простого удаления весов недостаточно? И что можно сделать, если дообучение большой модели обходится слишком дорого? Об этом расскажет Стаматис Лефкиммиатис, руководитель Центра фундаментальных исследований MWS AI. Он объяснит, как работают основные методы сжатия, и подробно разберёт подходы, которые его команда исследует в научных работах MASA, CoSpaDi, ROCKET, COMPOT и GeoPair — про матричные разложения и разреженные словари. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1797517662.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 4.0,
-        "event_concreteness": 13.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 43.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 43.5
-      },
-      "base_score": 43.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 43.5,
-      "key": "4b30c6d60fcc8c6444a717ee46e1d281b9ec6279f03e31847284771f7c08536c",
-      "importance": 43.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "models",
-        "research"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "WORLD",
-      "title": "Meta launches AI agent that can send emails, make payments - Bol News",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPME1hMWxMcVU3czdaeXdqbUJNRy0xNWJLVG85ZXFPcTh0UlFjSVZTX21TZlRoaFZvbkJnYU9uSDhMN2wyempXRW1zLU9IamxCQ1lLTGpNazJFdXEzRWxxVThSVk9fQmlLQzE2ZFhfVW13ZnFzbXRpakJkWlBzTllka0VRM3AwUU51OVlvcGtjaXN0dw?oc=5",
-      "desc": "Meta launches AI agent that can send emails, make payments Bol News",
-      "source": "Bol News",
-      "time": 1797499609.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 10.0,
-        "event_concreteness": 13.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 1.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 43.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 43.5
-      },
-      "base_score": 43.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 43.5,
-      "key": "2413b3966534326f4a9c55cddfaebe136416f149099ca3a5cf314ff9475a96dc",
-      "importance": 43.5,
-      "editorial_value": 49.5,
-      "topics": [
-        "agents"
-      ],
-      "audience_score": null,
-      "tier": "A"
     }
   ],
   "health": {
-    "last_start_ts": 1797519434.923404,
+    "last_start_ts": 1797519929.3756607,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797519434.923404,
-    "last_success_ts": 1797519434.923404,
-    "last_candidates": 45,
+    "last_run_ts": 1797519929.3756607,
+    "last_success_ts": 1797519929.3756607,
+    "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 19
+    "queue_size": 18
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797519480.3043244
+      "updated_at": 1797519929.0873165
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2635,10 +2600,16 @@
       "desc": "South Korea's tech giant is betting big on US production as booming AI demand lifts its profits and Washington pushes to boost chipmaking.",
       "source": "Euronews",
       "region": "WORLD"
+    },
+    "2413b3966534326f4a9c55cddfaebe136416f149099ca3a5cf314ff9475a96dc": {
+      "time": 1797519929,
+      "title": "Meta launches AI agent that can send emails, make payments - Bol News",
+      "desc": "Meta launches AI agent that can send emails, make payments Bol News",
+      "source": "Bol News",
+      "region": "WORLD"
     }
   },
   "publication_regions": [
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "WORLD",
@@ -2657,99 +2628,10 @@
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
+    "WORLD",
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1797315178,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 15.98,
-      "candidates": 0,
-      "queue_before": 16,
-      "queue_after": 15,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://finance.biggo.com/news/56f0c05b-889a-40d9-b2c9-2aa6797827df",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 8.67,
-          "bonus_total": 78.0,
-          "max_score": 9.0,
-          "high_fit_8_10": 3,
-          "last": {
-            "score": 9.0,
-            "bonus": 27.0,
-            "reason": "Необходимость срочного пересмотра стратегии монетизации продукта из-за девальвации подписочной модели.",
-            "title": "After the SaaS Endgame Comes the \"Value Trap\": How AI Agent Pricing Hollows Out Revenue Models - BigGo Finance",
-            "final_score": 70.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 9,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797316860,
       "status": "OK",
@@ -23328,11 +23210,99 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797519929,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 10.75,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 18,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://bolnews.com/technology/meta-launches-ai-agent-that-can-send-emails-make-payments",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.5,
+          "bonus_total": 45.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Необходим аудит безопасности доступа ИИ к финансовым инструментам и корпоративной почте.",
+            "title": "Meta launches AI agent that can send emails, make payments - Bol News",
+            "final_score": 67.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1797519434.923404,
-  "last_publish_ts": 1797519434.923404,
+  "last_publish_ts": 1797519929.3756607,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
