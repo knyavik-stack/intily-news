@@ -1383,7 +1383,8 @@
     "f6af68ba9c6e662c920b511355e9ff867b2256fa8a5c3f11702bfa8589ecaa87": 1797603687,
     "3276d51746b373f66a20f1754fe53609d55a2816d1870260a178a82da946eb62": 1797604652,
     "1bd7e935d11407dab02d6bc204370c7001d4362cc8858f74df3dd2b4199545b3": 1797604882,
-    "17b83b006ddd15aa82324f12d604646aec80ce954205b3c22353b0a43fb1532d": 1797606328
+    "17b83b006ddd15aa82324f12d604646aec80ce954205b3c22353b0a43fb1532d": 1797606328,
+    "0e1a0a82d9d7807d14dd3e84423bf89a587dfb4e6602c7055f432af1c26a44d7": 1797606807
   },
   "known": {
     "f6af68ba9c6e662c920b511355e9ff867b2256fa8a5c3f11702bfa8589ecaa87": 1797602963.210516,
@@ -1403,7 +1404,8 @@
     "55b963f706ac4f617965ad28ef709f43b4b611ee477622c1810bc10c1de44c44": 1797604882.865893,
     "0e1a0a82d9d7807d14dd3e84423bf89a587dfb4e6602c7055f432af1c26a44d7": 1797604882.865893,
     "c3853e692e3b93dc2291ce9e2e5925337729e3c9165a1593e17a2665f6eff825": 1797604882.865893,
-    "d73b2b0dbf4e0640591ef87264a940ac36a9b6dbaea8c716084da65cb0a6259f": 1797604882.865893
+    "d73b2b0dbf4e0640591ef87264a940ac36a9b6dbaea8c716084da65cb0a6259f": 1797604882.865893,
+    "6b0fe09c27c92f29672d1c3d17e41a15eb5948b85d382cb15e9acf1109ec2bef": 1797606807.562394
   },
   "queue": [
     {
@@ -1438,6 +1440,44 @@
       "editorial_value": 50.0,
       "topics": [],
       "audience_score": 8.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Как я развивал свой аналог AnyDesk на C++: мультиплексор сессий, выход в RuStore",
+      "link": "https://habr.com/ru/articles/1122098/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122098",
+      "desc": "Привет, Хабр! Недавно я рассказывал о том, как в одиночку с помощью нейросетей написал лёгкий клиент удалённого доступа OmniDesk на чистом C++ и Win32 API весом меньше мегабайта. Статья неожиданно набрала почти 5 тысяч просмотров, и в комментариях и личке мне задали много правильных вопросов про безопасность, совместную работу и поддержку других платформ. В той первой версии мне пришлось писать «ссылку скину в личку» из-за правил Песочницы. Теперь аккаунт вышел из Песочницы, а сам проект за это время заметно вырос. Расскажу, какие архитектурные задачи пришлось решить, как я выкатывал мобильный клиент в RuStore. 1. Мультиплексор сессий: как пустить на один ПК сразу нескольких специалистов В первой версии всё работало по схеме «один к одному»: к одному постоянному Room ID мог подключиться только один оператор. Когда пробовали запустить вторую сессию к тому же компьютеру, фоновые потоки начинали «воровать» друг у друга видеосокет и сбрасывать сессионный пароль. Пришлось переделать архитектуру и на стороне Linux-хаба (релей-сервера), и в Windows-клиенте на C++: Читать далее",
+      "source": "Habr AI/News",
+      "time": 1797603748.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 7.0,
+        "event_concreteness": 11.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 43.0,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 64.0
+      },
+      "base_score": 43.0,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 64.0,
+      "key": "55b963f706ac4f617965ad28ef709f43b4b611ee477622c1810bc10c1de44c44",
+      "importance": 64.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "security_regulation",
+        "tools"
+      ],
+      "audience_score": 7.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
     },
@@ -2000,86 +2040,50 @@
       "russia_weight_bonus": 0.0
     },
     {
-      "region": "RUSSIA",
-      "title": "Как я развивал свой аналог AnyDesk на C++: мультиплексор сессий, выход в RuStore",
-      "link": "https://habr.com/ru/articles/1122098/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122098",
-      "desc": "Привет, Хабр! Недавно я рассказывал о том, как в одиночку с помощью нейросетей написал лёгкий клиент удалённого доступа OmniDesk на чистом C++ и Win32 API весом меньше мегабайта. Статья неожиданно набрала почти 5 тысяч просмотров, и в комментариях и личке мне задали много правильных вопросов про безопасность, совместную работу и поддержку других платформ. В той первой версии мне пришлось писать «ссылку скину в личку» из-за правил Песочницы. Теперь аккаунт вышел из Песочницы, а сам проект за это время заметно вырос. Расскажу, какие архитектурные задачи пришлось решить, как я выкатывал мобильный клиент в RuStore. 1. Мультиплексор сессий: как пустить на один ПК сразу нескольких специалистов В первой версии всё работало по схеме «один к одному»: к одному постоянному Room ID мог подключиться только один оператор. Когда пробовали запустить вторую сессию к тому же компьютеру, фоновые потоки начинали «воровать» друг у друга видеосокет и сбрасывать сессионный пароль. Пришлось переделать архитектуру и на стороне Linux-хаба (релей-сервера), и в Windows-клиенте на C++: Читать далее",
-      "source": "Habr AI/News",
-      "time": 1797603748.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 7.0,
-        "event_concreteness": 11.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 43.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 43.0
-      },
-      "base_score": 43.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 43.0,
-      "key": "55b963f706ac4f617965ad28ef709f43b4b611ee477622c1810bc10c1de44c44",
-      "importance": 43.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "security_regulation",
-        "tools"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Выручка российских разработчиков ИИ-решений может вырасти на 25% — до 40,5 млрд ₽ - RB.RU",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcE43SGlPM0NxazFlaWp4ckpxU3pxdWJqZXUzcXZaenNrNU5BMWNhZVZGejhUSkJpOGpMSnBVLWRNblBMbUxSQnpQNEdfR2x2aWRGVHFORUQwV0Y3WGFlVnluNEsxaUtMc2tMRjNPUVVaNEZCM1Q2SWZnMjQtd0FBYVR4b3U4ZTdSLUgyUGVaTER0LUU2bGRKOExTU0hPY3d2?oc=5",
-      "desc": "Выручка российских разработчиков ИИ-решений может вырасти на 25% — до 40,5 млрд ₽ RB.RU",
-      "source": "RB.RU",
-      "time": 1797603000.0,
+      "region": "WORLD",
+      "title": "AI Governance: Why Regulatory Compliance isn’t Enough to Protect Your Enterprise - Infosecurity Magazine",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1psSTJhblFCc0VGNmxyclFOaXpjRHh5TGQtR1lUUW5weFFKTjhPMUR1anhxZE53dzlqWXNCYTg1UkNVWEFYZjFxQkFrUHVacWRGRjhidEIyMnQ4aDJtclJjeGkwOGJtbUdheTJQZTdzRE1BM3NZUUp0ZXFNSzJqVlY2bw?oc=5",
+      "desc": "AI Governance: Why Regulatory Compliance isn’t Enough to Protect Your Enterprise Infosecurity Magazine",
+      "source": "Infosecurity Magazine",
+      "time": 1797598800.0,
       "_score_components": {
         "relevance": 12.0,
         "ai_specificity": 4.5,
-        "impact": 6.0,
-        "event_concreteness": 10.5,
-        "practical_value": 5.0,
+        "impact": 5.0,
+        "event_concreteness": 12.0,
+        "practical_value": 3.0,
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 43.0,
+        "base_score": 41.0,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 43.0
+        "final_score": 41.0
       },
-      "base_score": 43.0,
+      "base_score": 41.0,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 43.0,
-      "key": "0e1a0a82d9d7807d14dd3e84423bf89a587dfb4e6602c7055f432af1c26a44d7",
-      "importance": 43.0,
+      "score": 41.0,
+      "key": "6b0fe09c27c92f29672d1c3d17e41a15eb5948b85d382cb15e9acf1109ec2bef",
+      "importance": 41.0,
       "editorial_value": 50.0,
-      "topics": [],
+      "topics": [
+        "business",
+        "security_regulation"
+      ],
       "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
+      "tier": "A"
     }
   ],
   "health": {
-    "last_start_ts": 1797606328.0897298,
+    "last_start_ts": 1797606807.562394,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797606328.0897298,
-    "last_success_ts": 1797606328.0897298,
-    "last_candidates": 0,
+    "last_run_ts": 1797606807.562394,
+    "last_success_ts": 1797606807.562394,
+    "last_candidates": 34,
     "last_published": 1,
     "queue_size": 18
   },
@@ -2087,7 +2091,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797606327.8559515
+      "updated_at": 1797606807.34897
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2111,20 +2115,6 @@
     }
   },
   "stories": {
-    "2413b3966534326f4a9c55cddfaebe136416f149099ca3a5cf314ff9475a96dc": {
-      "time": 1797519929,
-      "title": "Meta launches AI agent that can send emails, make payments - Bol News",
-      "desc": "Meta launches AI agent that can send emails, make payments Bol News",
-      "source": "Bol News",
-      "region": "WORLD"
-    },
-    "9c77a6c482c06fd4cfe42a4c46b29c9e7c96b52a885f31ae7231c22c38360869": {
-      "time": 1797520157,
-      "title": "Physical Intelligence показала π₁ — модель для управления роботами, которая выполняет задания по текстовым инструкциям",
-      "desc": "Компания Physical Intelligence представила модель машинного обучения π₁ для управления роботами. Она выполняет многоэтапные задания по текстовым инструкциям. В демонстрациях роботы под управлением модели готовят еду, разбирают покупки и настраивают кофемашину. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "2542da6e0ad445856d872f2124d3783b9d532ffe903c07a246192bd39c1e37c1": {
       "time": 1797521139,
       "title": "Jeweler: как я за год собрал домашнего робота с манипулятором, который сам убирает вещи. Часть 1",
@@ -2642,10 +2632,16 @@
       "desc": "Google reverses major AI policy in $1 billion settlement TheStreet",
       "source": "TheStreet",
       "region": "WORLD"
+    },
+    "0e1a0a82d9d7807d14dd3e84423bf89a587dfb4e6602c7055f432af1c26a44d7": {
+      "time": 1797606807,
+      "title": "Выручка российских разработчиков ИИ-решений может вырасти на 25% — до 40,5 млрд ₽ - RB.RU",
+      "desc": "Выручка российских разработчиков ИИ-решений может вырасти на 25% — до 40,5 млрд ₽ RB.RU",
+      "source": "RB.RU",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "RUSSIA",
@@ -2664,97 +2660,10 @@
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797402547,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 15.01,
-      "candidates": 0,
-      "queue_before": 15,
-      "queue_after": 14,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://paidfreedroid.com/2026/12/google-gemini-decision-2-model-launched-pricing-benchmarks-256k-context.html",
-            "image_url": "https://paidfreedroid.com/wp-content/uploads/2026/12/google-gemini-decision-2-cover.webp",
-            "width": 1920,
-            "height": 1080,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 9.5,
-          "bonus_total": 57.0,
-          "max_score": 10.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 9.0,
-            "bonus": 27.0,
-            "reason": "Прямое снижение операционных затрат на API позволяет пересмотреть архитектуру и юнит-экономику AI-продуктов.",
-            "title": "Google Gemini Decision 2 Launched: $0 Output Tokens API - PaidFreeDroid",
-            "final_score": 71.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 10,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797402780,
       "status": "OK",
@@ -23254,11 +23163,148 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797606807,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 40.64,
+      "candidates": 34,
+      "queue_before": 18,
+      "queue_after": 18,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 15,
+        "known_recent": 9,
+        "already_queued": 6,
+        "story_queue": 0,
+        "story_history": 3,
+        "added": 1,
+        "candidate_count": 34,
+        "admission_rate": 2.94,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://rb.ru/news/vyruchka-rossijskih-razrabotchikov-ii-reshenij-mozhet-vyrasti-na-25-do-405-mlrd/",
+            "image_url": "https://media.rbcdn.ru/media/news/img0525.jpeg",
+            "width": 2400,
+            "height": 1260,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.5,
+          "bonus_total": 51.0,
+          "max_score": 10.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 10.0,
+            "bonus": 30.0,
+            "reason": "Рост рынка до 40,5 млрд рублей подтверждает необходимость немедленного пересмотра бюджета на внедрение ИИ для сохранения конкурентоспособности.",
+            "title": "Выручка российских разработчиков ИИ-решений может вырасти на 25% — до 40,5 млрд ₽ - RB.RU",
+            "final_score": 72.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 189,
+        "raw_items": 1288,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 1,
+          "Ars Technica": 1,
+          "Habr AI/News": 39,
+          "CNews": 97,
+          "Euronews": 50
+        },
+        "score_filtered": 1201,
+        "quality_filtered": 46,
+        "story_dedup": 7,
+        "candidates": 34,
+        "candidate_rate": 0.0309,
+        "score_buckets": {
+          "0–39": 1147,
+          "40–49": 97,
+          "50–59": 41,
+          "60–69": 3,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 2,
+          "5": 3,
+          "6": 6,
+          "7": 3,
+          "8": 2,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797604882.865893,
-  "last_publish_ts": 1797606328.0897298,
+  "last_search_ts": 1797606807.562394,
+  "last_publish_ts": 1797606807.562394,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
