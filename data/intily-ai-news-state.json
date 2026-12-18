@@ -1,6 +1,5 @@
 {
   "published": {
-    "bd38d1d6f27792d26985c8cff0d974adf67ff09bb31755a97dfdf3864e0ff9b0": 1794997966,
     "e1d9fb58fd453694a8b31d93967bac599230d1828d3000ad8f661e09dcc3bff6": 1794998449,
     "19b29a63d00856f8f25442b64db62009be72a295dea320d86cd2f455f5152105": 1794998922,
     "5e095e0cc986ccd8c1abac035eebf87b2f4de2ccb46ae8fa51ef695e5acdf048": 1794999167,
@@ -1377,7 +1376,8 @@
     "61702763832b48f912352861c4c3e83b24a2db7515a8afc4c237ee443f5e804f": 1797588562,
     "85fea871c57eddf62c6f7f3e325954283c24f25dce2292c68a69aa87f063b8f6": 1797588800,
     "ef963a540eb3ca0f51dcc9f7bfc19d5ca4cd87f7a25fb3e2b3c2a8518b02cdc6": 1797589280,
-    "4813ee54e2867ee29ef52a7465a1c68651575f200ad073af832a240922273fc3": 1797589768
+    "4813ee54e2867ee29ef52a7465a1c68651575f200ad073af832a240922273fc3": 1797589768,
+    "59da1c0a7436a016eacc73fd127d485f90d26010fefcddc6e63495c7546d1faf": 1797590007
   },
   "known": {
     "777d67388f8d96e61ceab30df7a2ef5ba34755018ac1c64b004044ea8d63c0f6": 1797587361.4644694,
@@ -1399,38 +1399,79 @@
   "queue": [
     {
       "region": "RUSSIA",
-      "title": "InfoWatch Traffic Monitor совместим с российской системой передачи файлов Filestone MFT",
-      "link": "https://habr.com/ru/companies/infowatch/articles/1121864/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121864",
-      "desc": "DLP-система InfoWatch Traffic Monitor получила интеграцию с российской системой передачи файлов Filestone MFT 3.1 разработки компания «АйТи Юниверс». Интеграция обеспечивает автоматический контроль передаваемых файлов на предмет наличия конфиденциальной информации и информации ограниченного доступа, персональных данных и иных сведений, недопустимых к передаче. Оба решения входят в Реестр российского ПО. Filestone MFT обеспечивает управляемую передачу файлов внутри организаций и при взаимодействии с внешними контрагентами. Система развертывается на ИТ-инфраструктуре заказчика. Благодаря поддержке российских криптографических алгоритмов для защиты сетевых соединений Filestone MFT подходит для заказчиков с высокими требованиями к ИБ, в том числе государственных и объектов КИИ. Совместимость с антивирусами и SIEM-системами, а также поддержка проксирования позволяют адаптивно встраивать Filestone MFT в существующий ИБ-контур компаний. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1797587248.0,
+      "title": "94% опрошенных специалистов готовы делегировать рабочие задачи ИИ-агентам",
+      "link": "https://www.cnews.ru/news/line/2026-12-18_94_oproshennyh_spetsialistov",
+      "desc": "«Группа Астра» провела исследование практик применения искусственного интеллекта. Результаты показали высокую...",
+      "source": "CNews",
+      "time": 1797587640.0,
       "_score_components": {
         "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 8.0,
-        "event_concreteness": 12.0,
-        "practical_value": 8.0,
+        "ai_specificity": 5.5,
+        "impact": 6.0,
+        "event_concreteness": 10.5,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 5.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 45.0,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 69.0
+      },
+      "base_score": 45.0,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 69.0,
+      "key": "bac96ae0d3a8582db7c4656a51618981b8ab0363bddc0ac1b3917947de53bd4c",
+      "importance": 69.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents",
+        "applications",
+        "research"
+      ],
+      "audience_score": 8.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "117.5 tok/s на 35B MoE (128K) и 320B без свопа на 8 ГБ VRAM: движок FLACT на голом Rust, CUDA и AVX-VNNI",
+      "link": "https://habr.com/ru/articles/1121862/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121862",
+      "desc": "Если у вас ноутбук с 8 ГБ видеопамяти и 32 ГБ оперативной памяти, локальный запуск крупных MoE-моделей обычно быстро упирается в физику шины. В 4-битном квантовании модель класса 35B с 3B активных параметров на токен требует прочитать около 1.5-1.6 ГБ весов на каждый сгенерированный токен. Когда стандартные движки выгружают маршрутизируемых экспертов в хостовую DDR5-5200 (реальные ~55.5 ГБ/с чтения), скорость декодирования при окне контекста 128K замирает в районе 29-42 tok/s. Я решил проверить, как далеко можно продвинуться на обычном ноутбуке с 45-ваттной RTX 4060 Laptop (8 ГБ VRAM), если написать специализированный движок инференса и компилятор весов с нуля, без привязки к существующим фреймворкам. Так появился FLACT : открытый проект под лицензией MIT, написанный на чистом Rust 2021 ( std only, ровно 0 сторонних крейтов в Cargo.lock ) плюс кастомные CUDA C++ ядра (SM 8.0+) и векторные ядра x86_64 VEX AVX-VNNI . Код и релизные бинарники v0.1.0 лежат на GitHub: github.com/fashffffffff/flact . В этой статье разберу конкретные инженерные решения, реальные замеры на железе и ограничения, в которые упёрлась попытка протащить на этот же ноутбук 320B-модель с NVMe. Исходное железо и физический потолок (Roofline) Все замеры в статье сняты на одной машине: ноутбук MSI Cyborg 15 A13VF под Arch Linux. Перед написанием кода я прогнал аппаратные микротесты пропускной способности всех уровней памяти: Уровень памяти / шина Характеристика Измеренная пропускная способность GPU VRAM RTX 4060 Laptop 8 ГБ GDDR6 (AD107M, SM 8.9, 45W TGP) 218.6 ГБ/с (raw uint4 read) Host RAM Intel Core i7-13620H (6P+4E, AVX-VNNI), 32 ГБ DDR5-5200 55.5-71.0 ГБ/с Шина PCIe Gen4 x8 12.7 ГБ/с H2D / 13.2 ГБ/с D2H NVMe SSD Samsung PM9C1a PCIe 4.0 x4 (ext4, O_DIRECT ) 3.07 ГБ/с (random read) Из этой таблицы сразу следуют два практических вывода: Гонять холодных экспертов по PCIe на GPU бессмысленно. Чтение из DDR5 силами CPU быстрее пересылки по PCIe H2D примерно в 4 раза ( 55-71 ГБ/с против 12.7 ГБ/с ). Холодные веса должны считаться там, где они лежат, а по PCIe должны летать только крошечные векторы активаций размером в килобайты. Главный ресурс на 8 ГБ карте это место в GDDR6. Каждый процент попаданий маршрутизатора в горячих экспертов внутри VRAM даёт четырёхкратный выигрыш по памяти относительно DDR5. Четыре механизма, которые пробили потолок 35-42 tok/s на Qwen4-35B-A3B В качестве рабочей модели я взял Qwen4-35B-A3B (40 слоёв + нативный 41-й слой MTP, обычную и uncensored-версию Heretic-v3 в UD-IQ4_XS , 17 ГБ после компиляции). На этом же ноутбуке в реальных агентских сессиях 128K старый бэкенд с CPU-offload выдавал 29.4-42.0 tok/s . В издании flact-qwen4 скорость на том же ж Читать далее",
+      "source": "Habr AI/News",
+      "time": 1797587150.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 9.0,
+        "event_concreteness": 11.5,
+        "practical_value": 0.0,
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
         "freshness": 2.0,
         "low_signal_penalty": 0.0,
-        "base_score": 53.0,
-        "audience_score": 6.0,
-        "audience_bonus": 18.0,
-        "final_score": 71.0
+        "base_score": 45.0,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 69.0
       },
-      "base_score": 53.0,
-      "audience_bonus": 18.0,
+      "base_score": 45.0,
+      "audience_bonus": 24.0,
       "score_stage": "final",
-      "score": 71.0,
-      "key": "59da1c0a7436a016eacc73fd127d485f90d26010fefcddc6e63495c7546d1faf",
-      "importance": 71.0,
+      "score": 69.0,
+      "key": "76c8e1fa9ef5cf8bd7a16b7287fe4aa8b3d7c0c382f3313733b82ccb5be76611",
+      "importance": 69.0,
       "editorial_value": 50.0,
       "topics": [
-        "agents"
+        "agents",
+        "chips",
+        "models"
       ],
-      "audience_score": 6.0,
+      "audience_score": 8.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
     },
@@ -1660,44 +1701,6 @@
     },
     {
       "region": "RUSSIA",
-      "title": "«РТ-Техприемка» представила ИИ-агентов для специалистов по качеству",
-      "link": "https://www.cnews.ru/news/line/2026-12-18_rt-tehpriemka_predstavila",
-      "desc": "«РТ-Техприемка» расширяет применение генеративного искусственного интеллекта в управлении качеством за счет...",
-      "source": "CNews",
-      "time": 1797579180.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 7.0,
-        "event_concreteness": 10.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 5.0,
-        "evidence": 1.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 45.0,
-        "audience_score": 6.0,
-        "audience_bonus": 18.0,
-        "final_score": 63.0
-      },
-      "base_score": 45.0,
-      "audience_bonus": 18.0,
-      "score_stage": "final",
-      "score": 63.0,
-      "key": "d74266fa7cbadbbaba0473dc8d7d6a0ce0781985721e55db033176f4b4293728",
-      "importance": 63.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "applications"
-      ],
-      "audience_score": 6.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
       "title": "Распознавание жестов на STM32: мой первый TinyML-проект от сбора данных до прошивки",
       "link": "https://habr.com/ru/articles/1121814/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121814",
       "desc": "Как обучить нейросеть распознавать жесты по акселерометру и запустить её прямо на STM32? Я прошла весь путь сама: собрала датчик на макетке, написала сбор данных, обучила модель в Edge Impulse и прошила её в Nucleo-F446RE. В статье расскажу подробно, почему данные лучше собирать со своего железа, какие признаки считает DSP-блок, сколько памяти нужно модели и как я ловила нестабильность I2C. Плюс код на GitHub и веб-приложение, которое показывает данные с платы прямо в браузере. Читать далее",
@@ -1765,6 +1768,44 @@
       "editorial_value": 50.0,
       "topics": [
         "tools"
+      ],
+      "audience_score": 6.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "«РТ-Техприемка» представила ИИ-агентов для специалистов по качеству",
+      "link": "https://www.cnews.ru/news/line/2026-12-18_rt-tehpriemka_predstavila",
+      "desc": "«РТ-Техприемка» расширяет применение генеративного искусственного интеллекта в управлении качеством за счет...",
+      "source": "CNews",
+      "time": 1797579180.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 7.0,
+        "event_concreteness": 10.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 5.0,
+        "evidence": 1.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 44.5,
+        "audience_score": 6.0,
+        "audience_bonus": 18.0,
+        "final_score": 62.5
+      },
+      "base_score": 44.5,
+      "audience_bonus": 18.0,
+      "score_stage": "final",
+      "score": 62.5,
+      "key": "d74266fa7cbadbbaba0473dc8d7d6a0ce0781985721e55db033176f4b4293728",
+      "importance": 62.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents",
+        "applications"
       ],
       "audience_score": 6.0,
       "tier": "A",
@@ -1987,101 +2028,23 @@
       ],
       "audience_score": 5.0,
       "tier": "A"
-    },
-    {
-      "region": "RUSSIA",
-      "title": "94% опрошенных специалистов готовы делегировать рабочие задачи ИИ-агентам",
-      "link": "https://www.cnews.ru/news/line/2026-12-18_94_oproshennyh_spetsialistov",
-      "desc": "«Группа Астра» провела исследование практик применения искусственного интеллекта. Результаты показали высокую...",
-      "source": "CNews",
-      "time": 1797587640.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 6.0,
-        "event_concreteness": 10.5,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 5.0,
-        "evidence": 1.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 45.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 45.0
-      },
-      "base_score": 45.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 45.0,
-      "key": "bac96ae0d3a8582db7c4656a51618981b8ab0363bddc0ac1b3917947de53bd4c",
-      "importance": 45.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "applications",
-        "research"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "117.5 tok/s на 35B MoE (128K) и 320B без свопа на 8 ГБ VRAM: движок FLACT на голом Rust, CUDA и AVX-VNNI",
-      "link": "https://habr.com/ru/articles/1121862/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121862",
-      "desc": "Если у вас ноутбук с 8 ГБ видеопамяти и 32 ГБ оперативной памяти, локальный запуск крупных MoE-моделей обычно быстро упирается в физику шины. В 4-битном квантовании модель класса 35B с 3B активных параметров на токен требует прочитать около 1.5-1.6 ГБ весов на каждый сгенерированный токен. Когда стандартные движки выгружают маршрутизируемых экспертов в хостовую DDR5-5200 (реальные ~55.5 ГБ/с чтения), скорость декодирования при окне контекста 128K замирает в районе 29-42 tok/s. Я решил проверить, как далеко можно продвинуться на обычном ноутбуке с 45-ваттной RTX 4060 Laptop (8 ГБ VRAM), если написать специализированный движок инференса и компилятор весов с нуля, без привязки к существующим фреймворкам. Так появился FLACT : открытый проект под лицензией MIT, написанный на чистом Rust 2021 ( std only, ровно 0 сторонних крейтов в Cargo.lock ) плюс кастомные CUDA C++ ядра (SM 8.0+) и векторные ядра x86_64 VEX AVX-VNNI . Код и релизные бинарники v0.1.0 лежат на GitHub: github.com/fashffffffff/flact . В этой статье разберу конкретные инженерные решения, реальные замеры на железе и ограничения, в которые упёрлась попытка протащить на этот же ноутбук 320B-модель с NVMe. Исходное железо и физический потолок (Roofline) Все замеры в статье сняты на одной машине: ноутбук MSI Cyborg 15 A13VF под Arch Linux. Перед написанием кода я прогнал аппаратные микротесты пропускной способности всех уровней памяти: Уровень памяти / шина Характеристика Измеренная пропускная способность GPU VRAM RTX 4060 Laptop 8 ГБ GDDR6 (AD107M, SM 8.9, 45W TGP) 218.6 ГБ/с (raw uint4 read) Host RAM Intel Core i7-13620H (6P+4E, AVX-VNNI), 32 ГБ DDR5-5200 55.5-71.0 ГБ/с Шина PCIe Gen4 x8 12.7 ГБ/с H2D / 13.2 ГБ/с D2H NVMe SSD Samsung PM9C1a PCIe 4.0 x4 (ext4, O_DIRECT ) 3.07 ГБ/с (random read) Из этой таблицы сразу следуют два практических вывода: Гонять холодных экспертов по PCIe на GPU бессмысленно. Чтение из DDR5 силами CPU быстрее пересылки по PCIe H2D примерно в 4 раза ( 55-71 ГБ/с против 12.7 ГБ/с ). Холодные веса должны считаться там, где они лежат, а по PCIe должны летать только крошечные векторы активаций размером в килобайты. Главный ресурс на 8 ГБ карте это место в GDDR6. Каждый процент попаданий маршрутизатора в горячих экспертов внутри VRAM даёт четырёхкратный выигрыш по памяти относительно DDR5. Четыре механизма, которые пробили потолок 35-42 tok/s на Qwen4-35B-A3B В качестве рабочей модели я взял Qwen4-35B-A3B (40 слоёв + нативный 41-й слой MTP, обычную и uncensored-версию Heretic-v3 в UD-IQ4_XS , 17 ГБ после компиляции). На этом же ноутбуке в реальных агентских сессиях 128K старый бэкенд с CPU-offload выдавал 29.4-42.0 tok/s . В издании flact-qwen4 скорость на том же ж Читать далее",
-      "source": "Habr AI/News",
-      "time": 1797587150.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 9.0,
-        "event_concreteness": 11.5,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 45.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 45.0
-      },
-      "base_score": 45.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 45.0,
-      "key": "76c8e1fa9ef5cf8bd7a16b7287fe4aa8b3d7c0c382f3313733b82ccb5be76611",
-      "importance": 45.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "chips",
-        "models"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
     }
   ],
   "health": {
-    "last_start_ts": 1797589768.12801,
+    "last_start_ts": 1797590007.9742658,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797589768.12801,
-    "last_success_ts": 1797589768.12801,
+    "last_run_ts": 1797590007.9742658,
+    "last_success_ts": 1797590007.9742658,
     "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 18
+    "queue_size": 17
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797589767.8862789
+      "updated_at": 1797590026.8529131
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2594,10 +2557,16 @@
       "desc": "Nvidia Captures 64.7% of Top Chip Designers’ Third-Quarter Revenue www.tokenpost.com",
       "source": "www.tokenpost.com",
       "region": "WORLD"
+    },
+    "59da1c0a7436a016eacc73fd127d485f90d26010fefcddc6e63495c7546d1faf": {
+      "time": 1797590007,
+      "title": "InfoWatch Traffic Monitor совместим с российской системой передачи файлов Filestone MFT",
+      "desc": "DLP-система InfoWatch Traffic Monitor получила интеграцию с российской системой передачи файлов Filestone MFT 3.1 разработки компания «АйТи Юниверс». Интеграция обеспечивает автоматический контроль передаваемых файлов на предмет наличия конфиденциальной информации и информации ограниченного доступа, персональных данных и иных сведений, недопустимых к передаче. Оба решения входят в Реестр российского ПО. Filestone MFT обеспечивает управляемую передачу файлов внутри организаций и при взаимодействии с внешними контрагентами. Система развертывается на ИТ-инфраструктуре заказчика. Благодаря поддержке российских криптографических алгоритмов для защиты сетевых соединений Filestone MFT подходит для заказчиков с высокими требованиями к ИБ, в том числе государственных и объектов КИИ. Совместимость с антивирусами и SIEM-системами, а также поддержка проксирования позволяют адаптивно встраивать Filestone MFT в существующий ИБ-контур компаний. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "WORLD",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
@@ -2616,150 +2585,10 @@
     "RUSSIA",
     "RUSSIA",
     "WORLD",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797347333,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 49.99,
-      "candidates": 52,
-      "queue_before": 15,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 20,
-        "known_recent": 13,
-        "already_queued": 6,
-        "story_queue": 2,
-        "story_history": 4,
-        "added": 7,
-        "candidate_count": 52,
-        "admission_rate": 13.46,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://mashable.com/tech/google-ai-search-lawsuit",
-            "image_url": "https://helios-i.mashable.com/imagery/articles/03gBbZQ4WMveX1vwaSgJxee/hero-image.fill.size_1200x675.v1796160384.jpg",
-            "width": 1200,
-            "height": 675,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 8.33,
-          "bonus_total": 75.0,
-          "max_score": 9.0,
-          "high_fit_8_10": 3,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Создает юридический прецедент для комплаенса при работе с данными несовершеннолетних в ИИ-продуктах.",
-            "title": "Google hit with class action lawsuit over AI products in schools - Mashable",
-            "final_score": 64.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 4,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 60,
-        "query_errors": 4,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 194,
-        "raw_items": 1244,
-        "source_counts": {
-          "TechCrunch AI": 4,
-          "VentureBeat AI": -1,
-          "The Verge AI": 2,
-          "OpenAI News": 1,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 3,
-          "Habr AI/News": 40,
-          "CNews": 94,
-          "Euronews": 50
-        },
-        "score_filtered": 1143,
-        "quality_filtered": 33,
-        "story_dedup": 16,
-        "candidates": 52,
-        "candidate_rate": 0.0495,
-        "score_buckets": {
-          "0–39": 1058,
-          "40–49": 117,
-          "50–59": 61,
-          "60–69": 8,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 2,
-          "5": 0,
-          "6": 6,
-          "7": 5,
-          "8": 2,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 2,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797347822,
       "status": "OK",
@@ -23354,11 +23183,101 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797590007,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 29.6,
+      "candidates": 0,
+      "queue_before": 18,
+      "queue_after": 17,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/companies/infowatch/articles/1121864/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121864",
+            "image_url": "https://habrastorage.org/extt/36/1f/36/361f36c78f9b1cb7475035c0cafc7552.jpg",
+            "width": 1280,
+            "height": 768,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 7.33,
+          "bonus_total": 66.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 6.0,
+            "bonus": 18.0,
+            "reason": "Полезно для ИБ-специалистов и руководителей, внедряющих отечественный стек защиты данных.",
+            "title": "InfoWatch Traffic Monitor совместим с российской системой передачи файлов Filestone MFT",
+            "final_score": 71.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1797589280.856621,
-  "last_publish_ts": 1797589768.12801,
+  "last_publish_ts": 1797590007.9742658,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
