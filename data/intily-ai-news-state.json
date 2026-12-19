@@ -1403,20 +1403,20 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797679516.2422707,
+    "last_start_ts": 1797679752.8240547,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797679516.2422707,
-    "last_success_ts": 1797679516.2422707,
+    "last_run_ts": 1797679752.8240547,
+    "last_success_ts": 1797679752.8240547,
     "last_candidates": 14,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797679555.1334102
+      "updated_at": 1797679793.8283737
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1968,146 +1968,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1797437820,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 47.04,
-      "candidates": 47,
-      "queue_before": 16,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 20,
-        "known_recent": 3,
-        "already_queued": 7,
-        "story_queue": 1,
-        "story_history": 2,
-        "added": 14,
-        "candidate_count": 47,
-        "admission_rate": 29.79,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "HTTP Error 429: Too Many Requests": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "HTTP Error 429: Too Many Requests"
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.5,
-          "bonus_total": 45.0,
-          "max_score": 9.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 9.0,
-            "bonus": 27.0,
-            "reason": "Необходимость срочного внедрения ИИ-аудита для защиты инфраструктуры от автоматизированных атак.",
-            "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours - VentureBeat",
-            "final_score": 81.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 61,
-        "query_errors": 3,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 199,
-        "raw_items": 1389,
-        "source_counts": {
-          "TechCrunch AI": 3,
-          "VentureBeat AI": -1,
-          "The Verge AI": 4,
-          "OpenAI News": 0,
-          "Google DeepMind": 1,
-          "Hugging Face": 1,
-          "Ars Technica": 3,
-          "Habr AI/News": 40,
-          "CNews": 97,
-          "Euronews": 50
-        },
-        "score_filtered": 1279,
-        "quality_filtered": 46,
-        "story_dedup": 17,
-        "candidates": 47,
-        "candidate_rate": 0.0395,
-        "score_buckets": {
-          "0–39": 1187,
-          "40–49": 134,
-          "50–59": 65,
-          "60–69": 3,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 6,
-          "7": 8,
-          "8": 1,
-          "9": 1,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 1,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797438084,
       "status": "OK",
@@ -22819,10 +22679,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797679752,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 41.02,
+      "candidates": 14,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 13,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 0,
+        "candidate_count": 14,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 6.5,
+          "bonus_total": 39.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Позволяет разработчикам и бизнесу внедрить мощный локальный инструмент кодинга, снижая зависимость от платных API.",
+            "title": "Nvidia выпустила открытую ИИ-модель для программирования с миллионом учебных сред - iXBT.com",
+            "final_score": 75.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 57,
+        "raw_items": 488,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 16
+        },
+        "score_filtered": 461,
+        "quality_filtered": 10,
+        "story_dedup": 3,
+        "candidates": 14,
+        "candidate_rate": 0.0325,
+        "score_buckets": {
+          "0–39": 426,
+          "40–49": 42,
+          "50–59": 16,
+          "60–69": 4,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797679516.2422707,
+  "last_search_ts": 1797679752.8240547,
   "last_publish_ts": 1797679516.2422707,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
