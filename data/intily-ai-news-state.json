@@ -1407,12 +1407,12 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797699191.7225244,
+    "last_start_ts": 1797699447.7876217,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797699191.7225244,
-    "last_success_ts": 1797699191.7225244,
-    "last_candidates": 15,
+    "last_run_ts": 1797699447.7876217,
+    "last_success_ts": 1797699447.7876217,
+    "last_candidates": 16,
     "last_published": 0,
     "queue_size": 0
   },
@@ -1420,7 +1420,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797699228.797348
+      "updated_at": 1797699479.0960715
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1444,13 +1444,6 @@
     }
   },
   "stories": {
-    "8c61ab157c681acf906c2dd54af82e94a314880b947604d0c4f81c473f07f32f": {
-      "time": 1797612810,
-      "title": "Nvidia Orders Cloud Firms to Report Export Breaches - Newsmax",
-      "desc": "Nvidia Orders Cloud Firms to Report Export Breaches Newsmax",
-      "source": "Newsmax",
-      "region": "WORLD"
-    },
     "c3853e692e3b93dc2291ce9e2e5925337729e3c9165a1593e17a2665f6eff825": {
       "time": 1797613049,
       "title": "День первый с Gemini Decision 2: память ИИ-агентов для 5 IDE быстрее в 1.77x, 0/40 -> 40/40 и отказ от реранкера",
@@ -1895,96 +1888,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797494956,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 13.73,
-      "candidates": 0,
-      "queue_before": 16,
-      "queue_after": 15,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://ncrim.ru/tehnologii/view/ii-model-google-nasla-sotni-uazvimostej-v-chrome-i-drugih-sistemah",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 6.33,
-          "bonus_total": 57.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Автоматизация поиска уязвимостей через ИИ требует пересмотра процессов безопасности и инструментов тестирования ПО.",
-            "title": "ИИ-модель Google нашла сотни уязвимостей в Chrome и других системах - Наша Газета Крым",
-            "final_score": 68.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 2,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797495921,
       "status": "OK",
@@ -23600,10 +23503,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797699447,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 31.38,
+      "candidates": 16,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 12,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 4,
+        "added": 0,
+        "candidate_count": 16,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.5,
+          "bonus_total": 45.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Необходимость пересмотра рисков при выборе LLM для корпоративных решений из-за ужесточения фильтрации контента.",
+            "title": "Elon Musk spots a bigger risk in Anthropic's latest Claude AI policy - The News International",
+            "final_score": 66.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 67,
+        "raw_items": 863,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 3,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 23
+        },
+        "score_filtered": 833,
+        "quality_filtered": 12,
+        "story_dedup": 2,
+        "candidates": 16,
+        "candidate_rate": 0.0201,
+        "score_buckets": {
+          "0–39": 796,
+          "40–49": 47,
+          "50–59": 20,
+          "60–69": 0,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797699191.7225244,
+  "last_search_ts": 1797699447.7876217,
   "last_publish_ts": 1797698957.4647205,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
