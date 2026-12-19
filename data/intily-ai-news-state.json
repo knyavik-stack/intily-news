@@ -1404,7 +1404,6 @@
     "a06ece1b7be03620738258bd70f3dd8ae7d449eb4b7b08e0907280ab70ca57f1": 1797703524
   },
   "known": {
-    "9c4743fa9a665c19cd64e46939aee2b8800a6786a49664f5270f92bb198788a1": 1797698229.8073928,
     "a0fef53b0632f0bb9efacae9eafa40247bc4863b0c66afc7e77aa8b099d6dd4f": 1797698957.4647205,
     "e9d5f8bc014ee751328b3947f9ea589b0220564943a2ab53867f6bcb91baeca3": 1797700640.705525,
     "79b63fd757a78d0752cf6a7e88aae0b7cf67345a51b8b2ff0d425c444da08633": 1797700640.705525,
@@ -1415,20 +1414,20 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797703524.6491103,
+    "last_start_ts": 1797703762.0797222,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797703524.6491103,
-    "last_success_ts": 1797703524.6491103,
+    "last_run_ts": 1797703762.0797222,
+    "last_success_ts": 1797703762.0797222,
     "last_candidates": 18,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797703549.2819045
+      "updated_at": 1797703792.4770458
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1910,94 +1909,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797502879,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 6.91,
-      "candidates": 0,
-      "queue_before": 17,
-      "queue_after": 16,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/companies/alfa/articles/1120794/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120794",
-            "image_url": "https://habrastorage.org/extt/91/11/f0/9111f008a6d0adc07f2117011d98ff53.png",
-            "width": 804,
-            "height": 450,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 9.0,
-          "bonus_total": 27.0,
-          "max_score": 9.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 9.0,
-            "bonus": 27.0,
-            "reason": "Прямая инструкция по снижению затрат на LLM через переход на дообученные компактные модели.",
-            "title": "Меньше, но точнее: как мы дообучили 26B-модель и обошли 744B-LLM в анализе клиентской обратной связи",
-            "final_score": 76.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797503113,
       "status": "OK",
@@ -23834,10 +23745,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797703762,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 30.52,
+      "candidates": 18,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 13,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 5,
+        "added": 0,
+        "candidate_count": 18,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.5,
+          "bonus_total": 45.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Необходимость пересмотра политики безопасности при использовании сторонних LLM в корпоративных процессах.",
+            "title": "Elon Musk spots a bigger risk in Anthropic's latest Claude AI policy - The News International",
+            "final_score": 66.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 64,
+        "raw_items": 909,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 3,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 20
+        },
+        "score_filtered": 877,
+        "quality_filtered": 11,
+        "story_dedup": 3,
+        "candidates": 18,
+        "candidate_rate": 0.0213,
+        "score_buckets": {
+          "0–39": 830,
+          "40–49": 58,
+          "50–59": 21,
+          "60–69": 0,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797703524.6491103,
+  "last_search_ts": 1797703762.0797222,
   "last_publish_ts": 1797703524.6491103,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
