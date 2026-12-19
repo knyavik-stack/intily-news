@@ -1,6 +1,5 @@
 {
   "published": {
-    "a9e968e697cb1c6f91f1c600daf33f55cc69ce1db78b5627c63c7defa566b4e9": 1795088926,
     "49d13854393ad023a8cdda7544e5e4637f752fb5dc98c4b3d7a1a1aace4900de": 1795089412,
     "7edce66e4c08e317a695ebe7cf0ef8d020beed96f2b2080f0506829e35a02f74": 1795089650,
     "1cd22988bf4fbcaf96f1c2b75045e589d38c2e6f84d7a70c67478fcce085434a": 1795090616,
@@ -1403,11 +1402,11 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797680481.3665495,
+    "last_start_ts": 1797680962.8614845,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797680481.3665495,
-    "last_success_ts": 1797680481.3665495,
+    "last_run_ts": 1797680962.8614845,
+    "last_success_ts": 1797680962.8614845,
     "last_candidates": 14,
     "last_published": 0,
     "queue_size": 0
@@ -1416,7 +1415,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797680514.8249002
+      "updated_at": 1797680997.5974739
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1440,20 +1439,6 @@
     }
   },
   "stories": {
-    "d80ed910c08823f220521ac9dc91584b81868f2d95d605518cd4b62451ca3cca": {
-      "time": 1797594083,
-      "title": "«Информзащита»: ИИ лишает бизнес времени на устранение уязвимостей",
-      "desc": "В 2027 г. компании всё чаще будут сталкиваться с ситуациями, когда злоумышленники начинают эксплуатацию критических...",
-      "source": "CNews",
-      "region": "RUSSIA"
-    },
-    "560812f41904bdbe4a7a4e4cf65621e865e0c2504307fc2d263fc880f62e7066": {
-      "time": 1797594319,
-      "title": "Cyprus expert urges infrastructure checks after Microsoft AI cyberattack warning - Philenews",
-      "desc": "Cyprus expert urges infrastructure checks after Microsoft AI cyberattack warning Philenews",
-      "source": "Philenews",
-      "region": "WORLD"
-    },
     "ea3efcd3b926f8b325948e31dc89d67e4670e49416f2f599cbe31f061715af86": {
       "time": 1797595051,
       "title": "Научный день AI Journey: что происходит на переднем крае исследований искусственного интеллекта",
@@ -1968,96 +1953,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1797439494,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 8.09,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 18,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://www.cnews.ru/news/top/2026-12-16_rossijskuyu_it-kompaniyu_hitro",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.5,
-          "bonus_total": 45.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Критический риск потери IP при трансграничном владении активами требует пересмотра юридической структуры владения кодом.",
-            "title": "Российская ИТ-компания хитро лишилась прав на разработки. Теперь их могут пустить с молотка",
-            "final_score": 73.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797440449,
       "status": "OK",
@@ -22924,10 +22819,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797680962,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 34.76,
+      "candidates": 14,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 13,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 0,
+        "candidate_count": 14,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.0,
+          "bonus_total": 42.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Позволяет внедрить бесплатный мощный инструмент для ускорения разработки и автоматизации рутинных задач.",
+            "title": "Nvidia выпустила открытую ИИ-модель для программирования с миллионом учебных сред - iXBT.com",
+            "final_score": 75.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 56,
+        "raw_items": 472,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 16
+        },
+        "score_filtered": 445,
+        "quality_filtered": 10,
+        "story_dedup": 3,
+        "candidates": 14,
+        "candidate_rate": 0.0337,
+        "score_buckets": {
+          "0–39": 410,
+          "40–49": 42,
+          "50–59": 16,
+          "60–69": 4,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797680481.3665495,
+  "last_search_ts": 1797680962.8614845,
   "last_publish_ts": 1797680236.504219,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
