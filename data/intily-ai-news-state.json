@@ -1402,19 +1402,17 @@
     "57a8cc92828788083bc0acab993be1bd04e49fc94481798d7ab9ae61d28b1380": 1797706636
   },
   "known": {
-    "ad4e1301d8bda92d80af6e3e179ad1aee3410407d63ef21a38605d4112c0c0e5": 1797703036.1861784,
-    "a06ece1b7be03620738258bd70f3dd8ae7d449eb4b7b08e0907280ab70ca57f1": 1797703036.1861784,
     "3c0b49d37f406db704ec8d6a38fc13c4b6edfdd29b4c524f929b3e367c04d7cb": 1797705683.6434102,
     "57a8cc92828788083bc0acab993be1bd04e49fc94481798d7ab9ae61d28b1380": 1797706636.227083
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797708320.5793595,
+    "last_start_ts": 1797708558.4273448,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797708320.5793595,
-    "last_success_ts": 1797708320.5793595,
-    "last_candidates": 20,
+    "last_run_ts": 1797708558.4273448,
+    "last_success_ts": 1797708558.4273448,
+    "last_candidates": 19,
     "last_published": 0,
     "queue_size": 0
   },
@@ -1422,7 +1420,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797708353.3452609
+      "updated_at": 1797708589.432903
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1883,96 +1881,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1797505510,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 7.52,
-      "candidates": 0,
-      "queue_before": 16,
-      "queue_after": 15,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://www.detroitnews.com/press-release/story/211893/llm-api-provider-n1n-launches-unified-gateway-with-single-key-access-to-500-ai-models/",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 8.0,
-          "bonus_total": 24.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Существенное упрощение архитектуры интеграции LLM, снижающее технический долг и затраты на поддержку API.",
-            "title": "LLM API Provider n1n Launches Unified Gateway With Single-Key Access to 500+ AI Models - The Detroit News",
-            "final_score": 66.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797506232,
       "status": "OK",
@@ -24020,10 +23928,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797708558,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 31.1,
+      "candidates": 19,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 15,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 4,
+        "added": 0,
+        "candidate_count": 19,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.0,
+          "bonus_total": 42.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Изменение стратегии Google напрямую влияет на доступность и стоимость облачных ИИ-инструментов для бизнеса.",
+            "title": "Сергей Брин перестраивает Google: миллиарды облачного бизнеса, судьба AlphaFold и цена победы в гонке ИИ - Новости Севастополя",
+            "final_score": 70.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 64,
+        "raw_items": 936,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 3,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 20
+        },
+        "score_filtered": 900,
+        "quality_filtered": 14,
+        "story_dedup": 3,
+        "candidates": 19,
+        "candidate_rate": 0.0218,
+        "score_buckets": {
+          "0–39": 847,
+          "40–49": 67,
+          "50–59": 22,
+          "60–69": 0,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797708320.5793595,
+  "last_search_ts": 1797708558.4273448,
   "last_publish_ts": 1797706636.227083,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
