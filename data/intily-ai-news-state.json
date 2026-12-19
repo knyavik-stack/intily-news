@@ -1399,7 +1399,6 @@
     "a0fef53b0632f0bb9efacae9eafa40247bc4863b0c66afc7e77aa8b099d6dd4f": 1797698957
   },
   "known": {
-    "0980cae1f3f567c8c39b060b9023cb8e9e3b0c8141435e32bbefa1565bd41f40": 1797694158.88114,
     "273f1ba5d52e5e943a964491336004a3932a7929589ef4b23850b0190c5f4dc3": 1797695123.6016178,
     "0ed1e77aeaa03d242f5707a3c74c09bfa62a694a86a11d6f98aa3ff6d570debd": 1797695123.6016178,
     "9c4743fa9a665c19cd64e46939aee2b8800a6786a49664f5270f92bb198788a1": 1797698229.8073928,
@@ -1407,12 +1406,12 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797699447.7876217,
+    "last_start_ts": 1797699681.7279837,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797699447.7876217,
-    "last_success_ts": 1797699447.7876217,
-    "last_candidates": 16,
+    "last_run_ts": 1797699681.7279837,
+    "last_success_ts": 1797699681.7279837,
+    "last_candidates": 13,
     "last_published": 0,
     "queue_size": 0
   },
@@ -1420,7 +1419,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797699479.0960715
+      "updated_at": 1797699714.743895
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1444,13 +1443,6 @@
     }
   },
   "stories": {
-    "c3853e692e3b93dc2291ce9e2e5925337729e3c9165a1593e17a2665f6eff825": {
-      "time": 1797613049,
-      "title": "День первый с Gemini Decision 2: память ИИ-агентов для 5 IDE быстрее в 1.77x, 0/40 -> 40/40 и отказ от реранкера",
-      "desc": "Перевёл CrossMem v1.12.20 и AntiGravity Features v5.8.11 (общая локальная память в SQLite для AntiGravity, Codex, Claude Code, OpenCode и Kiro) на Gemini Decision 2 в день релиза. Внутри: живой A/B-стенд на 106 карточках (665 мс, 1.77x быстрее, 0 выходных токенов), разбор слепого теста 0/40 -> 40/40, Smart /compact (9/10 правил против 3/10), Media Gate и тест 6 локальных CPU-моделей. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "8f412f6d1ff2830d299de141f275ce22ba9adba29af8b97fe474379f8f88968f": {
       "time": 1797613522,
       "title": "«Солар»: 57% представителей бизнеса в РФ сообщили, что их компании разрешают использование публичного ИИ - Smart-Lab",
@@ -1888,146 +1880,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797495921,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 46.22,
-      "candidates": 28,
-      "queue_before": 13,
-      "queue_after": 16,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 9,
-        "known_recent": 0,
-        "already_queued": 10,
-        "story_queue": 2,
-        "story_history": 3,
-        "added": 4,
-        "candidate_count": 28,
-        "admission_rate": 14.29,
-        "dominant_block": "already_queued",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://finance.biggo.com/news/56d41186-4cc3-4688-9cb4-d16471ece7f0",
-            "image_url": "https://img.biggo.com/QIskvOjDcJy2Vrb4i-jRPAiI9o5lnf-TJc404nvAA6U/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzU2ZDQxMTg2LTRjYzMtNDY4OC05Y2I0LWQxNjQ3MWVjZTdmMF8xNzk3NDY4MTMwX2RlZmF1bHQuanBn.jpg",
-            "width": 1200,
-            "height": 675,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.67,
-          "bonus_total": 69.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Упрощение интеграции ИИ в промышленное оборудование открывает новые возможности для автоматизации производственных процессов.",
-            "title": "Anthropic Teams Up with Arm on Unified Interface Standard, Enabling AI Agents to Directly Operate Industrial Robots and Sensors - BigGo Finance",
-            "final_score": 68.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 4,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 114,
-        "raw_items": 730,
-        "source_counts": {
-          "TechCrunch AI": 7,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 0,
-          "Habr AI/News": 40,
-          "CNews": 42,
-          "Euronews": 25
-        },
-        "score_filtered": 665,
-        "quality_filtered": 24,
-        "story_dedup": 13,
-        "candidates": 28,
-        "candidate_rate": 0.0455,
-        "score_buckets": {
-          "0–39": 618,
-          "40–49": 69,
-          "50–59": 39,
-          "60–69": 4,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 2,
-          "6": 1,
-          "7": 4,
-          "8": 5,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 1,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797497362,
       "status": "OK",
@@ -23633,10 +23485,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797699681,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 33.11,
+      "candidates": 13,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 10,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 3,
+        "added": 0,
+        "candidate_count": 13,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.5,
+          "bonus_total": 45.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Необходимость диверсификации API-провайдеров из-за рисков цензуры и изменения политики использования моделей.",
+            "title": "Elon Musk spots a bigger risk in Anthropic's latest Claude AI policy - The News International",
+            "final_score": 69.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 35,
+        "query_errors": 29,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 67,
+        "raw_items": 588,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 3,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 23
+        },
+        "score_filtered": 563,
+        "quality_filtered": 10,
+        "story_dedup": 2,
+        "candidates": 13,
+        "candidate_rate": 0.025,
+        "score_buckets": {
+          "0–39": 536,
+          "40–49": 35,
+          "50–59": 17,
+          "60–69": 0,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797699447.7876217,
+  "last_search_ts": 1797699681.7279837,
   "last_publish_ts": 1797698957.4647205,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
