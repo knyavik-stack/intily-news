@@ -1,6 +1,5 @@
 {
   "published": {
-    "80dbf253dfaaab319e0f00be7ba825062d69e8c8c913af1924d623fe7a1aa4d6": 1795072361,
     "120c12950cbb96152adccdd33b7a868417db308f6557e9504c5fbc80b3cf564d": 1795073806,
     "be9a83e3d39d8d7d1f11ee2de834e7e46c36fcabf7382e475fb9ab641c4e25d9": 1795075262,
     "ea530bf7b5ba3c0360cf827536c64cc58cfc60cf296ec31cd14b0fd9e9677973": 1795075725,
@@ -1842,30 +1841,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1797663917.1601615,
+    "last_start_ts": 1797664441.3249714,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797663917.1601615,
-    "last_success_ts": 1797663917.1601615,
-    "last_candidates": 25,
-    "last_published": 1,
+    "last_run_ts": 1797664441.3249714,
+    "last_success_ts": 1797664441.3249714,
+    "last_candidates": 0,
+    "last_published": 0,
     "queue_size": 12
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797663956.8147554
+      "disabled_until": 1797668034.2762454,
+      "reason": "The read operation timed out",
+      "updated_at": 1797664434.2762477
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797620487.313623
+      "disabled_until": 1797668037.1888103,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1797664437.1888127
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797620487.313623
+      "disabled_until": 1797750841.2637334,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1797664441.2637353
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1873,19 +1872,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797620487.313623
+      "disabled_until": 1797668040.024337,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1797664440.0243392
     }
   },
   "stories": {
-    "af48aac26803f853ddcce268649d6dcab8946577720679415aa984e209ba9919": {
-      "time": 1797578010,
-      "title": "NVIDIA shifts to AI chip leasing, clouding revenue, depreciation - digitimes",
-      "desc": "NVIDIA shifts to AI chip leasing, clouding revenue, depreciation digitimes",
-      "source": "digitimes",
-      "region": "WORLD"
-    },
     "b69387576c2e5f535b35c085647349d487cbb020fb603801ecc4364468a4bc7d": {
       "time": 1797579680,
       "title": "Эксперты оценили объем выручки ИИ-разработчиков по итогам 2026 года - TelecomDaily",
@@ -2449,94 +2441,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797425105,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 9.27,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 18,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://www.aol.com/articles/stmicro-buy-almae-laser-chip-060859000.html",
-            "image_url": "https://hermes.media.transform.aol.com/e307ecf587a8a796f76499507ec914cbeeaf2e20/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/16/33a399e5-2cab-350f-b2c4-28a03d2a826c/c0af2062-b292-4f44-9883-5af6613680d9.jpg",
-            "width": 1200,
-            "height": 800,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.5,
-          "bonus_total": 45.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Понимание зависимости AI-сервисов от физического железа критично для планирования масштабируемости и затрат на инфраструктуру.",
-            "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips - AOL.com",
-            "final_score": 66.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797425816,
       "status": "OK",
@@ -23133,6 +23037,78 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1797664441,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 27.22,
+      "candidates": 0,
+      "queue_before": 12,
+      "queue_after": 12,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 3,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
