@@ -1,7 +1,5 @@
 {
   "published": {
-    "c7e2458e38736b98cdb7ec4592bfcf60dae5cc759024cd7c05ba417493ea4d71": 1795105495,
-    "aa310f72001952a89d50a5d0074dcd2bd12810da3f16dbd10b26f97864b5cbfb": 1795105969,
     "4bb3917a067d68bc0c81d445295d619ca663284fabd0a78a61888d4c84198db6": 1795106209,
     "99fe79a430b90319939edf5e8bd5c0643794a89da7ea76f6efb5b800797a4eea": 1795110543,
     "fe9df05fe3c1f8b6ccce647bcf38c8955935702b99b8371016bbc98cf02a1220": 1795112465,
@@ -1408,12 +1406,12 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797697277.8005922,
+    "last_start_ts": 1797697991.9956062,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797697277.8005922,
-    "last_success_ts": 1797697277.8005922,
-    "last_candidates": 15,
+    "last_run_ts": 1797697991.9956062,
+    "last_success_ts": 1797697991.9956062,
+    "last_candidates": 13,
     "last_published": 0,
     "queue_size": 0
   },
@@ -1421,7 +1419,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797697315.074853
+      "updated_at": 1797698028.988776
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1445,13 +1443,6 @@
     }
   },
   "stories": {
-    "43803866bed7f5218cd53d6378fb424f3e4572d2b7e291a4461dd9ebf6c07427": {
-      "time": 1797611130,
-      "title": "Microsoft Backs Voluntary AI Safeguards as Azure Outage Traced to Routine Security Scan - AD HOC NEWS",
-      "desc": "Microsoft Backs Voluntary AI Safeguards as Azure Outage Traced to Routine Security Scan AD HOC NEWS",
-      "source": "AD HOC NEWS",
-      "region": "WORLD"
-    },
     "637acd5b7aee8c2e1266f1c802976e1b7a8613f523fc88b609f7dfa858f226dd": {
       "time": 1797611600,
       "title": "USA: State attorneys general sue AI companies over safety concerns, seeking to temporarily halt training and release of new high-risk AI models - Business and Human Rights Centre",
@@ -1896,94 +1887,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1797492092,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 10.44,
-      "candidates": 0,
-      "queue_before": 17,
-      "queue_after": 16,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://iphoneislam.com/language/en/2026/12/apple-considers-launching-an-ai-agent-store-to-protect-its-billions/174987",
-            "image_url": "https://iphoneislam.com/wp-content/uploads/2026/12/493809-1920.jpg",
-            "width": 1920,
-            "height": 1080,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 8.5,
-          "bonus_total": 51.0,
-          "max_score": 10.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 10.0,
-            "bonus": 30.0,
-            "reason": "Необходимость пересмотра стратегии дистрибуции AI-продуктов под требования Apple для сохранения доступа к рынку.",
-            "title": "Apple Considers Launching an AI Agent Store to Protect Its Billions - آي-فون إسلام",
-            "final_score": 78.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 6,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797494003,
       "status": "OK",
@@ -23464,10 +23367,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797697991,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 37.06,
+      "candidates": 13,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 9,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 4,
+        "added": 0,
+        "candidate_count": 13,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.0,
+          "bonus_total": 42.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Изменение стратегии Google напрямую влияет на стабильность и стоимость облачных AI-инструментов для бизнеса.",
+            "title": "Сергей Брин перестраивает Google: миллиарды облачного бизнеса, судьба AlphaFold и цена победы в гонке ИИ - Новости Севастополя",
+            "final_score": 70.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 67,
+        "raw_items": 849,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 3,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 23
+        },
+        "score_filtered": 820,
+        "quality_filtered": 13,
+        "story_dedup": 3,
+        "candidates": 13,
+        "candidate_rate": 0.0166,
+        "score_buckets": {
+          "0–39": 778,
+          "40–49": 53,
+          "50–59": 17,
+          "60–69": 1,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797697277.8005922,
+  "last_search_ts": 1797697991.9956062,
   "last_publish_ts": 1797696316.0879545,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
