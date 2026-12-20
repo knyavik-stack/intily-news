@@ -1391,8 +1391,6 @@
     "93bd78fd159e57304c71077e35f4e34330b5e79ada87ec98500f18a8d3e738b1": 1797762093
   },
   "known": {
-    "329221a30498514d09ce3defc6b9357dce2ba616bcb716eb5b5a4238a83933f2": 1797757518.6543696,
-    "d653bf2f9ee9c222d9441184934c5d96225b50e30c4e0597962e12297d8245d0": 1797757518.6543696,
     "9e4a91d15f47730ec4c20e4543eb150114ca66415c453d2615735abc18bb1e25": 1797757764.552746,
     "4f5d31c560ccf8c926c4dccfd3a1e3d7afe8bf18e64bee9f815a589913070c70": 1797758241.6102161,
     "71c7c7bcc7256afc83d14aeb66032fcda3ec6d7d19d5a8a1bdbe0fe5b1280512": 1797758241.6102161,
@@ -1442,30 +1440,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1797762093.3850327,
+    "last_start_ts": 1797763049.1174085,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797762093.3850327,
-    "last_success_ts": 1797762093.3850327,
-    "last_candidates": 0,
-    "last_published": 1,
+    "last_run_ts": 1797763049.1174085,
+    "last_success_ts": 1797763049.1174085,
+    "last_candidates": 13,
+    "last_published": 0,
     "queue_size": 1
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797762093.3825474
+      "disabled_until": 1797766699.1663618,
+      "reason": "The read operation timed out",
+      "updated_at": 1797763099.1663651
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797664645.7297997
+      "disabled_until": 1797766702.195735,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1797763102.195738
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797664645.7297997
+      "disabled_until": 1797849509.6373868,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1797763109.6373887
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1473,26 +1471,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797664645.7297997
+      "disabled_until": 1797766708.6119528,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1797763108.6119552
     }
   },
   "stories": {
-    "c6ab7c6508879ef9c09e82b682836afb18143651eddbf78cb42c2ed1460c4308": {
-      "time": 1797675933,
-      "title": "Рейдерский захват цифровой среды обитания",
-      "desc": "Давайте вспомним, с какими нарративами и в какой обёртке искусственный интеллект изначально преподносился человечеству какие-то пять лет назад? Венец творения! Наш карманный супергерой и защитник, который по первому требованию подлечит, поддержит, а мимоходом, пока делает за нас всю работу, ещё и продукты любимые закажет. А кого мы, обернувшись, обнаружим сегодня рядом с нами? Навязчивого соседа, сующего свой нос в каждое личное дело, переписку или рабочий черновик и нахально ищущего с каким-то непонятным остервенением, не спрятали ли мы от него хоть какой-то кусок личного пространства в цифровой среде. И тут же человечество, почуяв неладное и спохватившись, судорожно попыталось ограничить сферы влияния ИИ и придумать для него правила внедрения. Быстро возвели стены, перегородки и смотровые окна, чтобы не терять контроль. Довольные и усталые, осмотрели постройку и вдруг поняли, что построили добротную камеру самим себе, а ИИ остался там, снаружи, и продолжает «отжимать» нашу жизнь. Правда, в одном нас бигтех всё же не обманул. ИИ действительно с удовольствием стал выполнять за нас работу. Вот только прицелился он не в тяжкий и изнурительный труд, а во всё самое рутинное и необременительное. Первым делом мы лишились вёрстки, переводов, дизайна, той самой работы, дававшей миллионам людей возможность комфортно работать не только в офисе, но и из дома. А доход от этой работы он носит теперь не нам, а своим настоящим хозяевам. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
-    "6a3beca594c04b33e7149407654f5cd988669eec39d508c3127703315e091385": {
-      "time": 1797676402,
-      "title": "Rattle от Anthropic: еще один «язык программирования для ИИ и человеков»",
-      "desc": "17 декабря Anthropic выложила на GitHub репозиторий Rattle: Rust-подобный язык с встроенной формальной верификацией. Краткий пересказ уже вышел на Хабре час назад ( статья BotHub ), поэтому дополню тем, чего там нет. Это исследовательское превью без поддержки: релиза или анонса от Anthropic не было, просто коммит «Initial release» под Apache 2.0. По сообщениям СМИ, репозиторий сделали Sujay Jayakar, Ben Driscoll и Rohan Yadav, и они подтвердили это на X и Hacker News. Что внутри Три части: сам язык rattle, доказательный ассистент AnTT и формальная модель x86 и Linux (x86-model). Контракты requires/ensures превращаются в доказательства над MIR, а проверенный бэкенд переносит их на машинный код x86-64. Верифицированный zlib: три реализации проверены по спецификации примерно в 500 строк, включая вставки на AVX-512. Распаковка целых файлов около 1880 МиБ/с, это в 1,5–1,6 раза быстрее libdeflate (источники расходятся). Почти весь Mathlib перенесён в AnTT: 230 940 теорем, кроме 88. Доказательство обобщённой гипотезы Римана, которое раньше построили на Lean с помощью Claude, пересобрано в AnTT как терм на 1,4 ГБ. Anthropic отмечает, что рецензирования оно не проходило. Цели по скорости: debug-сборка в 10 раз быстрее Rust, инкрементальная пересборка меньше 100 мс. Что остаётся на доверии Фронтенд (перевод исходника в MIR) не верифицирован: у поверхностного языка пока нет формальной семантики. Доверять приходится и реализации AnTT, и моделям процессора и Linux. Через день после выхода Modestas Valauskas нашёл три бага в синтаксисе «верифицированного» парсера. Это хорошее напоминание: доказательство подтверждает соответствие спецификации, но не то, что спецификация написана правильно. Почему это интересно Я сейчас делаю свой Unio , который целиком пишет модель, а человек читает и принимает код ( статья на Хабре ). Подход противоположный: вместо математических доказательств там песочница, проверка полномочий и двойное ревью каждой из 115 внешних функций. Rattle пытается заменить человеческое ревью доказательством, Unio делает человека последним рубежом. Оба проекта исходят из того, что код всё чаще будет писать ИИ, а вопрос «чему верить» важнее вопроса «как писать». Репозиторий: github.com/anthropics/rattle Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "f39fc937ea89a5962243b7b51e8be6198e05c80a69f9dabbf37b1bc7f965d2be": {
       "time": 1797676883,
       "title": "Я делаю видеосинтезатор на ПЛИС, который слушает музыку",
@@ -1832,84 +1816,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797525005,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 34.91,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 19,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 7.0,
-          "bonus_total": 21.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Повышение уровня безопасности критических систем через ИИ требует пересмотра стратегий защиты для корпоративного сектора.",
-            "title": "Google Gemini offers critical infrastructure organisations first access to new Titanium cybersecurity model - Telecompaper",
-            "final_score": 70.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1797525931,
       "status": "OK",
@@ -24628,10 +24534,143 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797763049,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": true,
+      "duration_sec": 60.55,
+      "candidates": 13,
+      "queue_before": 1,
+      "queue_after": 1,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 11,
+        "known_recent": 0,
+        "already_queued": 1,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 0,
+        "candidate_count": 13,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 8.0,
+          "bonus_total": 24.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Необходим пересмотр протоколов безопасности и ограничение автономности ИИ-агентов в критических бизнес-процессах.",
+            "title": "[Перевод] ИИ разрабатывает собственный язык; но представляет ли «нейралез» угрозу для человечества?",
+            "final_score": 83.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 45,
+        "raw_items": 467,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 35,
+          "CNews": 0,
+          "Euronews": 10
+        },
+        "score_filtered": 440,
+        "quality_filtered": 11,
+        "story_dedup": 3,
+        "candidates": 13,
+        "candidate_rate": 0.0308,
+        "score_buckets": {
+          "0–39": 420,
+          "40–49": 31,
+          "50–59": 11,
+          "60–69": 5,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI",
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 4,
+        "blocked": 4,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797761593.3618832,
+  "last_search_ts": 1797763049.1174085,
   "last_publish_ts": 1797762093.3850327,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
