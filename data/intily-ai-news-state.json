@@ -1,6 +1,5 @@
 {
   "published": {
-    "fc5a9fc8b30e4e3e382d0b8f99bdcd8eb12ba670b9fc999c9ed8b0938803e257": 1795176284,
     "0acd3506ead8b3372f22b5a00453ea943ffc2fe2cc3066e1c078a46f15b1056d": 1795179421,
     "b691e015c35705cabaa7a1b9c4db8f39dab4dffc2c9c82dfd8c5a20fc30666fc": 1795179896,
     "259d32793027361e656636f534f4c19055001e4146f75bd21381bdbf9c50ac24": 1795183741,
@@ -1383,7 +1382,8 @@
     "dabcf3dbc343c37b3d171102b86a9fd5378823fb4eb9a5b171bdc97a41866dcb": 1797766888,
     "38e6372104b2f990f8e5c9b140e257e767b394786cb189137d1ed2ce2f0286f4": 1797767362,
     "9dfec846325480feca5d5b40d58a687ea372566c7138929b4955cd39b76137c0": 1797767836,
-    "476656d94bb61c5f9413aa9e780f72b63c8dbc869caf82ce4a1559b2aa8ca7e9": 1797768075
+    "476656d94bb61c5f9413aa9e780f72b63c8dbc869caf82ce4a1559b2aa8ca7e9": 1797768075,
+    "3cb9426fb4b8775c279aabcf921482895bd11d3ee8e044a2eea10f34b53e462d": 1797768555
   },
   "known": {
     "23e7760bcc0d34ad97d6aa658a851af6e26beb8d2a53c28b54adc06c89ece446": 1797765682.9046347,
@@ -1391,62 +1391,172 @@
     "9dfec846325480feca5d5b40d58a687ea372566c7138929b4955cd39b76137c0": 1797765682.9046347,
     "dabcf3dbc343c37b3d171102b86a9fd5378823fb4eb9a5b171bdc97a41866dcb": 1797765682.9046347,
     "38e6372104b2f990f8e5c9b140e257e767b394786cb189137d1ed2ce2f0286f4": 1797765682.9046347,
-    "3cb9426fb4b8775c279aabcf921482895bd11d3ee8e044a2eea10f34b53e462d": 1797767836.8156343
+    "3cb9426fb4b8775c279aabcf921482895bd11d3ee8e044a2eea10f34b53e462d": 1797767836.8156343,
+    "90436fd5fdcca80e8111b0f8bcfdd00c807c8e0828aafb0af6422900e753ef8a": 1797768555.039889,
+    "0afb981d6156c477f197c6981f6f5315aa72125a2468f75696753b46cfc34002": 1797768555.039889,
+    "7de9417e4f15a39c80529a143a64f1fb17c9d996c862603ce4af4179d7396021": 1797768555.039889,
+    "249e741102d1205cad29152f4849926dbe3558af941b605d00d2a4201521044e": 1797768555.039889
   },
   "queue": [
     {
-      "region": "RUSSIA",
-      "title": "Как устроена память моего ИИ-ассистента на Markdown и SQLite",
-      "link": "https://habr.com/ru/articles/1122608/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122608",
-      "desc": "Переводим экспорт на новый формат после проверки миграции на копии. Через две недели открываю сводку по той же теме, а там уже просто переводим экспорт на новый формат . Проверку провели или решили без неё обойтись? Я бы открыл исходную заметку и посмотрел, но ссылка на неё тоже пропала. Пример с экспортом условный. Сама неприятность обнаружилась в Чароите, моём локальном ассистенте для созвонов. В заметке о встрече условие осталось на месте. Потеряла его модель, которая по ночам обновляла сводки на моём Маке. Чароит распознаёт речь во время созвона, а после него сохраняет заметку в Markdown. Из неё в Obsidian можно перейти по ссылкам к карточкам участников, модулей и тем. Так получается граф. Например, из карточки модуля я могу попасть на все встречи, где его обсуждали. Открывать двадцать заметок ради одной даты мне лень. Поэтому у каждой темы есть ещё один файл, где собраны действующие договорённости и хроника изменений. Я называю его досье. С него и начались проблемы. Две строчки вместо целого досье Поначалу в шапке каждого досье я хранил отпечаток исходных файлов. Если за день что-то менялось, ночью скрипт брал старое досье, добавлял свежие заметки и просил локальную 35B-модель в Ollama написать новую версию. По воскресеньям я на всякий случай пересобирал вообще все темы. Когда встреч по одной теме перевалило за двадцать, я стал замечать пропажи вроде той, что в начале статьи. А по воскресеньям рисковал ещё и теми досье, по которым за неделю никто ничего не обсуждал. Воскресную сборку я выключил. Целиком пересобрать досье по-прежнему можно вручную. В ноябре сборка падала четыре ночи подряд. Полез смотреть, что там ответила модель, и обнаружил, что до первого вызова Ollama дело вообще не дошло. При num_ctx = 8192 моя проверка пропускала на вход чуть больше 6 КБ. Я перестраховался и считал объём русского текста в байтах UTF-8. А досье вместе с заметками к тому времени весило уже около 18 КБ. Теперь я прикидываю размер по числу символов и, если надо, ступенчато увеличиваю num_ctx . Вернусь к примеру с экспортом. Допустим, на встрече 10 декабря переезд экспорта сдвинули с 11-го на 18-е и уточнили, что сначала надо проверить миграцию на копии. Из всего досье меняются две строки. В раздел Хроника добавляется запись о переносе, в разделе Сейчас меняется срок и появляется условие. Теперь я прошу у модели патч. На входе всё то же досье и новые встречи, а на выходе Ollama по заданной JSON-схеме возвращает примерно такое. { \"additions\": [ { \"section\": \"## Хроника\", \"text\": \"2026-12-10: переезд экспорта на новый формат сдвинули на 18 декабря после проверки миграции на копии [[2026-12-10_релиз]]\", \"source\": \"2026-12-10_релиз.md\", \"line_span\": [42, 45] } ], \"corrections\": [ { \"before\": \"Переезд экспорта на новый формат намечен на 11 декабря.\", \"after\": \"Переезд экспорта на новый формат перенесён на 18 декабря после проверки миграции на копии [[2026-12-10_релиз]].\", Читать далее",
-      "source": "Habr AI/News",
-      "time": 1797766524.0,
+      "region": "WORLD",
+      "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjgwVFpQOGZULV9EdERJU1FNaVNUOWx1dExBTHdIWm0zcGVDcHdaU2R3dEpRWXUwSHlrSWdoOTRvTkE3SXp5SVhPb0U5NFNKRXRPWFZsaUdzdkdXWDJVb20ySTVGZUtxcGFtYzgzMnpZN3Vxa3NHRDh5b1JjZjZHMUs4dHNMaDNPQkx0SFpjMi1EaHNB?oc=5",
+      "desc": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ Yahoo Finance",
+      "source": "Yahoo Finance",
+      "time": 1797754563.0,
       "_score_components": {
         "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 6.0,
-        "event_concreteness": 10.0,
+        "ai_specificity": 4.5,
+        "impact": 12.0,
+        "event_concreteness": 13.5,
         "practical_value": 0.0,
         "novelty": 0.0,
         "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
+        "evidence": 2.0,
+        "freshness": 1.0,
         "low_signal_penalty": 0.0,
-        "base_score": 40.5,
-        "audience_score": 7.0,
-        "audience_bonus": 21.0,
-        "final_score": 61.5
+        "base_score": 47.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 47.0
       },
-      "base_score": 40.5,
-      "audience_bonus": 21.0,
-      "score_stage": "final",
-      "score": 61.5,
-      "key": "3cb9426fb4b8775c279aabcf921482895bd11d3ee8e044a2eea10f34b53e462d",
-      "importance": 61.5,
+      "base_score": 47.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 47.0,
+      "key": "90436fd5fdcca80e8111b0f8bcfdd00c807c8e0828aafb0af6422900e753ef8a",
+      "importance": 47.0,
       "editorial_value": 50.0,
       "topics": [
-        "models"
+        "chips"
       ],
-      "audience_score": 7.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
+      "audience_score": null,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
+      "title": "Hong Kong businesses warned of AI automation risks as data leaks hit 7.5 million - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ydC1FNWZNV3JCcHZuRk5QeWJKM1BaTDRTeXB3ZUl6ZlpjcTV2NVpSeThtTUFRTFBhbmR5X1NGcnZBTk5ZMjJOdVFVOUU5T1ZkVkpEcE5WRjVNeVNFRzMxRFM4U0ZDVnphT01uTm9MZw?oc=5",
+      "desc": "Hong Kong businesses warned of AI automation risks as data leaks hit 7.5 million Crypto Briefing",
+      "source": "Crypto Briefing",
+      "time": 1797758221.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 7.0,
+        "event_concreteness": 10.5,
+        "practical_value": 5.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 1.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 44.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 44.5
+      },
+      "base_score": 44.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 44.5,
+      "key": "0afb981d6156c477f197c6981f6f5315aa72125a2468f75696753b46cfc34002",
+      "importance": 44.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "applications",
+        "business"
+      ],
+      "audience_score": null,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
+      "title": "Hyundai raises South Korea AI data centre investment plan to $7.5 billion - UrduPoint",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSF8zaGRtQjlwYkNidTJLZmotaFQ3cWs5akZfX1BjRk1wUEN3UFFMTmxPajE0VnBiREJ2cFV0RzVOdFNXT0hPNlZ3TkFCRzdaOExMRm14djdDUG9mUG02cW9BcGQ2NjQtWVhvb3VadVR3QTA0QWNhakN3NnBsSGpzUHFNeUw1VGRlNUx1ZjJaTGplN3VTTnVoZVpLOFVRUk0?oc=5",
+      "desc": "Hyundai raises South Korea AI data centre investment plan to $7.5 billion UrduPoint",
+      "source": "UrduPoint",
+      "time": 1797768024.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 9.0,
+        "event_concreteness": 10.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 41.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 41.0
+      },
+      "base_score": 41.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 41.0,
+      "key": "7de9417e4f15a39c80529a143a64f1fb17c9d996c862603ce4af4179d7396021",
+      "importance": 41.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "business"
+      ],
+      "audience_score": null,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
+      "title": "​AI-assisted cyberattacks jump 91-fold, putting global banks and governments on alert - The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd2xyRnBINGxnd1NDMmZyLVp1Q2N0b2p0aDdiRTJMald0NjkwNGFBekRnVldUaUlMVUV2Q2htcW90cl9Ea3ZjbEhWUWF3LUpiUjdpUWhHNjlwOVJSbmJnOUVpLWJ1dzRTQ3FSazhqX3oxWHhSMWx5RU1IcEpkakZJMklxQ2xnQmV0bC1KRTBJQWFudUVQNTdzd1BZOHFBMkJjTmJxSg?oc=5",
+      "desc": "​AI-assisted cyberattacks jump 91-fold, putting global banks and governments on alert The 420.in",
+      "source": "The 420.in",
+      "time": 1797755211.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 7.0,
+        "event_concreteness": 14.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 40.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 40.5
+      },
+      "base_score": 40.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 40.5,
+      "key": "249e741102d1205cad29152f4849926dbe3558af941b605d00d2a4201521044e",
+      "importance": 40.5,
+      "editorial_value": 46.5,
+      "topics": [],
+      "audience_score": null,
+      "tier": "A"
     }
   ],
   "health": {
-    "last_start_ts": 1797768075.582306,
+    "last_start_ts": 1797768555.039889,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797768075.582306,
-    "last_success_ts": 1797768075.582306,
-    "last_candidates": 0,
+    "last_run_ts": 1797768555.039889,
+    "last_success_ts": 1797768555.039889,
+    "last_candidates": 21,
     "last_published": 1,
-    "queue_size": 1
+    "queue_size": 4
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797768080.0780256
+      "updated_at": 1797768595.1449425
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1470,20 +1580,6 @@
     }
   },
   "stories": {
-    "43918a347fe5fd4ae27dbe45ec19ef6c4f22d68a113e66019f4dcb2d35cd2c01": {
-      "time": 1797681677,
-      "title": "AI Tools Fuel Global Surge In Cyberattacks - WE News English",
-      "desc": "AI Tools Fuel Global Surge In Cyberattacks WE News English",
-      "source": "WE News English",
-      "region": "WORLD"
-    },
-    "813ac10e4142b9793195e689b82441f880498721794f084edab99b52fcaa7e25": {
-      "time": 1797681921,
-      "title": "Nvidia представила открытую ИИ-модель для автономного программирования - \"Регионы России\". Новости регионов",
-      "desc": "Nvidia представила открытую ИИ-модель для автономного программирования \"Регионы России\". Новости регионов",
-      "source": "\"Регионы России\". Новости регионов",
-      "region": "RUSSIA"
-    },
     "97b846bebc328b66146a4174d7a364b66d2b24be089a83ee5b65056f67472d22": {
       "time": 1797686007,
       "title": "Сергей Брин перестраивает Google: миллиарды облачного бизнеса, судьба AlphaFold и цена победы в гонке ИИ - ruinformer.com",
@@ -1784,10 +1880,16 @@
       "desc": "Anthropic study finds simple AI agents beat complex tools at spotting logic bugs Crypto Briefing",
       "source": "Crypto Briefing",
       "region": "WORLD"
+    },
+    "3cb9426fb4b8775c279aabcf921482895bd11d3ee8e044a2eea10f34b53e462d": {
+      "time": 1797768555,
+      "title": "Как устроена память моего ИИ-ассистента на Markdown и SQLite",
+      "desc": "Переводим экспорт на новый формат после проверки миграции на копии. Через две недели открываю сводку по той же теме, а там уже просто переводим экспорт на новый формат . Проверку провели или решили без неё обойтись? Я бы открыл исходную заметку и посмотрел, но ссылка на неё тоже пропала. Пример с экспортом условный. Сама неприятность обнаружилась в Чароите, моём локальном ассистенте для созвонов. В заметке о встрече условие осталось на месте. Потеряла его модель, которая по ночам обновляла сводки на моём Маке. Чароит распознаёт речь во время созвона, а после него сохраняет заметку в Markdown. Из неё в Obsidian можно перейти по ссылкам к карточкам участников, модулей и тем. Так получается граф. Например, из карточки модуля я могу попасть на все встречи, где его обсуждали. Открывать двадцать заметок ради одной даты мне лень. Поэтому у каждой темы есть ещё один файл, где собраны действующие договорённости и хроника изменений. Я называю его досье. С него и начались проблемы. Две строчки вместо целого досье Поначалу в шапке каждого досье я хранил отпечаток исходных файлов. Если за день что-то менялось, ночью скрипт брал старое досье, добавлял свежие заметки и просил локальную 35B-модель в Ollama написать новую версию. По воскресеньям я на всякий случай пересобирал вообще все темы. Когда встреч по одной теме перевалило за двадцать, я стал замечать пропажи вроде той, что в начале статьи. А по воскресеньям рисковал ещё и теми досье, по которым за неделю никто ничего не обсуждал. Воскресную сборку я выключил. Целиком пересобрать досье по-прежнему можно вручную. В ноябре сборка падала четыре ночи подряд. Полез смотреть, что там ответила модель, и обнаружил, что до первого вызова Ollama дело вообще не дошло. При num_ctx = 8192 моя проверка пропускала на вход чуть больше 6 КБ. Я перестраховался и считал объём русского текста в байтах UTF-8. А досье вместе с заметками к тому времени весило уже около 18 КБ. Теперь я прикидываю размер по числу символов и, если надо, ступенчато увеличиваю num_ctx . Вернусь к примеру с экспортом. Допустим, на встрече 10 декабря переезд экспорта сдвинули с 11-го на 18-е и уточнили, что сначала надо проверить миграцию на копии. Из всего досье меняются две строки. В раздел Хроника добавляется запись о переносе, в разделе Сейчас меняется срок и появляется условие. Теперь я прошу у модели патч. На входе всё то же досье и новые встречи, а на выходе Ollama по заданной JSON-схеме возвращает примерно такое. { \"additions\": [ { \"section\": \"## Хроника\", \"text\": \"2026-12-10: переезд экспорта на новый формат сдвинули на 18 декабря после проверки миграции на копии [[2026-12-10_релиз]]\", \"source\": \"2026-12-10_релиз.md\", \"line_span\": [42, 45] } ], \"corrections\": [ { \"before\": \"Переезд экспорта на новый формат намечен на 11 декабря.\", \"after\": \"Переезд экспорта на новый формат перенесён на 18 декабря после проверки миграции на копии [[2026-12-10_релиз]].\", Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "RUSSIA",
@@ -1806,97 +1908,10 @@
     "WORLD",
     "WORLD",
     "RUSSIA",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797530245,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 8.39,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 17,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://vc.ru/ai/3330063-gallyutsinatsii-ai-kremlievyi-konveyer-uoll-strit-i-monopoliya-nvidia",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 8.0,
-          "bonus_total": 48.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость пересмотра стратегии закупок железа и облачных мощностей из-за рисков монополизации рынка.",
-            "title": "Галлюцинации AI. Глава 9. Кремниевый конвейер Уолл-стрит: как монополия Nvidia и законы о централизации уничтожат средний класс Америки - VC.ru",
-            "final_score": 71.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797531438,
       "status": "OK",
@@ -24685,11 +24700,152 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797768555,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 40.6,
+      "candidates": 21,
+      "queue_before": 1,
+      "queue_after": 4,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 14,
+        "known_recent": 0,
+        "already_queued": 1,
+        "story_queue": 0,
+        "story_history": 2,
+        "added": 4,
+        "candidate_count": 21,
+        "admission_rate": 19.05,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/articles/1122608/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122608",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 6.67,
+          "bonus_total": 60.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Полезный кейс по отладке RAG-систем и управлению контекстным окном локальных моделей для разработчиков.",
+            "title": "Как устроена память моего ИИ-ассистента на Markdown и SQLite",
+            "final_score": 61.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 4,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 54,
+        "raw_items": 537,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 38,
+          "CNews": 0,
+          "Euronews": 15
+        },
+        "score_filtered": 509,
+        "quality_filtered": 7,
+        "story_dedup": 0,
+        "candidates": 21,
+        "candidate_rate": 0.0435,
+        "score_buckets": {
+          "0–39": 486,
+          "40–49": 30,
+          "50–59": 18,
+          "60–69": 3,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 1,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 2,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797767836.8156343,
-  "last_publish_ts": 1797768075.582306,
+  "last_search_ts": 1797768555.039889,
+  "last_publish_ts": 1797768555.039889,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
