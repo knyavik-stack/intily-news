@@ -1390,19 +1390,21 @@
     "672fcc929aa02cb42831ae51c4c3f7ade6740c384866a0e943f598bbfa4dc2f8": 1797744565,
     "3c69c0ad29196a02007e84f83ac14c3a41ed3bd143c12f1441f0d89cd118a941": 1797745761,
     "eb2d9463f3a3af36f6b2bc4d869ce070cb995a67359022a7ef2204b12158bde0": 1797746723,
-    "2beb66a82003032ea1d8dfd7e7509927bd402b6748c63eaa6ef0489b4da1c906": 1797752725
+    "2beb66a82003032ea1d8dfd7e7509927bd402b6748c63eaa6ef0489b4da1c906": 1797752725,
+    "178580b7c1114ac6c25bd3362d5ad737744e35d3edec8b9de7623678b8e0cb17": 1797752963
   },
   "known": {
-    "2beb66a82003032ea1d8dfd7e7509927bd402b6748c63eaa6ef0489b4da1c906": 1797752725.915249
+    "2beb66a82003032ea1d8dfd7e7509927bd402b6748c63eaa6ef0489b4da1c906": 1797752725.915249,
+    "178580b7c1114ac6c25bd3362d5ad737744e35d3edec8b9de7623678b8e0cb17": 1797752963.7977698
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797752725.915249,
+    "last_start_ts": 1797752963.7977698,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797752725.915249,
-    "last_success_ts": 1797752725.915249,
-    "last_candidates": 6,
+    "last_run_ts": 1797752963.7977698,
+    "last_success_ts": 1797752963.7977698,
+    "last_candidates": 7,
     "last_published": 1,
     "queue_size": 0
   },
@@ -1410,7 +1412,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797752761.7718349
+      "updated_at": 1797752998.834004
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1783,10 +1785,16 @@
       "desc": "А что если перенести операционную систему FreeBSD на одноплатный компьютер, работающий изначально под Armbian/NapiLinux, а почти всю работу поручить ИИ? Ассистент Claude в среде Claude Code получил задачу портировать FreeBSD 15.1-RELEASE на плату NAPI2 с процессором Rockchip RK3568. Проблемы возникли, но не столько в запуске самой ОС, сколько в работе аппаратной периферии — Ethernet, USB, RS485, часов реального времени и других компонентов. Результат — 14 патчей ядра, воспроизводимая сборка и готовый образ FreeBSD, опубликованный на GitHub. В целом, ИИ сносно справился с задачей, для которой обычно требуются знания архитектуры процессора, устройства платы и внутреннего устройства операционной системы. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "178580b7c1114ac6c25bd3362d5ad737744e35d3edec8b9de7623678b8e0cb17": {
+      "time": 1797752963,
+      "title": "Is Cloudflare Stock a Buy After Its Blockbuster $8.6 Billion AI Agreement? - Yahoo Finance",
+      "desc": "Is Cloudflare Stock a Buy After Its Blockbuster $8.6 Billion AI Agreement? Yahoo Finance",
+      "source": "Yahoo Finance",
+      "region": "WORLD"
     }
   },
   "publication_regions": [
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "RUSSIA",
@@ -1805,97 +1813,10 @@
     "RUSSIA",
     "WORLD",
     "RUSSIA",
-    "RUSSIA"
+    "RUSSIA",
+    "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1797516802,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 9.53,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 18,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://en.bloomingbit.io/feed/news/126811",
-            "image_url": "https://media.bloomingbit.io/news/54fb9add-1621-415e-9e88-57cb4c5338f1.webp",
-            "width": 1920,
-            "height": 1286,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.0,
-          "bonus_total": 42.0,
-          "max_score": 9.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 5.0,
-            "bonus": 15.0,
-            "reason": "Отражает рыночный тренд на удорожание инфраструктуры, но не дает прямого инструмента для изменения текущих бизнес-процессов.",
-            "title": "Anthropic Seeks $17 Billion Financing to Buy Nvidia AI Chips - bloomingbit",
-            "final_score": 61.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797517307,
       "status": "OK",
@@ -24361,11 +24282,152 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797752963,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 35.89,
+      "candidates": 7,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 5,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 1,
+        "candidate_count": 7,
+        "admission_rate": 14.29,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-stock-buy-blockbuster-8-072002525.html",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 8.0,
+          "bonus_total": 72.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 3,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Инфраструктурный сдвиг в сторону edge-вычислений для ИИ напрямую влияет на выбор стека для масштабируемых AI-продуктов.",
+            "title": "Is Cloudflare Stock a Buy After Its Blockbuster $8.6 Billion AI Agreement? - Yahoo Finance",
+            "final_score": 64.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 42,
+        "raw_items": 413,
+        "source_counts": {
+          "TechCrunch AI": 2,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 32,
+          "CNews": 0,
+          "Euronews": 7
+        },
+        "score_filtered": 394,
+        "quality_filtered": 10,
+        "story_dedup": 2,
+        "candidates": 7,
+        "candidate_rate": 0.0189,
+        "score_buckets": {
+          "0–39": 372,
+          "40–49": 32,
+          "50–59": 7,
+          "60–69": 2,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 2,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797752725.915249,
-  "last_publish_ts": 1797752725.915249,
+  "last_search_ts": 1797752963.7977698,
+  "last_publish_ts": 1797752963.7977698,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
