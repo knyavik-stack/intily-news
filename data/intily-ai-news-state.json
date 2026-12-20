@@ -1389,69 +1389,111 @@
     "70848a5ab91484d5d7c6d64572d99843af3c39ee38b3ef67324760adc148287e": 1797782246,
     "3426144da1157875f48e9880b2a67c27064743203f56c82cf5cd38c587c95ab6": 1797784160,
     "a71baeaa8e1f8ecc5e186e8ffc93c2c161a9efa7f669713a37b365ba3bfc4e18": 1797785120,
-    "065bf81229af960ace917dc8ed4c009f4197496d36cf0f23131438349762f440": 1797785372
+    "065bf81229af960ace917dc8ed4c009f4197496d36cf0f23131438349762f440": 1797785372,
+    "573cdf315b6e12a6450bff4dc7ca6d9923084517cf27dde7ec3f5e77f8b89b61": 1797785836
   },
   "known": {
     "a43768915db1a0f7f774ee5ae29d7af9b21edb569e0abe8269f1d06a6bdbcd26": 1797781523.8547542,
     "70848a5ab91484d5d7c6d64572d99843af3c39ee38b3ef67324760adc148287e": 1797781523.8547542,
     "a71baeaa8e1f8ecc5e186e8ffc93c2c161a9efa7f669713a37b365ba3bfc4e18": 1797784160.7393024,
     "573cdf315b6e12a6450bff4dc7ca6d9923084517cf27dde7ec3f5e77f8b89b61": 1797784160.7393024,
-    "065bf81229af960ace917dc8ed4c009f4197496d36cf0f23131438349762f440": 1797784160.7393024
+    "065bf81229af960ace917dc8ed4c009f4197496d36cf0f23131438349762f440": 1797784160.7393024,
+    "dcaf507b6c98ebeea35d373b5e5d463bc9b3e671e13d882b269aba1d2e91348d": 1797785836.1296456,
+    "38bd122467b6ec97000cf1b446ab7252b483b337df502f7ea257fa67bfd41445": 1797785836.1296456
   },
   "queue": [
     {
       "region": "RUSSIA",
-      "title": "Выжимаем максимум из двух AMD Instinct MI50: тюнинг wave64, 256K в HBM2 и переход на Ruby 2.1.3 с контекстом 1M",
-      "link": "https://habr.com/ru/articles/1122692/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122692",
-      "desc": "В первой статье я собрал домашний сервер на двух серверных ускорителях AMD Instinct MI50 16 ГБ (прошитых в Radeon VII) за 32 000 рублей подружил их со свежей Ubuntu 26.04 через Distrobox и запустил MoE-модель Qwen4-35B-A3B (UD-Q4_K_XL) на контексте 131K со скоростью ~61 ток/с. Публикация собрала больше 21 тысячи просмотров и 35 предметных комментариев — а дальше произошло любопытное совпадение (хочется верить, что не без «эффекта Хабра»): на Авито последний свободный лот MI50 16 ГБ по 15 400 ₽ ушёл в бронь, а в оставшихся объявлениях цена подросла до 25 000–30 000 ₽ за карту, причём в описаниях появились знакомые рецепты из гайда ( «прошита под Radeon VII Pro» , «AI qwen36 gemma4» *). Раз уж железо на вторичке подорожало вдвое, задача второй части стала ещё актуальнее: проверить все идеи из комментариев на жёстких холодных замерах (cached_tokens = 0) и выжать максимум скорости и объёма контекста из уже купленных двух карт на 32 ГБ HBM2. Читать далее",
+      "title": "Формальная верификация ПО стала почти автоматической",
+      "link": "https://habr.com/ru/companies/globalsign/articles/1122704/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122704",
+      "desc": "Сотрудники научно-исследовательского подразделения DeepMind представили мультиагентный фреймворк AlphaProof Code для формальной верификации ПО. И сразу показали его в действии на конкретном примере протокола Signal (библиотека libsignal ), с гарантией безопасности на уровне машинного кода . Математическая проверка сложных программ — очень трудоёмкая процедура. Например, верификация микроядра seL4 когда-то заняла двадцать человеко-лет. А с протоколом Signal справились пять человек с командой агентов за четыре недели. Основную часть времени заняла работа над спецификациями. Читать далее",
       "source": "Habr AI/News",
-      "time": 1797783620.0,
+      "time": 1797784714.0,
       "_score_components": {
         "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 9.0,
-        "event_concreteness": 11.5,
-        "practical_value": 0.0,
+        "ai_specificity": 6.0,
+        "impact": 13.0,
+        "event_concreteness": 14.0,
+        "practical_value": 3.0,
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
         "freshness": 2.0,
         "low_signal_penalty": 0.0,
-        "base_score": 44.0,
-        "audience_score": 6.0,
-        "audience_bonus": 18.0,
-        "final_score": 62.0
+        "base_score": 55.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 55.0
       },
-      "base_score": 44.0,
-      "audience_bonus": 18.0,
-      "score_stage": "final",
-      "score": 62.0,
-      "key": "573cdf315b6e12a6450bff4dc7ca6d9923084517cf27dde7ec3f5e77f8b89b61",
-      "importance": 62.0,
+      "base_score": 55.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 55.0,
+      "key": "dcaf507b6c98ebeea35d373b5e5d463bc9b3e671e13d882b269aba1d2e91348d",
+      "importance": 55.0,
       "editorial_value": 50.0,
       "topics": [
-        "models"
+        "agents",
+        "security_regulation",
+        "tools"
       ],
-      "audience_score": 6.0,
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Использование AI при проектировании хардвера требует формальной верификации. Это создает возможность для разработчиков",
+      "link": "https://habr.com/ru/articles/1122698/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122698",
+      "desc": "На днях мы с Егором Лагуновым записали видео , в котором речь шла о всякой всячине (программирование в СССР, первый вирус в МФТИ, стартапы в Silicon Valley 1990-х), но по ходу возник некий экспромпт, который я записал ниже. Тест я написал без использования ИИ, картинка с использованием Клода, промпт в конце: Российские разработчики могли бы выйти на мировой рынок через открытый проект на стыке ИИ и формальной верификации цифровых аппаратных блоков Читать далее",
+      "source": "Habr AI/News",
+      "time": 1797784191.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 6.0,
+        "event_concreteness": 12.0,
+        "practical_value": 5.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 47.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 47.5
+      },
+      "base_score": 47.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 47.5,
+      "key": "38bd122467b6ec97000cf1b446ab7252b483b337df502f7ea257fa67bfd41445",
+      "importance": 47.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "tools"
+      ],
+      "audience_score": null,
       "tier": "A",
       "russia_weight_bonus": 0.0
     }
   ],
   "health": {
-    "last_start_ts": 1797785372.9164078,
+    "last_start_ts": 1797785836.1296456,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797785372.9164078,
-    "last_success_ts": 1797785372.9164078,
-    "last_candidates": 0,
+    "last_run_ts": 1797785836.1296456,
+    "last_success_ts": 1797785836.1296456,
+    "last_candidates": 23,
     "last_published": 1,
-    "queue_size": 1
+    "queue_size": 2
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797785374.4271603
+      "updated_at": 1797785871.8819075
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1796,10 +1838,16 @@
       "desc": "Нашёл заказчика — получи финансирование: российским ИИ-разработчикам хотят выделять гранты до 100 миллионов рублей www1.ru",
       "source": "www1.ru",
       "region": "RUSSIA"
+    },
+    "573cdf315b6e12a6450bff4dc7ca6d9923084517cf27dde7ec3f5e77f8b89b61": {
+      "time": 1797785836,
+      "title": "Выжимаем максимум из двух AMD Instinct MI50: тюнинг wave64, 256K в HBM2 и переход на Ruby 2.1.3 с контекстом 1M",
+      "desc": "В первой статье я собрал домашний сервер на двух серверных ускорителях AMD Instinct MI50 16 ГБ (прошитых в Radeon VII) за 32 000 рублей подружил их со свежей Ubuntu 26.04 через Distrobox и запустил MoE-модель Qwen4-35B-A3B (UD-Q4_K_XL) на контексте 131K со скоростью ~61 ток/с. Публикация собрала больше 21 тысячи просмотров и 35 предметных комментариев — а дальше произошло любопытное совпадение (хочется верить, что не без «эффекта Хабра»): на Авито последний свободный лот MI50 16 ГБ по 15 400 ₽ ушёл в бронь, а в оставшихся объявлениях цена подросла до 25 000–30 000 ₽ за карту, причём в описаниях появились знакомые рецепты из гайда ( «прошита под Radeon VII Pro» , «AI qwen36 gemma4» *). Раз уж железо на вторичке подорожало вдвое, задача второй части стала ещё актуальнее: проверить все идеи из комментариев на жёстких холодных замерах (cached_tokens = 0) и выжать максимум скорости и объёма контекста из уже купленных двух карт на 32 ГБ HBM2. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "RUSSIA",
@@ -1816,99 +1864,12 @@
     "WORLD",
     "RUSSIA",
     "WORLD",
+    "RUSSIA",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797582091,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 10.66,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 17,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/articles/1121768/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121768",
-            "image_url": "https://habrastorage.org/extt/51/86/6b/51866b0d38c30e0cfed55ffbc1ef32b1.JPG",
-            "width": 1176,
-            "height": 771,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.5,
-          "bonus_total": 45.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Необходимость пересмотра R&D стратегий в сторону автоматизации гипотез с помощью ИИ-агентов.",
-            "title": "Anthropic выделила $100 млн на проверку десятков тысяч биологических открытий ИИ",
-            "final_score": 73.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 4,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797582570,
       "status": "OK",
@@ -24895,11 +24856,152 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797785836,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 36.14,
+      "candidates": 23,
+      "queue_before": 1,
+      "queue_after": 2,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 18,
+        "known_recent": 0,
+        "already_queued": 1,
+        "story_queue": 0,
+        "story_history": 2,
+        "added": 2,
+        "candidate_count": 23,
+        "admission_rate": 8.7,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/articles/1122692/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122692",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 6.33,
+          "bonus_total": 57.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 6.0,
+            "bonus": 18.0,
+            "reason": "Позволяет сэкономить на железе для локального запуска моделей, но требует глубоких навыков системного администрирования.",
+            "title": "Выжимаем максимум из двух AMD Instinct MI50: тюнинг wave64, 256K в HBM2 и переход на Ruby 2.1.3 с контекстом 1M",
+            "final_score": 62.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 67,
+        "raw_items": 823,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 24
+        },
+        "score_filtered": 784,
+        "quality_filtered": 15,
+        "story_dedup": 1,
+        "candidates": 23,
+        "candidate_rate": 0.0304,
+        "score_buckets": {
+          "0–39": 756,
+          "40–49": 43,
+          "50–59": 18,
+          "60–69": 6,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 1,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 2,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797784160.7393024,
-  "last_publish_ts": 1797785372.9164078,
+  "last_search_ts": 1797785836.1296456,
+  "last_publish_ts": 1797785836.1296456,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
