@@ -1389,30 +1389,32 @@
     "7de9417e4f15a39c80529a143a64f1fb17c9d996c862603ce4af4179d7396021": 1797771923,
     "61bd3213c7673601af141966ee562e00f378b2bba02dae5b012177cb81f5719f": 1797772169,
     "e7b171210fc8d49b46e18e2f5491883805bdf3758c707f31d1d1e82e97336d96": 1797773133,
-    "5f509e59b6ea828b6166aea402fdd50e4db9537f08cabb23d9ae57a41861f495": 1797773352
+    "5f509e59b6ea828b6166aea402fdd50e4db9537f08cabb23d9ae57a41861f495": 1797773352,
+    "98c04344a95a66faae08f9a1c3bbb9b2cc4ae670357cbb0b9bddcb2be056f208": 1797774803
   },
   "known": {
     "91c09c5952f5b39c79d5b2816f44a9397f93038ebce1cdceb5ff067d3e8a2b78": 1797771433.0747156,
     "61bd3213c7673601af141966ee562e00f378b2bba02dae5b012177cb81f5719f": 1797771923.0227103,
     "5f509e59b6ea828b6166aea402fdd50e4db9537f08cabb23d9ae57a41861f495": 1797771923.0227103,
-    "e7b171210fc8d49b46e18e2f5491883805bdf3758c707f31d1d1e82e97336d96": 1797771923.0227103
+    "e7b171210fc8d49b46e18e2f5491883805bdf3758c707f31d1d1e82e97336d96": 1797771923.0227103,
+    "98c04344a95a66faae08f9a1c3bbb9b2cc4ae670357cbb0b9bddcb2be056f208": 1797774803.279769
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797774315.251726,
+    "last_start_ts": 1797774803.279769,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797774315.251726,
-    "last_success_ts": 1797774315.251726,
-    "last_candidates": 19,
-    "last_published": 0,
+    "last_run_ts": 1797774803.279769,
+    "last_success_ts": 1797774803.279769,
+    "last_candidates": 20,
+    "last_published": 1,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797774347.7418876
+      "updated_at": 1797774844.3217916
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1785,11 +1787,17 @@
       "desc": "Agentic AI certifications: Anthropic, Google, Microsoft and others launch exams, but do they prove skills? ET Now",
       "source": "ET Now",
       "region": "WORLD"
+    },
+    "98c04344a95a66faae08f9a1c3bbb9b2cc4ae670357cbb0b9bddcb2be056f208": {
+      "time": 1797774803,
+      "title": "Kovax MCP: как я встроил браузерный движок Servo в MCP‑сервер для ИИ‑агентов",
+      "desc": "Агенты у меня уже работают локально в Zed. Им нужно открыть страницу, понять, что на ней, и нажать нужный элемент. Облачный браузер для этого не подходил: страница ушла бы с машины. Отдельный браузер рядом с сервером тоже не подходил. Это чужой бинарник со своей схемой обновлений, и я не контролирую, что именно запускается. Первая версия Kovax (1.0.0) работала через Chrome DevTools Protocol: запускался Chromium, Kovax управлял им по CDP, каждая MCP‑сессия получала свой browser context. Это давало изоляцию сессий, но оставляло три проблемы: Внешний бинарник. Chromium — 300+ МБ, свои зависимости, своя схема обновлений. Kovax не контролирует, что именно запускается рядом с ним. Многослойность. MCP‑сервер → CDP → Chromium → рендерер. Каждый слой — точка отказа. При падении рендерера CDP‑соединение рвалось, и сессия теряла состояние. Firefox не завёлся. WebDriver BiDi не поддерживает browser contexts, поэтому изоляция сессий была невозможна. Вместо общего cookie jar — честный отказ на старте. Я решил уйти от всех сторонних инструментов. Хотел: открытый код всего пути, предсказуемую скорость и границу, за которую агент не выходит сам. Решение: Servo как встроенный движок Servo — браузерный движок, написанный на Rust. Изначально проект Mozilla, сейчас развивается сообществом. Ключевое отличие от Chromium: это библиотека, а не отдельный процесс. Её можно скомпилировать внутрь своего бинарника. С 1.1.0 Kovax использует Servo как единственный бэкенд. Chrome/CDP удалён целиком. Firefox удалён. Остался один движок, один процесс, одна банка cookie. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "RUSSIA",
@@ -1807,150 +1815,10 @@
     "WORLD",
     "RUSSIA",
     "WORLD",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797571750,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 48.18,
-      "candidates": 28,
-      "queue_before": 2,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 5,
-        "known_recent": 0,
-        "already_queued": 1,
-        "story_queue": 0,
-        "story_history": 4,
-        "added": 18,
-        "candidate_count": 28,
-        "admission_rate": 64.29,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-            "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "width": 1200,
-            "height": 624,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.5,
-          "bonus_total": 45.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Необходимость пересмотра долгосрочных затрат на облачную инфраструктуру из-за энергодефицита.",
-            "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-            "final_score": 71.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 17,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 84,
-        "raw_items": 665,
-        "source_counts": {
-          "TechCrunch AI": 12,
-          "VentureBeat AI": -1,
-          "The Verge AI": 4,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 3,
-          "Ars Technica": 6,
-          "Habr AI/News": 37,
-          "CNews": 10,
-          "Euronews": 12
-        },
-        "score_filtered": 610,
-        "quality_filtered": 23,
-        "story_dedup": 4,
-        "candidates": 28,
-        "candidate_rate": 0.0482,
-        "score_buckets": {
-          "0–39": 555,
-          "40–49": 77,
-          "50–59": 31,
-          "60–69": 2,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 1,
-          "8": 1,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 2,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797572485,
       "status": "OK",
@@ -24820,11 +24688,152 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797774803,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 45.02,
+      "candidates": 20,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 17,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 2,
+        "added": 1,
+        "candidate_count": 20,
+        "admission_rate": 5.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/articles/1122654/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122654",
+            "image_url": "https://habrastorage.org/extt/c9/c8/62/c9c862a7549b75cb0f68af8fa93385f6.jpg",
+            "width": 1584,
+            "height": 672,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 6.33,
+          "bonus_total": 57.0,
+          "max_score": 7.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Позволяет разработчикам агентов радикально снизить потребление ресурсов и повысить надежность парсинга сайтов.",
+            "title": "Kovax MCP: как я встроил браузерный движок Servo в MCP‑сервер для ИИ‑агентов",
+            "final_score": 65.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 59,
+        "raw_items": 655,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": -1,
+          "Ars Technica": 1,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 17
+        },
+        "score_filtered": 626,
+        "quality_filtered": 7,
+        "story_dedup": 2,
+        "candidates": 20,
+        "candidate_rate": 0.0336,
+        "score_buckets": {
+          "0–39": 597,
+          "40–49": 36,
+          "50–59": 16,
+          "60–69": 6,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 2,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797774315.251726,
-  "last_publish_ts": 1797773352.170649,
+  "last_search_ts": 1797774803.279769,
+  "last_publish_ts": 1797774803.279769,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
