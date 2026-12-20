@@ -1395,28 +1395,30 @@
     "3c0b49d37f406db704ec8d6a38fc13c4b6edfdd29b4c524f929b3e367c04d7cb": 1797705683,
     "57a8cc92828788083bc0acab993be1bd04e49fc94481798d7ab9ae61d28b1380": 1797706636,
     "f4d986ff8f49e30aad463b6db27f0aa106b8c1a0b4c40f27926e8f03cb41ea13": 1797743371,
-    "672fcc929aa02cb42831ae51c4c3f7ade6740c384866a0e943f598bbfa4dc2f8": 1797744565
+    "672fcc929aa02cb42831ae51c4c3f7ade6740c384866a0e943f598bbfa4dc2f8": 1797744565,
+    "3c69c0ad29196a02007e84f83ac14c3a41ed3bd143c12f1441f0d89cd118a941": 1797745761
   },
   "known": {
     "f4d986ff8f49e30aad463b6db27f0aa106b8c1a0b4c40f27926e8f03cb41ea13": 1797743371.7608447,
-    "672fcc929aa02cb42831ae51c4c3f7ade6740c384866a0e943f598bbfa4dc2f8": 1797743371.7608447
+    "672fcc929aa02cb42831ae51c4c3f7ade6740c384866a0e943f598bbfa4dc2f8": 1797743371.7608447,
+    "3c69c0ad29196a02007e84f83ac14c3a41ed3bd143c12f1441f0d89cd118a941": 1797745761.6928914
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1797745521.3176293,
+    "last_start_ts": 1797745761.6928914,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797745521.3176293,
-    "last_success_ts": 1797745521.3176293,
-    "last_candidates": 4,
-    "last_published": 0,
+    "last_run_ts": 1797745761.6928914,
+    "last_success_ts": 1797745761.6928914,
+    "last_candidates": 5,
+    "last_published": 1,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797745552.325934
+      "updated_at": 1797745792.0750706
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1831,10 +1833,16 @@
       "desc": "Бывший инженер Google сравнил возможный инцидент с ИИ с Чернобылем REGIONS.ru",
       "source": "REGIONS.ru",
       "region": "RUSSIA"
+    },
+    "3c69c0ad29196a02007e84f83ac14c3a41ed3bd143c12f1441f0d89cd118a941": {
+      "time": 1797745761,
+      "title": "OpenAI Claims To Have Solved Another Millennium Problem With Breakthrough in $1 Million Math Mystery - NDTV Profit",
+      "desc": "OpenAI Claims To Have Solved Another Millennium Problem With Breakthrough in $1 Million Math Mystery NDTV Profit",
+      "source": "NDTV Profit",
+      "region": "WORLD"
     }
   },
   "publication_regions": [
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "RUSSIA",
@@ -1853,99 +1861,10 @@
     "RUSSIA",
     "WORLD",
     "WORLD",
-    "RUSSIA"
+    "RUSSIA",
+    "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1797507430,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 4.34,
-      "candidates": 0,
-      "queue_before": 15,
-      "queue_after": 14,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://seekingalpha.com/news/4683646-state-dept-cable-revealed-systemic-industrial-scale-diversion-of-nvidia-chips-to-china---cbs-news",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 8.0,
-          "bonus_total": 24.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Рост дефицита и цен на GPU требует пересмотра стратегии закупок и инфраструктурных затрат для AI-проектов.",
-            "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News - Seeking Alpha",
-            "final_score": 65.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797508629,
       "status": "OK",
@@ -24123,11 +24042,151 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797745761,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 33.16,
+      "candidates": 5,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 3,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 1,
+        "candidate_count": 5,
+        "admission_rate": 20.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://www.ndtvprofit.com/education/openai-claims-to-have-solved-another-millennium-problem-with-breakthrough-in-1-million-math-mystery-12489486",
+            "image_url": "https://c.ndtvimg.com/2026-09/mji217ms_opemnai-sam-altman-bbg_625x300_17_September_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+            "width": 1600,
+            "height": 900,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.5,
+          "bonus_total": 45.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Улучшение логических способностей моделей позволяет автоматизировать сложные аналитические задачи в бизнесе и разработке.",
+            "title": "OpenAI Claims To Have Solved Another Millennium Problem With Breakthrough in $1 Million Math Mystery - NDTV Profit",
+            "final_score": 70.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 46,
+        "raw_items": 400,
+        "source_counts": {
+          "TechCrunch AI": 2,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 39,
+          "CNews": 0,
+          "Euronews": 4
+        },
+        "score_filtered": 381,
+        "quality_filtered": 13,
+        "story_dedup": 1,
+        "candidates": 5,
+        "candidate_rate": 0.0141,
+        "score_buckets": {
+          "0–39": 354,
+          "40–49": 40,
+          "50–59": 4,
+          "60–69": 2,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797745521.3176293,
-  "last_publish_ts": 1797744565.6594276,
+  "last_search_ts": 1797745761.6928914,
+  "last_publish_ts": 1797745761.6928914,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
