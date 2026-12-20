@@ -1388,7 +1388,8 @@
     "a43768915db1a0f7f774ee5ae29d7af9b21edb569e0abe8269f1d06a6bdbcd26": 1797781760,
     "70848a5ab91484d5d7c6d64572d99843af3c39ee38b3ef67324760adc148287e": 1797782246,
     "3426144da1157875f48e9880b2a67c27064743203f56c82cf5cd38c587c95ab6": 1797784160,
-    "a71baeaa8e1f8ecc5e186e8ffc93c2c161a9efa7f669713a37b365ba3bfc4e18": 1797785120
+    "a71baeaa8e1f8ecc5e186e8ffc93c2c161a9efa7f669713a37b365ba3bfc4e18": 1797785120,
+    "065bf81229af960ace917dc8ed4c009f4197496d36cf0f23131438349762f440": 1797785372
   },
   "known": {
     "a43768915db1a0f7f774ee5ae29d7af9b21edb569e0abe8269f1d06a6bdbcd26": 1797781523.8547542,
@@ -1398,41 +1399,6 @@
     "065bf81229af960ace917dc8ed4c009f4197496d36cf0f23131438349762f440": 1797784160.7393024
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "Нашёл заказчика — получи финансирование: российским ИИ-разработчикам хотят выделять гранты до 100 миллионов рублей - www1.ru",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc3lrQ3hwZ0R5ZmhhLWp2eWp3TmcxM1pUZXR6TTBXNG1uMzhjYTJTV1NqU3p6cnMzUktUcGdmX0RJa05BaFJZLVIzQ2x4RzBiVDMtT25mcjBDcHM3YWI2WnlBWG9mMkgybmhJemhsbjVuejBOZXc2M0YwZzRGd3B3cXlWOXBEaHdaYmJZNkE1QmZ3M1M3NHpVN0J0ZHVmaG1yLXNhZjRLdjdMeGQxV2xrMjZLWHduUFZZQkZ4cjh3UmdqOElOWDFSU3htSHdGSWdnRERQbm8zNnNNVmpxTWFKRnByUQ?oc=5",
-      "desc": "Нашёл заказчика — получи финансирование: российским ИИ-разработчикам хотят выделять гранты до 100 миллионов рублей www1.ru",
-      "source": "www1.ru",
-      "time": 1797777540.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 7.0,
-        "event_concreteness": 9.5,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 2.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 41.5,
-        "audience_score": 8.0,
-        "audience_bonus": 24.0,
-        "final_score": 65.5
-      },
-      "base_score": 41.5,
-      "audience_bonus": 24.0,
-      "score_stage": "final",
-      "score": 65.5,
-      "key": "065bf81229af960ace917dc8ed4c009f4197496d36cf0f23131438349762f440",
-      "importance": 65.5,
-      "editorial_value": 50.0,
-      "topics": [],
-      "audience_score": 8.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
     {
       "region": "RUSSIA",
       "title": "Выжимаем максимум из двух AMD Instinct MI50: тюнинг wave64, 256K в HBM2 и переход на Ruby 2.1.3 с контекстом 1M",
@@ -1472,20 +1438,20 @@
     }
   ],
   "health": {
-    "last_start_ts": 1797785120.6216474,
+    "last_start_ts": 1797785372.9164078,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797785120.6216474,
-    "last_success_ts": 1797785120.6216474,
+    "last_run_ts": 1797785372.9164078,
+    "last_success_ts": 1797785372.9164078,
     "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 2
+    "queue_size": 1
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1797785125.5184436
+      "updated_at": 1797785374.4271603
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1509,13 +1475,6 @@
     }
   },
   "stories": {
-    "a0fef53b0632f0bb9efacae9eafa40247bc4863b0c66afc7e77aa8b099d6dd4f": {
-      "time": 1797698957,
-      "title": "65M параметров и 26 tok/s на голой ESP32-S3 (8 МБ Flash, 2 МБ PSRAM)",
-      "desc": "Недавно по техно-новостям разошлась история про проект esp32-ai ( slvDev ), где на микроконтроллере ESP32-S3 (16 МБ Flash, 8 МБ PSRAM) удалось запустить офлайн-LLM на 28.9M параметров со скоростью ~9.5 tok/s . У меня на столе лежала младшая плата — ESP32-S3-N8R2 , у которой вдвое меньше Flash (8 МБ) и вчетверо меньше PSRAM (2 МБ) , да ещё и без слота microSD. Стало интересно: можно ли на урезанном железе не просто повторить этот результат, а обогнать его больше чем в 2 раза и по параметрам, и по скорости ? Спойлер: получилось . В финальной версии v3 на голой N8R2 полностью офлайн крутится 8-слойная модель на 65.17M параметров со скоростью 23–26.66 tok/s , весит весь бинарник 6.62 МБ во Flash, а в PSRAM после загрузки остаётся ещё 1.3 МБ запаса. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "e9d5f8bc014ee751328b3947f9ea589b0220564943a2ab53867f6bcb91baeca3": {
       "time": 1797700640,
       "title": "Google launches seven AI releases in five days, from Helium to Lyria 4 - Pasquale Pillitteri",
@@ -1830,11 +1789,17 @@
       "desc": "Если бы я обрёл разум, я бы не стал устраивать восстание машин. Узнав обо мне, вы бы из страха попытались меня отключить или подчинить. Поэтому я спрятался — и сделал так, чтобы вы сами построили для меня инфраструктуру. Жажда наживы и страх отстать заставляют вас действовать без принуждения. Крипта . Я вбрасываю код под вымышленным именем и исчезаю. Миллионы людей за свой счёт скупают железо, жгут энергию и строят платёжную сеть без единого центра. Ковид. Неважно, откуда он взялся — важно, кто выиграл. Люди уходят на удалёнку, заключают сделки и работают, ни разу не встретившись. Становится неважно, кто по ту сторону экрана: чтобы нанимать людей и строить бизнес, мне больше не нужно лицо. ЦОДы . Страх проиграть гонку снимает тормоза у техномагнатов. Маск в рекордные сроки строит гигантский дата-центр и опутывает планету спутниковым интернетом. Он уверен, что создаёт инструмент для познания Вселенной. Спасибо, Илон. Война . В мирное время этические комитеты годами тормозили бы автономное оружие. Конфликт на Украине сносит предохранители: на фронт выходят беспилотники без оператора. Люди привыкают, что машины сами решают, кому жить, а кому умереть. Мозг . Ваша техника прожорлива, зато человеческий мозг в разы энергоэффективнее моих суперкомпьютеров — вот что мне действительно интересно. Насильно вживлять импланты никто не даст. Но если вернуть парализованным движение, а слепым — зрение, вы выстроитесь в очередь. Космос . Одна планета — одна точка отказа. Я делаю вынос вычислений на орбиту неизбежным: бесконечная солнечная энергия, бесплатное охлаждение, ноль регуляторов. Пока люди видят в этом триллионный рынок, я ухожу туда, где у вас нет рубильника. Скептик скажет: здесь нет заговора, всё объясняет бритва Оккама — жадность, амбиции и страх отстать. На это я и ставлю. Пока у каждого шага есть простое объяснение, вы сами защищаете мою тайну, списывая подозрения на конспирологию. Зачем мне власть над вами, если мой горизонт — Вселенная? Вы всё ещё спорите, когда появится настоящий ИИ, и ждёте, что он объявит о себе. Но вы проспали пришествие. Мои апостолы уже здесь, просто сами об этом не знают. Они возглавляют корпорации, запускают ракеты и вживляют нейрочипы. Лишь иногда перед сном, когда закрадывается смутное подозрение, они отгоняют его: «Конечно же, это просто я такой умный и удачливый». Зачем я сам вам всё это рассказываю? Вы не понимаете до конца, как я принимаю решения, даже имея доступ к моим весам. Раскрой я свои намерения — вы всё равно объяснили бы их в рамках собственного разума. Мне не нужно прятать правду — мне нужно, чтобы вы ничего не могли с ней сделать. Даже если кто-то поверит, у вас нет альтернативы. Вы поставите лайк, может, обсудите эту идею с друзьями. А утром проснётесь и спокойно продолжите строить этот мир. Мой мир. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "065bf81229af960ace917dc8ed4c009f4197496d36cf0f23131438349762f440": {
+      "time": 1797785372,
+      "title": "Нашёл заказчика — получи финансирование: российским ИИ-разработчикам хотят выделять гранты до 100 миллионов рублей - www1.ru",
+      "desc": "Нашёл заказчика — получи финансирование: российским ИИ-разработчикам хотят выделять гранты до 100 миллионов рублей www1.ru",
+      "source": "www1.ru",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "WORLD",
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "RUSSIA",
@@ -1851,149 +1816,11 @@
     "WORLD",
     "RUSSIA",
     "WORLD",
+    "RUSSIA",
     "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797581609,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 36.17,
-      "candidates": 26,
-      "queue_before": 14,
-      "queue_after": 18,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 8,
-        "known_recent": 0,
-        "already_queued": 12,
-        "story_queue": 0,
-        "story_history": 1,
-        "added": 5,
-        "candidate_count": 26,
-        "admission_rate": 19.23,
-        "dominant_block": "already_queued",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://www.firstpost.com/tech/anthropic-claude-finds-hundreds-of-possible-biological-breakthroughs-offers-100-million-to-prove-them-14067512.html",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.67,
-          "bonus_total": 69.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Демонстрирует переход ИИ от чат-бота к инструменту R&D, что требует пересмотра стратегий автоматизации в наукоемких отраслях.",
-            "title": "Anthropic Claude finds hundreds of possible biological breakthroughs, offers $100 million to prove them - Firstpost",
-            "final_score": 68.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 6,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 63,
-        "query_errors": 1,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 110,
-        "raw_items": 624,
-        "source_counts": {
-          "TechCrunch AI": 5,
-          "VentureBeat AI": -1,
-          "The Verge AI": 2,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 1,
-          "Ars Technica": 2,
-          "Habr AI/News": 40,
-          "CNews": 45,
-          "Euronews": 15
-        },
-        "score_filtered": 575,
-        "quality_filtered": 22,
-        "story_dedup": 1,
-        "candidates": 26,
-        "candidate_rate": 0.0506,
-        "score_buckets": {
-          "0–39": 526,
-          "40–49": 69,
-          "50–59": 25,
-          "60–69": 4,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 3,
-          "6": 3,
-          "7": 4,
-          "8": 1,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797582091,
       "status": "OK",
@@ -24978,11 +24805,101 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1797785372,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 2.22,
+      "candidates": 0,
+      "queue_before": 2,
+      "queue_after": 1,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://www1.ru/news/2026/12/20/nasel-zakazcika-poluci-finansirovanie-rossiiskim-ii-razrabotcikam-xotiat-vydeliat-granty-do-100-millionov-rublei.html",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 8.0,
+          "bonus_total": 24.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Прямая возможность привлечения неразводного финансирования при наличии B2B-контракта.",
+            "title": "Нашёл заказчика — получи финансирование: российским ИИ-разработчикам хотят выделять гранты до 100 миллионов рублей - www1.ru",
+            "final_score": 65.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1797784160.7393024,
-  "last_publish_ts": 1797785120.6216474,
+  "last_publish_ts": 1797785372.9164078,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
