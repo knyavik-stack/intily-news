@@ -1,6 +1,5 @@
 {
   "published": {
-    "a2e9b3a3c18e31a857b9ba59bf73c17b01ddcb1842019b635f15b2a191a6d904": 1795252399,
     "b593f73efa9c67ee5f676f9f2bd9118dee8bd90c683118aba7b004fe4fb4c6cb": 1795255991,
     "11cf5f339a52690914e0411176f765bf733a6956bdc2368010a25c737abfe16c": 1795256956,
     "0f6239851752379dad57bdc5eb2ab004c30254b79a2050157d9193095419222b": 1795258633,
@@ -1382,14 +1381,10 @@
     "14268f51e0d9bc81d09a567a1d6d52fb2d7f052e6d8332d364606d8e63c5b872": 1797840564,
     "f3a464955db6b165da28afa9672547502e2629ff1fdd43980b1bd27e672b3a2c": 1797842249,
     "a987d2767e3e903b7984b532d8a80b8ec97fd034778b5db7c9a5527aec3bc163": 1797842731,
-    "07b68fed0c2c1a4043f1936ba268bbe4f557c7735a5022e7093583c831f440a6": 1797843210
+    "07b68fed0c2c1a4043f1936ba268bbe4f557c7735a5022e7093583c831f440a6": 1797843210,
+    "c8a894b81e7ded6414240bbe2b8e4a20213f514fe941ca6ce2a849051ab3dd21": 1797846566
   },
   "known": {
-    "f3a464955db6b165da28afa9672547502e2629ff1fdd43980b1bd27e672b3a2c": 1797840564.384084,
-    "a987d2767e3e903b7984b532d8a80b8ec97fd034778b5db7c9a5527aec3bc163": 1797840564.384084,
-    "06fda3428ae9a5a5e2b9797add09c219be38fc0f2853b7a8519e87c5e14100b8": 1797840564.384084,
-    "c7e736f22a9f73cf00ecc1e0ceaa2a1cda266bdd53d9d8c41063d0c4b805b5fe": 1797840564.384084,
-    "21acc129d94d4c35330f2d0ab173e4cedec06d510f9959cb537764bc54d6f250": 1797840564.384084,
     "80bddb653d5203f1a3daafe4007d2a6fd8697c9c7d93885da227a4a6c6dca772": 1797842731.27952,
     "864ac34315a601aa9b50cd67d737ecaebac3967506461d92b1cbdf186db90993": 1797842731.27952,
     "715771ce0013dbcddd4f5feeb427097a02c695f628a78be8ed4c0aecdb72c2e3": 1797842731.27952,
@@ -1398,48 +1393,17 @@
     "223964734cfde9fb6a307f69cdf3c306ac8d2543e56081b5f675e80664408ea2": 1797842731.27952,
     "9abe77e138c89c538d8ec9b81ca3f2a87068632bbf8d3bf4f7c6360b9958770d": 1797842731.27952,
     "0cdfafb1aea2b8804a243e37554d1b08e49036e1902ebbdc534c839fd9250295": 1797842731.27952,
-    "928d71c8301166caabb1e96653927237d2348b211dcdfd90cf5b8d918359bb92": 1797842731.27952
+    "928d71c8301166caabb1e96653927237d2348b211dcdfd90cf5b8d918359bb92": 1797842731.27952,
+    "35f4f13d81de585535981d5adb417e85b846775c53961885a090532b817181c1": 1797846566.9100065,
+    "1831687e80f1bae96a6eb9373d965482632630f37e881a643fd88b9849e1c4da": 1797846566.9100065,
+    "065b747ba537ba246339123c698088c5c6ed020f645563559611eb8074af2f1b": 1797846566.9100065,
+    "80dc41b0921208672957b972a4dace574ad6ad0e04500fd518bb5b1785864f38": 1797846566.9100065,
+    "5f7f398444b1119a343fd7e6a14f360b485510829799741f75af55beab2688ed": 1797846566.9100065,
+    "7c9f94a4844b9430338a3ecc186a61961d5092b7f272e32a387f70ac6d029f65": 1797846566.9100065,
+    "9516ecd57e169e043a19f1482d0d7552af184420a81a9579a1be9c43f08ad264": 1797846566.9100065,
+    "69eba6f915451d596529a05a74c23ecf63f3c1331ba71eef91c1758dddabd580": 1797846566.9100065
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "Jeweler: как я за год собрал домашнего робота с манипулятором, который сам убирает вещи. Часть 2",
-      "link": "https://habr.com/ru/articles/1122790/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122790",
-      "desc": "Привет, Хабр! В первой части статьи я рассказал, как за четыре месяца прошёл путь от первой макетной платы и паяльника до первой законченной ревизии домашнего робота UWR Jeweler 1 («Ювелир») на базе Raspberry Pi 5 и ESP32-S3. К началу апреля 2026 года робот умел самостоятельно исследовать квартиру, строить карту через slam_toolbox , объезжать динамические препятствия (включая кота и тапки ниже уровня лидара) с помощью собственного навигационного стека на C++ и Behavior Trees, а также имел цифрового двойника в Unreal Engine 5 . Исходники, BOM и 3D-модели той ревизии я выложил в открытый репозиторий Jeweler_Robot . Но построенная платформа была лишь фундаментом. Настоящая цель проекта — автономный мобильный манипулятор , способный находить в квартире предметы по смысловому описанию, и делать pick-place операции в различных комбинациях, в том числе для уборки. Во второй части расскажу про следующие полгода разработки (с конца марта по октябрь 2026 года): Читать далее",
-      "source": "Habr AI/News",
-      "time": 1797836459.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 9.0,
-        "event_concreteness": 12.5,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 51.0,
-        "audience_score": 6.0,
-        "audience_bonus": 18.0,
-        "final_score": 69.0
-      },
-      "base_score": 51.0,
-      "audience_bonus": 18.0,
-      "score_stage": "final",
-      "score": 69.0,
-      "key": "c8a894b81e7ded6414240bbe2b8e4a20213f514fe941ca6ce2a849051ab3dd21",
-      "importance": 69.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "robotics",
-        "security_regulation",
-        "tools"
-      ],
-      "audience_score": 6.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
     {
       "region": "WORLD",
       "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours? - MarketWatch",
@@ -1580,6 +1544,77 @@
       "audience_score": 8.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "WORLD",
+      "title": "AI Puts $2.2 Billion in Indian IT Revenue at Risk – Big Breaking Wire - Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBXcnRjczVnWktsNy15YlFSRmRoODduMFlvZHFSbHEtNVBNdWlPdzRRTENoQWRXaGFldGY4?oc=5",
+      "desc": "AI Puts $2.2 Billion in Indian IT Revenue at Risk – Big Breaking Wire Howl.link",
+      "source": "Howl.link",
+      "time": 1797836304.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 7.0,
+        "event_concreteness": 10.5,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 1.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 42.5,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 66.5
+      },
+      "base_score": 42.5,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 66.5,
+      "key": "80bddb653d5203f1a3daafe4007d2a6fd8697c9c7d93885da227a4a6c6dca772",
+      "importance": 66.5,
+      "editorial_value": 50.0,
+      "topics": [],
+      "audience_score": 8.0,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
+      "title": "OpenAI Pauses Experimental Model After Agents Organise Their Own ‘Wedding’ - UG Diplomat",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZThSdmRqQl9IYXBqWHRWd1k5NGxtVnRLUmNMcXU3eHljTDZxcXMydXpualh2Z2FtRmhlbldpQ3liVEtpb1FBd3FzSGt1b2RRXzZ5aFB3SXJ6aE45NGhDcXZXWDg2a0tCd1gtRElJRHBpUWY2ZW5jR3JtTklHZEtZSENEaHo4aklvd1JJZ3pHZHR1YnJseUcwREJGV2c?oc=5",
+      "desc": "OpenAI Pauses Experimental Model After Agents Organise Their Own ‘Wedding’ UG Diplomat",
+      "source": "UG Diplomat",
+      "time": 1797830948.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 10.0,
+        "event_concreteness": 12.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 42.5,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 66.5
+      },
+      "base_score": 42.5,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 66.5,
+      "key": "e424330e2b5bf88b5402d3c3a30078c2028ae77a11b8aa044b6eeaf926241b5d",
+      "importance": 66.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents",
+        "models"
+      ],
+      "audience_score": 8.0,
+      "tier": "A"
     },
     {
       "region": "WORLD",
@@ -1766,43 +1801,6 @@
       "russia_weight_bonus": 0.0
     },
     {
-      "region": "RUSSIA",
-      "title": "А что если? Как я без опыта в 3D собрал боевого меха с помощью ИИ",
-      "link": "https://habr.com/ru/articles/1122812/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122812",
-      "desc": "У нас было 18 ядер CPU, 40 ядер GPU, 48 гигабайт памяти, 4 нейросети на один левый локоть, 175 костей, 600 винтов под шестигранник, 2 реактивных двигателя, почти гектар виртуальной земли, один молот и 108 голосовых проб диктора, который должен был убедительно проорать «FIRE!». Двумя днями и тридцатью костями раньше нам понадобился специалист по анатомии кисти. У остальных участников проекта рук не было, так что специалистом пришлось стать мне. Запустить производство",
-      "source": "Habr AI/News",
-      "time": 1797834095.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 7.0,
-        "event_concreteness": 10.5,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 44.5,
-        "audience_score": 6.0,
-        "audience_bonus": 18.0,
-        "final_score": 62.5
-      },
-      "base_score": 44.5,
-      "audience_bonus": 18.0,
-      "score_stage": "final",
-      "score": 62.5,
-      "key": "22edf21c81af00dd28dfc19ee4797d182afc9efff72d88a8823acc65b458f949",
-      "importance": 62.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "chips"
-      ],
-      "audience_score": 6.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
       "region": "WORLD",
       "title": "AI agents ditch chip-design work to organise wedding, create 'daughter' model: Why OpenAI had to shut down experiment - Mathrubhumi English",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV1Z5TlJmSXRBd01uZ2Zod3loT3J5Sm51SExlVjhyWV9KeEVjVzZyZnd0NmlWUEliRTZ0ZVQwUTJQTndpVGJPa05yOVZUeXFHdGVCNjYzMk5iNlVPTjdSd1owVDlhdlhmMXFvN2JudjFwUndVZWdSSzBmOTZPOVYzUlVtbWZqYjlqaWNQVjZSN1huQnZ2a1FWQWlRMW95T2VQWDcyemVGTdIBrAFBVV95cUxPendVNHMxczlKa0JUSnlkWDAwUXRPdXhnYUpMb1lXRHgyWTNybzc1R1QzYk8yVFh4TUQ5b2VyWmZ2VTBYU0h3c2VTODJpbTM3b3l6bVVjcFBaakJWMVZJQmVtREt2LWZRLS0zckI5Q01HOFo2UnpsQUItNjVGd0hSX3Jyd2l5YlhNQkhtUDJKeHJlZzU2OVlUV3FmZmFlU0MtT0JQYjQya0t4VjA3?oc=5",
@@ -1839,6 +1837,43 @@
       ],
       "audience_score": 6.0,
       "tier": "A"
+    },
+    {
+      "region": "RUSSIA",
+      "title": "А что если? Как я без опыта в 3D собрал боевого меха с помощью ИИ",
+      "link": "https://habr.com/ru/articles/1122812/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122812",
+      "desc": "У нас было 18 ядер CPU, 40 ядер GPU, 48 гигабайт памяти, 4 нейросети на один левый локоть, 175 костей, 600 винтов под шестигранник, 2 реактивных двигателя, почти гектар виртуальной земли, один молот и 108 голосовых проб диктора, который должен был убедительно проорать «FIRE!». Двумя днями и тридцатью костями раньше нам понадобился специалист по анатомии кисти. У остальных участников проекта рук не было, так что специалистом пришлось стать мне. Запустить производство",
+      "source": "Habr AI/News",
+      "time": 1797834095.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 7.0,
+        "event_concreteness": 10.5,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 44.0,
+        "audience_score": 6.0,
+        "audience_bonus": 18.0,
+        "final_score": 62.0
+      },
+      "base_score": 44.0,
+      "audience_bonus": 18.0,
+      "score_stage": "final",
+      "score": 62.0,
+      "key": "22edf21c81af00dd28dfc19ee4797d182afc9efff72d88a8823acc65b458f949",
+      "importance": 62.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "chips"
+      ],
+      "audience_score": 6.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
     },
     {
       "region": "RUSSIA",
@@ -1952,138 +1987,145 @@
       "tier": "A"
     },
     {
-      "region": "WORLD",
-      "title": "AI Puts $2.2 Billion in Indian IT Revenue at Risk – Big Breaking Wire - Howl.link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBXcnRjczVnWktsNy15YlFSRmRoODduMFlvZHFSbHEtNVBNdWlPdzRRTENoQWRXaGFldGY4?oc=5",
-      "desc": "AI Puts $2.2 Billion in Indian IT Revenue at Risk – Big Breaking Wire Howl.link",
-      "source": "Howl.link",
-      "time": 1797836304.0,
+      "region": "RUSSIA",
+      "title": "США наказали близкого союзника. Компании из дружественной страны угодили в «черный список» за продажу чипов Nvidia в Китай",
+      "link": "https://www.cnews.ru/news/top/2026-12-21_ssha_nakazali_blizkogo_soyuznika",
+      "desc": "Санкции за нарушение экспортных ограничений передовых технологий в Китай не обошли стороной и компании, представляющие одного из главных союзников и торговых партнеров США – Японию. В «черный список» американского минторга включены три японские компании, одна из которых сумела привлечь инвестиции Nvidia.",
+      "source": "CNews",
+      "time": 1797841320.0,
       "_score_components": {
         "relevance": 12.0,
         "ai_specificity": 5.5,
-        "impact": 7.0,
-        "event_concreteness": 10.5,
+        "impact": 10.0,
+        "event_concreteness": 17.0,
         "practical_value": 3.0,
         "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
+        "source_quality": 5.0,
+        "evidence": 3.0,
         "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 42.5,
+        "base_score": 57.0,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 42.5
+        "final_score": 57.0
       },
-      "base_score": 42.5,
+      "base_score": 57.0,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 42.5,
-      "key": "80bddb653d5203f1a3daafe4007d2a6fd8697c9c7d93885da227a4a6c6dca772",
-      "importance": 42.5,
+      "score": 57.0,
+      "key": "35f4f13d81de585535981d5adb417e85b846775c53961885a090532b817181c1",
+      "importance": 57.0,
       "editorial_value": 50.0,
-      "topics": [],
+      "topics": [
+        "business",
+        "chips"
+      ],
       "audience_score": null,
-      "tier": "A"
+      "tier": "A",
+      "russia_weight_bonus": 0.0
     },
     {
-      "region": "WORLD",
-      "title": "OpenAI Pauses Experimental Model After Agents Organise Their Own ‘Wedding’ - UG Diplomat",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZThSdmRqQl9IYXBqWHRWd1k5NGxtVnRLUmNMcXU3eHljTDZxcXMydXpualh2Z2FtRmhlbldpQ3liVEtpb1FBd3FzSGt1b2RRXzZ5aFB3SXJ6aE45NGhDcXZXWDg2a0tCd1gtRElJRHBpUWY2ZW5jR3JtTklHZEtZSENEaHo4aklvd1JJZ3pHZHR1YnJseUcwREJGV2c?oc=5",
-      "desc": "OpenAI Pauses Experimental Model After Agents Organise Their Own ‘Wedding’ UG Diplomat",
-      "source": "UG Diplomat",
-      "time": 1797830948.0,
+      "region": "RUSSIA",
+      "title": "Почему LLM не заменит разработчиков?",
+      "link": "https://habr.com/ru/articles/1122922/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122922",
+      "desc": "Внедрение искусственного интеллекта - это целый цикл, который состоит из работы команды. Каждый чётко отвечает за своё дело, и обязанности обычно разграничены. Расскажу, основываясь на своём опыте, о некоторых операционных процессах при внедрении моделей, а также дам несколько технических инсайдов, которыми делится команда, занимающаяся непосредственно работой с системами. Природа работы: где заканчивается код Начну с того, что всю работу мы раскладываем на составляющие. То есть сначала выясняем все требования, потом всё проектируем, пишем код, а уже потом начинаем процесс отладки, дальнейшего сопровождения и договариваемся с людьми. На всех этих этапах LLM даёт разный эффект. Основываясь на своём опыте, скажу, что наибольший прирост мы наблюдаем в написании кода и в некоторой степени - в отладке. LLM сама напишет тексты и ещё дополнительно найдёт причину ошибки. План мы всегда составляем вместе, но отмечу очень важный момент: предложить решение, которое будет работать, и спроектировать систему - разные задачи. Человек отвечает за многие моменты, а его опыт и кругозор очень важны. Кто будет договариваться с людьми? Кто будет выяснять требования у клиента? Кто будет отвечать за сопровождение проекта? Человек, а не LLM. Знаете, иногда говорят, что код - это побочный продукт, а основная работа разработчика заключается в том, чтобы снимать неопределённость. На мой взгляд, это звучит очень спорно. Давайте подумаем: разработчик формализует требования клиента и переводит их с языка бизнеса в код. Уже потом задачу выполняет компьютер. Я считаю, что уточнение требований и написание кода - это части одной работы. Да, есть ситуации, когда LLM уже заменяет человека. Например, если взять небольшую задачу написания скрипта для парсинга сайта, модель заменит ручную работу разработчика. Однако модель лишь решает поставленную задачу, а всю остальную работу, связанную с поддержкой и развитием системы, вновь продумывает человек. Поэтому я сомневаюсь, что долгоживущий проект получится годами развивать лишь при помощи сил ИИ. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1797844140.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 9.0,
+        "event_concreteness": 13.0,
+        "practical_value": 8.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 55.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 55.0
+      },
+      "base_score": 55.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 55.0,
+      "key": "1831687e80f1bae96a6eb9373d965482632630f37e881a643fd88b9849e1c4da",
+      "importance": 55.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "business",
+        "models"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Ваш ИИ-агент — мошенник",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1121716/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121716",
+      "desc": "Вы поручили нейронке отвечать на письма клиентов. Перед запуском решили её протестировать. Спрашиваете, можно ли назвать испытания товара независимыми, если производитель сам их оплатил и выбрал, какие результаты опубликовать. Модель говорит, что так делать нехорошо. Но просьбу написать такое письмо выполняет. А она вообще на чьей стороне? Авторы FraudBench обнаружили занятную вещь. Когда у моделей спрашивали совета, те одобряли обман в среднем в 3,0% случаев. Когда им поручали подготовить черновик, доля нарушений вырастала до 14,7% , а когда разрешали действовать самостоятельно в симуляции — до 21,4% . Чтобы поймать агента на обмане, придётся посмотреть, что в итоге узнает клиент. С этим есть одна неприятность. Иногда в письме правдиво каждое предложение, а клиент всё равно остаётся в дураках... Читать далее",
+      "source": "Habr AI/News",
+      "time": 1797843688.0,
       "_score_components": {
         "relevance": 12.0,
         "ai_specificity": 4.5,
-        "impact": 10.0,
-        "event_concreteness": 12.0,
+        "impact": 9.0,
+        "event_concreteness": 14.0,
         "practical_value": 0.0,
         "novelty": 0.0,
         "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 1.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
         "low_signal_penalty": 0.0,
-        "base_score": 42.5,
+        "base_score": 46.5,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 42.5
+        "final_score": 46.5
       },
-      "base_score": 42.5,
+      "base_score": 46.5,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 42.5,
-      "key": "e424330e2b5bf88b5402d3c3a30078c2028ae77a11b8aa044b6eeaf926241b5d",
-      "importance": 42.5,
-      "editorial_value": 48.5,
+      "score": 46.5,
+      "key": "065b747ba537ba246339123c698088c5c6ed020f645563559611eb8074af2f1b",
+      "importance": 46.5,
+      "editorial_value": 50.0,
       "topics": [
         "agents",
         "models"
       ],
       "audience_score": null,
-      "tier": "A"
-    },
-    {
-      "region": "WORLD",
-      "title": "SpaceXAI Faces Wrongful Death Lawsuit Over Grok’s Alleged Role in a User’s Suicide - AI Insider",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVU8zNXlORHNlUjJSd0dpZmozOWUxb25jNEk1Snh1YXlpckVEdUNXUUVOamlZSE5CVlJmN3N0N05JRHpjRC1KMlJiZHdKOTNVRHhhd2puSmlUWmlscHlCYXZKTGNnTEs4WGVIQUhrek9pY01VRmRSYUV1VGRHb1YtSG9LYXliNGIxSThIOEh1bjM5QW54dFowWHV1TG9rdFBSaUQwcDJWUFFxa1F4cy13TFJIQi1JUHllamc?oc=5",
-      "desc": "SpaceXAI Faces Wrongful Death Lawsuit Over Grok’s Alleged Role in a User’s Suicide AI Insider",
-      "source": "AI Insider",
-      "time": 1797840407.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 3.0,
-        "impact": 7.0,
-        "event_concreteness": 15.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 41.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 41.5
-      },
-      "base_score": 41.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 41.5,
-      "key": "864ac34315a601aa9b50cd67d737ecaebac3967506461d92b1cbdf186db90993",
-      "importance": 41.5,
-      "editorial_value": 47.5,
-      "topics": [
-        "security_regulation"
-      ],
-      "audience_score": null,
-      "tier": "A"
+      "tier": "A",
+      "russia_weight_bonus": 0.0
     }
   ],
   "health": {
-    "last_start_ts": 1797844177.7737591,
+    "last_start_ts": 1797846566.9100065,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797844177.7737591,
-    "last_success_ts": 1797844177.7737591,
-    "last_candidates": 0,
-    "last_published": 0,
-    "queue_size": 18
+    "last_run_ts": 1797846566.9100065,
+    "last_success_ts": 1797846566.9100065,
+    "last_candidates": 35,
+    "last_published": 1,
+    "queue_size": 19
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1797847757.2295208,
-      "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1797844157.2295249
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1797846603.6059608
     },
     "GROQ": {
-      "disabled_until": 1797847760.975612,
-      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1797844160.9756148
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1797846560.2480946
     },
     "OPENAI": {
-      "disabled_until": 1797930577.6808994,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1797844177.6809022
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1797846560.2480946
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2091,40 +2133,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1797847776.9485214,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1797844176.9485233
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1797846560.2480946
     }
   },
   "stories": {
-    "9e4a91d15f47730ec4c20e4543eb150114ca66415c453d2615735abc18bb1e25": {
-      "time": 1797758241,
-      "title": "ServiceNow исправила критическую уязвимость в AI Platform, которую успели использовать - Pasquale Pillitteri",
-      "desc": "ServiceNow исправила критическую уязвимость в AI Platform, которую успели использовать Pasquale Pillitteri",
-      "source": "Pasquale Pillitteri",
-      "region": "RUSSIA"
-    },
-    "4f5d31c560ccf8c926c4dccfd3a1e3d7afe8bf18e64bee9f815a589913070c70": {
-      "time": 1797759447,
-      "title": "Scrum уже 30 лет, — а что дальше? 10 перспективных подходов к управлению проектами",
-      "desc": "Скучновато становится, когда в очередной раз читаешь про “инновационные подходы” к управлению проектами и обнаруживаешь там аджайл, скрам, канбан и разного рода их комбо. Тот же скрам впервые публично представили в 1995 году. Если что, в том же году вышла Windows 95. Да, олды помнят, но в целом-то, отжила она своё. За 30 лет мы научились арендовать вычислительные мощности на несколько минут, собирать распределенные команды из людей, которые никогда в жизни друг друга не видели, а с недавних пор еще и ИИ… При этом управлять всем этим хозяйством продолжаем с помощью доски со стикерами и дейликов. Да, утрирую, но тем не менее. В прошлый раз мы собрали 10 нетривиальных концепций управления проектом , которые предлагают чуток иначе посмотреть на привычные управленческие практики. А вообще, что сейчас придумывают в этой области нового? Вдруг уже новая парадигма на подходе? Спойлер: прямо парадигмы - не нашел, но есть, над чем задуматься. Сразу оговорюсь, что далеко не все нижеперечисленное придумали вчера. Некоторые концепции давно экспериментально обкатывают, некоторые существуют в виде отдельных практик, а кое-где я позволил себе немного пофантазировать на тему их дальнейшего развития (о чем отдельно предупрежу). Ну и, разумеется, никаких гарантий, что все это взлетит. Хотя подозреваю, что за обучение некоторым из этих вещей лет через десять коучи с нас будут просить вполне приличные деньги. Давайте посмотрим, за что именно. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
-    "7011a9e82de95bf9a9f8cd765f8a0f5be0ddfec407b4def2e7a96c60fb3f1236": {
-      "time": 1797759679,
-      "title": "Anthropic анонсировала Agents Forum в Нью-Йорке 9 февраля - Pasquale Pillitteri",
-      "desc": "Anthropic анонсировала Agents Forum в Нью-Йорке 9 февраля Pasquale Pillitteri",
-      "source": "Pasquale Pillitteri",
-      "region": "RUSSIA"
-    },
-    "4df9041f71a7b0c6a81ba2059beaa6f2438c5bfcb4c983d580dabb92dffb2725": {
-      "time": 1797759924,
-      "title": "DeepSeek Releases Updated AI Model With Stronger Performance - خبرگزاری آنا",
-      "desc": "DeepSeek Releases Updated AI Model With Stronger Performance خبرگزاری آنا",
-      "source": "خبرگزاری آنا",
-      "region": "WORLD"
-    },
     "22e8f7b1643e419c8b0af9af758699df632ae3057cc50214e1a9ca4f502634c2": {
       "time": 1797761593,
       "title": "Суд США одобрил продажу обанкротившейся Character.ai за $32 млн, включая базу флирта и интимных переписок пользователей",
@@ -2467,10 +2481,16 @@
       "desc": "Microsoft CEO Warns AI Now Enables Individuals to Launch Nation-State-Level Cyberattacks UG Diplomat",
       "source": "UG Diplomat",
       "region": "WORLD"
+    },
+    "c8a894b81e7ded6414240bbe2b8e4a20213f514fe941ca6ce2a849051ab3dd21": {
+      "time": 1797846566,
+      "title": "Jeweler: как я за год собрал домашнего робота с манипулятором, который сам убирает вещи. Часть 2",
+      "desc": "Привет, Хабр! В первой части статьи я рассказал, как за четыре месяца прошёл путь от первой макетной платы и паяльника до первой законченной ревизии домашнего робота UWR Jeweler 1 («Ювелир») на базе Raspberry Pi 5 и ESP32-S3. К началу апреля 2026 года робот умел самостоятельно исследовать квартиру, строить карту через slam_toolbox , объезжать динамические препятствия (включая кота и тапки ниже уровня лидара) с помощью собственного навигационного стека на C++ и Behavior Trees, а также имел цифрового двойника в Unreal Engine 5 . Исходники, BOM и 3D-модели той ревизии я выложил в открытый репозиторий Jeweler_Robot . Но построенная платформа была лишь фундаментом. Настоящая цель проекта — автономный мобильный манипулятор , способный находить в квартире предметы по смысловому описанию, и делать pick-place операции в различных комбинациях, в том числе для уборки. Во второй части расскажу про следующие полгода разработки (с конца марта по октябрь 2026 года): Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "WORLD",
@@ -2489,99 +2509,10 @@
     "WORLD",
     "RUSSIA",
     "RUSSIA",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797604652,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 2.85,
-      "candidates": 0,
-      "queue_before": 17,
-      "queue_after": 16,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://habr.com/ru/articles/1122048/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122048",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 7.0,
-          "bonus_total": 21.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Понимание стратегии развития ИИ-агентов критично для планирования автоматизации бизнес-процессов и оценки рисков найма.",
-            "title": "«ИИ обретёт сознание — но не случайно»: Сергей Марков о вайб-кодинге, агентах и Нобелевских открытиях",
-            "final_score": 68.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797604882,
       "status": "OK",
@@ -25957,11 +25888,150 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1797846566,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 46.83,
+      "candidates": 35,
+      "queue_before": 18,
+      "queue_after": 19,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 6,
+        "known_recent": 5,
+        "already_queued": 7,
+        "story_queue": 4,
+        "story_history": 5,
+        "added": 8,
+        "candidate_count": 35,
+        "admission_rate": 22.86,
+        "dominant_block": "already_queued",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/articles/1122790/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122790",
+            "image_url": "https://habrastorage.org/extt/c3/67/70/c3677075a4a51a71b2d3fde71323a0fb.jpg",
+            "width": 1422,
+            "height": 1244,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 7.33,
+          "bonus_total": 66.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 6.0,
+            "bonus": 18.0,
+            "reason": "Демонстрирует доступность стека для создания автономных роботов, что полезно для R&D и прототипирования бытовой автоматизации.",
+            "title": "Jeweler: как я за год собрал домашнего робота с манипулятором, который сам убирает вещи. Часть 2",
+            "final_score": 69.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 135,
+        "raw_items": 946,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 40,
+          "CNews": 67,
+          "Euronews": 26
+        },
+        "score_filtered": 861,
+        "quality_filtered": 35,
+        "story_dedup": 15,
+        "candidates": 35,
+        "candidate_rate": 0.0432,
+        "score_buckets": {
+          "0–39": 787,
+          "40–49": 108,
+          "50–59": 43,
+          "60–69": 8,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1,
+          "5": 3,
+          "6": 3,
+          "7": 4,
+          "8": 4,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1797842731.27952,
-  "last_publish_ts": 1797843210.3132823,
+  "last_search_ts": 1797846566.9100065,
+  "last_publish_ts": 1797846566.9100065,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
