@@ -1998,19 +1998,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 53.0,
+        "base_score": 52.5,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 53.0
+        "final_score": 52.5
       },
-      "base_score": 53.0,
+      "base_score": 52.5,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 53.0,
+      "score": 52.5,
       "key": "2fc83aa9dcee056a650893116aaeaeb8f4d268dcbde20a7b331c99757063ec7e",
-      "importance": 53.0,
+      "importance": 52.5,
       "editorial_value": 50.0,
       "topics": [
         "chips",
@@ -2171,30 +2171,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1797867770.615993,
+    "last_start_ts": 1797867939.8975315,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797867770.615993,
-    "last_success_ts": 1797867770.615993,
+    "last_run_ts": 1797867939.8975315,
+    "last_success_ts": 1797867939.8975315,
     "last_candidates": 0,
     "last_published": 0,
     "queue_size": 20
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1797871283.9086118,
+      "disabled_until": 1797871521.9224262,
       "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1797867683.908614
+      "updated_at": 1797867921.9224284
     },
     "GROQ": {
-      "disabled_until": 1797871287.465258,
+      "disabled_until": 1797871525.0496066,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1797867687.46526
+      "updated_at": 1797867925.049609
     },
     "OPENAI": {
-      "disabled_until": 1797954170.420562,
+      "disabled_until": 1797954339.7480192,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1797867770.4205637
+      "updated_at": 1797867939.7480214
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2202,19 +2202,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1797871369.529025,
+      "disabled_until": 1797871538.7131052,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1797867769.5290267
+      "updated_at": 1797867938.713107
     }
   },
   "stories": {
-    "03cce64151d21694481cd296f087b9f82a277d529465135221f2f5f13ff5a36f": {
-      "time": 1797781523,
-      "title": "AI Driven Cyberattacks Hit Allstate and Missouri - App Developer Magazine",
-      "desc": "AI Driven Cyberattacks Hit Allstate and Missouri App Developer Magazine",
-      "source": "App Developer Magazine",
-      "region": "WORLD"
-    },
     "a43768915db1a0f7f774ee5ae29d7af9b21edb569e0abe8269f1d06a6bdbcd26": {
       "time": 1797781760,
       "title": "От Agile до ИИ. Сколько профессий теперь входит в зарплату разработчика?",
@@ -2568,96 +2561,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797658652,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 12.46,
-      "candidates": 0,
-      "queue_before": 15,
-      "queue_after": 14,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://www.barchart.com/story/news/9355690/alphabet-stock-googles-powerful-new-gemini-ai-agent-could-unlock-billions-in-revenue",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.67,
-          "bonus_total": 69.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Необходимость пересмотра стратегии автоматизации бизнес-процессов в связи с появлением автономных AI-агентов.",
-            "title": "Alphabet Stock: Google’s Powerful New Gemini AI Agent Could Unlock Billions in Revenue - Barchart.com",
-            "final_score": 70.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 10,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797659609,
       "status": "OK",
@@ -25853,6 +25756,78 @@
       "business_reason": "no_eligible_item",
       "searched": false,
       "duration_sec": 87.35,
+      "candidates": 0,
+      "queue_before": 20,
+      "queue_after": 20,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 6,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
+    },
+    {
+      "ts": 1797867939,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 20.88,
       "candidates": 0,
       "queue_before": 20,
       "queue_after": 20,
