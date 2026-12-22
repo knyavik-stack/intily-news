@@ -1378,8 +1378,6 @@
     "a005bd1e60fdba3fd6323096214505136fd2a855a9cc05f91706fc9e66b1c61d": 1797953383
   },
   "known": {
-    "7f3cc3c9ef2c8581b21a2dbfe1b47979243a07e9057e0e4c2c0a9c61d2436d19": 1797948321.4201686,
-    "a2d65e2d25f3e5e43b534cefef5eecdb4442ba21aa6b6afacca87da2526e8b59": 1797948321.4201686,
     "e21027f7a0e4a8c2e60bf95bc898cd12516bdd872fe0ea27ae152dbf84ff0c92": 1797950232.019507,
     "47ddb2a18556b81cd87ef96effe1ee416ccf1535ba6c34dc7299eda63d6f70e7": 1797950232.019507,
     "ebce87d8f2f483251f561295268df404d55f01c959ad86a8ef058652074cb926": 1797950232.019507,
@@ -1948,44 +1946,6 @@
     },
     {
       "region": "RUSSIA",
-      "title": "Атака через браузер позволяет вкладкам следить друг за другом с помощью GPU",
-      "link": "https://habr.com/ru/articles/1123682/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123682",
-      "desc": "Исследователи из Рурского университета в Бохуме и Института безопасности и конфиденциальности общества Макса Планка разработали метод атаки через браузер, который позволяет одной веб‑странице определить, какой сайт или видео открыты у пользователя в другой вкладке. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1797950246.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 11.0,
-        "event_concreteness": 13.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 52.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 52.0
-      },
-      "base_score": 52.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 52.0,
-      "key": "daaaa5adb286c0aa39b5b68036dfdd2a9561e307af2a998f2712233fc6456dab",
-      "importance": 52.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "chips",
-        "security_regulation"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
       "title": "Как я в одиночку разработал PoE2 Lens с помощью Kimi, Claude и Codex и собрал приложение раз пятьдесят",
       "link": "https://habr.com/ru/articles/1123636/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123636",
       "desc": "У меня в какой-то момент было открыто три окна Codex. В одном собирали приложение под Windows, во втором занимались сайтом, в третьем монтировали ролик. А я пытался разобраться, какую из лежащих у меня на диске сборок я сейчас вообще проверяю. Начиналось всё гораздо скромнее. Я играю в Path of Exile 2 и хотел навести мышку на шмотку, нажать Alt+D и быстро понять, есть смысл тащить её в тайник или можно спокойно идти дальше. В итоге я сделал PoE2 Lens. Это оверлей, который открывается поверх игры и помогает найти похожие предметы на торговой площадке. Делал я его один. Код писали в том числе нейросети, причём за время разработки я успел поработать с Kimi, Claude и Codex. Слева я выбираю свойства для поиска и вижу цены. Справа сравниваю своё кольцо с одним из найденных. Если считать все промежуточные билды, приложение мы пересобирали, по моим прикидкам, раз пятьдесят. Точный счёт я потерял. Зато отлично помню, как в одном из прототипов мне пришлось разбираться, куда девается первый клик мышкой. Как я передавал проект из одного чата в другой Начал я с Kimi. К тому моменту, когда подключил другие модели, у меня уже был проект, который нужно было как-то передать дальше. С Claude я прорабатывал интерфейс. Codex подключил и к самой разработке, и к проверке того, что уже было сделано. Сначала мне казалось вполне логичным отдать одной модели результат работы другой и спросить, всё ли там нормально. Потом я стал давать на проверку конкретное действие, которое сам выполняю в игре. Разница хорошо видна на том самом клике. В прототипе было поле с числовым фильтром. Вводишь 84,4 и сразу нажимаешь соседнюю кнопку. Число меняется на 85. Кнопка не срабатывает. Нажимаешь ещё раз — всё отлично. Если проверять округление отдельно, оно работает. Если просто нажать кнопку, она тоже работает. Попробуйте теперь объяснить в чате, что кнопка у вас «иногда тупит». Разобрались, когда воспроизвели всю последовательность. Я нажимаю кнопку мыши, поле теряет фокус. Обработчик округляет значение и перерисовывает интерфейс. Пока я отпускаю кнопку мыши, элемента, на который я нажал, в DOM уже нет. На его месте точно такой же новый. После этого я стал гораздо подробнее описывать, что делал за секунду до ошибки. В данном случае в задаче на проверку принципиальны два слова — «сразу нажать». Если после ввода сначала щёлкнуть куда-нибудь в сторону, можно долго доказывать мне, что всё исправно. А что, собственно, мы ищем на трейде? Вот реальная строка свойства предмета, с которой пришлось повозиться. 5% increased Attack Speed per 25 Dexterity Персонаж получает 5% увеличения скорости атаки за каждые 25 единиц ловкости. Для поиска у каждого такого свойства есть свой идентификатор. И у нас при подборе идентификатора путались варианты за 10, 20 и 25 единиц ловкости. На 500 ловкости в моём примере получается 20 раз по 5%, итого 100% увеличения. Подставьте 10 вместо 25 — получ Читать далее",
@@ -2016,6 +1976,44 @@
       "editorial_value": 50.0,
       "topics": [
         "models"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Атака через браузер позволяет вкладкам следить друг за другом с помощью GPU",
+      "link": "https://habr.com/ru/articles/1123682/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123682",
+      "desc": "Исследователи из Рурского университета в Бохуме и Института безопасности и конфиденциальности общества Макса Планка разработали метод атаки через браузер, который позволяет одной веб‑странице определить, какой сайт или видео открыты у пользователя в другой вкладке. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1797950246.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 11.0,
+        "event_concreteness": 13.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 1.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 51.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 51.5
+      },
+      "base_score": 51.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 51.5,
+      "key": "daaaa5adb286c0aa39b5b68036dfdd2a9561e307af2a998f2712233fc6456dab",
+      "importance": 51.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "chips",
+        "security_regulation"
       ],
       "audience_score": null,
       "tier": "A",
@@ -2095,30 +2093,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1797953383.204752,
+    "last_start_ts": 1797953893.0399303,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797953383.204752,
-    "last_success_ts": 1797953383.204752,
+    "last_run_ts": 1797953893.0399303,
+    "last_success_ts": 1797953893.0399303,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 18
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797953382.9602897
+      "disabled_until": 1797957458.6383686,
+      "reason": "The read operation timed out",
+      "updated_at": 1797953858.638372
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797952155.306428
+      "disabled_until": 1797957461.83796,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1797953861.837962
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797952155.306428
+      "disabled_until": 1798040292.8707602,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1797953892.8707616
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2126,9 +2124,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797952155.306428
+      "disabled_until": 1797957491.7320716,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1797953891.7320733
     }
   },
   "stories": {
@@ -2443,136 +2441,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797745521,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "admission_blocked_published_key",
-      "searched": true,
-      "duration_sec": 31.08,
-      "candidates": 4,
-      "queue_before": 0,
-      "queue_after": 0,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 3,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 1,
-        "added": 0,
-        "candidate_count": 4,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 8.0,
-          "bonus_total": 48.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Стратегический сдвиг в сторону Edge AI требует пересмотра аппаратной базы для будущих продуктов.",
-            "title": "Nvidia Lays Groundwork for Physical AI: $3.5 Billion Investment in MediaTek for Indirect Control of Edge Market - BigGo Finance",
-            "final_score": 70.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 46,
-        "raw_items": 396,
-        "source_counts": {
-          "TechCrunch AI": 2,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 1,
-          "Habr AI/News": 39,
-          "CNews": 0,
-          "Euronews": 4
-        },
-        "score_filtered": 378,
-        "quality_filtered": 13,
-        "story_dedup": 1,
-        "candidates": 4,
-        "candidate_rate": 0.0114,
-        "score_buckets": {
-          "0–39": 348,
-          "40–49": 43,
-          "50–59": 3,
-          "60–69": 2,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 1,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797745761,
       "status": "OK",
@@ -23619,6 +23487,78 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1797953893,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 54.81,
+      "candidates": 0,
+      "queue_before": 18,
+      "queue_after": 18,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 4,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
