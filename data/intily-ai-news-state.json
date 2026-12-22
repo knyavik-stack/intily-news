@@ -1365,7 +1365,8 @@
     "c587bbd3305dc9b03e65ca88c38802d113b77a38e10eeb76dc121b86b7ca2ab2": 1797940403,
     "8b166cbb2a9f20dd97bf0682956117ad49a59dfd368a26858efa88f2b7b5592d": 1797941129,
     "a97cfddc5c62a6cb758fd429aa1c54a1a2f6914ebbe3d851744e575232919cbb": 1797941360,
-    "b1e71413d84abc9a80ce7ef041414f10a0debcc7e63035b8148f82f992bf095e": 1797943513
+    "b1e71413d84abc9a80ce7ef041414f10a0debcc7e63035b8148f82f992bf095e": 1797943513,
+    "0475b751b465edd59c88d7daa9a42f0943e46675b43c0e5a0a0851abed34065c": 1797944966
   },
   "known": {
     "a97cfddc5c62a6cb758fd429aa1c54a1a2f6914ebbe3d851744e575232919cbb": 1797940403.2009451,
@@ -1400,6 +1401,43 @@
     "c34a0f044f4d363f19101c120a6e20473263b7c9fafc0ec1eb945a1150cd165b": 1797943513.2344987
   },
   "queue": [
+    {
+      "region": "RUSSIA",
+      "title": "Slack как пульт управления локальными LLM: прикрутил бота к своему Go-лаунчеру",
+      "link": "https://habr.com/ru/articles/1123502/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123502",
+      "desc": "Введение В предыдущей статье — « Как я подружил llama-server с Claude Code: доработка Go-лаунчера для локальных LLM » — я рассказывал, как мой лаунчер поднимает llama-server с локальной GGUF-моделью и запускает Claude Code, направленный на этот сервер. В процессе наращивания возможностей лаунчера появился режим -p auto : профиль с “mode”: “auto” становится планировщиком — локальная модель разбивает задачу на JSON-план, а оркестратор исполняет шаги волнами, переключая модели из каталога profiles и проверяя артефакты и verify-команды. Смысл режима простой — высвободить время пользователя: сформулировал задачу, запустил и занимаешься своими делами, пока лаунчер пишет код. Но одна рутина оставалась: контроль. Периодически поглядывать в терминал — какой шаг сейчас, что уже сделано, сколько осталось, не упало ли что-нибудь ( \"вставать с дивана\", идти в кабинет к ПК.... ). Недавно (к моему великому стыду) наконец ознакомился с возможностями Slack и родилась идея: а что, если вынести весь прогресс создания кода в канал — какие шаги преодолены, что сделано, сколько шагов осталось? Так я освободил себя от рутины контроля лаунчера на рабочем месте: теперь контролирую свои пет-проекты со смартфона. Пара слов о самом Slack для тех, кто, как и я до недавнего времени, был с ним незнаком. Это корпоративный мессенджер для команд: каналы, треды, боты, интеграции и интерактивные сообщения с кнопками (Block Kit). Рассчитан он прежде всего на команды разработки и компании, но бесплатного тарифа для пет-проекта хватает с запасом. Ключевыми для меня оказались две вещи: боты с Web API и Socket Mode — режим, в котором бот сам открывает исходящий WebSocket к Slack, поэтому публичный адрес и входящие порты не нужны. Для домашней машины за NAT — идеально. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1797933244.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 9.0,
+        "event_concreteness": 11.0,
+        "practical_value": 8.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 52.0,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 73.0
+      },
+      "base_score": 52.0,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 73.0,
+      "key": "7c689209c54ba608f8687fd119b5a07a6e475b918ec3384640007ba72e2b8acd",
+      "importance": 73.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "models"
+      ],
+      "audience_score": 7.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
     {
       "region": "WORLD",
       "title": "OpenAI Wedding: Who Is Legally Responsible When AI Agents Go Off Task? - Diplomacy and Law",
@@ -1566,19 +1604,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 41.5,
+        "base_score": 41.0,
         "audience_score": 8.0,
         "audience_bonus": 24.0,
-        "final_score": 65.5
+        "final_score": 65.0
       },
-      "base_score": 41.5,
+      "base_score": 41.0,
       "audience_bonus": 24.0,
       "score_stage": "final",
-      "score": 65.5,
+      "score": 65.0,
       "key": "59a78f896f6bcb77698bdccaa649c219861f9644ab99ebe85588ea3b5fe2f710",
-      "importance": 65.5,
+      "importance": 65.0,
       "editorial_value": 50.0,
       "topics": [
         "agents",
@@ -1588,42 +1626,6 @@
       "audience_score": 8.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "WORLD",
-      "title": "Nvidia's China troubles give Intel an opening in $50 billion AI chip market - Firstpost",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNzNZNWVScFdNYnRmbVJCUTlfcXRINGdLZEdKcU0tallZRkVIcmFYUmNnZW1SNFl1cXI3bzRoVlZ2bF9SVUV1RlFZbmt3VUdvU3RlZUZiZnZHeTU4dWlEYlM4Y0pJODBpRXdfdW5McVJLLTFFZnNOZ1Q2Ql9kdjN0SV9mS3BiQjk0NTNoM1k1ZzAzV2piazlNb0Q5SVBsczdhMmM5aktpSFdUUdIBqgFBVV95cUxNNzNZNWVScFdNYnRmbVJCUTlfcXRINGdLZEdKcU0tallZRkVIcmFYUmNnZW1SNFl1cXI3bzRoVlZ2bF9SVUV1RlFZbmt3VUdvU3RlZUZiZnZHeTU4dWlEYlM4Y0pJODBpRXdfdW5McVJLLTFFZnNOZ1Q2Ql9kdjN0SV9mS3BiQjk0NTNoM1k1ZzAzV2piazlNb0Q5SVBsczdhMmM5aktpSFdUUQ?oc=5",
-      "desc": "Nvidia's China troubles give Intel an opening in $50 billion AI chip market Firstpost",
-      "source": "Firstpost",
-      "time": 1797923192.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 12.0,
-        "event_concreteness": 13.5,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 1.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 47.0,
-        "audience_score": 6.0,
-        "audience_bonus": 18.0,
-        "final_score": 65.0
-      },
-      "base_score": 47.0,
-      "audience_bonus": 18.0,
-      "score_stage": "final",
-      "score": 65.0,
-      "key": "5519b27fe433f635c7a61a53b5f22ba5834b7e21b20b8df678f9d1a72fe98781",
-      "importance": 65.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "chips"
-      ],
-      "audience_score": 6.0,
-      "tier": "A"
     },
     {
       "region": "RUSSIA",
@@ -1698,6 +1700,42 @@
       "audience_score": 8.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "WORLD",
+      "title": "Nvidia's China troubles give Intel an opening in $50 billion AI chip market - Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNzNZNWVScFdNYnRmbVJCUTlfcXRINGdLZEdKcU0tallZRkVIcmFYUmNnZW1SNFl1cXI3bzRoVlZ2bF9SVUV1RlFZbmt3VUdvU3RlZUZiZnZHeTU4dWlEYlM4Y0pJODBpRXdfdW5McVJLLTFFZnNOZ1Q2Ql9kdjN0SV9mS3BiQjk0NTNoM1k1ZzAzV2piazlNb0Q5SVBsczdhMmM5aktpSFdUUdIBqgFBVV95cUxNNzNZNWVScFdNYnRmbVJCUTlfcXRINGdLZEdKcU0tallZRkVIcmFYUmNnZW1SNFl1cXI3bzRoVlZ2bF9SVUV1RlFZbmt3VUdvU3RlZUZiZnZHeTU4dWlEYlM4Y0pJODBpRXdfdW5McVJLLTFFZnNOZ1Q2Ql9kdjN0SV9mS3BiQjk0NTNoM1k1ZzAzV2piazlNb0Q5SVBsczdhMmM5aktpSFdUUQ?oc=5",
+      "desc": "Nvidia's China troubles give Intel an opening in $50 billion AI chip market Firstpost",
+      "source": "Firstpost",
+      "time": 1797923192.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 12.0,
+        "event_concreteness": 13.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 46.5,
+        "audience_score": 6.0,
+        "audience_bonus": 18.0,
+        "final_score": 64.5
+      },
+      "base_score": 46.5,
+      "audience_bonus": 18.0,
+      "score_stage": "final",
+      "score": 64.5,
+      "key": "5519b27fe433f635c7a61a53b5f22ba5834b7e21b20b8df678f9d1a72fe98781",
+      "importance": 64.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "chips"
+      ],
+      "audience_score": 6.0,
+      "tier": "A"
     },
     {
       "region": "WORLD",
@@ -1920,81 +1958,6 @@
     },
     {
       "region": "RUSSIA",
-      "title": "Slack как пульт управления локальными LLM: прикрутил бота к своему Go-лаунчеру",
-      "link": "https://habr.com/ru/articles/1123502/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123502",
-      "desc": "Введение В предыдущей статье — « Как я подружил llama-server с Claude Code: доработка Go-лаунчера для локальных LLM » — я рассказывал, как мой лаунчер поднимает llama-server с локальной GGUF-моделью и запускает Claude Code, направленный на этот сервер. В процессе наращивания возможностей лаунчера появился режим -p auto : профиль с “mode”: “auto” становится планировщиком — локальная модель разбивает задачу на JSON-план, а оркестратор исполняет шаги волнами, переключая модели из каталога profiles и проверяя артефакты и verify-команды. Смысл режима простой — высвободить время пользователя: сформулировал задачу, запустил и занимаешься своими делами, пока лаунчер пишет код. Но одна рутина оставалась: контроль. Периодически поглядывать в терминал — какой шаг сейчас, что уже сделано, сколько осталось, не упало ли что-нибудь ( \"вставать с дивана\", идти в кабинет к ПК.... ). Недавно (к моему великому стыду) наконец ознакомился с возможностями Slack и родилась идея: а что, если вынести весь прогресс создания кода в канал — какие шаги преодолены, что сделано, сколько шагов осталось? Так я освободил себя от рутины контроля лаунчера на рабочем месте: теперь контролирую свои пет-проекты со смартфона. Пара слов о самом Slack для тех, кто, как и я до недавнего времени, был с ним незнаком. Это корпоративный мессенджер для команд: каналы, треды, боты, интеграции и интерактивные сообщения с кнопками (Block Kit). Рассчитан он прежде всего на команды разработки и компании, но бесплатного тарифа для пет-проекта хватает с запасом. Ключевыми для меня оказались две вещи: боты с Web API и Socket Mode — режим, в котором бот сам открывает исходящий WebSocket к Slack, поэтому публичный адрес и входящие порты не нужны. Для домашней машины за NAT — идеально. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1797933244.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 9.0,
-        "event_concreteness": 11.0,
-        "practical_value": 8.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 52.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 52.0
-      },
-      "base_score": 52.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 52.0,
-      "key": "7c689209c54ba608f8687fd119b5a07a6e475b918ec3384640007ba72e2b8acd",
-      "importance": 52.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "models"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Как проверить тесты, написанные ИИ: учебный пример со скидкой в 1С",
-      "link": "https://habr.com/ru/companies/infostart/articles/1123510/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123510",
-      "desc": "9 декабря Инфостарт провёл открытый круглый стол «Будущее разработки на 1С: что нас ждет в 2027» . Участники обсуждали, как ИИ меняет работу разработчиков 1С. В том числе говорили об автотестах: агенту можно поручить их написание, но разработчику всё равно нужно проверить, какое поведение программы тест считает правильным. Разберём эту проблему на учебной задаче. По условию заказ в 1С отправляется на согласование только при скидке выше 10%. ИИ-агент ставит в коде «больше или равно» и пишет тест, который при скидке ровно 10% ждёт согласования. Тест проходит, хотя по условию задачи заказ согласовывать не нужно. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1797933825.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 10.0,
-        "event_concreteness": 11.5,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 50.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 50.5
-      },
-      "base_score": 50.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 50.5,
-      "key": "0475b751b465edd59c88d7daa9a42f0943e46675b43c0e5a0a0851abed34065c",
-      "importance": 50.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "tools"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
       "title": "Принят закон о государственном ценообразовании и сметном нормировании в строительстве - Агентство новостей «Строительный бизнес»",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjVktrVHVveXpXRHd5OHdKOWU1bmtmMHFheEw2Umo4dkF6NzZUM1NLWEVGaklGdHV2VG5PeXFWa2t1WTUwNWxtQUhhd1o1ZDA?oc=5",
       "desc": "Принят закон о государственном ценообразовании и сметном нормировании в строительстве Агентство новостей «Строительный бизнес»",
@@ -2071,30 +2034,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1797944751.378017,
+    "last_start_ts": 1797944966.1687775,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797944751.378017,
-    "last_success_ts": 1797944751.378017,
+    "last_run_ts": 1797944966.1687775,
+    "last_success_ts": 1797944966.1687775,
     "last_candidates": 0,
-    "last_published": 0,
-    "queue_size": 18
+    "last_published": 1,
+    "queue_size": 17
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1797948335.0261831,
-      "reason": "The read operation timed out",
-      "updated_at": 1797944735.026186
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1797944966.0365343
     },
     "GROQ": {
-      "disabled_until": 1797948338.3424842,
-      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1797944738.3424866
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1797944959.2474668
     },
     "OPENAI": {
-      "disabled_until": 1798031151.2481747,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1797944751.2481763
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1797944959.2474668
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2102,9 +2065,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1797948350.280683,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1797944750.2806847
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1797944959.2474668
     }
   },
   "stories": {
@@ -2324,10 +2287,16 @@
       "desc": "Google launches Gemini Helium, reducing programming costs by up to 30%. Vietnam.vn",
       "source": "Vietnam.vn",
       "region": "WORLD"
+    },
+    "0475b751b465edd59c88d7daa9a42f0943e46675b43c0e5a0a0851abed34065c": {
+      "time": 1797944966,
+      "title": "Как проверить тесты, написанные ИИ: учебный пример со скидкой в 1С",
+      "desc": "9 декабря Инфостарт провёл открытый круглый стол «Будущее разработки на 1С: что нас ждет в 2027» . Участники обсуждали, как ИИ меняет работу разработчиков 1С. В том числе говорили об автотестах: агенту можно поручить их написание, но разработчику всё равно нужно проверить, какое поведение программы тест считает правильным. Разберём эту проблему на учебной задаче. По условию заказ в 1С отправляется на согласование только при скидке выше 10%. ИИ-агент ставит в коде «больше или равно» и пишет тест, который при скидке ровно 10% ждёт согласования. Тест проходит, хотя по условию задачи заказ согласовывать не нужно. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "WORLD",
     "RUSSIA",
     "RUSSIA",
     "WORLD",
@@ -2346,139 +2315,10 @@
     "RUSSIA",
     "RUSSIA",
     "WORLD",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797702078,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "admission_blocked_published_key",
-      "searched": true,
-      "duration_sec": 31.39,
-      "candidates": 17,
-      "queue_before": 0,
-      "queue_after": 0,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 12,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 5,
-        "added": 0,
-        "candidate_count": 17,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 8.0,
-          "bonus_total": 48.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость аудита безопасности и условий использования API при интеграции сторонних LLM в бизнес-процессы.",
-            "title": "Elon Musk spots a bigger risk in Anthropic's latest Claude AI policy - The News International",
-            "final_score": 69.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 63,
-        "query_errors": 1,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 68,
-        "raw_items": 877,
-        "source_counts": {
-          "TechCrunch AI": 0,
-          "VentureBeat AI": -1,
-          "The Verge AI": 3,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 1,
-          "Habr AI/News": 40,
-          "CNews": 0,
-          "Euronews": 24
-        },
-        "score_filtered": 847,
-        "quality_filtered": 10,
-        "story_dedup": 3,
-        "candidates": 17,
-        "candidate_rate": 0.021,
-        "score_buckets": {
-          "0–39": 807,
-          "40–49": 50,
-          "50–59": 20,
-          "60–69": 0,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 1,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797702321,
       "status": "OK",
@@ -24003,11 +23843,99 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1797944966,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 10.25,
+      "candidates": 0,
+      "queue_before": 18,
+      "queue_after": 17,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/companies/infostart/articles/1123510/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123510",
+            "image_url": "https://habrastorage.org/extt/a2/a9/59/a2a959e170b11e3f0e78ba16edb29d9d.jpg",
+            "width": 786,
+            "height": 493,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.5,
+          "bonus_total": 45.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Необходимость внедрения обязательного code review для любого кода, сгенерированного ИИ, чтобы избежать логических дыр.",
+            "title": "Как проверить тесты, написанные ИИ: учебный пример со скидкой в 1С",
+            "final_score": 74.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 2,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1797943513.2344987,
-  "last_publish_ts": 1797943513.2344987,
+  "last_publish_ts": 1797944966.1687775,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
