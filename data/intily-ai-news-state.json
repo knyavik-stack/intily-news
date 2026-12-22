@@ -1,6 +1,5 @@
 {
   "published": {
-    "7ae663b1678517df7ae162bf754e31716a237193aebdd44d89661c193b0275b2": 1795367100,
     "249f7ba4ea9607021161882bdd577fca526de0ef8eeede5ad1f77e07fe7aa9a8": 1795371899,
     "e143b0b7dcbc85845ac4237bdfd9137f2979410e0d720c5984212cacc5b39062": 1795373095,
     "204006b7bb0584abfeceb218daa8bf1807d55ac38b9e969a8e4d1bc4bb63b2e7": 1795374294,
@@ -1473,19 +1472,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 51.0,
+        "base_score": 50.5,
         "audience_score": 8.0,
         "audience_bonus": 24.0,
-        "final_score": 75.0
+        "final_score": 74.5
       },
-      "base_score": 51.0,
+      "base_score": 50.5,
       "audience_bonus": 24.0,
       "score_stage": "final",
-      "score": 75.0,
+      "score": 74.5,
       "key": "576509eebf66eac2b1577c45bb74ca5da279a56f422049fcd6cd47c713c93853",
-      "importance": 75.0,
+      "importance": 74.5,
       "editorial_value": 50.0,
       "topics": [
         "models"
@@ -1585,19 +1584,19 @@
         "novelty": 0.0,
         "source_quality": 5.0,
         "evidence": 3.0,
-        "freshness": 1.5,
+        "freshness": 1.0,
         "low_signal_penalty": 0.0,
-        "base_score": 50.5,
+        "base_score": 50.0,
         "audience_score": 6.0,
         "audience_bonus": 18.0,
-        "final_score": 68.5
+        "final_score": 68.0
       },
-      "base_score": 50.5,
+      "base_score": 50.0,
       "audience_bonus": 18.0,
       "score_stage": "final",
-      "score": 68.5,
+      "score": 68.0,
       "key": "47ddb2a18556b81cd87ef96effe1ee416ccf1535ba6c34dc7299eda63d6f70e7",
-      "importance": 68.5,
+      "importance": 68.0,
       "editorial_value": 50.0,
       "topics": [],
       "audience_score": 6.0,
@@ -2085,30 +2084,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1797958167.984866,
+    "last_start_ts": 1797959686.6497066,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1797958167.984866,
-    "last_success_ts": 1797958167.984866,
+    "last_run_ts": 1797959686.6497066,
+    "last_success_ts": 1797959686.6497066,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 18
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797958167.8204222
+      "disabled_until": 1797963221.9445806,
+      "reason": "The read operation timed out",
+      "updated_at": 1797959621.9445837
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797954794.6886039
+      "disabled_until": 1797963223.9024098,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1797959623.902412
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797954794.6886039
+      "disabled_until": 1798046086.485889,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1797959686.4858909
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2116,9 +2115,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1797954794.6886039
+      "disabled_until": 1797963285.5506654,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1797959685.5506678
     }
   },
   "stories": {
@@ -2454,136 +2453,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797749360,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "admission_blocked_published_key",
-      "searched": true,
-      "duration_sec": 31.54,
-      "candidates": 5,
-      "queue_before": 0,
-      "queue_after": 0,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 4,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 1,
-        "added": 0,
-        "candidate_count": 5,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.5,
-          "bonus_total": 45.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Улучшение логических способностей моделей позволяет автоматизировать сложные аналитические задачи в бизнесе.",
-            "title": "OpenAI Claims To Have Solved Another Millennium Problem With Breakthrough in $1 Million Math Mystery - NDTV Profit",
-            "final_score": 69.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 41,
-        "raw_items": 384,
-        "source_counts": {
-          "TechCrunch AI": 2,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": -1,
-          "Hugging Face": 0,
-          "Ars Technica": 1,
-          "Habr AI/News": 33,
-          "CNews": 0,
-          "Euronews": 5
-        },
-        "score_filtered": 367,
-        "quality_filtered": 11,
-        "story_dedup": 1,
-        "candidates": 5,
-        "candidate_rate": 0.0146,
-        "score_buckets": {
-          "0–39": 344,
-          "40–49": 34,
-          "50–59": 4,
-          "60–69": 2,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 1,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797750318,
       "status": "OK",
@@ -23485,6 +23354,78 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1797959686,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 85.11,
+      "candidates": 0,
+      "queue_before": 18,
+      "queue_after": 18,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
