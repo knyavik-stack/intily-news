@@ -1,6 +1,5 @@
 {
   "published": {
-    "d591d51fc56883150e6626afbaeed444bbb59da71143e618956c02f74aab2210": 1795431663,
     "7fff7df447fa5a0d7c48a19b1dca0ad23e32f8b5d0dc330fe42223179e25226d": 1795432375,
     "8b7ef22b38365796c4935fd3fc0bbcd767185f263e19e42d8114275206bb95e4": 1795433578,
     "90bdadb223b5ee38eeb203db3f06a13002253086df074729bd432964acc03850": 1795433825,
@@ -1389,7 +1388,8 @@
     "88a7eec30b10b3f52c377e839978e55e607c7cab7e3ccf8668ad719f15a15884": 1798020564,
     "0204057a45b7cb70bfa4645641d6ea116c6530ce07d26695038c57028b3ad2ca": 1798021528,
     "7420fb1750e7010f9fc15ea4ba9fe5c823fb09df8fb7bd617358168e8cf6f127": 1798021753,
-    "222933ac3ef95d11ed804c269113559f5bf48ad47dd1dee5a07c2d1457c35d86": 1798023441
+    "222933ac3ef95d11ed804c269113559f5bf48ad47dd1dee5a07c2d1457c35d86": 1798023441,
+    "b79c5b15d3b8f895cadc34c494320e7d7d99255ecaa6c7e4eaf83c6bd7e8b716": 1798023704
   },
   "known": {
     "88a7eec30b10b3f52c377e839978e55e607c7cab7e3ccf8668ad719f15a15884": 1798020564.069667,
@@ -1797,6 +1797,45 @@
     },
     {
       "region": "RUSSIA",
+      "title": "MWS Cloud Platform: Security Center, новые мощные LLM в Model Hub и другие обновления",
+      "link": "https://habr.com/ru/companies/mws/articles/1123756/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123756",
+      "desc": "Привет, Хабр! В декабре мы добавили две модели в GPT Model Hub, выпустили в общий доступ Network Load Balancer, запустили в Preview сервис Security Center. И это ещё не всё. Подробнее рассказываем далее. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1798020385.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 10.0,
+        "event_concreteness": 11.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 2.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 45.0,
+        "audience_score": 6.0,
+        "audience_bonus": 18.0,
+        "final_score": 63.0
+      },
+      "base_score": 45.0,
+      "audience_bonus": 18.0,
+      "score_stage": "final",
+      "score": 63.0,
+      "key": "e2153d4e882fc25b3673ef16306d6f2bcca395ce49b9ea5d2a03127864c2229e",
+      "importance": 63.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "models",
+        "security_regulation",
+        "tools"
+      ],
+      "audience_score": 6.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
       "title": "Прорыв для незрячих: Илон Маск анонсировал первые испытания зрительного чипа на людях - prospect.com.ru",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUZlMGxTQ0dpQ2FOZ3BPLS03YmdhZG1JUnNsck1tNngxTWxPZWc0eVdWSzlDMkliZnpyUDV2Y1g5cGJ3VnRhX0ZGcmVBS01oTWplTjNWNEdMaFVFcTlyeUYyamNqWWxCVVpoZjVKMHpUMkZua0dycXJjRnpxRmc0Wm5rN2hoaHRCc2tPYTcyRXRyV1hCV2tJWVhGN2lmUWtWOWNybTQ1bTRRVUMyWDZvOEdNc1dkR3Bob2RJbFFMWFoyMklxdTJLdGlmN0c?oc=5",
       "desc": "Прорыв для незрячих: Илон Маск анонсировал первые испытания зрительного чипа на людях prospect.com.ru",
@@ -1984,84 +2023,6 @@
     },
     {
       "region": "RUSSIA",
-      "title": "Устал учить пользователя задавать вопросы — сделай агента. Как мы собрали агентский поиск в ARAG",
-      "link": "https://habr.com/ru/companies/alfa/articles/1122470/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122470",
-      "desc": "Вокруг RAG который год идёт спор: нужен ли он вообще, если у моделей появились огромные контекстные окна и агенты, которые сами ходят по файлам. Создатель Claude Code Борис Черни рассказывал, что в ранних версиях пробовали RAG с локальной векторной базой, но обычные glob и grep в руках агента сработали лучше: есть выпуск подкаста Latent Space и интервью Pragmatic Engineer . Николя Бустаманте и вовсе написал RAG некролог . Им возражают Хамель Хусейн и Бен Клавье в тексте «Хватит говорить, что RAG мёртв» , а исследование Chroma показывает: чем длиннее вход, тем менее надёжно отвечает модель. Единственно верного ответа тут нет, но у банка свои условия. Внутренние документы живут в закрытом контуре, отправлять их во внешний сервис нельзя, а многие зарубежные ИИ-модели из России ещё и официально недоступны. Значит, рассчитываем на модели внутри контура и на те мощности, которые у нас есть. Чем точнее поиск подобрал фрагменты, тем меньше токенов уходит на вопрос и тем скромнее модель, которая с ним справится. Когда спрашивают тысячи сотрудников, это ощутимая экономия. Выбирать «или — или» нам в итоге не пришлось: дальше речь пойдёт об агенте, который ищет не grep’ом по файлам, а через наш RAG. Эта статья — для тех, кто делает RAG для своих сотрудников и видит, что качество ответов зависит не столько от модели, сколько от того, как человек задал вопрос. Под «пользователем» дальше мы имеем в виду сотрудника банка, который спрашивает что-то в рабочем чате, а под «мы» — команду, которая делает для него поиск по корпоративным знаниям. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1798021349.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 9.0,
-        "event_concreteness": 14.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 46.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 46.5
-      },
-      "base_score": 46.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 46.5,
-      "key": "b79c5b15d3b8f895cadc34c494320e7d7d99255ecaa6c7e4eaf83c6bd7e8b716",
-      "importance": 46.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "models",
-        "research"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "MWS Cloud Platform: Security Center, новые мощные LLM в Model Hub и другие обновления",
-      "link": "https://habr.com/ru/companies/mws/articles/1123756/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123756",
-      "desc": "Привет, Хабр! В декабре мы добавили две модели в GPT Model Hub, выпустили в общий доступ Network Load Balancer, запустили в Preview сервис Security Center. И это ещё не всё. Подробнее рассказываем далее. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1798020385.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 10.0,
-        "event_concreteness": 11.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 2.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 45.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 45.0
-      },
-      "base_score": 45.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 45.0,
-      "key": "e2153d4e882fc25b3673ef16306d6f2bcca395ce49b9ea5d2a03127864c2229e",
-      "importance": 45.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "models",
-        "security_regulation",
-        "tools"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
       "title": "Just AI представляет агентную BI-систему «Скальда»",
       "link": "https://www.cnews.ru/news/line/2026-12-23_just_ai_predstavlyaet_agentnuyu",
       "desc": "Продуктовая ИT-компания Just AI выводит на рынок «Скальда» — агентную BI-систему, в которой один вопрос к ИИ запускает...",
@@ -2137,20 +2098,20 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798023441.316153,
+    "last_start_ts": 1798023704.226738,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798023441.316153,
-    "last_success_ts": 1798023441.316153,
-    "last_candidates": 51,
+    "last_run_ts": 1798023704.226738,
+    "last_success_ts": 1798023704.226738,
+    "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 19
+    "queue_size": 18
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798023479.915382
+      "updated_at": 1798023704.0814464
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2621,10 +2582,16 @@
       "desc": "India’s AI adoption outpaces reliability as fragmented observability tools fuel daily outages ET CIO",
       "source": "ET CIO",
       "region": "WORLD"
+    },
+    "b79c5b15d3b8f895cadc34c494320e7d7d99255ecaa6c7e4eaf83c6bd7e8b716": {
+      "time": 1798023704,
+      "title": "Устал учить пользователя задавать вопросы — сделай агента. Как мы собрали агентский поиск в ARAG",
+      "desc": "Вокруг RAG который год идёт спор: нужен ли он вообще, если у моделей появились огромные контекстные окна и агенты, которые сами ходят по файлам. Создатель Claude Code Борис Черни рассказывал, что в ранних версиях пробовали RAG с локальной векторной базой, но обычные glob и grep в руках агента сработали лучше: есть выпуск подкаста Latent Space и интервью Pragmatic Engineer . Николя Бустаманте и вовсе написал RAG некролог . Им возражают Хамель Хусейн и Бен Клавье в тексте «Хватит говорить, что RAG мёртв» , а исследование Chroma показывает: чем длиннее вход, тем менее надёжно отвечает модель. Единственно верного ответа тут нет, но у банка свои условия. Внутренние документы живут в закрытом контуре, отправлять их во внешний сервис нельзя, а многие зарубежные ИИ-модели из России ещё и официально недоступны. Значит, рассчитываем на модели внутри контура и на те мощности, которые у нас есть. Чем точнее поиск подобрал фрагменты, тем меньше токенов уходит на вопрос и тем скромнее модель, которая с ним справится. Когда спрашивают тысячи сотрудников, это ощутимая экономия. Выбирать «или — или» нам в итоге не пришлось: дальше речь пойдёт об агенте, который ищет не grep’ом по файлам, а через наш RAG. Эта статья — для тех, кто делает RAG для своих сотрудников и видит, что качество ответов зависит не столько от модели, сколько от того, как человек задал вопрос. Под «пользователем» дальше мы имеем в виду сотрудника банка, который спрашивает что-то в рабочем чате, а под «мы» — команду, которая делает для него поиск по корпоративным знаниям. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "RUSSIA",
@@ -2643,150 +2610,10 @@
     "RUSSIA",
     "RUSSIA",
     "WORLD",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797784160,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 37.98,
-      "candidates": 21,
-      "queue_before": 1,
-      "queue_after": 3,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 15,
-        "known_recent": 0,
-        "already_queued": 1,
-        "story_queue": 0,
-        "story_history": 2,
-        "added": 3,
-        "candidate_count": 21,
-        "admission_rate": 14.29,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://www1.ru/news/2026/12/20/odnogo-cipa-malo-v-rossii-predlozili-uvelicit-finansirovanie-razrabotki-otecestvennyx-ii-processorov.html",
-            "image_url": "https://media.ixbt.site/1600x900/smart/jpeg/ixbt-images/1758831/media-e845013bdf4718593725c9312292f01ca9de5d0653728a15c7903d54be3fa133.png",
-            "width": 1600,
-            "height": 900,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 6.0,
-          "bonus_total": 54.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 5.0,
-            "bonus": 15.0,
-            "reason": "Новость носит декларативный характер без конкретных сроков и технических спецификаций, влияющих на текущие бизнес-процессы.",
-            "title": "Одного чипа мало: в России предложили увеличить финансирование разработки отечественных ИИ-процессоров - www1.ru",
-            "final_score": 59.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 66,
-        "raw_items": 803,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 1,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 1,
-          "Habr AI/News": 40,
-          "CNews": 0,
-          "Euronews": 23
-        },
-        "score_filtered": 767,
-        "quality_filtered": 14,
-        "story_dedup": 1,
-        "candidates": 21,
-        "candidate_rate": 0.0285,
-        "score_buckets": {
-          "0–39": 740,
-          "40–49": 40,
-          "50–59": 18,
-          "60–69": 5,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 1,
-          "6": 0,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 2,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797784917,
       "status": "OK",
@@ -22930,11 +22757,99 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798023704,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 10.95,
+      "candidates": 0,
+      "queue_before": 19,
+      "queue_after": 18,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/companies/mws/articles/1123756/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123756",
+            "image_url": "https://habrastorage.org/extt/0e/d3/a4/0ed3a42db8a370a8afc4c521fc9d2790.png",
+            "width": 3840,
+            "height": 2160,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.0,
+          "bonus_total": 42.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 6.0,
+            "bonus": 18.0,
+            "reason": "Полезно для тех, кто уже завязан на инфраструктуру MWS, для остальных — просто расширение выбора облачного провайдера.",
+            "title": "MWS Cloud Platform: Security Center, новые мощные LLM в Model Hub и другие обновления",
+            "final_score": 63.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 2,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1798023441.316153,
-  "last_publish_ts": 1798023441.316153,
+  "last_publish_ts": 1798023704.226738,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
