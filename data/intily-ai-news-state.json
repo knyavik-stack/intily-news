@@ -1423,7 +1423,8 @@
     "29524bfba50608c505c2c2fd05ae78723dd61a082db41f59c54b8348e8020a37": 1798055841,
     "7cd09dc8d5b642e5cd29970c886431f961a9d1a27dd5eced8060667534696599": 1798089448,
     "1b64803e464b294e0132e90fd088a32f833909d12204f8bea73d9897f64850ab": 1798089692,
-    "ce5935049d2ce01bee08eeee3625abb530bc9b313e7e1f0193bab4fdbf0bd32a": 1798090168
+    "ce5935049d2ce01bee08eeee3625abb530bc9b313e7e1f0193bab4fdbf0bd32a": 1798090168,
+    "840b49efa09db8c8e1a803555eb09cffa42e8613655126161ec5fdd876af9dd7": 1798090414
   },
   "known": {
     "bcfd44bf07279c498957c89957b90f7d2a97e984fceabbd402c6c09492c48a07": 1798088543.201717,
@@ -1438,47 +1439,17 @@
     "5f98dab55580e130dd7cbdd1272539d73ad7c5aecf7a23d1e37e5984e1574d04": 1798088543.201717,
     "6be564bc93b1e29958af2d80515173dd77c28337d3fa1a0822667628429a82e8": 1798088543.201717,
     "b2d593b77ed2a4cc1f2731bf5b50ba7615eca2490742660640da5a268e120681": 1798088543.201717,
-    "cf3371400aef031a56c961c8982ae3dfe78ecb0ef4a2923dd31ff3a03af2a0c6": 1798088543.201717
+    "cf3371400aef031a56c961c8982ae3dfe78ecb0ef4a2923dd31ff3a03af2a0c6": 1798088543.201717,
+    "4db5a7b34c12a827ff9226d9582c29b3af3f2267945e933bc1c086668a949029": 1798090414.1907597,
+    "d2a7d7422db66f6d7ddbfa4280c77a4e3c5bbd3df7562c22e0226d55eb210b87": 1798090414.1907597,
+    "9790326719cae84cd314c600f500f51d8288569e91506743972f22bcb93b9a19": 1798090414.1907597,
+    "488c5268e0fc227728744f95948145bf10e019bd2a0525db047d4236bca9c165": 1798090414.1907597,
+    "68c98f736b71ca463c3ee580551f21283a28685cfd2ee854dab56134cbb9692d": 1798090414.1907597,
+    "b884045f6bfa41cfeb8b0b3cd944b09ab211567122c989d77fe616a06c77b84a": 1798090414.1907597,
+    "55fb72b47424f6b01d82707b9a13bc3c902191613c2b192af4e57e2d50a434a6": 1798090414.1907597,
+    "8318b99cd920d30b9461879b2e600ee313e0637f3a353e1e500d5b03215e2530": 1798090414.1907597
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "Офис агентов: как я заставил ИИ-сотрудников сдавать работу с доказательствами",
-      "link": "https://habr.com/ru/articles/1124408/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124408",
-      "desc": "В прошлой статье я показывал нижний слой своей агентной инфраструктуры: локальный RAG на 72 тысячах чанков в SQLite и MCP-сервер, через который агент ходит за знаниями. Сегодня речь про слой повыше. Кто берёт задачу, кому её отдавать, сколько токенов на это ушло и как убедиться, что работа действительно сделана. Мне 22 года, я AI/ML-инженер, и у меня больше десятка параллельных проектов. Дело даже не в их количестве. Одна длинная сессия агента ведёт себя как плохой сотрудник: к сороковому сообщению контекст разрастается до 50–80k токенов, каждый следующий шаг перечитывает его целиком, модель начинает терять детали, а расход растёт быстрее объёма работы. По недельному срезу своей панели Insights я увидел 77 сессий. В 18 из них не появилось ни одной правки, а суммарный вход составил около 10,8 млн токенов. Восемнадцать раз я оплатил разговор, после которого не осталось ни одного файла. Мультиагентные демо обычно показывают переписку ботов. Мне нужен был офис: роли, задача с критерием приёмки, бюджет, эскалация и право сказать «нет». И отчёт файлом вместо «готово» в чате. Если убрать из этой истории слово «агент», останутся знакомые вещи: конечный автомат, транзакции, идемпотентность, права доступа, контракты, код возврата. На них всё и держится. ИИ снизил стоимость написания кода, но стоимость неверных инженерных решений осталась прежней. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1798054418.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 9.0,
-        "event_concreteness": 11.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 0.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 46.5,
-        "audience_score": 8.0,
-        "audience_bonus": 24.0,
-        "final_score": 70.5
-      },
-      "base_score": 46.5,
-      "audience_bonus": 24.0,
-      "score_stage": "final",
-      "score": 70.5,
-      "key": "840b49efa09db8c8e1a803555eb09cffa42e8613655126161ec5fdd876af9dd7",
-      "importance": 70.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "models"
-      ],
-      "audience_score": 8.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
     {
       "region": "RUSSIA",
       "title": "Как мы перенесли 3D-сегментацию нижнечелюстного канала на iPhone без ML-команды",
@@ -1557,6 +1528,42 @@
     },
     {
       "region": "WORLD",
+      "title": "2027 Predictions Part 1: Cost and control will shape enterprise AI investment - Tech Edition",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ2ZIZkh5WjRNdmFsN3pkYm1FaS16dmxzeGZ3dXp4UE5LRzA4MjM2MTQ0WS05NXQwR194eF8tSEJxdGY5eVlrajVMcFNfZ2hYeVNlb2VYZUtkRTJKQmdvaGJ4OGhsdWRQRlVEN1BOYjlaRTQzckV5Y2xTLWZGcTA0b0lyVGpBVkxtMGxsX2Y2ZTdrSlVQMTJjeUg2VGdsZWRRVXc?oc=5",
+      "desc": "2027 Predictions Part 1: Cost and control will shape enterprise AI investment Tech Edition",
+      "source": "Tech Edition",
+      "time": 1798081446.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 6.0,
+        "event_concreteness": 10.5,
+        "practical_value": 5.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 1.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 43.5,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 67.5
+      },
+      "base_score": 43.5,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 67.5,
+      "key": "2584917fc81af72a4f0ff66220cc28953a5d4e60831dcd95a86f4ad5d524709f",
+      "importance": 67.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "business"
+      ],
+      "audience_score": 8.0,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
       "title": "Energy Secretary Chris Wright launched the LUX supercomputer at Oak Ridge National Laboratory in Tennessee Friday, calling the AI-driven research project \"transformative\" and predicting it will save millions of lives through breakthroughs in fusion, cancer treatment, and weather prediction.\n\nFull details in the comments. - Facebook",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOV0RCNDlKdUJJcEotWGpPMG1ZSXNpVlNBVVh2a0tlMDNRTEZVVTRWS2NxVkxUeExBcElwSmU4RXJ5Sl9YVGs4Q2dMVTlkWTFkZFpDMk5IMEhSMkZmTURzbk9ZZXNieG5nRHQ4cTRNVFNGM096dkRxX1F0QjFfWG5BckMybHItOTdtaHZHZkt4UW9EUl85eVVVbmp6X1VNZkF2RmJzdDBlS1gxZHoxRnpZelFQVWJOb0JIM1FuZ0pnM2FkR1prMU9JaExrUTFwZTlONEsyalhwMU5NZGNCb01GZURQbw?oc=5",
       "desc": "Energy Secretary Chris Wright launched the LUX supercomputer at Oak Ridge National Laboratory in Tennessee Friday, calling the AI-driven research project \"transformative\" and predicting it will save millions of lives through breakthroughs in fusion, cancer treatment, and weather prediction. Full details in the comments. Facebook",
@@ -1592,42 +1599,6 @@
       "tier": "A"
     },
     {
-      "region": "WORLD",
-      "title": "2027 Predictions Part 1: Cost and control will shape enterprise AI investment - Tech Edition",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ2ZIZkh5WjRNdmFsN3pkYm1FaS16dmxzeGZ3dXp4UE5LRzA4MjM2MTQ0WS05NXQwR194eF8tSEJxdGY5eVlrajVMcFNfZ2hYeVNlb2VYZUtkRTJKQmdvaGJ4OGhsdWRQRlVEN1BOYjlaRTQzckV5Y2xTLWZGcTA0b0lyVGpBVkxtMGxsX2Y2ZTdrSlVQMTJjeUg2VGdsZWRRVXc?oc=5",
-      "desc": "2027 Predictions Part 1: Cost and control will shape enterprise AI investment Tech Edition",
-      "source": "Tech Edition",
-      "time": 1798081446.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 6.0,
-        "event_concreteness": 10.5,
-        "practical_value": 5.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 43.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 43.5
-      },
-      "base_score": 43.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 43.5,
-      "key": "2584917fc81af72a4f0ff66220cc28953a5d4e60831dcd95a86f4ad5d524709f",
-      "importance": 43.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "business"
-      ],
-      "audience_score": null,
-      "tier": "A"
-    },
-    {
       "region": "RUSSIA",
       "title": "Эволюция в браузере: как я написал генетический алгоритм, который рисует картины из 150 треугольников в одном HTML‑файле",
       "link": "https://habr.com/ru/articles/1124454/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124454",
@@ -1646,6 +1617,118 @@
         "freshness": 0.5,
         "low_signal_penalty": 0.0,
         "base_score": 43.5,
+        "audience_score": 4.0,
+        "audience_bonus": 12.0,
+        "final_score": 55.5
+      },
+      "base_score": 43.5,
+      "audience_bonus": 12.0,
+      "score_stage": "final",
+      "score": 55.5,
+      "key": "5af27f199b64cc3d3de80ef0501a9f8383b11f7ff83cdc7a2d1d41a70bab5fca",
+      "importance": 55.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "tools"
+      ],
+      "audience_score": 4.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Роботы, дроны и миллиарды километров: итоги года Yandex Qazaqstan - Time.kz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmQyTmllWldKbDVCWGxBNjhSUFlpdmRVRjJZM0J1ZW5UNVdJMlh5RDlSSUlNd2xlcHdMZHZmZmN6TmxmVU1yVDRmV04yRnFBYmdCS2w2dUcyeURVYV8xM0hJN1ppaTBYSm5sZ3h4UHNjVGtUZjdtZ3V1Z0ZxOXNHSFRB?oc=5",
+      "desc": "Роботы, дроны и миллиарды километров: итоги года Yandex Qazaqstan Time.kz",
+      "source": "Time.kz",
+      "time": 1798090200.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 12.0,
+        "event_concreteness": 13.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 46.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 46.5
+      },
+      "base_score": 46.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 46.5,
+      "key": "4db5a7b34c12a827ff9226d9582c29b3af3f2267945e933bc1c086668a949029",
+      "importance": 46.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "robotics"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Jeweler: как я за год собрал домашнего робота с манипулятором, который сам убирает вещи. Часть 3",
+      "link": "https://habr.com/ru/articles/1124462/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124462",
+      "desc": "Привет, Хабр! В первой части я рассказывал, как с нуля собрал колёсную платформу на Raspberry Pi 5 и ESP32-S3. Во второй — как переехал на Jetson Orin NX, подружил манипулятор RoArm-M3 Pro с MoveIt 2 через собственный Hardware Interface, повесил на него стереокамеру OAK-D Lite и запустил первую мобильную сортировку кубиков. К октябрю у «Ювелира» было готово всё «железное»: шасси, рука, зрение и карта квартиры. Но сам по себе он ничего не выбирал : каждый сценарий был заранее зашит в код. Третья часть — про последние два с небольшим месяца работы (с 1 октября по начало декабря 2026 года). За это время робот научился понимать свободные просьбы вроде «проведи уборку в кабинете» или «найди бокорезы на доске и принеси мне» и сам раскладывать их на цепочки действий. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1798088457.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 9.0,
+        "event_concreteness": 11.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 45.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 45.0
+      },
+      "base_score": 45.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 45.0,
+      "key": "d2a7d7422db66f6d7ddbfa4280c77a4e3c5bbd3df7562c22e0226d55eb210b87",
+      "importance": 45.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "robotics",
+        "tools"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "OpenAI показала GPT-6.2 Cyber — ИИ-агента для поиска и устранения уязвимостей - prospect.com.ru",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUhSd0JSS3FITE84ZFVjOTlVN3ZKMlRob01PNlVQZnB2U1dsS0cxX29MMjZIOFVCaFFKOEREcm9vZEdqaDZodURhcEswZnFNWTdGMFQ1YVdpRUMtdHZlb3poVm40NEoycW9yTnVkWWMtMm1EbWUtc2NlMFltX3dOUzBLaFJuMnpaTUFJR2ZxcHd4cW5nQ0x6TldMLXkwaE1FWVd6LU52YU5YeHNKQnhMbXhrOTZwR1FQ?oc=5",
+      "desc": "OpenAI показала GPT-6.2 Cyber — ИИ-агента для поиска и устранения уязвимостей prospect.com.ru",
+      "source": "prospect.com.ru",
+      "time": 1798049590.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 8.0,
+        "event_concreteness": 15.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 43.5,
         "audience_score": null,
         "audience_bonus": 0.0,
         "final_score": 43.5
@@ -1654,11 +1737,12 @@
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
       "score": 43.5,
-      "key": "5af27f199b64cc3d3de80ef0501a9f8383b11f7ff83cdc7a2d1d41a70bab5fca",
+      "key": "9790326719cae84cd314c600f500f51d8288569e91506743972f22bcb93b9a19",
       "importance": 43.5,
       "editorial_value": 50.0,
       "topics": [
-        "tools"
+        "agents",
+        "models"
       ],
       "audience_score": null,
       "tier": "A",
@@ -1733,6 +1817,43 @@
       ],
       "audience_score": null,
       "tier": "A"
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Валентина Матвиенко призвала журналистов участвовать в процессе законодательного регулирования ИИ - Петербургский формат",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVEJucTF5QWVLQXl6bVRiR2RBaVNCRDg5dWcxSnJSb1haUlJvdmUtMjlqa05aTnl1Z3BBbllrRUdNcXpWNzRvUmN2WFQ2Y1pkOUlrSGdfUmlwbzJEazhLZ3p2Zkk5NzhxSllRdzBVT0JoY2V0TzVUMm84VzMwNGZQU1RhaU9MMlFNUEYzd3QzMC11anUxcGtsODhhRkVCU1RCeFRrTjItNGRqVF8xWkstc0dyYXMwUmZ0UHNhM0dmOENhV2FO?oc=5",
+      "desc": "Валентина Матвиенко призвала журналистов участвовать в процессе законодательного регулирования ИИ Петербургский формат",
+      "source": "Петербургский формат",
+      "time": 1798049984.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 7.0,
+        "event_concreteness": 12.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 43.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 43.0
+      },
+      "base_score": 43.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 43.0,
+      "key": "488c5268e0fc227728744f95948145bf10e019bd2a0525db047d4236bca9c165",
+      "importance": 43.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "security_regulation"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
     },
     {
       "region": "RUSSIA",
@@ -1883,6 +2004,42 @@
     },
     {
       "region": "WORLD",
+      "title": "Anthropic Releases 222 AI Generated Cryptography Research Papers - cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tbUpKRUdEd2k0Mmh5QW9jNVF4aks3cVRtRTZIMmZBZlNMM3F0Rjh1WGs1SU9aY1Itc2ZPMy0xSk5Ra1JGR3ZqSF81cGtkUGdjN1NTVGllR0ZoQnVaRndTblBfYmp4OWhl?oc=5",
+      "desc": "Anthropic Releases 222 AI Generated Cryptography Research Papers cwibc.co.id",
+      "source": "cwibc.co.id",
+      "time": 1798078773.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 7.0,
+        "event_concreteness": 14.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 40.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 40.5
+      },
+      "base_score": 40.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 40.5,
+      "key": "68c98f736b71ca463c3ee580551f21283a28685cfd2ee854dab56134cbb9692d",
+      "importance": 40.5,
+      "editorial_value": 46.5,
+      "topics": [
+        "research"
+      ],
+      "audience_score": null,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
       "title": "Box stock expands Anthropic partnership for enterprise AI workflows - AD HOC NEWS",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWlpCZEEtRmtzRkZ3YlhZbmRYVU5abXhVdnQzdnZhNUpuOGtLNFVuRzlVM1g2SmhaVWZoWnRYV2doeVpwTm9GNWRGUTYtYl9oVndlQ2NzMVhnSjVvWlg5ZVJZOGh0Tm9HZUJSaUVjb3dLMi1KMDJFa0hoUXp5dnI5WHhrVnlaeWRvcVBiaWFNRGVYTTNZUjVEUThPUWtBa1EtU0hPdzZ1dFNtTDBoSjlqamJCdk1JYkdYUFdvSVF4Y2M1M1l3?oc=5",
       "desc": "Box stock expands Anthropic partnership for enterprise AI workflows AD HOC NEWS",
@@ -1916,23 +2073,94 @@
       ],
       "audience_score": null,
       "tier": "A"
+    },
+    {
+      "region": "RUSSIA",
+      "title": "«Руконтекст» анонсировал независимый ИИ-редактор для академических и научных работ",
+      "link": "https://www.cnews.ru/news/line/2026-12-24_rukontekst_anonsiroval",
+      "desc": "Российский разработчик систем поиска заимствований «Руконтекст» анонсировал «Черновик» – независимый ИИ-редактор...",
+      "source": "CNews",
+      "time": 1798089720.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 4.0,
+        "event_concreteness": 10.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 5.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 40.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 40.0
+      },
+      "base_score": 40.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 40.0,
+      "key": "b884045f6bfa41cfeb8b0b3cd944b09ab211567122c989d77fe616a06c77b84a",
+      "importance": 40.0,
+      "editorial_value": 50.0,
+      "topics": [],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "WORLD",
+      "title": "OpenAI Launches ChatGPT for Marketing With New Plugin - Emergent",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QY195LUpjSmZCSEN4OHZ2b3NHSU1JVzlWQTJxTm94MXRpTWhud1Y4OU9veUJmWTNUQklhX0dZeTBNbERqXzVxdER0M1FfVmJQeVlyY2tBd0U2eEkxemRVdzBSRTJ6ZksxTmRkTUtuNXNHOUZmTTk3aA?oc=5",
+      "desc": "OpenAI Launches ChatGPT for Marketing With New Plugin Emergent",
+      "source": "Emergent",
+      "time": 1798089447.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 7.0,
+        "event_concreteness": 13.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 40.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 40.0
+      },
+      "base_score": 40.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 40.0,
+      "key": "55fb72b47424f6b01d82707b9a13bc3c902191613c2b192af4e57e2d50a434a6",
+      "importance": 40.0,
+      "editorial_value": 46.0,
+      "topics": [
+        "models"
+      ],
+      "audience_score": null,
+      "tier": "A"
     }
   ],
   "health": {
-    "last_start_ts": 1798090168.6949458,
+    "last_start_ts": 1798090414.1907597,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798090168.6949458,
-    "last_success_ts": 1798090168.6949458,
-    "last_candidates": 0,
+    "last_run_ts": 1798090414.1907597,
+    "last_success_ts": 1798090414.1907597,
+    "last_candidates": 26,
     "last_published": 1,
-    "queue_size": 13
+    "queue_size": 19
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798090168.5737138
+      "updated_at": 1798090442.9363635
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2480,11 +2708,17 @@
       "desc": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order The Motley Fool",
       "source": "The Motley Fool",
       "region": "WORLD"
+    },
+    "840b49efa09db8c8e1a803555eb09cffa42e8613655126161ec5fdd876af9dd7": {
+      "time": 1798090414,
+      "title": "Офис агентов: как я заставил ИИ-сотрудников сдавать работу с доказательствами",
+      "desc": "В прошлой статье я показывал нижний слой своей агентной инфраструктуры: локальный RAG на 72 тысячах чанков в SQLite и MCP-сервер, через который агент ходит за знаниями. Сегодня речь про слой повыше. Кто берёт задачу, кому её отдавать, сколько токенов на это ушло и как убедиться, что работа действительно сделана. Мне 22 года, я AI/ML-инженер, и у меня больше десятка параллельных проектов. Дело даже не в их количестве. Одна длинная сессия агента ведёт себя как плохой сотрудник: к сороковому сообщению контекст разрастается до 50–80k токенов, каждый следующий шаг перечитывает его целиком, модель начинает терять детали, а расход растёт быстрее объёма работы. По недельному срезу своей панели Insights я увидел 77 сессий. В 18 из них не появилось ни одной правки, а суммарный вход составил около 10,8 млн токенов. Восемнадцать раз я оплатил разговор, после которого не осталось ни одного файла. Мультиагентные демо обычно показывают переписку ботов. Мне нужен был офис: роли, задача с критерием приёмки, бюджет, эскалация и право сказать «нет». И отчёт файлом вместо «готово» в чате. Если убрать из этой истории слово «агент», останутся знакомые вещи: конечный автомат, транзакции, идемпотентность, права доступа, контракты, код возврата. На них всё и держится. ИИ снизил стоимость написания кода, но стоимость неверных инженерных решений осталась прежней. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "WORLD",
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "RUSSIA",
@@ -2502,81 +2736,10 @@
     "WORLD",
     "WORLD",
     "RUSSIA",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797862443,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 49.58,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 19,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 6,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1797863864,
       "status": "OK",
@@ -22224,11 +22387,150 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798090414,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 42.61,
+      "candidates": 26,
+      "queue_before": 13,
+      "queue_after": 19,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 6,
+        "known_recent": 0,
+        "already_queued": 10,
+        "story_queue": 1,
+        "story_history": 1,
+        "added": 8,
+        "candidate_count": 26,
+        "admission_rate": 30.77,
+        "dominant_block": "already_queued",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/articles/1124408/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124408",
+            "image_url": "https://habrastorage.org/extt/e4/57/82/e457821931cd31fa83b4597d9f450151.png",
+            "width": 780,
+            "height": 440,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 6.67,
+          "bonus_total": 60.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Внедрение агентных контрактов и контроля транзакций критически снижает расходы на API и повышает надежность ИИ-интеграций.",
+            "title": "Офис агентов: как я заставил ИИ-сотрудников сдавать работу с доказательствами",
+            "final_score": 70.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 14,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 59,
+        "raw_items": 571,
+        "source_counts": {
+          "TechCrunch AI": 3,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 5,
+          "Habr AI/News": 35,
+          "CNews": 6,
+          "Euronews": 10
+        },
+        "score_filtered": 520,
+        "quality_filtered": 16,
+        "story_dedup": 9,
+        "candidates": 26,
+        "candidate_rate": 0.0508,
+        "score_buckets": {
+          "0–39": 484,
+          "40–49": 51,
+          "50–59": 36,
+          "60–69": 0,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1,
+          "6": 0,
+          "7": 1,
+          "8": 2,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798088543.201717,
-  "last_publish_ts": 1798090168.6949458,
+  "last_search_ts": 1798090414.1907597,
+  "last_publish_ts": 1798090414.1907597,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
