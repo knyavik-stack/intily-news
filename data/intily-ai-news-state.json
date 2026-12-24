@@ -1441,7 +1441,8 @@
     "80531de3c5d0341cfa3230ed91139a8c0b704e428424c0072f8154559e5c34ff": 1798113200,
     "2cc640868439db9d09c922063b713a1c3e532486dada8708137c5dfa56efb297": 1798115134,
     "5bb2fe832205e7755e082fd16bc925b3327b23c2ea91fa40659078ab57b8392d": 1798115369,
-    "f5e52164079f5117cc18b383e0a9fd58778f5ea8e88df9f8541eb812186c211d": 1798115609
+    "f5e52164079f5117cc18b383e0a9fd58778f5ea8e88df9f8541eb812186c211d": 1798115609,
+    "aed46302f5cf529eb78b9a74e4ff1426bdac5ae8046357e79f324dc69831c2db": 1798116804
   },
   "known": {
     "c48e36a85c2b09efab1f0684d0590d858d8d8c2747f4ce01dc63f1506c292e28": 1798112717.8475335,
@@ -1461,48 +1462,6 @@
     "8e089bb4bed1c577f4e7221b3397932a5f495a8a60abbb57d8f1cb2103aaef77": 1798115134.619747
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "BlueVoice TTS: от браузерного WebGPU к системной Android-озвучке через Vulkan",
-      "link": "https://habr.com/ru/articles/1124718/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124718",
-      "desc": "Сегодня голосовой режим есть в ChatGPT, Claude и Grok. Общение с ИИ всё больше напоминает обычный разговор: можно говорить вслух и слышать ответы, не отвлекаясь на набор и чтение сообщений. Когда я захотел добавить голосовое общение в собственное приложение, возник вопрос стоимости. Одно дело пользоваться готовой подпиской, другое — оплачивать каждый запрос через API. Я понимал, что локальному синтезатору далеко до качества голосового режима топ моделей. Задача была скромнее: найти приемлемую русскую озвучку, которая работает на телефоне без оплаты каждого синтеза и начинает говорить примерно через две-три секунды. Для чтения я уже использовал RuVoice TTS с голосом Ксюши. Для разговора хотелось больше выразительности и выбора голосов, поэтому я начал искать альтернативы. Почему BlueTTS? Среди моделей я обратил внимание на BlueTTS Максима Меличова. В браузерной демонстрации на моём POCO X7 Pro голос начинал звучать примерно через одну-две секунды. Это не лабораторный замер, но результат меня заинтересовал: если телефон справляется в браузере, почему бы не использовать ту же модель в других Android-приложениях? 20 декабря я начал адаптировать BlueTTS в отдельный системный движок BlueVoice TTS. Возможно, кто-то уже делал подобное. Моей целью было решить собственную задачу, а не претендовать на первенство. Первые испытания: CPU и NNAPI Версия 0.1.0 использовала Rust/JNI и ONNX Runtime на CPU. Модель BlueV3 3.0.1 (около 428 МБ) скачивалась отдельно. Синтез на телефоне работал, но при чтении между предложениями возникали паузы. В 0.1.2 я разделил вычисления и воспроизведение: пока один фрагмент звучит, следующий рассчитывается. Однако очередь не спасает, если CPU генерирует речь медленнее, чем она воспроизводится. Поэтому в 0.1.3 я попробовал NNAPI, системный интерфейс аппаратного ускорения Android. В тесте №18 выяснилось, что все четыре графа, несмотря на включённый NNAPI, выполнялись на CPU (no_nnapi_nodes). Почему же в браузере модель работала быстрее? Тест №18: NNAPI выбран, но вычисления выполняются на CPU. От WebGPU к Vulkan Веб-версия BlueTTS использует WebGPU. Один из наиболее тяжёлых повторяющихся этапов, VectorEstimator, автор реализовал на Rust с вычислительными WGSL-шейдерами через wgpu. Нативный движок опубликован в MamboTTS . В 0.1.4 я адаптировал этот подход для Vulkan без браузера. Вместо переноса всей модели на GPU получилась гибридная схема: CPU: обработка текста, фонемы, предсказание длительностей, текстовый энкодер и вокодер. GPU: повторяющиеся вычисления VectorEstimator через Vulkan, если адаптер проходит самопроверку. В противном случае используется CPU. Веса модели остались прежними. [Технические подробности реализации]( https://github.com/Kurb Читать далее",
-      "source": "Habr AI/News",
-      "time": 1798112720.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 9.0,
-        "event_concreteness": 10.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 46.5,
-        "audience_score": 7.0,
-        "audience_bonus": 21.0,
-        "final_score": 67.5
-      },
-      "base_score": 46.5,
-      "audience_bonus": 21.0,
-      "score_stage": "final",
-      "score": 67.5,
-      "key": "aed46302f5cf529eb78b9a74e4ff1426bdac5ae8046357e79f324dc69831c2db",
-      "importance": 67.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "chips",
-        "models"
-      ],
-      "audience_score": 7.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0,
-      "last_failed_at": 1798116321,
-      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
-      "failure_count": 1,
-      "next_retry_at": 1798116621
-    },
     {
       "region": "RUSSIA",
       "title": "BlameRunner: как ИИ-агент VK расследует инциденты - Код.ру",
@@ -1729,42 +1688,6 @@
       "russia_weight_bonus": 0.0
     },
     {
-      "region": "WORLD",
-      "title": "AI Copyright Lawsuits 2027: Meta, OpenAI and Anthropic - Lawyer Monthly",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jelo0YlRCcnRYeUpxMEItSU00WjFjd2ViMXg3aWFudFdqNjBobFVRNk1WV2FnakFoY1lleHJlbnc4ZGhRSVVEWEdhLUxkUzlDLS1Ea3hsM2Z1bEV4el9rcHpEbzJuaFRxZGJXbEhpVQ?oc=5",
-      "desc": "AI Copyright Lawsuits 2027: Meta, OpenAI and Anthropic Lawyer Monthly",
-      "source": "Lawyer Monthly",
-      "time": 1798094910.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 3.0,
-        "impact": 7.0,
-        "event_concreteness": 15.5,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 1.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 41.5,
-        "audience_score": 8.0,
-        "audience_bonus": 24.0,
-        "final_score": 65.5
-      },
-      "base_score": 41.5,
-      "audience_bonus": 24.0,
-      "score_stage": "final",
-      "score": 65.5,
-      "key": "7f40c6b46885feedbee7ce7fe8b9ecb07c54ea11319fcf0c234b31fd935243ce",
-      "importance": 65.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "security_regulation"
-      ],
-      "audience_score": 8.0,
-      "tier": "A"
-    },
-    {
       "region": "RUSSIA",
       "title": "(Не) безопасный дайджест New Year Edition: ИИ-бунт, дипфейк от президента и Питер Гриффин в мире Марио",
       "link": "https://habr.com/ru/companies/searchinform/articles/1124264/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124264",
@@ -1801,6 +1724,42 @@
       "audience_score": 8.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "WORLD",
+      "title": "AI Copyright Lawsuits 2027: Meta, OpenAI and Anthropic - Lawyer Monthly",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jelo0YlRCcnRYeUpxMEItSU00WjFjd2ViMXg3aWFudFdqNjBobFVRNk1WV2FnakFoY1lleHJlbnc4ZGhRSVVEWEdhLUxkUzlDLS1Ea3hsM2Z1bEV4el9rcHpEbzJuaFRxZGJXbEhpVQ?oc=5",
+      "desc": "AI Copyright Lawsuits 2027: Meta, OpenAI and Anthropic Lawyer Monthly",
+      "source": "Lawyer Monthly",
+      "time": 1798094910.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 7.0,
+        "event_concreteness": 15.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 41.0,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 65.0
+      },
+      "base_score": 41.0,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 65.0,
+      "key": "7f40c6b46885feedbee7ce7fe8b9ecb07c54ea11319fcf0c234b31fd935243ce",
+      "importance": 65.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "security_regulation"
+      ],
+      "audience_score": 8.0,
+      "tier": "A"
     },
     {
       "region": "RUSSIA",
@@ -2006,19 +1965,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 39.5,
+        "base_score": 39.0,
         "audience_score": 7.0,
         "audience_bonus": 21.0,
-        "final_score": 60.5
+        "final_score": 60.0
       },
-      "base_score": 39.5,
+      "base_score": 39.0,
       "audience_bonus": 21.0,
       "score_stage": "final",
-      "score": 60.5,
+      "score": 60.0,
       "key": "47514182f03a24976409d51ce037527ef3035b57a2255875733ea6a598e9078f",
-      "importance": 60.5,
+      "importance": 60.0,
       "editorial_value": 50.0,
       "topics": [
         "applications",
@@ -2103,30 +2062,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798116321.2670128,
+    "last_start_ts": 1798116804.9114583,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798116321.2670128,
-    "last_success_ts": 1798116321.2670128,
+    "last_run_ts": 1798116804.9114583,
+    "last_success_ts": 1798116804.9114583,
     "last_candidates": 0,
-    "last_published": 0,
-    "queue_size": 17
+    "last_published": 1,
+    "queue_size": 16
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1798119923.449813,
-      "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
-      "updated_at": 1798116323.449815
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1798116812.6359549
     },
     "GROQ": {
-      "disabled_until": 1798119926.4663305,
-      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1798116326.466333
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1798116804.561226
     },
     "OPENAI": {
-      "disabled_until": 1798202748.0904148,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1798116348.0904167
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1798116804.561226
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2134,19 +2093,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1798119947.212895,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1798116347.212897
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1798116804.561226
     }
   },
   "stories": {
-    "9b31c7e7ed31dcaf63879b4f1545fed272177d6e4866dccd8c978f6bf1f449ab": {
-      "time": 1798030152,
-      "title": "[Перевод] GPT-OSS в картинках",
-      "desc": "Выпуск GPT-OSS – главный релиз открытой большой языковой модели (Large Language Model, LLM) от OpenAI со времен GPT-2 , вышедшей шесть лет назад. За это время возможности LLM резко выросли. И хотя по сравнению с существующими открытыми моделями – DeepSeek, Qwen, Kimi и другими – сама модель не обязательно стала скачком в возможностях, она дает хороший повод вспомнить, как изменились LLM за эти годы. Отличия от прежних открытых моделей GPT GPT-OSS похожа на предыдущие модели тем, что это авторегрессионный Трансформер (autoregressive Transformer), который генерирует по одному токену за раз. Главное отличие LLM середины 2025 года в том, что генерируемые ими токены могут решать гораздо более сложные задачи. Для этого модели: используют инструменты (tools) рассуждают (reasoning) лучше решают задачи и пишут код На рисунке ниже показаны основные особенности архитектуры. Они мало чем отличаются от архитектуры нынешнего поколения сильных открытых моделей. Главное архитектурное отличие от GPT2 в том, что GPT-OSS – модель на основе смеси экспертов (mixture of experts, MoE). В визуальном языке, которым авторы изображают механизм внимания, блок Трансформера GPT-OSS выглядит так: Заметим, что по-настоящему новых решений среди этих деталей архитектуры немного: в целом похожие используются и в новейших открытых MoE-моделях уровня SoTA. Формат сообщений Для гораздо большего числа пользователей важнее не архитектура, а то, как модель рассуждает и вызывает инструменты и в каком формате она это делает. На рисунке ниже показано, как устроены вход и выход модели. Сообщения и выходные каналы Разберемся в этом на примере трех основных типов пользователей открытой LLM: Конечные пользователи LLM-приложения Пример: пользователи приложения ChatGPT. Они в основном имеют дело с сообщением пользователя (user message), которое отправляют, и итоговым ответом, который видят. В некоторых приложениях им видна и часть промежуточного хода рассуждений (reasoning traces). Разработчики LLM-приложений Пример: Cursor или Manus. Входные сообщения: такие разработчики сами задают системное сообщение (system message) и сообщение разработчика (developer message). В них определяются ожидаемое поведение модели в целом и инструкции, решения по безопасности, уровень рассуждения и описания инструментов, которыми модель может пользоваться. Разработчикам также приходится много заниматься промпт-инжинирингом и управлением контекстом в Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "534118111925ab86651711c687914f930be025e13f6c303fa419f53b8d247918": {
       "time": 1798031379,
       "title": "Ни строчки для Anthropic. Чем грозит массовый переход на лицензию MITNC",
@@ -2650,6 +2602,13 @@
       "desc": "Anthropic’s Claude Shook Tech Before Record $81.3 Billion IPO JournalArta",
       "source": "JournalArta",
       "region": "WORLD"
+    },
+    "aed46302f5cf529eb78b9a74e4ff1426bdac5ae8046357e79f324dc69831c2db": {
+      "time": 1798116804,
+      "title": "BlueVoice TTS: от браузерного WebGPU к системной Android-озвучке через Vulkan",
+      "desc": "Сегодня голосовой режим есть в ChatGPT, Claude и Grok. Общение с ИИ всё больше напоминает обычный разговор: можно говорить вслух и слышать ответы, не отвлекаясь на набор и чтение сообщений. Когда я захотел добавить голосовое общение в собственное приложение, возник вопрос стоимости. Одно дело пользоваться готовой подпиской, другое — оплачивать каждый запрос через API. Я понимал, что локальному синтезатору далеко до качества голосового режима топ моделей. Задача была скромнее: найти приемлемую русскую озвучку, которая работает на телефоне без оплаты каждого синтеза и начинает говорить примерно через две-три секунды. Для чтения я уже использовал RuVoice TTS с голосом Ксюши. Для разговора хотелось больше выразительности и выбора голосов, поэтому я начал искать альтернативы. Почему BlueTTS? Среди моделей я обратил внимание на BlueTTS Максима Меличова. В браузерной демонстрации на моём POCO X7 Pro голос начинал звучать примерно через одну-две секунды. Это не лабораторный замер, но результат меня заинтересовал: если телефон справляется в браузере, почему бы не использовать ту же модель в других Android-приложениях? 20 декабря я начал адаптировать BlueTTS в отдельный системный движок BlueVoice TTS. Возможно, кто-то уже делал подобное. Моей целью было решить собственную задачу, а не претендовать на первенство. Первые испытания: CPU и NNAPI Версия 0.1.0 использовала Rust/JNI и ONNX Runtime на CPU. Модель BlueV3 3.0.1 (около 428 МБ) скачивалась отдельно. Синтез на телефоне работал, но при чтении между предложениями возникали паузы. В 0.1.2 я разделил вычисления и воспроизведение: пока один фрагмент звучит, следующий рассчитывается. Однако очередь не спасает, если CPU генерирует речь медленнее, чем она воспроизводится. Поэтому в 0.1.3 я попробовал NNAPI, системный интерфейс аппаратного ускорения Android. В тесте №18 выяснилось, что все четыре графа, несмотря на включённый NNAPI, выполнялись на CPU (no_nnapi_nodes). Почему же в браузере модель работала быстрее? Тест №18: NNAPI выбран, но вычисления выполняются на CPU. От WebGPU к Vulkan Веб-версия BlueTTS использует WebGPU. Один из наиболее тяжёлых повторяющихся этапов, VectorEstimator, автор реализовал на Rust с вычислительными WGSL-шейдерами через wgpu. Нативный движок опубликован в MamboTTS . В 0.1.4 я адаптировал этот подход для Vulkan без браузера. Вместо переноса всей модели на GPU получилась гибридная схема: CPU: обработка текста, фонемы, предсказание длительностей, текстовый энкодер и вокодер. GPU: повторяющиеся вычисления VectorEstimator через Vulkan, если адаптер проходит самопроверку. В противном случае используется CPU. Веса модели остались прежними. [Технические подробности реализации]( https://github.com/Kurb Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
@@ -2662,7 +2621,6 @@
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "RUSSIA",
@@ -2672,97 +2630,10 @@
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797916170,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 8.76,
-      "candidates": 0,
-      "queue_before": 17,
-      "queue_after": 16,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-            "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "width": 1200,
-            "height": 624,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.5,
-          "bonus_total": 45.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Необходимость диверсификации API-провайдеров из-за непредсказуемых ограничений использования моделей.",
-            "title": "Anthropic debuts new models with controversial restrictions on AI research",
-            "final_score": 72.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 13,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797916919,
       "status": "OK",
@@ -22812,11 +22683,101 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1798116804,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 8.82,
+      "candidates": 0,
+      "queue_before": 17,
+      "queue_after": 16,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/articles/1124718/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124718",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 8.0,
+          "bonus_total": 24.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Позволяет разработчикам снизить затраты на API и повысить автономность мобильных приложений за счет локального GPU-ускорения.",
+            "title": "BlueVoice TTS: от браузерного WebGPU к системной Android-озвучке через Vulkan",
+            "final_score": 70.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1798115134.619747,
-  "last_publish_ts": 1798115609.0847468,
+  "last_publish_ts": 1798116804.9114583,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
