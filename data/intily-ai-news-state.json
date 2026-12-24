@@ -1444,13 +1444,6 @@
     "f5e52164079f5117cc18b383e0a9fd58778f5ea8e88df9f8541eb812186c211d": 1798115609
   },
   "known": {
-    "058cbbdc3514c6d8b620d0c782e59c5e9a20f30d31823260e7fd93b0c26d18a9": 1798110811.9047966,
-    "81492d3890d577a51443de4264038a9b55cbc4abd2e5da246f03f8fece7f77ce": 1798110811.9047966,
-    "b195bb27507b5ee02e33f83cfe00f098b68c9b9f7eb52777c3208a919f17b72b": 1798110811.9047966,
-    "9ae42c191b7fe6195b0334b9b14deb9c182fce03ee31ff50ca4de6ec34ee9df4": 1798110811.9047966,
-    "e3b61bbffaab002408227b0867cb3347c7abeb8764a8d05d9c607f9e94b493ad": 1798110811.9047966,
-    "7b44b83f18dfdf6624bb282a56e9df99d28d6645d1b0602fbf55edc09c197f39": 1798110811.9047966,
-    "5c11a7c180597fa87fcaa0c8030c9f48e55411cb869ef881409b7ca26a897644": 1798110811.9047966,
     "c48e36a85c2b09efab1f0684d0590d858d8d8c2747f4ce01dc63f1506c292e28": 1798112717.8475335,
     "d3098279e166f28ad305ad6d63fa04d49d5f6c3a6125270fee9ea8f9eed7d321": 1798112717.8475335,
     "3b9eb190719e35c02f888d82a0fd189e98cbfec89ededbe267723bd8b9cde61e": 1798112717.8475335,
@@ -1484,19 +1477,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 47.0,
+        "base_score": 46.5,
         "audience_score": 7.0,
         "audience_bonus": 21.0,
-        "final_score": 68.0
+        "final_score": 67.5
       },
-      "base_score": 47.0,
+      "base_score": 46.5,
       "audience_bonus": 21.0,
       "score_stage": "final",
-      "score": 68.0,
+      "score": 67.5,
       "key": "aed46302f5cf529eb78b9a74e4ff1426bdac5ae8046357e79f324dc69831c2db",
-      "importance": 68.0,
+      "importance": 67.5,
       "editorial_value": 50.0,
       "topics": [
         "chips",
@@ -1504,7 +1497,11 @@
       ],
       "audience_score": 7.0,
       "tier": "A",
-      "russia_weight_bonus": 0.0
+      "russia_weight_bonus": 0.0,
+      "last_failed_at": 1798116321,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1798116621
     },
     {
       "region": "RUSSIA",
@@ -1541,7 +1538,11 @@
       ],
       "audience_score": 8.0,
       "tier": "A",
-      "russia_weight_bonus": 0.0
+      "russia_weight_bonus": 0.0,
+      "last_failed_at": 1798116321,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1798116621
     },
     {
       "region": "WORLD",
@@ -2102,30 +2103,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798115609.0847468,
+    "last_start_ts": 1798116321.2670128,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798115609.0847468,
-    "last_success_ts": 1798115609.0847468,
+    "last_run_ts": 1798116321.2670128,
+    "last_success_ts": 1798116321.2670128,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 17
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798115608.8061779
+      "disabled_until": 1798119923.449813,
+      "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
+      "updated_at": 1798116323.449815
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798107442.495615
+      "disabled_until": 1798119926.4663305,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798116326.466333
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798107442.495615
+      "disabled_until": 1798202748.0904148,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1798116348.0904167
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2133,9 +2134,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798107442.495615
+      "disabled_until": 1798119947.212895,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798116347.212897
     }
   },
   "stories": {
@@ -2674,146 +2675,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1797915673,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 42.84,
-      "candidates": 20,
-      "queue_before": 3,
-      "queue_after": 18,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 2,
-        "story_queue": 0,
-        "story_history": 2,
-        "added": 16,
-        "candidate_count": 20,
-        "admission_rate": 80.0,
-        "dominant_block": "already_queued",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "HTTP Error 429: Too Many Requests": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "HTTP Error 429: Too Many Requests"
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.0,
-          "bonus_total": 42.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 6.0,
-            "bonus": 18.0,
-            "reason": "Ограниченный доступ делает новость лишь индикатором стратегии OpenAI, а не инструментом для немедленного внедрения.",
-            "title": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program - VentureBeat",
-            "final_score": 70.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 15,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 28,
-        "query_errors": 36,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 75,
-        "raw_items": 368,
-        "source_counts": {
-          "TechCrunch AI": 7,
-          "VentureBeat AI": -1,
-          "The Verge AI": 2,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 2,
-          "Ars Technica": 7,
-          "Habr AI/News": 40,
-          "CNews": 9,
-          "Euronews": 8
-        },
-        "score_filtered": 321,
-        "quality_filtered": 10,
-        "story_dedup": 17,
-        "candidates": 20,
-        "candidate_rate": 0.0683,
-        "score_buckets": {
-          "0–39": 293,
-          "40–49": 38,
-          "50–59": 29,
-          "60–69": 8,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 1,
-          "7": 0,
-          "8": 2,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 1,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797916170,
       "status": "OK",
@@ -22872,6 +22733,83 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1798116321,
+      "status": "OK",
+      "business_result": "PUBLISH_FAILED",
+      "business_reason": "all_attempted_items_failed",
+      "searched": false,
+      "duration_sec": 27.23,
+      "candidates": 0,
+      "queue_before": 17,
+      "queue_after": 17,
+      "published": 0,
+      "publish_attempts": 2,
+      "item_failures": 2,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 4,
+        "blocked": 12,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
