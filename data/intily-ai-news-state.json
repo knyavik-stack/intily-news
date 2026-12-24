@@ -1,6 +1,5 @@
 {
   "published": {
-    "df98e4bbe2da9f23f6aaf200b7c5e19a95f1bf2ca638f5d46dd0226cc3ff00de": 1795497661,
     "c91bc3577ebf05da8b6363d8d75863d49ff0415a91d02f7e47c6ff043406f1e7": 1795497898,
     "f3c879d6826833f1fe2be04e4dcd2b9a6061c9c3e38ec59706f8243f7b7e6de6": 1795500537,
     "1a8f7c6231d31a8044133a3fe8198e4258005e11650512fe1bd0e75f545c9edf": 1795508462,
@@ -1423,7 +1422,8 @@
     "6990c54f5a269ef705b1b1cce47bb3d75db5faa29cc356abb4a4b34e97a70455": 1798054883,
     "5273b95ae4b3221fb22c97900332fdac8852024c8ce94a3b0d1c8acc66b3c69f": 1798055123,
     "29524bfba50608c505c2c2fd05ae78723dd61a082db41f59c54b8348e8020a37": 1798055841,
-    "7cd09dc8d5b642e5cd29970c886431f961a9d1a27dd5eced8060667534696599": 1798089448
+    "7cd09dc8d5b642e5cd29970c886431f961a9d1a27dd5eced8060667534696599": 1798089448,
+    "1b64803e464b294e0132e90fd088a32f833909d12204f8bea73d9897f64850ab": 1798089692
   },
   "known": {
     "bcfd44bf07279c498957c89957b90f7d2a97e984fceabbd402c6c09492c48a07": 1798088543.201717,
@@ -1441,6 +1441,44 @@
     "cf3371400aef031a56c961c8982ae3dfe78ecb0ef4a2923dd31ff3a03af2a0c6": 1798088543.201717
   },
   "queue": [
+    {
+      "region": "RUSSIA",
+      "title": "Офис агентов: как я заставил ИИ-сотрудников сдавать работу с доказательствами",
+      "link": "https://habr.com/ru/articles/1124408/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124408",
+      "desc": "В прошлой статье я показывал нижний слой своей агентной инфраструктуры: локальный RAG на 72 тысячах чанков в SQLite и MCP-сервер, через который агент ходит за знаниями. Сегодня речь про слой повыше. Кто берёт задачу, кому её отдавать, сколько токенов на это ушло и как убедиться, что работа действительно сделана. Мне 22 года, я AI/ML-инженер, и у меня больше десятка параллельных проектов. Дело даже не в их количестве. Одна длинная сессия агента ведёт себя как плохой сотрудник: к сороковому сообщению контекст разрастается до 50–80k токенов, каждый следующий шаг перечитывает его целиком, модель начинает терять детали, а расход растёт быстрее объёма работы. По недельному срезу своей панели Insights я увидел 77 сессий. В 18 из них не появилось ни одной правки, а суммарный вход составил около 10,8 млн токенов. Восемнадцать раз я оплатил разговор, после которого не осталось ни одного файла. Мультиагентные демо обычно показывают переписку ботов. Мне нужен был офис: роли, задача с критерием приёмки, бюджет, эскалация и право сказать «нет». И отчёт файлом вместо «готово» в чате. Если убрать из этой истории слово «агент», останутся знакомые вещи: конечный автомат, транзакции, идемпотентность, права доступа, контракты, код возврата. На них всё и держится. ИИ снизил стоимость написания кода, но стоимость неверных инженерных решений осталась прежней. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1798054418.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 9.0,
+        "event_concreteness": 11.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 46.5,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 70.5
+      },
+      "base_score": 46.5,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 70.5,
+      "key": "840b49efa09db8c8e1a803555eb09cffa42e8613655126161ec5fdd876af9dd7",
+      "importance": 70.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents",
+        "models"
+      ],
+      "audience_score": 8.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
     {
       "region": "RUSSIA",
       "title": "Как мы перенесли 3D-сегментацию нижнечелюстного канала на iPhone без ML-команды",
@@ -1514,81 +1552,6 @@
       ],
       "audience_score": 5.0,
       "tier": "A"
-    },
-    {
-      "region": "RUSSIA",
-      "title": "[Перевод] Мы хотели добавить ИИ в клиентский чат, а в итоге разработали собственный мессенджер и сократили расходы на 73%",
-      "link": "https://habr.com/ru/articles/1124436/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124436",
-      "desc": "Привет, Хабр! Представьте, что вы продаёте светотехнику. Клиент пишет вам в чат на сайте с вопросом об освещении для своего проекта. Присылает чертёж в PDF и спецификацию в Excel. Вам нужно что-то уточнить у инженера, задать вопрос поставщику и вернуться к клиенту с коммерческим предложением. Где-то в середине разговора клиент просит перейти в WhatsApp. А завтра вы уходите в отпуск. Мне хотелось, чтобы другой менеджер мог открыть диалог и понять, о чём мы договорились с клиентом, какие документы получили и что ему пообещали. Желательно без звонка мне в отпуск. На тот момент мы тратили более 360 долларов в месяц на организацию клиентских чатов для команды примерно из восьми человек. При этом, чтобы выяснить, что мы пообещали клиенту, мне иногда приходилось сначала выяснять, в чьём телефоне осталась переписка. Сегодня мы тратим около 97 долларов в месяц, включая работу ИИ-агента. Это примерно на 73% меньше. А заодно у нас появился собственный корпоративный мессенджер, в который мы в итоге перенесли всю рабочую переписку. Хотя изначально заниматься разработкой мессенджера я совершенно не собирался. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1798061337.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 9.0,
-        "event_concreteness": 11.5,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 0.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 46.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 46.5
-      },
-      "base_score": 46.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 46.5,
-      "key": "1b64803e464b294e0132e90fd088a32f833909d12204f8bea73d9897f64850ab",
-      "importance": 46.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Офис агентов: как я заставил ИИ-сотрудников сдавать работу с доказательствами",
-      "link": "https://habr.com/ru/articles/1124408/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124408",
-      "desc": "В прошлой статье я показывал нижний слой своей агентной инфраструктуры: локальный RAG на 72 тысячах чанков в SQLite и MCP-сервер, через который агент ходит за знаниями. Сегодня речь про слой повыше. Кто берёт задачу, кому её отдавать, сколько токенов на это ушло и как убедиться, что работа действительно сделана. Мне 22 года, я AI/ML-инженер, и у меня больше десятка параллельных проектов. Дело даже не в их количестве. Одна длинная сессия агента ведёт себя как плохой сотрудник: к сороковому сообщению контекст разрастается до 50–80k токенов, каждый следующий шаг перечитывает его целиком, модель начинает терять детали, а расход растёт быстрее объёма работы. По недельному срезу своей панели Insights я увидел 77 сессий. В 18 из них не появилось ни одной правки, а суммарный вход составил около 10,8 млн токенов. Восемнадцать раз я оплатил разговор, после которого не осталось ни одного файла. Мультиагентные демо обычно показывают переписку ботов. Мне нужен был офис: роли, задача с критерием приёмки, бюджет, эскалация и право сказать «нет». И отчёт файлом вместо «готово» в чате. Если убрать из этой истории слово «агент», останутся знакомые вещи: конечный автомат, транзакции, идемпотентность, права доступа, контракты, код возврата. На них всё и держится. ИИ снизил стоимость написания кода, но стоимость неверных инженерных решений осталась прежней. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1798054418.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 9.0,
-        "event_concreteness": 11.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 0.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 46.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 46.5
-      },
-      "base_score": 46.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 46.5,
-      "key": "840b49efa09db8c8e1a803555eb09cffa42e8613655126161ec5fdd876af9dd7",
-      "importance": 46.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "models"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
     },
     {
       "region": "RUSSIA",
@@ -1992,20 +1955,20 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798089448.1240528,
+    "last_start_ts": 1798089692.6186714,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798089448.1240528,
-    "last_success_ts": 1798089448.1240528,
+    "last_run_ts": 1798089692.6186714,
+    "last_success_ts": 1798089692.6186714,
     "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 15
+    "queue_size": 14
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798089448.0022297
+      "updated_at": 1798089692.5005333
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2029,13 +1992,6 @@
     }
   },
   "stories": {
-    "e4acd45cc94c0242ff928a7a6562b18a48637c376014679045448b2faaf50e8f": {
-      "time": 1798003279,
-      "title": "Если агент может ошибиться, он ошибётся: математика законов Мерфи для агентной разработки",
-      "desc": "Законы Мерфи принято считать фольклором пессимистов. Но у многих из них есть точная математическая форма: накопление малых вероятностей, корреляция ошибок, смещённая выборка, подгонка под метрику. ИИ-агент, который делает тысячи действий в день, — идеальная машина для проверки этих законов на практике. Разберём два десятка законов: формулу, проявление у агента и меру против него, которая не зависит от модели. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "57ce197a627ff3ba638c0a09149ff21321d0b094fd2ad3c89ef57f0f1e6d70fa": {
       "time": 1798004719,
       "title": "Antler and Google for Startups Launch Landmark AI Partnership to Scale Global Startups - FF News",
@@ -2546,10 +2502,16 @@
       "desc": "OpenAI’s Sam Altman calls for new federal AI regulation agency, warns models are already smarter than humans New York Post",
       "source": "New York Post",
       "region": "WORLD"
+    },
+    "1b64803e464b294e0132e90fd088a32f833909d12204f8bea73d9897f64850ab": {
+      "time": 1798089692,
+      "title": "[Перевод] Мы хотели добавить ИИ в клиентский чат, а в итоге разработали собственный мессенджер и сократили расходы на 73%",
+      "desc": "Привет, Хабр! Представьте, что вы продаёте светотехнику. Клиент пишет вам в чат на сайте с вопросом об освещении для своего проекта. Присылает чертёж в PDF и спецификацию в Excel. Вам нужно что-то уточнить у инженера, задать вопрос поставщику и вернуться к клиенту с коммерческим предложением. Где-то в середине разговора клиент просит перейти в WhatsApp. А завтра вы уходите в отпуск. Мне хотелось, чтобы другой менеджер мог открыть диалог и понять, о чём мы договорились с клиентом, какие документы получили и что ему пообещали. Желательно без звонка мне в отпуск. На тот момент мы тратили более 360 долларов в месяц на организацию клиентских чатов для команды примерно из восьми человек. При этом, чтобы выяснить, что мы пообещали клиенту, мне иногда приходилось сначала выяснять, в чьём телефоне осталась переписка. Сегодня мы тратим около 97 долларов в месяц, включая работу ИИ-агента. Это примерно на 73% меньше. А заодно у нас появился собственный корпоративный мессенджер, в который мы в итоге перенесли всю рабочую переписку. Хотя изначально заниматься разработкой мессенджера я совершенно не собирался. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "WORLD",
@@ -2568,97 +2530,10 @@
     "WORLD",
     "RUSSIA",
     "WORLD",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797860730,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 15.07,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 17,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/articles/1123078/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123078",
-            "image_url": "https://habrastorage.org/extt/7e/af/f9/7eaff943e0ac453fe737ad38ecefd009.jpg",
-            "width": 1100,
-            "height": 840,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 6.0,
-          "bonus_total": 36.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 4.0,
-            "bonus": 12.0,
-            "reason": "Это виральный кейс репутационного давления, не влияющий на технические процессы или бизнес-стратегию.",
-            "title": "Разработчик попросил Anthropic удалить язык Rattle и получил самую большую поддержку сообщества в истории GitHub",
-            "final_score": 66.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 5,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797861526,
       "status": "OK",
@@ -22329,11 +22204,99 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798089692,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 12.95,
+      "candidates": 0,
+      "queue_before": 15,
+      "queue_after": 14,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/articles/1124408/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124408",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.0,
+          "bonus_total": 48.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Внедрение агентных контрактов напрямую снижает расходы на токены и повышает качество инженерных задач.",
+            "title": "Офис агентов: как я заставил ИИ-сотрудников сдавать работу с доказательствами",
+            "final_score": 70.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 11,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1798088543.201717,
-  "last_publish_ts": 1798089448.1240528,
+  "last_publish_ts": 1798089692.6186714,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
