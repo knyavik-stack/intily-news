@@ -1476,7 +1476,18 @@
     "5f3e97ea7942afbd10c7bcf851bd9c4c1d23da13494625e7f4077d1a320477bb": 1798198880.5533462,
     "da810729beb2e4f3c5327706c10c71800d48ced1f531740e203f62db0fb1ec19": 1798198880.5533462,
     "c587e3300ea4ddcc3350f1f66944b6da02f74f688c8ad6011b75a952173cf0c6": 1798198880.5533462,
-    "4fbac87c41d69182fc06680b4cda89232a99e683a7cb8222884d42ecbc89400d": 1798198880.5533462
+    "4fbac87c41d69182fc06680b4cda89232a99e683a7cb8222884d42ecbc89400d": 1798198880.5533462,
+    "e51425c998d0b59055c30fb2262326734b2f350f59694532b6c8736f6025608a": 1798201072.2685888,
+    "d04a8e654633f37aabd2476841fd154d7b08324572065acdee898824e6d773e1": 1798201072.2685888,
+    "75a2278d72dbceb38dad0072e1687e77c79e4a915b3de00407ba25909d48359b": 1798201072.2685888,
+    "cdb28ce8da25da6981b76f3b101a0edebf211db15d1d5978fa39a84eabf7eb18": 1798201072.2685888,
+    "add152ad07f3705498a8795e208107b1c40f1949a83a6b3059b4a413bd2acd52": 1798201072.2685888,
+    "1e6401500ccf555f4a0bc42cd60197a1350aad5f824cb3adbd340c9046a0a7bb": 1798201072.2685888,
+    "c104ae4da9b297b9f8f821fe5588bf191f12b2b709815c72d1e21ef497231956": 1798201072.2685888,
+    "85c93f6b78fee31327e34c3d5964435f66cfc315a32e712ae80d1e893e702f90": 1798201072.2685888,
+    "ea58cc6dd5150bc64852b35984fa44b3cfa8f835e719c9664992b273496dbcaa": 1798201072.2685888,
+    "244be6a5e2cd5f4b8124f08fa049fb73f172ea67e96b33d8e7755dcf644bc7ad": 1798201072.2685888,
+    "a07eacfc98e9b6b77ae46fa576f8ebdbf7f3ec4e8b4544f2cc1bd2a86e67067a": 1798201072.2685888
   },
   "queue": [
     {
@@ -1495,19 +1506,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 47.0,
+        "base_score": 46.5,
         "audience_score": 6.0,
         "audience_bonus": 18.0,
-        "final_score": 65.0
+        "final_score": 64.5
       },
-      "base_score": 47.0,
+      "base_score": 46.5,
       "audience_bonus": 18.0,
       "score_stage": "final",
-      "score": 65.0,
+      "score": 64.5,
       "key": "5f3e97ea7942afbd10c7bcf851bd9c4c1d23da13494625e7f4077d1a320477bb",
-      "importance": 65.0,
+      "importance": 64.5,
       "editorial_value": 50.0,
       "topics": [
         "agents"
@@ -1515,6 +1526,191 @@
       "audience_score": 6.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Кастинг нейросетей для 1С: семь моделей без VPN на одной задаче",
+      "link": "https://habr.com/ru/articles/1125136/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125136",
+      "desc": "Сравниваю семь вариантов для работы с 1С из России без VPN на одном отчёте в демо-ERP: что сделал агент, сколько работал и какой получился расчётный расход токенов. Данные прогона 16 декабря 2026 года. Если вы аналитик или консультант 1С и выбираете модель для ИИ-помощника без VPN, здесь покажу результаты семи вариантов: что они сделали в базе, сколько работали и какой получился расход токенов. Мне было важно сравнить варианты для работы из России без VPN. Поэтому я выбрала DeepSeek Flash и Pro с прямым подключением, GigaChat, 1С:Напарник, а также Qwen4, GLM 5.4 и Alice Flash через Яндекс AI Studio. «Покажи отчёт по выполнению плана продаж за 2025 год» — этот вопрос я задала агенту 1CMind с семью разными моделями. Все семь в ходе диалогов открыли отчёт. Но дальше результаты разошлись: одна модель оставила формирование человеку, другая объяснила пустую таблицу, третья сама выбрала сценарий и вывела суммы. Ниже — результаты прогона 16 декабря 2026 года на демонстрационной базе 1С:ERP в 1CMind 0.3.321. Расходы относятся к этому прогону. Дневные траты из предыдущих экспериментов сюда не включены. Что именно я сравнивала У всех был одинаковый первый вопрос. Дальше я отвечала на уточнения, поэтому диалоги и выбранные сценарии различались. У GigaChat до открытия отчёта понадобилось три сообщения пользователя. Это проверка работы помощника в диалоге, а не строгий рейтинг моделей на одинаковой последовательности входных данных. В отчёте «Исполнение плана продаж» нужен параметр «Сценарий». Открыть форму недостаточно: нужно выбрать период и сценарий, сформировать отчёт и объяснить результат. Причём пустая таблица ещё не означает, что агент ошибся: по выбранному сценарию может не быть подходящих планов. Результат, время и расчётный расход «Работа агента» — время без пауз на мои ответы. Полное время считается от первого вопроса до последнего ответа и включает эти паузы. Для сравнения скорости я показываю оба показателя. Модель Что получилось Работа агента Полное время Расчётный расход DeepSeek Flash Уточнила сценарий, сформировала пустой отчёт и объяснила результат 2 мин 17 с 2 мин 44 с ≈0,39 руб. DeepSeek Pro Уточнила вариант и сценарий, открыла отчёт; формирование оставила человеку 3 мин 44 с 4 мин 30 с ≈3,45 руб. GigaChat 2 Max С третьего сообщения открыла отчёт, ответ «Готово» 1 мин 12 с 3 мин 26 с ≈12,97 руб. по ставке, в моём доступе бесплатно 1С:Напарник Объяснил пустой результат по выбранному сценарию и нашёл другие планы 6 мин 52 с 6 мин 57 с подписка Qwen4 35B (Яндекс AI Studio) Сама выбрала сценарий, сформировала отчёт и показала суммы 3 мин 52 с 3 мин 52 с ≈7,49 руб. GLM 5.4 (Яндекс AI Studio) Нашла сценарии и суммы; финал «Ответ не сформулирован» 6 мин 08 Читать далее",
+      "source": "Habr AI/News",
+      "time": 1798199591.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 14.0,
+        "event_concreteness": 15.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 54.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 54.0
+      },
+      "base_score": 54.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 54.0,
+      "key": "e51425c998d0b59055c30fb2262326734b2f350f59694532b6c8736f6025608a",
+      "importance": 54.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents",
+        "models"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "WORLD",
+      "title": "Iran used Nvidia AI chips in attacks on U.S. bases - bdglobaltimes.com",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yNDF4VXVoQjB3ZnZjTmQwU1dJVG5pWHpuSk5nSklhbGM3OVJONzJYaU1iVEY5dUpvUGhMdjBPTHg3bHRpdzlGV210VGYyZXFFTUpPVzFiN1RodnBHRVpfRmZxdGgtQ0Y2WEF1WDA4Q0J1cXhOMmxTaVk0Y1U?oc=5",
+      "desc": "Iran used Nvidia AI chips in attacks on U.S. bases bdglobaltimes.com",
+      "source": "bdglobaltimes.com",
+      "time": 1798199504.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 10.0,
+        "event_concreteness": 17.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 48.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 48.5
+      },
+      "base_score": 48.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 48.5,
+      "key": "d04a8e654633f37aabd2476841fd154d7b08324572065acdee898824e6d773e1",
+      "importance": 48.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "chips"
+      ],
+      "audience_score": null,
+      "tier": "A"
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Глава OpenAI предложил создать федеральное агентство по регулированию ИИ - tribune.kz",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZXFzZUt5cEVQdWZXQ3dqVVgwVll4UEZ6Z29sbldNbHBZWjRvMDAyeURfQXYxMUFRY2Z3bXctckxrNzg0WnNSWk5TMnhBOWVWdVpITHlxaVdVQUpoaFhJRjgtb0VmaTg1ZnZqMDdUckdsRVFiSFEtWnRYMW5IcVhHZkp4cUFSWG5xQVJ3VlNaR0R2NC12Ri1V?oc=5",
+      "desc": "Глава OpenAI предложил создать федеральное агентство по регулированию ИИ tribune.kz",
+      "source": "tribune.kz",
+      "time": 1798191001.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 10.0,
+        "event_concreteness": 15.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 1.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 46.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 46.0
+      },
+      "base_score": 46.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 46.0,
+      "key": "75a2278d72dbceb38dad0072e1687e77c79e4a915b3de00407ba25909d48359b",
+      "importance": 46.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents",
+        "security_regulation"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Data Science VM на практике: от подготовки данных до обучения ML-модели",
+      "link": "https://habr.com/ru/companies/selectel/articles/1125000/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125000",
+      "desc": "Перед первым ML-экспериментом нужно подготовить окружение: установить Python, библиотеки, разобраться с зависимостями и при необходимости настроить GPU. Для небольшого прототипа эта подготовка иногда занимает больше времени, чем само обучение модели. Чтобы не собирать окружение с нуля, воспользуемся готовым образом Data Science Virtual Machine (DSVM). В нем уже установлены JupyterLab и библиотеки для обработки данных и машинного обучения, включая scikit-learn, PyTorch и TensorFlow. В статье разберем состав DSVM, посмотрим, для каких задач она подходит, и пошагово развернем виртуальную машину в облаке. Затем проведем ML-эксперимент: подготовим данные, обучим модель ранжирования и проверим качество ее рекомендаций. В качестве примера возьмем задачу интернет-магазина электроники. Попробуем создать инструмент, который помогает продавцу подбирать смартфоны под требования покупателя: учитывать бюджет, предпочтения по производителю и объем памяти, а затем выбирать несколько подходящих вариантов для сравнения. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1798200051.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 7.0,
+        "event_concreteness": 13.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 45.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 45.0
+      },
+      "base_score": 45.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 45.0,
+      "key": "cdb28ce8da25da6981b76f3b101a0edebf211db15d1d5978fa39a84eabf7eb18",
+      "importance": 45.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "chips",
+        "models",
+        "tools"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "WORLD",
+      "title": "After 'doubts' hit Oracle’s $300 billion deal with Sam Altman’s OpenAI, one of Japan’s richest man’s Soft - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVi1vV3dtRXlQZHRBTVhQUFFLcG80bENCaWdPRWhrblpWTmVGY3k2VjBzT3FPU21vX0ZSbkpwZjNDdG1oalNOMFV3dTlEZGVMbVpDR21wSXBHNEluV210TlhYVEpXTW1IY01hX0tKamozM21WaFJubDVwQzNpZG1kX2tmWWZjbXdtTDlvb1FUVzZUaVZheWkwNGQwZVNkRm5qT1dtbzBLWGNnRkdOMVZFUGtEbHBWVWtSelVsQUNqeFpZWkdUUnlnSWdtU3k5aGhMTFFoN2hsRGlsSDNkYmtLVE52VDJjZzBwR3NjakxONElmeUlBREVVZVgxWW9QQU9YMUJ4WTlHQ3l2ZHk2WlJzSVp4SDAyTmttNGR6S0VoU1ZsUHBKRDRIdHFiR0F2U3pBT01jUnNmem9abUVWUFQ1U2NUNHBkYldnMFJuQkVVNHV1d3UtbjlCUWJFbUFrcXBZMWxHUVlMWUVrQXB6ZHdpVTdrSVBLNWvSAfwCQVVfeXFMTy1jX1dwSzlpV2hReTlEV1ZSRGxLQXZlWUxKSVRKR2FDRVlPZS0xc1BwS1pGNHZMTnZBZU1ubzFuQ08xblA3ajFhTDdOYXBTWVpFbTU3cVZodFZjVHJYd3BLRV91ZWEyaHJtcktYLThFMzFGdm51UkhYd05LRVVMZWdZNjc3VUNoT0xDWWVvUUpxakJKLTJIbnRKLWY4TldUNTJkMkZaaFdURWVsc2pUTFBYNzQ4RERaSmM3dUhqOUlGMnYydzJUNE9NLUg3bnh2eC1LOTNuRmUwaDIwQnZab3RCRjVrMjdhcU9jeGxCMkpodmxKZjEzeWpEUHF6RkEzU29SalVpOVhDbm85cDZKZkpPZTZ2RXdXNmlJWVY3ZWUwRnNKYlNPa0NxTTNhYjhHcnZNUTFJUzJCT3lydy1fTTdQV0RaeVRvc3dMWWdxTHltSU4zelhlelQ2alpFOXhGWTdHNW1YS0lHZm00bERWQldPbndRdGIybDZXdDU?oc=5",
+      "desc": "After 'doubts' hit Oracle’s $300 billion deal with Sam Altman’s OpenAI, one of Japan’s richest man’s Soft The Times of India",
+      "source": "The Times of India",
+      "time": 1798195140.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 9.0,
+        "event_concreteness": 13.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 2.0,
+        "freshness": 1.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 43.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 43.0
+      },
+      "base_score": 43.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 43.0,
+      "key": "add152ad07f3705498a8795e208107b1c40f1949a83a6b3059b4a413bd2acd52",
+      "importance": 43.0,
+      "editorial_value": 50.0,
+      "topics": [],
+      "audience_score": null,
+      "tier": "A"
     },
     {
       "region": "RUSSIA",
@@ -1555,6 +1751,42 @@
       "russia_weight_bonus": 0.0
     },
     {
+      "region": "WORLD",
+      "title": "Why did NVIDIA’s attempted acquisition of Arm Ltd. fail? - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWDFFM3U0bjRIWGRIRFZTRFJBa0QxR3pJMEpzMWpPSlFQZ1FOcWRXVjBwLXJ3VW5Qd3FHYnc0X1Z0QmhETzRmWnpGdzJzRFFZUUlpdEF0TzdLdmVvU1drTDl4QU1DXzNnbDNuRGFGeWVQRklOTVhKWUstX1p4M3otOEVyeVh5VndwWTZLT0hWMmkwQ28?oc=5",
+      "desc": "Why did NVIDIA’s attempted acquisition of Arm Ltd. fail? Britannica",
+      "source": "Britannica",
+      "time": 1798198307.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 7.0,
+        "event_concreteness": 15.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 42.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 42.0
+      },
+      "base_score": 42.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 42.0,
+      "key": "1e6401500ccf555f4a0bc42cd60197a1350aad5f824cb3adbd340c9046a0a7bb",
+      "importance": 42.0,
+      "editorial_value": 48.0,
+      "topics": [
+        "chips"
+      ],
+      "audience_score": null,
+      "tier": "A"
+    },
+    {
       "region": "RUSSIA",
       "title": "«Яндекс» и «Грамота.ру» выпустили словарь ИИ-терминов",
       "link": "https://www.cnews.ru/news/line/2026-12-25_yandeks_i_gramotaru_vypustili",
@@ -1588,33 +1820,217 @@
       "audience_score": null,
       "tier": "A",
       "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Подтверждено использование ИИ-агентов Cairn и ARTEX в атаках на российские компании - SecPost",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQXotTkRTZ0dXaVFqYlpQZVlzczlkS0JRMVZzQThUczhtOHVSVmdnTlJMRUNhTk9GRXo0X2hnYVlvLU95d3NYRWt5UGVhYzRTS0ZmbnR6anBxa3JtWjZnLUhsQTlpdUdzY0lJaU1LVHpMN1Z6M01ZQTY0VV9VOVdQNkJQMlBQM2toQkZHSW9kbVRKZG52UXBMQUYwVWtScF9wc2t4VA?oc=5",
+      "desc": "Подтверждено использование ИИ-агентов Cairn и ARTEX в атаках на российские компании SecPost",
+      "source": "SecPost",
+      "time": 1798200199.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 5.0,
+        "event_concreteness": 12.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 41.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 41.5
+      },
+      "base_score": 41.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 41.5,
+      "key": "c104ae4da9b297b9f8f821fe5588bf191f12b2b709815c72d1e21ef497231956",
+      "importance": 41.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Закон о развитии ИИ в России дополнят нормами об агентной экономике - Интерфакс",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MbVp1MHlmNkFXTUQxQUtVdk40dUQ4XzM3S2JKLUhZRTVoT1VGb1JHcWVqVTY2bGFsQlBLTmNDU05jWk1zdWZETFlqMnpscFnSAUtBVV95cUxQTVdGeThSdlhSVEZWczFCdnkzLXA0QU5WSkxPR0kyVkVEbVVHMUhZdktSc3RNMGh1SlRORWlDc3pLWU5YYjRpODNrRlk?oc=5",
+      "desc": "Закон о развитии ИИ в России дополнят нормами об агентной экономике Интерфакс",
+      "source": "Интерфакс",
+      "time": 1798200420.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 7.0,
+        "event_concreteness": 12.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 40.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 40.5
+      },
+      "base_score": 40.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 40.5,
+      "key": "85c93f6b78fee31327e34c3d5964435f66cfc315a32e712ae80d1e893e702f90",
+      "importance": 40.5,
+      "editorial_value": 46.5,
+      "topics": [
+        "agents",
+        "security_regulation"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "В правительстве решили дополнить закон об ИИ разделом об агентной экономике - Kommersant",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFMWlKOTdmU1dHQmRlOHppMEJzOVhWRUZ6djJzOWNZX0ZBa0NSajJxUFFPcGtRaUExeWVLSk5yblBMRkxqMmNXR055SnNjZw?oc=5",
+      "desc": "В правительстве решили дополнить закон об ИИ разделом об агентной экономике Kommersant",
+      "source": "Kommersant",
+      "time": 1798199815.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 7.0,
+        "event_concreteness": 12.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 40.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 40.5
+      },
+      "base_score": 40.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 40.5,
+      "key": "ea58cc6dd5150bc64852b35984fa44b3cfa8f835e719c9664992b273496dbcaa",
+      "importance": 40.5,
+      "editorial_value": 46.5,
+      "topics": [
+        "agents",
+        "security_regulation"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "RUSSIA",
+      "title": "Кабинет министров Японии одобрил пятилетний план инвестиций в ИИ и производство микросхем - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV0s1ZV83T1FBNW1KbVBIQ0g4VFkxUUhmZ3kxbTMxbmd6Q3hLOXc0eEp3b2NQcTVKRjlpMURucUdXdWNfTElUMl9rLVZsWGtndWdZYmlOWGQxSzVzOUtKMnRRU0lUNEd2SHlBTFVNV3pPYmNpRmdLczNxQzlpUUZHcXJ0dUhTWFpFZHJvNDI1cw?oc=5",
+      "desc": "Кабинет министров Японии одобрил пятилетний план инвестиций в ИИ и производство микросхем Unite.AI",
+      "source": "Unite.AI",
+      "time": 1798185725.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 4.0,
+        "event_concreteness": 13.0,
+        "practical_value": 3.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 1.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 40.5,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 40.5
+      },
+      "base_score": 40.5,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 40.5,
+      "key": "244be6a5e2cd5f4b8124f08fa049fb73f172ea67e96b33d8e7755dcf644bc7ad",
+      "importance": 40.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "business"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "WORLD",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDlOdnVzTHVaeFhSZ0hwWnF2UGtjTUtUSUs1VXlYYWgway0zQk1ka3pGU2JURnNsc280N0xqakt2U2RUMWcwS0R4VTRNU0E5X1RvTFFuUG5nOTF0ZF85WHYzU0dGZW84ZGJCLUdFQnBFZEUyMWFFSW1VQmVrX2QycS13LUpuV1HSAYwBQVVfeXFMT2RJaVJucXBKVlFRc2xrTGhTMVlUcTFweTBEaEpleENKR3NxaE45VEl3aXNoZlJ5TEpYOEdsWEtIcFhBNEFjVWlyajFVWTVvb1Yzd0VzVnAyandYTTc5bGlLa0RUZHd0Q3B2VWplYlZiQm85LXBWb2JTcHRCLWhLVGUzaUZnYklQclRBSEs?oc=5",
+      "desc": "AI is accelerating cyberattacks. The playbook looks familiar CNBC",
+      "source": "CNBC",
+      "time": 1798200001.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 5.0,
+        "event_concreteness": 12.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 5.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 40.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 40.0
+      },
+      "base_score": 40.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 40.0,
+      "key": "a07eacfc98e9b6b77ae46fa576f8ebdbf7f3ec4e8b4544f2cc1bd2a86e67067a",
+      "importance": 40.0,
+      "editorial_value": 50.0,
+      "topics": [],
+      "audience_score": null,
+      "tier": "A"
     }
   ],
   "health": {
-    "last_start_ts": 1798199371.6174712,
+    "last_start_ts": 1798201072.2685888,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798199371.6174712,
-    "last_success_ts": 1798199371.6174712,
-    "last_candidates": 0,
-    "last_published": 1,
-    "queue_size": 3
+    "last_run_ts": 1798201072.2685888,
+    "last_success_ts": 1798201072.2685888,
+    "last_candidates": 22,
+    "last_published": 0,
+    "queue_size": 14
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798199371.6074462
+      "disabled_until": 1798204656.8306735,
+      "reason": "The read operation timed out",
+      "updated_at": 1798201056.830676
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798199364.6730452
+      "disabled_until": 1798204660.1014278,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798201060.1014297
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798199364.6730452
+      "disabled_until": 1798287472.2649405,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1798201072.2649422
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1622,19 +2038,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798199364.6730452
+      "disabled_until": 1798204671.4549367,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798201071.4549384
     }
   },
   "stories": {
-    "80531de3c5d0341cfa3230ed91139a8c0b704e428424c0072f8154559e5c34ff": {
-      "time": 1798113200,
-      "title": "ГК «Иннотех» сократит 6% штата на фоне ИИ‑трансформации и завершения проектов по импортозамещению",
-      "desc": "Входящая в один из крупнейших российских IT‑холдингов — Т1 группа компаний «Иннотех» сократит штат. Такой приказ компания издала 16 ноября 2026 года, следует из уведомления, направленного компанией в первичную профсоюзную организацию ООО «ГК „Иннотех“» 2 декабря. Представитель ГК «Иннотех» подтвердил «Ведомостям», что группа проводит сокращения. Он уточнил, что оптимизируют около 6% штатных единиц. По его словам, это решение связано с «масштабной ИИ‑трансформацией», а также завершением крупных проектов в области импортозамещения. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "2cc640868439db9d09c922063b713a1c3e532486dada8708137c5dfa56efb297": {
       "time": 1798115134,
       "title": "coMind выводит на рынок услугу по переходу бизнеса к модели AI-Native",
@@ -2023,94 +2432,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798003279,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 9.72,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 18,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/articles/1122366/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122366",
-            "image_url": "https://habrastorage.org/extt/8f/60/bd/8f60bdb0f972dbfe09cede9424cc9119.webp",
-            "width": 592,
-            "height": 310,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 6.5,
-          "bonus_total": 39.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 5.0,
-            "bonus": 15.0,
-            "reason": "Это общефилософское рассуждение о рисках, не дающее конкретных инструментов для работы с AI-продуктами.",
-            "title": "Nvidia — «даже Бога уволили бы…»",
-            "final_score": 61.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 15,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798004719,
       "status": "OK",
@@ -22275,10 +22596,131 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798201072,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": true,
+      "duration_sec": 59.15,
+      "candidates": 22,
+      "queue_before": 3,
+      "queue_after": 14,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 7,
+        "known_recent": 0,
+        "already_queued": 3,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 11,
+        "candidate_count": 22,
+        "admission_rate": 50.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 13,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 60,
+        "query_errors": 4,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 140,
+        "raw_items": 982,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 40,
+          "CNews": 76,
+          "Euronews": 22
+        },
+        "score_filtered": 933,
+        "quality_filtered": 19,
+        "story_dedup": 8,
+        "candidates": 22,
+        "candidate_rate": 0.0261,
+        "score_buckets": {
+          "0–39": 896,
+          "40–49": 55,
+          "50–59": 29,
+          "60–69": 2,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 1,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798198880.5533462,
+  "last_search_ts": 1798201072.2685888,
   "last_publish_ts": 1798199371.6174712,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
