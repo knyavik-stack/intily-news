@@ -1533,7 +1533,11 @@
         "security_regulation"
       ],
       "audience_score": 8.0,
-      "tier": "A"
+      "tier": "A",
+      "last_failed_at": 1798216651,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1798216951
     },
     {
       "region": "RUSSIA",
@@ -1572,7 +1576,11 @@
       ],
       "audience_score": 7.0,
       "tier": "A",
-      "russia_weight_bonus": 0.0
+      "russia_weight_bonus": 0.0,
+      "last_failed_at": 1798216651,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1798216951
     },
     {
       "region": "RUSSIA",
@@ -1775,19 +1783,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 2.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 42.5,
+        "base_score": 42.0,
         "audience_score": 7.0,
         "audience_bonus": 21.0,
-        "final_score": 63.5
+        "final_score": 63.0
       },
-      "base_score": 42.5,
+      "base_score": 42.0,
       "audience_bonus": 21.0,
       "score_stage": "final",
-      "score": 63.5,
+      "score": 63.0,
       "key": "add152ad07f3705498a8795e208107b1c40f1949a83a6b3059b4a413bd2acd52",
-      "importance": 63.5,
+      "importance": 63.0,
       "editorial_value": 50.0,
       "topics": [],
       "audience_score": 7.0,
@@ -2013,30 +2021,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798216171.1380947,
+    "last_start_ts": 1798216651.424511,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798216171.1380947,
-    "last_success_ts": 1798216171.1380947,
+    "last_run_ts": 1798216651.424511,
+    "last_success_ts": 1798216651.424511,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 14
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798216178.093066
+      "disabled_until": 1798220271.5410745,
+      "reason": "The read operation timed out",
+      "updated_at": 1798216671.5410771
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798215202.4096265
+      "disabled_until": 1798220273.250834,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798216673.2508361
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798215202.4096265
+      "disabled_until": 1798303161.523932,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1798216761.523934
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2044,9 +2052,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798215202.4096265
+      "disabled_until": 1798220360.6941261,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798216760.6941288
     }
   },
   "stories": {
@@ -2480,147 +2488,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1798023441,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 40.86,
-      "candidates": 51,
-      "queue_before": 15,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 14,
-        "known_recent": 7,
-        "already_queued": 12,
-        "story_queue": 0,
-        "story_history": 3,
-        "added": 15,
-        "candidate_count": 51,
-        "admission_rate": 29.41,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "HTTP Error 400: Bad Request": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "HTTP Error 400: Bad Request"
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 6.33,
-          "bonus_total": 57.0,
-          "max_score": 9.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость пересмотра стратегии мониторинга инфраструктуры при внедрении AI для предотвращения простоев.",
-            "title": "India’s AI adoption outpaces reliability as fragmented observability tools fuel daily outages - ET CIO",
-            "final_score": 67.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 4,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 168,
-        "raw_items": 811,
-        "source_counts": {
-          "TechCrunch AI": 0,
-          "VentureBeat AI": -1,
-          "The Verge AI": 1,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 1,
-          "Habr AI/News": 40,
-          "CNews": 96,
-          "Euronews": 30
-        },
-        "score_filtered": 706,
-        "quality_filtered": 47,
-        "story_dedup": 7,
-        "candidates": 51,
-        "candidate_rate": 0.0793,
-        "score_buckets": {
-          "0–39": 639,
-          "40–49": 111,
-          "50–59": 58,
-          "60–69": 3,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 1,
-          "4": 0,
-          "5": 2,
-          "6": 5,
-          "7": 4,
-          "8": 3,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 2,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798023704,
       "status": "OK",
@@ -22628,6 +22495,89 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1798216651,
+      "status": "OK",
+      "business_result": "PUBLISH_FAILED",
+      "business_reason": "all_attempted_items_failed",
+      "searched": false,
+      "duration_sec": 115.33,
+      "candidates": 0,
+      "queue_before": 14,
+      "queue_after": 14,
+      "published": 0,
+      "publish_attempts": 2,
+      "item_failures": 2,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 2.0,
+          "bonus_total": 6.0,
+          "max_score": 2.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 2.0,
+            "bonus": 6.0,
+            "reason": "Крайне низкая практическая ценность из-за чрезмерно поздних сроков реализации и отсутствия конкретики в программе.",
+            "title": "«Единая Россия», Корпорация МСП и «Опора России» в рамках программы «СВОй бизнес» в 2027 году запустят обучение ИИ-инструментам - Единая Россия",
+            "final_score": 48.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 4,
+        "blocked": 12,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
