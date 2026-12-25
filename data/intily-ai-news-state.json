@@ -1,6 +1,5 @@
 {
   "published": {
-    "e64dd6493871ffa1024a15a046e902cbf2a67a45b6d954fe86ce291c958b3ee0": 1795596515,
     "38fba0cd202bf317b93a884a20cfa11de99c794a1ede2d1c829cc39a6a4b3a41": 1795598694,
     "d1fe9bac0ded34920a4daea9feb74a7ac8a3eb393f346ee644c5e56a504b3963": 1795599160,
     "ee87fddd073eee3acd15eac52d66d1f6f08ca566b3f83e64e12951234c797cea": 1795600112,
@@ -1670,30 +1669,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798188316.804127,
+    "last_start_ts": 1798188842.427538,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798188316.804127,
-    "last_success_ts": 1798188316.804127,
-    "last_candidates": 20,
-    "last_published": 1,
+    "last_run_ts": 1798188842.427538,
+    "last_success_ts": 1798188842.427538,
+    "last_candidates": 0,
+    "last_published": 0,
     "queue_size": 5
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798188356.1517289
+      "disabled_until": 1798192419.3938105,
+      "reason": "The read operation timed out",
+      "updated_at": 1798188819.3938136
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798186643.0925987
+      "disabled_until": 1798192422.362505,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798188822.3625069
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798186643.0925987
+      "disabled_until": 1798275242.4189014,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1798188842.4189036
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1701,19 +1700,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798186643.0925987
+      "disabled_until": 1798192441.292424,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798188841.2924254
     }
   },
   "stories": {
-    "60779b252580c63fa9a1d72595c0cda15cbbdb1c402a24834147362024b7cb26": {
-      "time": 1798102410,
-      "title": "Вступил в силу закон, обязывающий банки передавать Минюсту данные обо всех операциях, счетах и вкладах «иноагентов» - Новая газета Европа",
-      "desc": "Вступил в силу закон, обязывающий банки передавать Минюсту данные обо всех операциях, счетах и вкладах «иноагентов» Новая газета Европа",
-      "source": "Новая газета Европа",
-      "region": "RUSSIA"
-    },
     "456e66a9100009b03c32c878411f47aeba2f522d14b1c535a63828a94682ff1f": {
       "time": 1798106015,
       "title": "Microsoft раскрывает затраты на агентные атаки и сбои в работе - Unite.AI",
@@ -2116,96 +2108,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1797960814,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 12.7,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 17,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://habr.com/ru/companies/selectel/articles/1123594/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123594",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.0,
-          "bonus_total": 63.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость пересмотра стратегии безопасности и внедрения AI-инструментов для автоматического аудита кода.",
-            "title": "OpenAI выпустила GPT-6.2 Cyber. В тестах на взлом Chrome она обошла Gemini Titanium",
-            "final_score": 74.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797961045,
       "status": "OK",
@@ -22390,6 +22292,78 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1798188842,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 43.11,
+      "candidates": 0,
+      "queue_before": 5,
+      "queue_after": 5,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
