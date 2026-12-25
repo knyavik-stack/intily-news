@@ -1679,19 +1679,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 42.5,
+        "base_score": 42.0,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 42.5
+        "final_score": 42.0
       },
-      "base_score": 42.5,
+      "base_score": 42.0,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 42.5,
+      "score": 42.0,
       "key": "dbe939b123eb86c457e0c53aeb46a6a7d4430578610ad041d2a0a1938215769d",
-      "importance": 42.5,
+      "importance": 42.0,
       "editorial_value": 50.0,
       "topics": [
         "agents",
@@ -1702,13 +1702,13 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798184027.3796148,
+    "last_start_ts": 1798184261.7391474,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798184027.3796148,
-    "last_success_ts": 1798184027.3796148,
+    "last_run_ts": 1798184261.7391474,
+    "last_success_ts": 1798184261.7391474,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 6
   },
   "providers": {
@@ -1718,14 +1718,14 @@
       "updated_at": 1798184024.6438024
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798184027.3654237
+      "disabled_until": 1798187847.6527948,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798184247.6527965
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798183272.8163958
+      "disabled_until": 1798270661.7246652,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1798184261.7246664
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1733,19 +1733,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798183272.8163958
+      "disabled_until": 1798187860.8105175,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798184260.8105237
     }
   },
   "stories": {
-    "37e28b7a87444d37e76656e12427ce80ff83c5634e6edb02d1984698e3aa222a": {
-      "time": 1798097843,
-      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027 - CNBC",
-      "desc": "AI is accelerating cyberattacks — experts warn of even more damage in 2027 CNBC",
-      "source": "CNBC",
-      "region": "WORLD"
-    },
     "4ff92bc321148d6cbe7f98551604803a96bea882c7a80c1ab771d3010d9afb62": {
       "time": 1798098323,
       "title": "Proofpoint’s $6.3 Billion Acquisition of Varonis Wins Shareholder Approval, Strengthening the AI Cybersecurity Landscape. - CXO Digitalpulse",
@@ -2169,145 +2162,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1797954802,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 50.51,
-      "candidates": 61,
-      "queue_before": 18,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 15,
-        "known_recent": 26,
-        "already_queued": 8,
-        "story_queue": 1,
-        "story_history": 7,
-        "added": 4,
-        "candidate_count": 61,
-        "admission_rate": 6.56,
-        "dominant_block": "known_recent",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/companies/vk/articles/1123686/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123686",
-            "image_url": "https://habrastorage.org/extt/0f/93/0f/0f930f28f26824c64a82ffd824627915.jpg",
-            "width": 1440,
-            "height": 810,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.67,
-          "bonus_total": 69.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Критически важно для безопасности продакшн-систем, использующих компьютерное зрение, чтобы избежать манипуляций и ошибок.",
-            "title": "Исследуем методы атак и защиты предиктивных моделей ИИ: как обнаружить искажения на изображениях",
-            "final_score": 79.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 4,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 207,
-        "raw_items": 1381,
-        "source_counts": {
-          "TechCrunch AI": 3,
-          "VentureBeat AI": -1,
-          "The Verge AI": 2,
-          "OpenAI News": 0,
-          "Google DeepMind": 1,
-          "Hugging Face": 0,
-          "Ars Technica": 2,
-          "Habr AI/News": 40,
-          "CNews": 109,
-          "Euronews": 50
-        },
-        "score_filtered": 1271,
-        "quality_filtered": 28,
-        "story_dedup": 21,
-        "candidates": 61,
-        "candidate_rate": 0.052,
-        "score_buckets": {
-          "0–39": 1186,
-          "40–49": 111,
-          "50–59": 68,
-          "60–69": 13,
-          "70–79": 3,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 3,
-          "7": 6,
-          "8": 5,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1797956502,
       "status": "OK",
@@ -22502,6 +22356,78 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1798184261,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 16.97,
+      "candidates": 0,
+      "queue_before": 6,
+      "queue_after": 6,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
