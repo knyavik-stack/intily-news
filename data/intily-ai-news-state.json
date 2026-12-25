@@ -1498,21 +1498,21 @@
         "freshness": 2.0,
         "low_signal_penalty": 0.0,
         "base_score": 47.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 47.0
+        "audience_score": 6.0,
+        "audience_bonus": 18.0,
+        "final_score": 65.0
       },
       "base_score": 47.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 47.0,
+      "audience_bonus": 18.0,
+      "score_stage": "final",
+      "score": 65.0,
       "key": "5f3e97ea7942afbd10c7bcf851bd9c4c1d23da13494625e7f4077d1a320477bb",
-      "importance": 47.0,
+      "importance": 65.0,
       "editorial_value": 50.0,
       "topics": [
         "agents"
       ],
-      "audience_score": null,
+      "audience_score": 6.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
     },
@@ -1631,30 +1631,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798198880.5533462,
+    "last_start_ts": 1798199161.48288,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798198880.5533462,
-    "last_success_ts": 1798198880.5533462,
-    "last_candidates": 20,
-    "last_published": 1,
+    "last_run_ts": 1798199161.48288,
+    "last_success_ts": 1798199161.48288,
+    "last_candidates": 0,
+    "last_published": 0,
     "queue_size": 4
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798198915.470566
+      "disabled_until": 1798202745.542293,
+      "reason": "The read operation timed out",
+      "updated_at": 1798199145.5422962
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798197911.7732134
+      "disabled_until": 1798202748.4358907,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798199148.4358935
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798197911.7732134
+      "disabled_until": 1798285561.4742737,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1798199161.474275
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1662,26 +1662,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798197911.7732134
+      "disabled_until": 1798202760.4341109,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798199160.434113
     }
   },
   "stories": {
-    "b195bb27507b5ee02e33f83cfe00f098b68c9b9f7eb52777c3208a919f17b72b": {
-      "time": 1798112482,
-      "title": "Google DeepMind Launches AI Security Oversight Agent - TechnoSports Media Group",
-      "desc": "Google DeepMind Launches AI Security Oversight Agent TechnoSports Media Group",
-      "source": "TechnoSports Media Group",
-      "region": "WORLD"
-    },
-    "69f3973c5c33b7af0280cfd6834fba7b16ec139696c7d12ec12bc3d68142600e": {
-      "time": 1798112717,
-      "title": "Почему автотесты перестают ускорять релизы — и как помогают умный отбор по MR, дифф падений и MCP для ИИ-агентов",
-      "desc": "С автоматизацией тестирования часто происходит неприятный парадокс. Пока в проекте 50–100 автотестов, все счастливы: пайплайн бежит за три минуты, релизы выходят быстро. Но когда тестов становится 1 500–3 000, автоматизация внезапно начинает тормозить разработку сильнее, чем ручной регресс. Разработчик правит две строчки в модуле доставки, открывает MR — и ждет 40 минут, пока прогонится весь регресс, включая биллинг, личный кабинет и старую админку. Потом пайплайн краснеет на 14 тестах. Инженер открывает CI, видит сухой стектрейс, лезет искать логи, пытается понять, это новый баг или тест просто «мигнул» из-за стенда, а в соседней вкладке QA-лид руками разбирает еще два десятка таких же падений. Ниже — как на практике выстроить три инженерных механизма, которые реально снимают эту нагрузку (умный отбор по MR, дифф падений с последним зеленым запуском и MCP для ИИ-агентов), и где у них есть ограничения, о которых обычно не говорят. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "80531de3c5d0341cfa3230ed91139a8c0b704e428424c0072f8154559e5c34ff": {
       "time": 1798113200,
       "title": "ГК «Иннотех» сократит 6% штата на фоне ИИ‑трансформации и завершения проектов по импортозамещению",
@@ -2070,96 +2056,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1797968957,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 6.13,
-      "candidates": 0,
-      "queue_before": 13,
-      "queue_after": 12,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://rb.ru/news/meta-zapustila-muse-network-cherez-servis-ii-agenty-raznyh-polzovatelej-smogut-obshatsya-mezhdu-soboj/",
-            "image_url": "https://media.rbcdn.ru/media/news/snippet-web-2026-12-22t155643905-1.jpg",
-            "width": 2400,
-            "height": 1260,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 7.0,
-          "bonus_total": 21.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Необходимость пересмотра архитектуры безопасности и контроля доступа при внедрении автономных мультиагентных систем.",
-            "title": "Meta* запустила Muse Network — через сервис ИИ-агенты разных пользователей смогут общаться между собой - RB.RU",
-            "final_score": 67.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798002314,
       "status": "OK",
@@ -22384,6 +22280,84 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1798199161,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 40.99,
+      "candidates": 0,
+      "queue_before": 4,
+      "queue_after": 4,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 6.0,
+          "bonus_total": 18.0,
+          "max_score": 6.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 6.0,
+            "bonus": 18.0,
+            "reason": "Повышение производительности инфраструктуры 1С и освоение ИИ-агентов для автоматизации рутины.",
+            "title": "Новогодний розыгрыш для пользователей 1С и Postgres Pro",
+            "final_score": 65.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 3,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
