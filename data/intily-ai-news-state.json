@@ -2121,30 +2121,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798202976.1346252,
+    "last_start_ts": 1798203226.6073523,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798202976.1346252,
-    "last_success_ts": 1798202976.1346252,
-    "last_candidates": 25,
-    "last_published": 1,
+    "last_run_ts": 1798203226.6073523,
+    "last_success_ts": 1798203226.6073523,
+    "last_candidates": 0,
+    "last_published": 0,
     "queue_size": 17
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798203000.3312771
+      "disabled_until": 1798206816.7272947,
+      "reason": "The read operation timed out",
+      "updated_at": 1798203216.727297
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798202002.4963753
+      "disabled_until": 1798206819.7611537,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798203219.7611556
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798202002.4963753
+      "disabled_until": 1798289626.5011475,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1798203226.5011492
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2152,19 +2152,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798202002.4963753
+      "disabled_until": 1798206825.6383603,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798203225.6383622
     }
   },
   "stories": {
-    "aed46302f5cf529eb78b9a74e4ff1426bdac5ae8046357e79f324dc69831c2db": {
-      "time": 1798116804,
-      "title": "BlueVoice TTS: от браузерного WebGPU к системной Android-озвучке через Vulkan",
-      "desc": "Сегодня голосовой режим есть в ChatGPT, Claude и Grok. Общение с ИИ всё больше напоминает обычный разговор: можно говорить вслух и слышать ответы, не отвлекаясь на набор и чтение сообщений. Когда я захотел добавить голосовое общение в собственное приложение, возник вопрос стоимости. Одно дело пользоваться готовой подпиской, другое — оплачивать каждый запрос через API. Я понимал, что локальному синтезатору далеко до качества голосового режима топ моделей. Задача была скромнее: найти приемлемую русскую озвучку, которая работает на телефоне без оплаты каждого синтеза и начинает говорить примерно через две-три секунды. Для чтения я уже использовал RuVoice TTS с голосом Ксюши. Для разговора хотелось больше выразительности и выбора голосов, поэтому я начал искать альтернативы. Почему BlueTTS? Среди моделей я обратил внимание на BlueTTS Максима Меличова. В браузерной демонстрации на моём POCO X7 Pro голос начинал звучать примерно через одну-две секунды. Это не лабораторный замер, но результат меня заинтересовал: если телефон справляется в браузере, почему бы не использовать ту же модель в других Android-приложениях? 20 декабря я начал адаптировать BlueTTS в отдельный системный движок BlueVoice TTS. Возможно, кто-то уже делал подобное. Моей целью было решить собственную задачу, а не претендовать на первенство. Первые испытания: CPU и NNAPI Версия 0.1.0 использовала Rust/JNI и ONNX Runtime на CPU. Модель BlueV3 3.0.1 (около 428 МБ) скачивалась отдельно. Синтез на телефоне работал, но при чтении между предложениями возникали паузы. В 0.1.2 я разделил вычисления и воспроизведение: пока один фрагмент звучит, следующий рассчитывается. Однако очередь не спасает, если CPU генерирует речь медленнее, чем она воспроизводится. Поэтому в 0.1.3 я попробовал NNAPI, системный интерфейс аппаратного ускорения Android. В тесте №18 выяснилось, что все четыре графа, несмотря на включённый NNAPI, выполнялись на CPU (no_nnapi_nodes). Почему же в браузере модель работала быстрее? Тест №18: NNAPI выбран, но вычисления выполняются на CPU. От WebGPU к Vulkan Веб-версия BlueTTS использует WebGPU. Один из наиболее тяжёлых повторяющихся этапов, VectorEstimator, автор реализовал на Rust с вычислительными WGSL-шейдерами через wgpu. Нативный движок опубликован в MamboTTS . В 0.1.4 я адаптировал этот подход для Vulkan без браузера. Вместо переноса всей модели на GPU получилась гибридная схема: CPU: обработка текста, фонемы, предсказание длительностей, текстовый энкодер и вокодер. GPU: повторяющиеся вычисления VectorEstimator через Vulkan, если адаптер проходит самопроверку. В противном случае используется CPU. Веса модели остались прежними. [Технические подробности реализации]( https://github.com/Kurb Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "600e48fd8a593f230cb11f4451ee20523da9d6a6ae06fee14629093cd5132da7": {
       "time": 1798117277,
       "title": "BlameRunner: как ИИ-агент VK расследует инциденты - Код.ру",
@@ -2539,96 +2532,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1798005688,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 14.95,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 17,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "<urlopen error [Errno 104] Connection reset by peer>": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "<urlopen error [Errno 104] Connection reset by peer>"
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.67,
-          "bonus_total": 69.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость аудита безопасности используемых моделей и инфраструктуры для предотвращения утечек данных.",
-            "title": "OpenAI Sounds Alarm On AI Safety, Reveals 41 Model Pauses After Hugging Face Security Incident - ABP Live English",
-            "final_score": 74.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 11,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798006426,
       "status": "OK",
@@ -22824,6 +22727,78 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1798203226,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 30.14,
+      "candidates": 0,
+      "queue_before": 17,
+      "queue_after": 17,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 12,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
