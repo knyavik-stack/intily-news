@@ -1482,15 +1482,10 @@
     "21ddb02673f7cbc85646f3f68660fc03ab0f91ced00a4c46f586158c59bd7e88": 1798214009,
     "fa5bf19b3dee5cdb02dfca3d1cbc862c7ac6fc611484608d0795f05428a34d72": 1798214487,
     "0fc244ca70ff8f8bafe6b7471332b826bf8140a0d4f62239920a8d2f00c59487": 1798215209,
-    "5f753e6789c1ce72cbcf07dc5456c42ee75480356b08ecc1fd8c0bf867c54a70": 1798215681
+    "5f753e6789c1ce72cbcf07dc5456c42ee75480356b08ecc1fd8c0bf867c54a70": 1798215681,
+    "5009904c49afd8ab529118e360f771f45597c51e2e149a9e8a3ee0bc7c4dad06": 1798215938
   },
   "known": {
-    "9fab0a02f1aef9a62ae4f23d075a2f7f7b4d3e161d2dafde78a6ecc4a963fda9": 1798210404.5018373,
-    "c08814e68f8f32b1d0a04eee8f2e996f248ef646a33e5de7f02e9953c1d486a0": 1798210404.5018373,
-    "5009904c49afd8ab529118e360f771f45597c51e2e149a9e8a3ee0bc7c4dad06": 1798210404.5018373,
-    "fa5bf19b3dee5cdb02dfca3d1cbc862c7ac6fc611484608d0795f05428a34d72": 1798210404.5018373,
-    "3f55dc21542295163ce3651b6013f651fedc382d2a9e42527d2f81fc003b7b54": 1798210404.5018373,
-    "8eedfcfa40486f8548cbd4b832a777686363c417996128aea796f390d4531286": 1798210404.5018373,
     "054b359da090b061e1d844ee9fa28090e7459fe9613841334563d662b27a1c9f": 1798213044.7209888,
     "30bbae03a1cdab62c44a6446e433f968f4c27d964b83f2d571848f5a394d18df": 1798213044.7209888,
     "21ddb02673f7cbc85646f3f68660fc03ab0f91ced00a4c46f586158c59bd7e88": 1798213044.7209888,
@@ -1503,47 +1498,6 @@
     "ab7855c33662dd8208321604ab74405f6fcb887cc1fc76500c4a4e87d0fa120a": 1798215209.3197956
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "Как связаны сжатие данных и обобщение в нейросетях",
-      "link": "https://habr.com/ru/articles/1125228/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125228",
-      "desc": "Привет, Хабр! Возьмём нейросеть с миллионом параметров. Если записать каждый вес в формате float32, получится 4 МБ. Для сравнения, все 50 тысяч меток обучающей выборки CIFAR-10 можно упаковать примерно в 21 КБ. Допустим, у получателя уже есть изображения и наша сеть безошибочно распознаёт каждое из них. Какой смысл пересылать ему четыре мегабайта весов, чтобы сэкономить двадцать один килобайт на ответах? Согласно принципу минимальной длины описания (Minimum Description Length, MDL), хорошая модель позволяет коротко описать данные, даже если учесть затраты на описание самой модели. А у нас одни только параметры занимают почти в 200 раз больше места, чем все ответы. В статье The Description Length of Deep Learning Models Léonard Blier и Yann Ollivier проверили, сколько битов потребуется при разных способах описания модели и данных. Самое короткое сообщение в их экспериментах дал метод, при котором сеть обучают и отправитель, и получатель. Начнём с нескольких размеченных примеров, по прогнозам сети закодируем следующую порцию ответов, добавим эти примеры к обучающей выборке и повторим процедуру. Почему при таком подходе нам вообще не придётся пересылать веса? И как в длине сообщения проявится разница между сетью, которая научилась распознавать цифры, и сетью, которая запомнила все ответы? Сколько битов стоит ошибка классификатора Для начала возьмём MNIST. Представим, что у нас пропал файл с метками обучающей выборки. Все 60 тысяч изображений рукописных цифр на месте, порядок сохранился. У коллеги есть те же изображения в том же порядке и исходная разметка. Сколько битов ему придётся нам передать, чтобы мы восстановили каждую метку без единой ошибки? Пусть у нас и у коллеги уже есть одинаковые копии обученной сети. Мы можем пропустить через неё все изображения и записать предсказания в файл. С хорошей сетью получится почти то, что нам нужно. Остаётся выяснить, в каких позициях предсказания расходятся с исходной разметкой. Даже если при разметке кто-то принял тройку за восьмёрку, а сеть совершенно справедливо настаивает на тройке, нам нужна именно восьмёрка. Первое, что приходит в голову, — попросить у коллеги список исправлений. В нём для каждого несовпадения достаточно указать номер изображения и исходную метку. Возьмём две восьмёрки, которые сеть приняла за тройки. Для первого изображения сеть присвоила тройке вероятность 50%, восьмёрке — 49%. Для второго вероятность восьмёрки составила всего 0,1%. В обоих случаях в список исправлений попадёт одна и та же цифра. Но в первом случае сеть почти поровну разделила вероятность между тройкой и восьмёркой, а во втором сочла восьмёрку крайне маловероятной. Как воспользоваться этой информацией? Для каждой картинки сеть выдаёт десять вероятностей. Коллега может опираться на них при записи меток, а мы получим те же вероятности у себя при чтении. Разберём эту идею на примере арифметического кодирования. Возьмём полуинтервал и разобьём его на десять ча Читать далее",
-      "source": "Habr AI/News",
-      "time": 1798208787.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 9.0,
-        "event_concreteness": 12.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 48.5,
-        "audience_score": 6.0,
-        "audience_bonus": 18.0,
-        "final_score": 66.5
-      },
-      "base_score": 48.5,
-      "audience_bonus": 18.0,
-      "score_stage": "final",
-      "score": 66.5,
-      "key": "5009904c49afd8ab529118e360f771f45597c51e2e149a9e8a3ee0bc7c4dad06",
-      "importance": 66.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "models"
-      ],
-      "audience_score": 6.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0,
-      "last_failed_at": 1798214751,
-      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
-      "failure_count": 1,
-      "next_retry_at": 1798215051
-    },
     {
       "region": "WORLD",
       "title": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - The Motley Fool",
@@ -1560,19 +1514,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 2.0,
-        "freshness": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 48.0,
+        "base_score": 47.5,
         "audience_score": 6.0,
         "audience_bonus": 18.0,
-        "final_score": 66.0
+        "final_score": 65.5
       },
-      "base_score": 48.0,
+      "base_score": 47.5,
       "audience_bonus": 18.0,
       "score_stage": "final",
-      "score": 66.0,
+      "score": 65.5,
       "key": "30bbae03a1cdab62c44a6446e433f968f4c27d964b83f2d571848f5a394d18df",
-      "importance": 66.0,
+      "importance": 65.5,
       "editorial_value": 50.0,
       "topics": [],
       "audience_score": 6.0,
@@ -1979,6 +1933,42 @@
       "tier": "A"
     },
     {
+      "region": "WORLD",
+      "title": "Hygon unveils 288GB AI chip to challenge Nvidia’s dominance in China - Tech Edition",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORC1fV0xqWUtQeTREQVM1d3JRcUJHOFZfSUhISGFTemtfbjNmemp2bUFILTNkSDVGaERMY01NMTRKaklYSXFhNjZXd1RucXkzdGlLdnFNdE5NN3p4Wm5wWUNUbkpVeWFNSlQyT0V3MjlxcGoyZFZVQkktTVJyX0RPV1RzUHJnQXJuX1V4NHQ1aFB1M2s1Z1E?oc=5",
+      "desc": "Hygon unveils 288GB AI chip to challenge Nvidia’s dominance in China Tech Edition",
+      "source": "Tech Edition",
+      "time": 1798214111.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 7.0,
+        "event_concreteness": 13.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 40.5,
+        "audience_score": 6.0,
+        "audience_bonus": 18.0,
+        "final_score": 58.5
+      },
+      "base_score": 40.5,
+      "audience_bonus": 18.0,
+      "score_stage": "final",
+      "score": 58.5,
+      "key": "b04dbb0b11e04340e0702f054abc42da605b8420d0fe4a081c2e62513803133e",
+      "importance": 58.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "chips"
+      ],
+      "audience_score": 6.0,
+      "tier": "A"
+    },
+    {
       "region": "RUSSIA",
       "title": "«Единая Россия», Корпорация МСП и «Опора России» в рамках программы «СВОй бизнес» в 2027 году запустят обучение ИИ-инструментам - Единая Россия",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOb0ZVN3hhRnREUTllcV9oT1lyWElNbGJSWEtaQUpmMmdlaVFiY1M2X3BlenNFNGRwLXUwdmltbXJVLWc2VkR4U28tRjJ6eW9EQWhHZ3ZPQk9ET3NWTTdJWC0zTUtvaXc5NVVuSExya2RyQUwtenREZ2s0MUNrRDNYSTVpcUV5T1NwZGlTTVo4YTU0NjRKUk9ON2IwU25vS0hIb3ZnV3JmZVdIaGtqMy1JXzFvaTJSUVYtd3c4R2hSbE9OLUt2akhuaHdpS0VJQUcxb2RvRGFGRFVRV0RIVGgtU3oyVEJtVWcy?oc=5",
@@ -2015,42 +2005,6 @@
       "audience_score": null,
       "tier": "A",
       "russia_weight_bonus": 0.0
-    },
-    {
-      "region": "WORLD",
-      "title": "Hygon unveils 288GB AI chip to challenge Nvidia’s dominance in China - Tech Edition",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORC1fV0xqWUtQeTREQVM1d3JRcUJHOFZfSUhISGFTemtfbjNmemp2bUFILTNkSDVGaERMY01NMTRKaklYSXFhNjZXd1RucXkzdGlLdnFNdE5NN3p4Wm5wWUNUbkpVeWFNSlQyT0V3MjlxcGoyZFZVQkktTVJyX0RPV1RzUHJnQXJuX1V4NHQ1aFB1M2s1Z1E?oc=5",
-      "desc": "Hygon unveils 288GB AI chip to challenge Nvidia’s dominance in China Tech Edition",
-      "source": "Tech Edition",
-      "time": 1798214111.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 3.0,
-        "impact": 7.0,
-        "event_concreteness": 13.5,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 40.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 40.5
-      },
-      "base_score": 40.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 40.5,
-      "key": "b04dbb0b11e04340e0702f054abc42da605b8420d0fe4a081c2e62513803133e",
-      "importance": 40.5,
-      "editorial_value": 46.5,
-      "topics": [
-        "chips"
-      ],
-      "audience_score": null,
-      "tier": "A"
     },
     {
       "region": "RUSSIA",
@@ -2092,20 +2046,20 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798215681.525847,
+    "last_start_ts": 1798215938.14058,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798215681.525847,
-    "last_success_ts": 1798215681.525847,
+    "last_run_ts": 1798215938.14058,
+    "last_success_ts": 1798215938.14058,
     "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 16
+    "queue_size": 15
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798215686.6730773
+      "updated_at": 1798215942.9524436
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2520,11 +2474,17 @@
       "desc": "South Korea Faces Major Cybersecurity Threat As AI-Aided Hacking Attack Potentially Exposes Personal Data Of Free Press Journal",
       "source": "Free Press Journal",
       "region": "WORLD"
+    },
+    "5009904c49afd8ab529118e360f771f45597c51e2e149a9e8a3ee0bc7c4dad06": {
+      "time": 1798215938,
+      "title": "Как связаны сжатие данных и обобщение в нейросетях",
+      "desc": "Привет, Хабр! Возьмём нейросеть с миллионом параметров. Если записать каждый вес в формате float32, получится 4 МБ. Для сравнения, все 50 тысяч меток обучающей выборки CIFAR-10 можно упаковать примерно в 21 КБ. Допустим, у получателя уже есть изображения и наша сеть безошибочно распознаёт каждое из них. Какой смысл пересылать ему четыре мегабайта весов, чтобы сэкономить двадцать один килобайт на ответах? Согласно принципу минимальной длины описания (Minimum Description Length, MDL), хорошая модель позволяет коротко описать данные, даже если учесть затраты на описание самой модели. А у нас одни только параметры занимают почти в 200 раз больше места, чем все ответы. В статье The Description Length of Deep Learning Models Léonard Blier и Yann Ollivier проверили, сколько битов потребуется при разных способах описания модели и данных. Самое короткое сообщение в их экспериментах дал метод, при котором сеть обучают и отправитель, и получатель. Начнём с нескольких размеченных примеров, по прогнозам сети закодируем следующую порцию ответов, добавим эти примеры к обучающей выборке и повторим процедуру. Почему при таком подходе нам вообще не придётся пересылать веса? И как в длине сообщения проявится разница между сетью, которая научилась распознавать цифры, и сетью, которая запомнила все ответы? Сколько битов стоит ошибка классификатора Для начала возьмём MNIST. Представим, что у нас пропал файл с метками обучающей выборки. Все 60 тысяч изображений рукописных цифр на месте, порядок сохранился. У коллеги есть те же изображения в том же порядке и исходная разметка. Сколько битов ему придётся нам передать, чтобы мы восстановили каждую метку без единой ошибки? Пусть у нас и у коллеги уже есть одинаковые копии обученной сети. Мы можем пропустить через неё все изображения и записать предсказания в файл. С хорошей сетью получится почти то, что нам нужно. Остаётся выяснить, в каких позициях предсказания расходятся с исходной разметкой. Даже если при разметке кто-то принял тройку за восьмёрку, а сеть совершенно справедливо настаивает на тройке, нам нужна именно восьмёрка. Первое, что приходит в голову, — попросить у коллеги список исправлений. В нём для каждого несовпадения достаточно указать номер изображения и исходную метку. Возьмём две восьмёрки, которые сеть приняла за тройки. Для первого изображения сеть присвоила тройке вероятность 50%, восьмёрке — 49%. Для второго вероятность восьмёрки составила всего 0,1%. В обоих случаях в список исправлений попадёт одна и та же цифра. Но в первом случае сеть почти поровну разделила вероятность между тройкой и восьмёркой, а во втором сочла восьмёрку крайне маловероятной. Как воспользоваться этой информацией? Для каждой картинки сеть выдаёт десять вероятностей. Коллега может опираться на них при записи меток, а мы получим те же вероятности у себя при чтении. Разберём эту идею на примере арифметического кодирования. Возьмём полуинтервал и разобьём его на десять ча Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "WORLD",
@@ -2542,97 +2502,10 @@
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798021528,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 11.47,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 17,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://finance.biggo.com/news/866e6c92-65ef-48f2-8e91-d29584afd464",
-            "image_url": "https://img.biggo.com/Ca2AicZPKdwCf4lZHkwxX5wJUdTEt_R50FLQukZFSfY/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzg2NmU2YzkyLTY1ZWYtNDhmMi04ZTkxLWQyOTU4NGFmZDQ2NF8xNzk4MDE4NDkzX2RlZmF1bHQuanBn.jpg",
-            "width": 1200,
-            "height": 675,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 8.0,
-          "bonus_total": 48.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Унификация управления робототехникой через LLM меняет экономику внедрения автоматизации в бизнесе.",
-            "title": "OpenAI Launches GPT-Ada: First Time a General-Purpose Model Takes Over Robots as a \"Core Capability\" — Can Specialized Embodied Models Hold Their Ground? - BigGo Finance",
-            "final_score": 70.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798021753,
       "status": "OK",
@@ -22693,11 +22566,101 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798215938,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 12.32,
+      "candidates": 0,
+      "queue_before": 16,
+      "queue_after": 15,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://habr.com/ru/articles/1125228/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125228",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 4.67,
+          "bonus_total": 42.0,
+          "max_score": 6.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 6.0,
+            "bonus": 18.0,
+            "reason": "Понимание принципов сжатия помогает оптимизировать архитектуры моделей и снижать затраты на инференс.",
+            "title": "Как связаны сжатие данных и обобщение в нейросетях",
+            "final_score": 66.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 2,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1798215209.3197956,
-  "last_publish_ts": 1798215681.525847,
+  "last_publish_ts": 1798215938.14058,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
