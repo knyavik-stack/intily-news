@@ -1509,20 +1509,22 @@
     "f266e1e432598d1b592e777644a7977e17760698ca73584936dde7a18338b9f4": 1798307113,
     "4e84446400e3c08b043d8cd93c585f25206a2bace260dd7a7cf6db1ce35d89a4": 1798307607,
     "c9113b604e2eee446314fee23f8c0488557a0cebbb85f92a8f6b6474e0ed9e8f": 1798308085,
-    "c392351fe7cadc77d52b4d49654d04948723e998cf3d62cb038b6e3723bf8f18": 1798309284
+    "c392351fe7cadc77d52b4d49654d04948723e998cf3d62cb038b6e3723bf8f18": 1798309284,
+    "af57029d2b1f93f2ef0e400dd6952af5404bc13f09e2f60f675e0fd608d4dda7": 1798309526
   },
   "known": {
     "41aebf5bb6c725e534de7ce04eb07211a405b88ba85aa933c7266af9869423a0": 1798306641.1994076,
-    "c392351fe7cadc77d52b4d49654d04948723e998cf3d62cb038b6e3723bf8f18": 1798309284.2698889
+    "c392351fe7cadc77d52b4d49654d04948723e998cf3d62cb038b6e3723bf8f18": 1798309284.2698889,
+    "af57029d2b1f93f2ef0e400dd6952af5404bc13f09e2f60f675e0fd608d4dda7": 1798309526.375204
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1798309284.2698889,
+    "last_start_ts": 1798309526.375204,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798309284.2698889,
-    "last_success_ts": 1798309284.2698889,
-    "last_candidates": 16,
+    "last_run_ts": 1798309526.375204,
+    "last_success_ts": 1798309526.375204,
+    "last_candidates": 19,
     "last_published": 1,
     "queue_size": 0
   },
@@ -1530,7 +1532,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798309331.5012386
+      "updated_at": 1798309562.4976294
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1931,11 +1933,17 @@
       "desc": "В статье представлен разбор разговора двух продакт -менеджеров из Google, которые делают AI-продукты. Выкатывать ли фичу, если прототип отлично показал себя на демо?Продакты предлагают приоритизировать AI-фичу по трём критериям - какую задачу хочет выполнить пользователь, сколько стоит неверный ответ и трудно ли заметить и исправить ошибку. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "af57029d2b1f93f2ef0e400dd6952af5404bc13f09e2f60f675e0fd608d4dda7": {
+      "time": 1798309526,
+      "title": "US Passes Tougher AI Chip Export Law After NVIDIA Scandal; China Vows Countermeasures Despite Truce - International Business Times UK",
+      "desc": "US Passes Tougher AI Chip Export Law After NVIDIA Scandal; China Vows Countermeasures Despite Truce International Business Times UK",
+      "source": "International Business Times UK",
+      "region": "WORLD"
     }
   },
   "publication_regions": [
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "WORLD",
@@ -1953,81 +1961,10 @@
     "WORLD",
     "RUSSIA",
     "RUSSIA",
-    "RUSSIA"
+    "RUSSIA",
+    "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1798098589,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 31.03,
-      "candidates": 0,
-      "queue_before": 14,
-      "queue_after": 14,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 2,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1798099314,
       "status": "OK",
@@ -22738,11 +22675,151 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798309526,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 37.55,
+      "candidates": 19,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 18,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 1,
+        "candidate_count": 19,
+        "admission_rate": 5.26,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://www.ibtimes.co.uk/china-retaliation-us-ai-chip-export-bill-1841006",
+            "image_url": "https://d.ibtimes.co.uk/en/full/1852719/nvidia.jpg",
+            "width": 1200,
+            "height": 800,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.5,
+          "bonus_total": 51.0,
+          "max_score": 9.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Прямое влияние на стоимость и доступность вычислительных ресурсов для обучения моделей.",
+            "title": "US Passes Tougher AI Chip Export Law After NVIDIA Scandal; China Vows Countermeasures Despite Truce - International Business Times UK",
+            "final_score": 78.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 63,
+        "raw_items": 899,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 22
+        },
+        "score_filtered": 854,
+        "quality_filtered": 21,
+        "story_dedup": 5,
+        "candidates": 19,
+        "candidate_rate": 0.0227,
+        "score_buckets": {
+          "0–39": 821,
+          "40–49": 53,
+          "50–59": 20,
+          "60–69": 5,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798309284.2698889,
-  "last_publish_ts": 1798309284.2698889,
+  "last_search_ts": 1798309526.375204,
+  "last_publish_ts": 1798309526.375204,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
