@@ -1517,20 +1517,20 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1798278563.8784235,
+    "last_start_ts": 1798278806.919348,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798278563.8784235,
-    "last_success_ts": 1798278563.8784235,
+    "last_run_ts": 1798278806.919348,
+    "last_success_ts": 1798278806.919348,
     "last_candidates": 11,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798278591.6403499
+      "updated_at": 1798278839.141773
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1554,13 +1554,6 @@
     }
   },
   "stories": {
-    "3b8dfb299b5e0e1288e7004977e8905a3160e373aef1d2609900ff587dbaaf8b": {
-      "time": 1798192406,
-      "title": "Вредоносный SKILL: как навык ИИ-агента становится угрозой",
-      "desc": "Привет, Хабр! На связи команда uFactor и я, Арина Захарова , аудитор кибербезопасности UserGate. Сегодня разберем, как работают скиллы ИИ-агентов и какие угрозы несет их установка. Использование готовых навыков позволяет быстро расширять возможности ИИ-агентов, автоматизировать рутинные операции и подключать новые инструменты без разработки интеграций с нуля. Обратная сторона этого удобства — новая поверхность атаки. Навык устанавливается как расширение, а выполняется с правами агента: читает файлы, имеет доступ к сети, вызывает инструменты и следует инструкциям, заданным на естественном языке. Мы провели обзор этой угрозы: в статье разбираем, из чего состоит навык, почему он опаснее обычного пакета, по какому принципу строится атака и какие проверки стоит делать до установки. Собственный стенд со скиллом для Markdown-таблиц — не исследование рынка, а демонстрация того, как эта схема выглядит на практике. Что представляет собой навык ИИ-агента Навык — это необязательно один файл SKILL.md . Обычно он распространяется как каталог, в котором помимо основной инструкции могут находиться скрипты, справочные материалы, шаблоны и другие ресурсы. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "f644007cf01c68a6c8c0fb67991eb3ef3e0283e5b33f0dbf1df1e1275d1798f7": {
       "time": 1798197918,
       "title": "SimpleOne в 2026 г. перевела ИИ-инструменты в промэксплуатацию, привлекла 43 партнера и вышла на рынок Саудовской Аравии",
@@ -2005,96 +1998,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798046232,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 3.16,
-      "candidates": 0,
-      "queue_before": 17,
-      "queue_after": 16,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "HTTP Error 520: <none>": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "HTTP Error 520: <none>"
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 8.0,
-          "bonus_total": 24.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Снижение стоимости и сложности кастомизации моделей позволяет быстрее внедрять узкоспециализированные ИИ-инструменты в бизнес-процессы.",
-            "title": "Google представила Model Specializer, агента для обучения ИИ без кода - Pasquale Pillitteri",
-            "final_score": 68.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798046477,
       "status": "OK",
@@ -22347,10 +22250,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798278806,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 32.23,
+      "candidates": 11,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 11,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 11,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.5,
+          "bonus_total": 45.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Потенциальное снижение затрат на инференс при успешном выходе продукта на рынок.",
+            "title": "Fujitsu's \"Monaka\" CTO Makes Bold Claim: World's Fastest AI Inference CPU, Launching a ¥500 Billion Business - BigGo Finance",
+            "final_score": 70.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 47,
+        "raw_items": 377,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 34,
+          "CNews": 0,
+          "Euronews": 12
+        },
+        "score_filtered": 356,
+        "quality_filtered": 8,
+        "story_dedup": 2,
+        "candidates": 11,
+        "candidate_rate": 0.0333,
+        "score_buckets": {
+          "0–39": 331,
+          "40–49": 33,
+          "50–59": 12,
+          "60–69": 1,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798278563.8784235,
+  "last_search_ts": 1798278806.919348,
   "last_publish_ts": 1798278563.8784235,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
