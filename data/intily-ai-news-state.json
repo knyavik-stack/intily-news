@@ -1,8 +1,5 @@
 {
   "published": {
-    "962640999291551754fd7670c888e52f356a07c38f3c139127d05d51d838ea33": 1795706243,
-    "1173bc6a0bfe0eebf2d5bfedfe4bc537dd9324783e4c532a41259f19e17c8124": 1795706698,
-    "7ab2303039e0515bea3b98bbab0a1eabda0204853b9f992ae7a9c1bf8efa5df3": 1795707417,
     "8cd16fe8f9d66243e4098a4847b54ddbd2c9988dc259f9f1627b5c0c1c591dda": 1795708863,
     "d055019b8ff56e4f04060f9d905e6e2ad076581442100b2f50f738c20b07908f": 1795711508,
     "bdcc87273766d85125b9cd79a191fc2fb71af46a7d5a64d4a47f89dff5947b0b": 1795713184,
@@ -1506,47 +1503,48 @@
     "ced0ad76cbb53bcfd0a24f2fe964ba6525fce74b58c3e17d7457446ed6b5f425": 1798293930,
     "d49a6ec63373be9db5b7a476e954cb20fe8540e6f2d75cacc9e479e45d45eace": 1798294415,
     "95f52c03b13739132876c423c456a35a6c03ef3b6ead3b68114b23e7c946881f": 1798294662,
-    "00b3bdc2651b03b044d68f86b46468e3b719220b03871e2963ff91a87a98a280": 1798296565
+    "00b3bdc2651b03b044d68f86b46468e3b719220b03871e2963ff91a87a98a280": 1798296565,
+    "4cb5c9982ae77534b102a02318e4daf6ff3c9b6bcc6bc3d6ea4bf4fe61550d43": 1798299446
   },
   "known": {
-    "d49a6ec63373be9db5b7a476e954cb20fe8540e6f2d75cacc9e479e45d45eace": 1798293930.498398,
-    "95f52c03b13739132876c423c456a35a6c03ef3b6ead3b68114b23e7c946881f": 1798293930.498398,
-    "4cb5c9982ae77534b102a02318e4daf6ff3c9b6bcc6bc3d6ea4bf4fe61550d43": 1798296565.8601642
+    "4cb5c9982ae77534b102a02318e4daf6ff3c9b6bcc6bc3d6ea4bf4fe61550d43": 1798296565.8601642,
+    "178e7b66a738180bc7e902b1fdf83900391ee557b4520ddb1cc8490dc5f09251": 1798299446.3091419,
+    "f266e1e432598d1b592e777644a7977e17760698ca73584936dde7a18338b9f4": 1798299446.3091419,
+    "4e84446400e3c08b043d8cd93c585f25206a2bace260dd7a7cf6db1ce35d89a4": 1798299446.3091419
   },
   "queue": [
     {
       "region": "RUSSIA",
-      "title": "В Госдуме призвали урегулировать вопрос снижения зарплат сотрудников из-за внедрения ИИ - RB.RU",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGxHbEV0MkVBM25DeGQ4bl82akVMLWNOREJCQV9ndGJTRDkyRmY1TlRWUzZQYnJPZkE2NVlFUjFYU2VKck1ZTlR2NzkyZmtjZmpDblZFS294cGdPRG1QM0pjWWFhNXVONll2YmllWkdPYXdtWFY5SWNMQnU5OXVMZlRhdlFnVnVBSVpYREo1TXJVREloVkRiTTRQdGNPYzVTY0piSWhCZnlvM3N1c2tjdUtnRlpRNGQ4Vm9LS3pjTFo1X0FLNEE?oc=5",
-      "desc": "В Госдуме призвали урегулировать вопрос снижения зарплат сотрудников из-за внедрения ИИ RB.RU",
-      "source": "RB.RU",
-      "time": 1798293600.0,
+      "title": "BI на стероидах: внедряем ECharts в дашборды на Sigla Vision",
+      "link": "https://habr.com/ru/articles/1125488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125488",
+      "desc": "Всем привет! Меня зовут Василий Горячев, я работаю в направлении по аналитике данных в крупной горно-металлургической компании, добывающей никель, медь и другие цветные и драгоценные металлы. Но сегодня я хочу рассказать не о ней, а об использовании библиотеки ECharts в BI платформе Sigla Vision. проблематика Проблематика Многие, если не все, BI разработчики в какой-то момент сталкиваются с ситуацией, когда стандартного функционала для визуализации данных не хватает, чтобы удовлетворить требования заказчика. До поры до времени это решается с помощью доработок стандартного функционала вендорами BI платформ или специфической настройкой существующих визуализаций (костыли никто не отменял). И в том и в другом случае это ведёт либо к увеличению продолжительности разработки дашборда, либо отказу заказчику в желаемом функционале. Для решения данной проблемы вендоры BI платформ активно внедряют плагины, позволяющие работать с свободно распространяемыми js библиотеками визуализации. Именно об одном из таких плагинов и пойдёт речь ниже. зачем-вообще-эта-статья Зачем вообще эта статья В документации вендора есть раздел про диаграммы ECharts: https://manual_siglavision.tilda.ws/tdocs/diagrammi-echarts-hbn0yccm9dsecg9 Раздел полезный, но, честно говоря, неполный: в нём не освещены некоторые особенности работы с ECharts именно внутри Sigla Vision (далее - SV). Например: В каком порядке реально обрабатываются данные Что происходит с введённым кодом при изменении набора полей и как не потерять полдня на отладку из-за одной не нажатой кнопки «Сохранить» Можно ли строить визуализации не представленные в галерее библиотеки ECharts Что в обязательном порядке должен содержать промпт для нейросети Как производить отладку кода, когда что-то идет не так как ожидалось Эта статья как раз призвана закрыть эти пробелы и сэкономить вам время кратно большее, потраченного на прочтение статьи. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1798296037.0,
       "_score_components": {
         "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 9.0,
+        "ai_specificity": 6.0,
+        "impact": 8.0,
         "event_concreteness": 13.0,
-        "practical_value": 3.0,
+        "practical_value": 5.0,
         "novelty": 0.0,
         "source_quality": 2.0,
-        "evidence": 1.0,
+        "evidence": 3.0,
         "freshness": 2.0,
         "low_signal_penalty": 0.0,
-        "base_score": 46.5,
+        "base_score": 51.0,
         "audience_score": null,
         "audience_bonus": 0.0,
-        "final_score": 46.5
+        "final_score": 51.0
       },
-      "base_score": 46.5,
+      "base_score": 51.0,
       "audience_bonus": 0.0,
       "score_stage": "pre_ai",
-      "score": 46.5,
-      "key": "4cb5c9982ae77534b102a02318e4daf6ff3c9b6bcc6bc3d6ea4bf4fe61550d43",
-      "importance": 46.5,
+      "score": 51.0,
+      "key": "178e7b66a738180bc7e902b1fdf83900391ee557b4520ddb1cc8490dc5f09251",
+      "importance": 51.0,
       "editorial_value": 50.0,
       "topics": [
-        "business",
-        "security_regulation"
+        "tools"
       ],
       "audience_score": null,
       "tier": "A",
@@ -1588,23 +1586,96 @@
       "audience_score": null,
       "tier": "A",
       "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "WORLD",
+      "title": "Experts Demand Global AI Regulations, Warn Against Concentration Of Technology In Few Hands - The Trumpet Newspaper",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9udm9Bb1d3N3dGeE9mR3NOcTZqdUI0SFp4ZU9aWEpiMkE5TFB4ZFVaX3FnNjVPZ2dYdmRpbTVVS2NwNld3TGZRX3Z4TWhXdXB3dUlsMkh0eVc4SkNtOFJlbkcxMnhraXllQlNV?oc=5",
+      "desc": "Experts Demand Global AI Regulations, Warn Against Concentration Of Technology In Few Hands The Trumpet Newspaper",
+      "source": "The Trumpet Newspaper",
+      "time": 1798298236.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 3.0,
+        "impact": 6.0,
+        "event_concreteness": 15.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 41.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 41.0
+      },
+      "base_score": 41.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 41.0,
+      "key": "f266e1e432598d1b592e777644a7977e17760698ca73584936dde7a18338b9f4",
+      "importance": 41.0,
+      "editorial_value": 47.0,
+      "topics": [
+        "security_regulation"
+      ],
+      "audience_score": null,
+      "tier": "A"
+    },
+    {
+      "region": "RUSSIA",
+      "title": "K-Nets: нейросеть на законах Кирхгофа без Softmax, LayerNorm и backprop",
+      "link": "https://habr.com/ru/articles/1125484/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125484",
+      "desc": "Современные глубокие нейросети (и в первую очередь трансформеры) решают множество сложных задач. Однако, если посмотреть на их внутреннее устройство с точки зрения схемотехники и физики, можно заметить несколько архитектурных проблем: Читать далее",
+      "source": "Habr AI/News",
+      "time": 1798294924.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 5.0,
+        "event_concreteness": 12.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 1.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 41.0,
+        "audience_score": null,
+        "audience_bonus": 0.0,
+        "final_score": 41.0
+      },
+      "base_score": 41.0,
+      "audience_bonus": 0.0,
+      "score_stage": "pre_ai",
+      "score": 41.0,
+      "key": "4e84446400e3c08b043d8cd93c585f25206a2bace260dd7a7cf6db1ce35d89a4",
+      "importance": 41.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "security_regulation"
+      ],
+      "audience_score": null,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
     }
   ],
   "health": {
-    "last_start_ts": 1798296565.8601642,
+    "last_start_ts": 1798299446.3091419,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798296565.8601642,
-    "last_success_ts": 1798296565.8601642,
-    "last_candidates": 16,
+    "last_run_ts": 1798299446.3091419,
+    "last_success_ts": 1798299446.3091419,
+    "last_candidates": 20,
     "last_published": 1,
-    "queue_size": 2
+    "queue_size": 4
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798296565.8582423
+      "updated_at": 1798299446.3064206
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1628,34 +1699,6 @@
     }
   },
   "stories": {
-    "6596ff89e589d972bca9335d03f0aa989e6aac1855b94143665bf870e839c7de": {
-      "time": 1798210404,
-      "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Motley Fool",
-      "desc": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. The Motley Fool",
-      "source": "The Motley Fool",
-      "region": "WORLD"
-    },
-    "9fab0a02f1aef9a62ae4f23d075a2f7f7b4d3e161d2dafde78a6ecc4a963fda9": {
-      "time": 1798210646,
-      "title": "Быстрый инференс деревьев решений на CPU",
-      "desc": "В последнее время я довольно глубоко погружён во всё, что касается эффективного представления и обработки деревьев . Удивительно, но деревья принятия решений как-то обошли меня стороной, а ведь это прямо по моей специальности! В общем, TL;DR : адаптировав несколько алгоритмических идей из Pixie и разработав несколько специализированных вычислительных ядер, я написал движок инференса для ансамблей деревьев решений. На моём Ryzen 7 8845HS (WSL2, один поток) Pixie с поддержкой AVX-512 оказался быстрее всех протестированных на соответствующей модели движков в 222 из 299 случаев (23 модели, 13 размеров батча). Среди конкурентов были разработки Google (Yggdrasil Decision Forests), Intel (oneDAL), NVIDIA (FIL) и специализированные компиляторы моделей lleaves и TL2cgen. В процессе мне пригодились динамическое программирование, битовые маски, алгоритмы поиска в отсортированном массиве и кое-какие приёмы из мира высокопроизводительных вычислений. Обо всём этом и пойдёт речь. Кому хочет сразу перейти к делу, попробовать всё это можно вот тут: Pixie , Pixie-CLI и биндинги для Python . Ну давай сюда свои деревья ...",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
-    "c08814e68f8f32b1d0a04eee8f2e996f248ef646a33e5de7f02e9953c1d486a0": {
-      "time": 1798212080,
-      "title": "Джаред Айзекман — миллиардер, лётчик, астронавт и глава НАСА",
-      "desc": "Вы знаете имя хотя бы одного человека, который руководил NASA до 2025 года? Я вот нет, хотя и интересуюсь космической тематикой уже много лет. Но в последнее время все чаще стал слышать про Джареда Айзекмана, который стал главой агентства всего лишь год назад — 18 декабря 2025 года. За это время он успел полностью реформировать программу возвращения американских астронавтов на Луну («Артемида»), отменить лунную станцию Gateway и в целом пересмотреть работу агентства в сторону ускорения процессов. Сегодня я хочу подробнее рассказать о биографии Айзекмана — человека, который сам дважды побывал в космосе, установил мировой рекорд в кругосветном путешествии на самолёте, стал успешным бизнесменом, долларовым миллиардером и главным космическим чиновником Америки. «To infinity and beyond!»",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
-    "3f55dc21542295163ce3651b6013f651fedc382d2a9e42527d2f81fc003b7b54": {
-      "time": 1798213044,
-      "title": "VK Tech представил сервис для интеграции ИИ‑моделей в корпоративные системы - ITSpeaker",
-      "desc": "VK Tech представил сервис для интеграции ИИ‑моделей в корпоративные системы ITSpeaker",
-      "source": "ITSpeaker",
-      "region": "RUSSIA"
-    },
     "054b359da090b061e1d844ee9fa28090e7459fe9613841334563d662b27a1c9f": {
       "time": 1798213528,
       "title": "10 вопросов вендору на демо платформы ИИ-агентов",
@@ -2047,11 +2090,17 @@
       "desc": "A lawmaker in Texas wants to make sure that the state does not treat AI agents as humans, tells AI compan The Times of India",
       "source": "The Times of India",
       "region": "WORLD"
+    },
+    "4cb5c9982ae77534b102a02318e4daf6ff3c9b6bcc6bc3d6ea4bf4fe61550d43": {
+      "time": 1798299446,
+      "title": "В Госдуме призвали урегулировать вопрос снижения зарплат сотрудников из-за внедрения ИИ - RB.RU",
+      "desc": "В Госдуме призвали урегулировать вопрос снижения зарплат сотрудников из-за внедрения ИИ RB.RU",
+      "source": "RB.RU",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "RUSSIA",
@@ -2069,148 +2118,10 @@
     "RUSSIA",
     "WORLD",
     "WORLD",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798090414,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 42.61,
-      "candidates": 26,
-      "queue_before": 13,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 6,
-        "known_recent": 0,
-        "already_queued": 10,
-        "story_queue": 1,
-        "story_history": 1,
-        "added": 8,
-        "candidate_count": 26,
-        "admission_rate": 30.77,
-        "dominant_block": "already_queued",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/articles/1124408/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124408",
-            "image_url": "https://habrastorage.org/extt/e4/57/82/e457821931cd31fa83b4597d9f450151.png",
-            "width": 780,
-            "height": 440,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 6.67,
-          "bonus_total": 60.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Внедрение агентных контрактов и контроля транзакций критически снижает расходы на API и повышает надежность ИИ-интеграций.",
-            "title": "Офис агентов: как я заставил ИИ-сотрудников сдавать работу с доказательствами",
-            "final_score": 70.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 14,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 59,
-        "raw_items": 571,
-        "source_counts": {
-          "TechCrunch AI": 3,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 5,
-          "Habr AI/News": 35,
-          "CNews": 6,
-          "Euronews": 10
-        },
-        "score_filtered": 520,
-        "quality_filtered": 16,
-        "story_dedup": 9,
-        "candidates": 26,
-        "candidate_rate": 0.0508,
-        "score_buckets": {
-          "0–39": 484,
-          "40–49": 51,
-          "50–59": 36,
-          "60–69": 0,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 1,
-          "6": 0,
-          "7": 1,
-          "8": 2,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798090708,
       "status": "OK",
@@ -22775,11 +22686,148 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798299446,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 33.71,
+      "candidates": 20,
+      "queue_before": 2,
+      "queue_after": 4,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 14,
+        "known_recent": 0,
+        "already_queued": 2,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 3,
+        "candidate_count": 20,
+        "admission_rate": 15.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://www.ixbt.com/news/2026/12/26/openai-razvencala-istoriiu-o-svadbe-ii-agentov-i-ix-doceri-sotrudnik-kompanii-ucastvoval-v-eksperimente.html",
+            "image_url": "https://media.ixbt.com/1600x900/smart/jpeg/ixbt-images/1848543/media-220b9e8d7f8fc0fa4afdf7c2c23c60bebff0aeba837a49bd805829fb32b2789d.jpg",
+            "width": 1066,
+            "height": 743,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 5.5,
+          "bonus_total": 33.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 3.0,
+            "bonus": 9.0,
+            "reason": "Новость является опровержением фейка и не несет никакой практической ценности для рабочих процессов.",
+            "title": "OpenAI развенчала историю о свадьбе ИИ-агентов и их «дочери»: сотрудник компании участвовал в эксперименте - iXBT.com",
+            "final_score": 53.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 4,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 64,
+        "raw_items": 796,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 40,
+          "CNews": 0,
+          "Euronews": 24
+        },
+        "score_filtered": 757,
+        "quality_filtered": 15,
+        "story_dedup": 4,
+        "candidates": 20,
+        "candidate_rate": 0.0273,
+        "score_buckets": {
+          "0–39": 729,
+          "40–49": 42,
+          "50–59": 22,
+          "60–69": 3,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798296565.8601642,
-  "last_publish_ts": 1798296565.8601642,
+  "last_search_ts": 1798299446.3091419,
+  "last_publish_ts": 1798299446.3091419,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
