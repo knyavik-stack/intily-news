@@ -1507,8 +1507,6 @@
     "a257a8f2e27778b8a8cdb9bd15753212256c452ab77f20bd598b385671cc6882": 1798278563
   },
   "known": {
-    "ae1ba355d64d8a8560b85cd6e55146ba5322be16b33c2d2dcb47991dc8062e88": 1798273759.2199767,
-    "88c37596db1cc7b600283e59c87a50a0acce8bdbc2226eb4ae80d677b84e2881": 1798273759.2199767,
     "30dea67cbae6e9c77fa53cf0d360bccd55a71c78f8ab2583b7d1bce0aaa8fbaf": 1798275443.8475797,
     "51c25db8ff27842590cbe647c31f17235b54813dcd662e0fbfc66930ffb1433e": 1798275443.8475797,
     "2d2eabb1ed6c030df92b53c6ccad2967cdadda8bae022042c1d3665e43df1057": 1798275443.8475797,
@@ -1517,12 +1515,12 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1798278806.919348,
+    "last_start_ts": 1798279282.4030187,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798278806.919348,
-    "last_success_ts": 1798278806.919348,
-    "last_candidates": 11,
+    "last_run_ts": 1798279282.4030187,
+    "last_success_ts": 1798279282.4030187,
+    "last_candidates": 7,
     "last_published": 0,
     "queue_size": 0
   },
@@ -1530,7 +1528,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798278839.141773
+      "updated_at": 1798279321.03502
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1998,147 +1996,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798046477,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 45.85,
-      "candidates": 49,
-      "queue_before": 16,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 15,
-        "known_recent": 17,
-        "already_queued": 8,
-        "story_queue": 1,
-        "story_history": 1,
-        "added": 7,
-        "candidate_count": 49,
-        "admission_rate": 14.29,
-        "dominant_block": "known_recent",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "HTTP Error 403: Forbidden": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "HTTP Error 403: Forbidden"
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 8.33,
-          "bonus_total": 75.0,
-          "max_score": 9.0,
-          "high_fit_8_10": 3,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость пересмотра безопасности промпт-инъекций для всех, кто внедряет LLM-агентов в бизнес-процессы.",
-            "title": "PewDiePie's Odysseus AI agent hit by critical prompt injection flaw with no stable patch - MLQ.ai",
-            "final_score": 68.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 4,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 57,
-        "query_errors": 7,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 216,
-        "raw_items": 1394,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 6,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 7,
-          "Habr AI/News": 40,
-          "CNews": 112,
-          "Euronews": 50
-        },
-        "score_filtered": 1266,
-        "quality_filtered": 68,
-        "story_dedup": 11,
-        "candidates": 49,
-        "candidate_rate": 0.0416,
-        "score_buckets": {
-          "0–39": 1183,
-          "40–49": 150,
-          "50–59": 57,
-          "60–69": 4,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 1,
-          "3": 0,
-          "4": 1,
-          "5": 3,
-          "6": 8,
-          "7": 2,
-          "8": 1,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 2,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798046730,
       "status": "OK",
@@ -22380,10 +22237,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798279282,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 38.64,
+      "candidates": 7,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 7,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 7,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.0,
+          "bonus_total": 42.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 6.0,
+            "bonus": 18.0,
+            "reason": "Потенциальное изменение инфраструктурных затрат на инференс, требующее мониторинга рынка железа.",
+            "title": "Fujitsu's \"Monaka\" CTO Makes Bold Claim: World's Fastest AI Inference CPU, Launching a ¥500 Billion Business - BigGo Finance",
+            "final_score": 67.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 32,
+        "query_errors": 32,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 47,
+        "raw_items": 192,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 34,
+          "CNews": 0,
+          "Euronews": 12
+        },
+        "score_filtered": 180,
+        "quality_filtered": 5,
+        "story_dedup": 0,
+        "candidates": 7,
+        "candidate_rate": 0.0483,
+        "score_buckets": {
+          "0–39": 163,
+          "40–49": 22,
+          "50–59": 6,
+          "60–69": 1,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798278806.919348,
+  "last_search_ts": 1798279282.4030187,
   "last_publish_ts": 1798278563.8784235,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
