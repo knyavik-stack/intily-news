@@ -1,6 +1,5 @@
 {
   "published": {
-    "946017e5db0e4519c6787214159072362a8f771e84832b6f908d7a196ad24ee9": 1795801513,
     "f27ae03e2752a274caf0b657c3bd7f6621c17193a0c053bb21209dcc7f4c3c8e": 1795802219,
     "6fd61bcfae608ebd5d9e0c62ef8d3b09c130ad47b37d11036dbedae1bc7cbac1": 1795802464,
     "085856cdc7eefd1c8dedaefebcc906dbd5b09bab4165b970a7af5050b8211410": 1795803182,
@@ -1506,9 +1505,6 @@
     "1d4d8337835963fc5ff42bcf8a66c76ca3eb4c6c5f20880eb0220ae82b661c06": 1798393289
   },
   "known": {
-    "71c2ec005cde58f24ec2caca0d344894bff33111a8623e8c52cefcaf2a620678": 1798388005.1734211,
-    "439b93c8660f22b9cd24df846caf023783b22f28410924b2f4b1dcc17da5929a": 1798388005.1734211,
-    "4c0cbad8b09f192d08d2dd605620271e9841f14f9f9dc0d9543d9a4a686f3481": 1798388005.1734211,
     "63a7fdbe3686d2bf7efdb87abf9e171e4bbf1532cd2b68df509abac929a3c14b": 1798390409.1038475,
     "1dddbda08e673fd63728cf7b7f716e4cbdaaf8f2d2e0db357fceda22d9735842": 1798390409.1038475,
     "ad2f0bbd5565a7cf645fdfe3098f0ed61643cce2ed0ffdc4eb96884eab8e16b1": 1798390409.1038475,
@@ -1550,7 +1546,11 @@
         "security_regulation"
       ],
       "audience_score": 7.0,
-      "tier": "A"
+      "tier": "A",
+      "last_failed_at": 1798394006,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1798394306
     },
     {
       "region": "WORLD",
@@ -1588,7 +1588,11 @@
         "security_regulation"
       ],
       "audience_score": 4.0,
-      "tier": "A"
+      "tier": "A",
+      "last_failed_at": 1798394006,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1798394306
     },
     {
       "region": "WORLD",
@@ -1775,30 +1779,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798393289.4008243,
+    "last_start_ts": 1798394006.870847,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798393289.4008243,
-    "last_success_ts": 1798393289.4008243,
+    "last_run_ts": 1798394006.870847,
+    "last_success_ts": 1798394006.870847,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 7
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798393289.368039
+      "disabled_until": 1798397626.9544368,
+      "reason": "The read operation timed out",
+      "updated_at": 1798394026.9544442
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798393282.6748533
+      "disabled_until": 1798397629.7890017,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798394029.789009
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798393282.6748533
+      "disabled_until": 1798480441.2757285,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1798394041.2757301
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1806,19 +1810,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798393282.6748533
+      "disabled_until": 1798397640.3350213,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798394040.3350232
     }
   },
   "stories": {
-    "f266e1e432598d1b592e777644a7977e17760698ca73584936dde7a18338b9f4": {
-      "time": 1798307113,
-      "title": "Experts Demand Global AI Regulations, Warn Against Concentration Of Technology In Few Hands - The Trumpet Newspaper",
-      "desc": "Experts Demand Global AI Regulations, Warn Against Concentration Of Technology In Few Hands The Trumpet Newspaper",
-      "source": "The Trumpet Newspaper",
-      "region": "WORLD"
-    },
     "4e84446400e3c08b043d8cd93c585f25206a2bace260dd7a7cf6db1ce35d89a4": {
       "time": 1798307607,
       "title": "K-Nets: нейросеть на законах Кирхгофа без Softmax, LayerNorm и backprop",
@@ -2116,143 +2113,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1798140092,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 35.91,
-      "candidates": 39,
-      "queue_before": 17,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 14,
-        "known_recent": 0,
-        "already_queued": 12,
-        "story_queue": 1,
-        "story_history": 4,
-        "added": 8,
-        "candidate_count": 39,
-        "admission_rate": 20.51,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-            "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "width": 1200,
-            "height": 624,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 6.5,
-          "bonus_total": 39.0,
-          "max_score": 10.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 3.0,
-            "bonus": 9.0,
-            "reason": "Устройство остается нишевой игрушкой без реального влияния на бизнес-процессы или профессиональную эффективность.",
-            "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-            "final_score": 51.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 7,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 174,
-        "raw_items": 1483,
-        "source_counts": {
-          "TechCrunch AI": 2,
-          "VentureBeat AI": -1,
-          "The Verge AI": 4,
-          "OpenAI News": 0,
-          "Google DeepMind": -1,
-          "Hugging Face": 0,
-          "Ars Technica": 4,
-          "Habr AI/News": 40,
-          "CNews": 87,
-          "Euronews": 37
-        },
-        "score_filtered": 1379,
-        "quality_filtered": 55,
-        "story_dedup": 10,
-        "candidates": 39,
-        "candidate_rate": 0.0298,
-        "score_buckets": {
-          "0–39": 1298,
-          "40–49": 131,
-          "50–59": 48,
-          "60–69": 6,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 1,
-          "4": 1,
-          "5": 0,
-          "6": 2,
-          "7": 6,
-          "8": 2,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798141766,
       "status": "OK",
@@ -24011,6 +23871,83 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1798394006,
+      "status": "OK",
+      "business_result": "PUBLISH_FAILED",
+      "business_reason": "all_attempted_items_failed",
+      "searched": false,
+      "duration_sec": 34.48,
+      "candidates": 0,
+      "queue_before": 7,
+      "queue_after": 7,
+      "published": 0,
+      "publish_attempts": 2,
+      "item_failures": 2,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 4,
+        "blocked": 12,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
