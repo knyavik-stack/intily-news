@@ -1,6 +1,5 @@
 {
   "published": {
-    "80ceffc107ffa66416fee4742e9a520350edf741478983910a4b862358b9086a": 1795846626,
     "f21991e14d3573dd3fca5c9a842220df31ffb171314c9df0a88472a158ab52b7": 1795847829,
     "612d0b749012a82b30d6fa213da93f2d782f065760a1ab21337d0bdce2f5e09a": 1795848066,
     "f2b20ad665241c0a0b70c4b75605ac86d4476fd99bd552d02709c1d5aa2dd214": 1795855504,
@@ -1501,7 +1500,8 @@
     "258364b99ae5e4b6a3f8e70351de7da0bc14fd52107c63ef7523685db8305b1e": 1798436250,
     "765a0ecf5bb4b07c0d7ad3a75ac951efc75a743876d2e8ee80b2190405719eda": 1798436957,
     "92b2d06d4d969efb0f78240550832bae730c10dbd87a9164e5da2b2547e1bca1": 1798438164,
-    "379f0656f1a7640a53b167219f0684739d658a619ef806cc2613bdca0df2f15b": 1798438424
+    "379f0656f1a7640a53b167219f0684739d658a619ef806cc2613bdca0df2f15b": 1798438424,
+    "ea436bd9e3c7e5c095b805b499c0796f291850cf0792967a1ecd0deb801c66e0": 1798439126
   },
   "known": {
     "cab08079976b63c3da7ae508315401d42eff34953dfffe562bcab123aff78bac": 1798434075.6280415,
@@ -1759,19 +1759,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 1.0,
+        "freshness": 0.5,
         "low_signal_penalty": 0.0,
-        "base_score": 41.5,
+        "base_score": 41.0,
         "audience_score": 6.0,
         "audience_bonus": 18.0,
-        "final_score": 59.5
+        "final_score": 59.0
       },
-      "base_score": 41.5,
+      "base_score": 41.0,
       "audience_bonus": 18.0,
       "score_stage": "final",
-      "score": 59.5,
+      "score": 59.0,
       "key": "11874cac43810315f3501c1c80d8e807043f9a5510187b9f45536dc4bf8c2d02",
-      "importance": 59.5,
+      "importance": 59.0,
       "editorial_value": 50.0,
       "topics": [
         "models",
@@ -1779,59 +1779,23 @@
       ],
       "audience_score": 6.0,
       "tier": "A"
-    },
-    {
-      "region": "WORLD",
-      "title": "FBI warns of hackers using AI to attack businesses, government systems - 9News",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUXVwZ3Y0bXZLSzBldkEyMzFzYlUyM0pZb0ROazVEWjFDMnZlYWJFOW9zeTNtU01FYURIV2g3MVhwZzNuY3hraHlGMUE5d0hqRk9GR2FfbzdKVjV4eFJoaS10YXBPV1BHOFJBODY0UzdDMnlESHJIM1p0NXdCdWdJanZ4TG9YZHRZaXdhMG1NcmZmeGlTT2hUbkVGMThQMjlGMmlkNkNKYmpVVGY4Nm1DMUw4RkJLWkdndGpxV2FYbTlVMTlXMFV2cUtqOWFJeVdTNXNPdw?oc=5",
-      "desc": "FBI warns of hackers using AI to attack businesses, government systems 9News",
-      "source": "9News",
-      "time": 1798437480.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 5.0,
-        "event_concreteness": 12.5,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 42.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 42.0
-      },
-      "base_score": 42.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 42.0,
-      "key": "ea436bd9e3c7e5c095b805b499c0796f291850cf0792967a1ecd0deb801c66e0",
-      "importance": 42.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "business"
-      ],
-      "audience_score": null,
-      "tier": "A"
     }
   ],
   "health": {
-    "last_start_ts": 1798438424.2601845,
+    "last_start_ts": 1798439126.4344728,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798438424.2601845,
-    "last_success_ts": 1798438424.2601845,
+    "last_run_ts": 1798439126.4344728,
+    "last_success_ts": 1798439126.4344728,
     "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 8
+    "queue_size": 7
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798438424.2269979
+      "updated_at": 1798439126.3921459
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1855,13 +1819,6 @@
     }
   },
   "stories": {
-    "b8e2f443721b3552a4db21ce2728e27e5ff0db53cf0478e933070b2f1e8d91ac": {
-      "time": 1798352722,
-      "title": "Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам",
-      "desc": "У системных интеграторов и в B2B-дистрибуции железа есть рутинная, но дорогая по времени задача. Менеджеру в Telegram падает запрос от заказчика в свободном стиле: «нужен сервер 2U под виртуализацию, два процессора EPYC, 512 ГБ памяти, быстрые NVMe, пара сетевых карт 25GbE SFP28, самый дешевый рабочий вариант из наличия в Москве». Дальше начинается раскопка прайсов крупных дистрибьюторов: проверить сотни строк по нескольким веткам каталога, не перепутать остатки по складам и валюты, прикинуть аналоги, если точной позиции нет, и передать черновик пресейл-инженеру на проверку. Когда я начал делать Stock Configurator – бота на FastAPI, PostgreSQL и LLM, который превращает такой текст в черновик спецификации в Excel по живым остаткам дистрибьюторов, – я сначала пошел «правильным» путем из учебников по ИИ-пайплайнам. Навесил классификатор требований, детерминированный парсер, планировщик ролей, отсечку лишних кандидатов до модели и пачку валидаторов перед каждым шагом. Через несколько недель реальных прогонов эта обвязка начала сама ломать нормальные заявки. В итоге я вырезал большую часть эвристик, вернулся к базовому разделению ответственности и дошел до странного на первый взгляд правила: модель вообще не видит ID складских строк и не отвечает за арифметику . Она выбирает только товары по смыслу, а раскладку по складам, деление количества, остатки вида «10+», валюты и суммы делает обычный детерминированный код уже после ответа LLM. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "76f472c279a3fc82733fb3503b4ac234c7e7b1c9ef0f913b108d7ed8ba95057f": {
       "time": 1798353207,
       "title": "Anthropic's Book-Buying Drive: 851 Tons Scanned, Shredded, Settled for $1.5 Billion - 巴士的報",
@@ -2197,10 +2154,16 @@
       "desc": "На GitHub вышел открытый проект LiteloaderCC , разработчик которого потерял два аккаунта Claude и решил найти причину такой ситуации — скрытый модуль, который шпионит за пользователями и фиксирует 150+ параметров: от часового пояса и локальных языков до характеристик ПК и открытых портов. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "ea436bd9e3c7e5c095b805b499c0796f291850cf0792967a1ecd0deb801c66e0": {
+      "time": 1798439126,
+      "title": "FBI warns of hackers using AI to attack businesses, government systems - 9News",
+      "desc": "FBI warns of hackers using AI to attack businesses, government systems 9News",
+      "source": "9News",
+      "region": "WORLD"
     }
   },
   "publication_regions": [
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "RUSSIA",
@@ -2219,135 +2182,10 @@
     "RUSSIA",
     "WORLD",
     "RUSSIA",
-    "RUSSIA"
+    "RUSSIA",
+    "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1798186158,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": true,
-      "duration_sec": 75.81,
-      "candidates": 19,
-      "queue_before": 4,
-      "queue_after": 8,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 10,
-        "known_recent": 0,
-        "already_queued": 3,
-        "story_queue": 0,
-        "story_history": 2,
-        "added": 4,
-        "candidate_count": 19,
-        "admission_rate": 21.05,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 4,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 81,
-        "raw_items": 498,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 0,
-          "Habr AI/News": 40,
-          "CNews": 29,
-          "Euronews": 11
-        },
-        "score_filtered": 457,
-        "quality_filtered": 22,
-        "story_dedup": 0,
-        "candidates": 19,
-        "candidate_rate": 0.0456,
-        "score_buckets": {
-          "0–39": 429,
-          "40–49": 48,
-          "50–59": 17,
-          "60–69": 4,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 2,
-          "8": 2,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GROQ",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": null,
-        "failovers": 0,
-        "failures": 4,
-        "blocked": 4,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1798186649,
       "status": "OK",
@@ -24153,11 +23991,99 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798439126,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 2.57,
+      "candidates": 0,
+      "queue_before": 8,
+      "queue_after": 7,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 1,
+          "fallback_reasons": {
+            "HTTP Error 403: Forbidden": 1
+          },
+          "sources": {},
+          "last": {
+            "status": "fallback_text",
+            "method": null,
+            "source_url": null,
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": "HTTP Error 403: Forbidden"
+          }
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 9.0,
+          "bonus_total": 27.0,
+          "max_score": 9.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 9.0,
+            "bonus": 27.0,
+            "reason": "Необходимость срочного аудита безопасности из-за кратного роста эффективности атак с применением ИИ.",
+            "title": "FBI warns of hackers using AI to attack businesses, government systems - 9News",
+            "final_score": 69.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1798438164.4472828,
-  "last_publish_ts": 1798438424.2601845,
+  "last_publish_ts": 1798439126.4344728,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
