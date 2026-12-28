@@ -1538,6 +1538,46 @@
   },
   "queue": [
     {
+      "region": "RUSSIA",
+      "title": "Loop engineering: как строить агентные циклы, которые не разваливаются",
+      "link": "https://habr.com/ru/companies/bothub/articles/1126186/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126186",
+      "desc": "Возьмите обычный агентный цикл — строк этак тридцать на каком-нибудь Python. while True , вызов модели, два-три инструмента, всё как у людей. На демо он безупречен как слеза младенца. Всего пять шагов, нужный файл найден, отчёт собран, все довольны. Но стоит попробовать дать ему настоящую работу… Какой нибудь рефакторинг на час, миграция, поиск бага в чужом репозитории. Примерно на сороковой итерации цикл может начать разваливаться. Модель повторяет вызов, который уже падал, получает ту же ошибку — и повторяет снова. Теряет половину условия. Под конец вежливо отчитывается об успехе с «некоторыми оговорками», а успеха то и не было. К концу 2026 года этот разрыв между демо и продом стал главным местом, где ломаются агенты. Причины чисто количественные. METR измеряет у моделей «горизонт автономности» — длину задачи, которую система закрывает с вероятностью 50% — на наборе Time Horizon 1.1 из софтверных, ML и кибербезопасных задач. У Claude Opus 4.5 это около 4 часов 49 минут человеческой работы. GPT-5.1-Codex-Max OpenAI позиционирует под сутки непрерывной работы — режим compounding, несколько контекстных окон подряд. GLM-5.1 у Z.ai в их же тестах не выходит на плато и после сотой итерации — сессии в 600+ итераций и 6000+ вызовов инструментов, автономные пробеги до 8 часов. Длинные циклы перестали быть экзотикой. Но не стоит путать пупу с лупой, и в этой статье мы и обозрим второе — агентский цикл, agentic loop. Читать далее",
+      "source": "Habr AI/News",
+      "time": 1798461083.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 6.0,
+        "impact": 13.0,
+        "event_concreteness": 13.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 3.0,
+        "freshness": 2.0,
+        "low_signal_penalty": 0.0,
+        "base_score": 51.0,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 75.0
+      },
+      "base_score": 51.0,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 75.0,
+      "key": "7f86e75be81de85b729b0b78c24afb28f12805dd88f75522743c8f6fa4422698",
+      "importance": 75.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents",
+        "models",
+        "security_regulation",
+        "tools"
+      ],
+      "audience_score": 8.0,
+      "tier": "A",
+      "russia_weight_bonus": 0.0
+    },
+    {
       "region": "WORLD",
       "title": "Amazon turns farmland into $11 billion AI training complex with nearly 500,000 chips - Yahoo",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUEROcXpJdVpmS2xqS2FhU0ZtSERwUlpod2RDdzg2MU1FeWw1ZmtkQTNMd2JqVmlqODlpVHJJR2MzaWU5cE1GenRCOFhVRVgwLVNsamV5dHZzaFVuekE2Y2I0THJYWVFMRWVjMHpxb1VMdnZMei1SNG1XZXZrRWppaUU4VEctVzREc01RNkxHQQ?oc=5",
@@ -1625,19 +1665,19 @@
         "novelty": 0.0,
         "source_quality": 5.0,
         "evidence": 1.0,
-        "freshness": 1.5,
+        "freshness": 1.0,
         "low_signal_penalty": 0.0,
-        "base_score": 42.5,
+        "base_score": 42.0,
         "audience_score": 7.0,
         "audience_bonus": 21.0,
-        "final_score": 63.5
+        "final_score": 63.0
       },
-      "base_score": 42.5,
+      "base_score": 42.0,
       "audience_bonus": 21.0,
       "score_stage": "final",
-      "score": 63.5,
+      "score": 63.0,
       "key": "ea1493e0658c66b4f451e0066537fb4ec753f3569c7ca66e3c6df317aff73c52",
-      "importance": 63.5,
+      "importance": 63.0,
       "editorial_value": 50.0,
       "topics": [],
       "audience_score": 7.0,
@@ -2086,46 +2126,6 @@
       "tier": "A"
     },
     {
-      "region": "RUSSIA",
-      "title": "Loop engineering: как строить агентные циклы, которые не разваливаются",
-      "link": "https://habr.com/ru/companies/bothub/articles/1126186/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126186",
-      "desc": "Возьмите обычный агентный цикл — строк этак тридцать на каком-нибудь Python. while True , вызов модели, два-три инструмента, всё как у людей. На демо он безупречен как слеза младенца. Всего пять шагов, нужный файл найден, отчёт собран, все довольны. Но стоит попробовать дать ему настоящую работу… Какой нибудь рефакторинг на час, миграция, поиск бага в чужом репозитории. Примерно на сороковой итерации цикл может начать разваливаться. Модель повторяет вызов, который уже падал, получает ту же ошибку — и повторяет снова. Теряет половину условия. Под конец вежливо отчитывается об успехе с «некоторыми оговорками», а успеха то и не было. К концу 2026 года этот разрыв между демо и продом стал главным местом, где ломаются агенты. Причины чисто количественные. METR измеряет у моделей «горизонт автономности» — длину задачи, которую система закрывает с вероятностью 50% — на наборе Time Horizon 1.1 из софтверных, ML и кибербезопасных задач. У Claude Opus 4.5 это около 4 часов 49 минут человеческой работы. GPT-5.1-Codex-Max OpenAI позиционирует под сутки непрерывной работы — режим compounding, несколько контекстных окон подряд. GLM-5.1 у Z.ai в их же тестах не выходит на плато и после сотой итерации — сессии в 600+ итераций и 6000+ вызовов инструментов, автономные пробеги до 8 часов. Длинные циклы перестали быть экзотикой. Но не стоит путать пупу с лупой, и в этой статье мы и обозрим второе — агентский цикл, agentic loop. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1798461083.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 13.0,
-        "event_concreteness": 13.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 51.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 51.0
-      },
-      "base_score": 51.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 51.0,
-      "key": "7f86e75be81de85b729b0b78c24afb28f12805dd88f75522743c8f6fa4422698",
-      "importance": 51.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "models",
-        "security_regulation",
-        "tools"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
       "region": "WORLD",
       "title": "Google DeepMind rolls out Gemini security safeguards to restrict encryption breaches - TechGig",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRFV3SFVDS3VzVmpoSzZadll1RlZPMU5CeUlSR2tNb3Q1UjV3SHViX1p4VllvQ2cyb0xENVRMTzdPVVR4SnJDVjNEOUNaSjY3X0Q4SGFfM3lFZ3VmNHkzd1NZZzdGSlZvR003cy1LVWQxNGYyRkp2Z3k2QVpBZ3IxY3g4RzMtbW1GTnJrODFIWHhEN21WM3VrN2xEalFwTERNTEstb2R2VEZ2YmNJaW9ZcTZDMlliMGM0MEIyckxIZ3R5LWxK0gHEAUFVX3lxTFBEVXdIVUNLdXNWamhLNlp2WXVGVk8xTkJ5SVJHa01vdDVSNXdIdWJfWnhWWW9DZzJvTEQ1VExPN09VVHhKckNWM0Q5Q1pKNjdfRDhIYV8zeUVndWY0eTN3U1lnN0ZKVm9HTTdzLUtVZDE0ZjJGSnZneTZBWkFncjFjeDhHMy1tbUZOcms4MUhYeEQ3bVYzdWs3bERqUXBMRE1MSy1vZHZURnZiY0lpb1lxNkMyWWIwYzQwQjJyTEhndHktbEo?oc=5",
@@ -2164,30 +2164,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798461685.022998,
+    "last_start_ts": 1798461960.1776927,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798461685.022998,
-    "last_success_ts": 1798461685.022998,
-    "last_candidates": 20,
-    "last_published": 1,
+    "last_run_ts": 1798461960.1776927,
+    "last_success_ts": 1798461960.1776927,
+    "last_candidates": 0,
+    "last_published": 0,
     "queue_size": 17
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798461717.1617968
+      "disabled_until": 1798465541.8936908,
+      "reason": "The read operation timed out",
+      "updated_at": 1798461941.8936937
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798458800.1752045
+      "disabled_until": 1798465544.9209795,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798461944.9209816
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798458800.1752045
+      "disabled_until": 1798548360.0896683,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1798461960.0896697
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2195,9 +2195,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798458800.1752045
+      "disabled_until": 1798465559.2722027,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798461959.2722049
     }
   },
   "stories": {
@@ -2645,145 +2645,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798210404,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 44.64,
-      "candidates": 30,
-      "queue_before": 15,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 12,
-        "known_recent": 0,
-        "already_queued": 12,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 6,
-        "candidate_count": 30,
-        "admission_rate": 20.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 1,
-          "fallback_reasons": {
-            "HTTP Error 400: Bad Request": 1
-          },
-          "sources": {},
-          "last": {
-            "status": "fallback_text",
-            "method": null,
-            "source_url": null,
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": "HTTP Error 400: Bad Request"
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 5.0,
-          "bonus_total": 45.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 5.0,
-            "bonus": 15.0,
-            "reason": "Спекулятивная информация о закупках без конкретных изменений в доступности технологий для бизнеса.",
-            "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Motley Fool",
-            "final_score": 63.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 10,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 156,
-        "raw_items": 1213,
-        "source_counts": {
-          "TechCrunch AI": 0,
-          "VentureBeat AI": -1,
-          "The Verge AI": 1,
-          "OpenAI News": 0,
-          "Google DeepMind": -1,
-          "Hugging Face": 0,
-          "Ars Technica": 1,
-          "Habr AI/News": 40,
-          "CNews": 89,
-          "Euronews": 25
-        },
-        "score_filtered": 1157,
-        "quality_filtered": 19,
-        "story_dedup": 7,
-        "candidates": 30,
-        "candidate_rate": 0.0284,
-        "score_buckets": {
-          "0–39": 1113,
-          "40–49": 61,
-          "50–59": 33,
-          "60–69": 6,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 5,
-          "7": 3,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798210646,
       "status": "OK",
@@ -24644,6 +24505,84 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1798461960,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 43.52,
+      "candidates": 0,
+      "queue_before": 17,
+      "queue_after": 17,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 8.0,
+          "bonus_total": 24.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Необходимость пересмотра архитектуры агентных систем для обеспечения их стабильности в продакшене.",
+            "title": "Loop engineering: как строить агентные циклы, которые не разваливаются",
+            "final_score": 75.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
