@@ -1518,7 +1518,8 @@
     "e31cf061e2a30f2fb7a74a5af566f1f766bc6cef5d71b36bd61ff129eb6fc2f9": 1798459775,
     "d24e38bb20999e36cebbee96196d8bcd38f579b75f789aa8d6ffe5c1e293b5b5": 1798460723,
     "cee2b0095d62b94d0f0d214a386dc124b02dd3109db87389e1f46f89eccb0743": 1798461209,
-    "287e08ed6a7d71219dd6715d888fa72471a35dc11adfe597d4dd0f733f60fc55": 1798461685
+    "287e08ed6a7d71219dd6715d888fa72471a35dc11adfe597d4dd0f733f60fc55": 1798461685,
+    "7f86e75be81de85b729b0b78c24afb28f12805dd88f75522743c8f6fa4422698": 1798462161
   },
   "known": {
     "fc90f6f84967c309a7dcb9c92e14fb362cd7298dad028b65b25d5fbc08805fed": 1798457847.0900264,
@@ -1537,46 +1538,6 @@
     "c38920d37e7fa44549c915b41caaf173ca083abe05aaa7f05353a884ae1aafe6": 1798461685.022998
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "Loop engineering: как строить агентные циклы, которые не разваливаются",
-      "link": "https://habr.com/ru/companies/bothub/articles/1126186/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126186",
-      "desc": "Возьмите обычный агентный цикл — строк этак тридцать на каком-нибудь Python. while True , вызов модели, два-три инструмента, всё как у людей. На демо он безупречен как слеза младенца. Всего пять шагов, нужный файл найден, отчёт собран, все довольны. Но стоит попробовать дать ему настоящую работу… Какой нибудь рефакторинг на час, миграция, поиск бага в чужом репозитории. Примерно на сороковой итерации цикл может начать разваливаться. Модель повторяет вызов, который уже падал, получает ту же ошибку — и повторяет снова. Теряет половину условия. Под конец вежливо отчитывается об успехе с «некоторыми оговорками», а успеха то и не было. К концу 2026 года этот разрыв между демо и продом стал главным местом, где ломаются агенты. Причины чисто количественные. METR измеряет у моделей «горизонт автономности» — длину задачи, которую система закрывает с вероятностью 50% — на наборе Time Horizon 1.1 из софтверных, ML и кибербезопасных задач. У Claude Opus 4.5 это около 4 часов 49 минут человеческой работы. GPT-5.1-Codex-Max OpenAI позиционирует под сутки непрерывной работы — режим compounding, несколько контекстных окон подряд. GLM-5.1 у Z.ai в их же тестах не выходит на плато и после сотой итерации — сессии в 600+ итераций и 6000+ вызовов инструментов, автономные пробеги до 8 часов. Длинные циклы перестали быть экзотикой. Но не стоит путать пупу с лупой, и в этой статье мы и обозрим второе — агентский цикл, agentic loop. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1798461083.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 13.0,
-        "event_concreteness": 13.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 51.0,
-        "audience_score": 8.0,
-        "audience_bonus": 24.0,
-        "final_score": 75.0
-      },
-      "base_score": 51.0,
-      "audience_bonus": 24.0,
-      "score_stage": "final",
-      "score": 75.0,
-      "key": "7f86e75be81de85b729b0b78c24afb28f12805dd88f75522743c8f6fa4422698",
-      "importance": 75.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "models",
-        "security_regulation",
-        "tools"
-      ],
-      "audience_score": 8.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
     {
       "region": "WORLD",
       "title": "Amazon turns farmland into $11 billion AI training complex with nearly 500,000 chips - Yahoo",
@@ -1611,6 +1572,43 @@
         "chips"
       ],
       "audience_score": 8.0,
+      "tier": "A"
+    },
+    {
+      "region": "WORLD",
+      "title": "Google DeepMind rolls out Gemini security safeguards to restrict encryption breaches - TechGig",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRFV3SFVDS3VzVmpoSzZadll1RlZPMU5CeUlSR2tNb3Q1UjV3SHViX1p4VllvQ2cyb0xENVRMTzdPVVR4SnJDVjNEOUNaSjY3X0Q4SGFfM3lFZ3VmNHkzd1NZZzdGSlZvR003cy1LVWQxNGYyRkp2Z3k2QVpBZ3IxY3g4RzMtbW1GTnJrODFIWHhEN21WM3VrN2xEalFwTERNTEstb2R2VEZ2YmNJaW9ZcTZDMlliMGM0MEIyckxIZ3R5LWxK0gHEAUFVX3lxTFBEVXdIVUNLdXNWamhLNlp2WXVGVk8xTkJ5SVJHa01vdDVSNXdIdWJfWnhWWW9DZzJvTEQ1VExPN09VVHhKckNWM0Q5Q1pKNjdfRDhIYV8zeUVndWY0eTN3U1lnN0ZKVm9HTTdzLUtVZDE0ZjJGSnZneTZBWkFncjFjeDhHMy1tbUZOcms4MUhYeEQ3bVYzdWs3bERqUXBMRE1MSy1vZHZURnZiY0lpb1lxNkMyWWIwYzQwQjJyTEhndHktbEo?oc=5",
+      "desc": "Google DeepMind rolls out Gemini security safeguards to restrict encryption breaches TechGig",
+      "source": "TechGig",
+      "time": 1798456238.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 4.5,
+        "impact": 12.0,
+        "event_concreteness": 15.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 1.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 48.0,
+        "audience_score": 7.0,
+        "audience_bonus": 21.0,
+        "final_score": 69.0
+      },
+      "base_score": 48.0,
+      "audience_bonus": 21.0,
+      "score_stage": "final",
+      "score": 69.0,
+      "key": "c38920d37e7fa44549c915b41caaf173ca083abe05aaa7f05353a884ae1aafe6",
+      "importance": 69.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "models",
+        "security_regulation"
+      ],
+      "audience_score": 7.0,
       "tier": "A"
     },
     {
@@ -2124,70 +2122,33 @@
       ],
       "audience_score": 5.0,
       "tier": "A"
-    },
-    {
-      "region": "WORLD",
-      "title": "Google DeepMind rolls out Gemini security safeguards to restrict encryption breaches - TechGig",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRFV3SFVDS3VzVmpoSzZadll1RlZPMU5CeUlSR2tNb3Q1UjV3SHViX1p4VllvQ2cyb0xENVRMTzdPVVR4SnJDVjNEOUNaSjY3X0Q4SGFfM3lFZ3VmNHkzd1NZZzdGSlZvR003cy1LVWQxNGYyRkp2Z3k2QVpBZ3IxY3g4RzMtbW1GTnJrODFIWHhEN21WM3VrN2xEalFwTERNTEstb2R2VEZ2YmNJaW9ZcTZDMlliMGM0MEIyckxIZ3R5LWxK0gHEAUFVX3lxTFBEVXdIVUNLdXNWamhLNlp2WXVGVk8xTkJ5SVJHa01vdDVSNXdIdWJfWnhWWW9DZzJvTEQ1VExPN09VVHhKckNWM0Q5Q1pKNjdfRDhIYV8zeUVndWY0eTN3U1lnN0ZKVm9HTTdzLUtVZDE0ZjJGSnZneTZBWkFncjFjeDhHMy1tbUZOcms4MUhYeEQ3bVYzdWs3bERqUXBMRE1MSy1vZHZURnZiY0lpb1lxNkMyWWIwYzQwQjJyTEhndHktbEo?oc=5",
-      "desc": "Google DeepMind rolls out Gemini security safeguards to restrict encryption breaches TechGig",
-      "source": "TechGig",
-      "time": 1798456238.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 12.0,
-        "event_concreteness": 15.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 48.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 48.0
-      },
-      "base_score": 48.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 48.0,
-      "key": "c38920d37e7fa44549c915b41caaf173ca083abe05aaa7f05353a884ae1aafe6",
-      "importance": 48.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "models",
-        "security_regulation"
-      ],
-      "audience_score": null,
-      "tier": "A"
     }
   ],
   "health": {
-    "last_start_ts": 1798461960.1776927,
+    "last_start_ts": 1798462161.899088,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798461960.1776927,
-    "last_success_ts": 1798461960.1776927,
+    "last_run_ts": 1798462161.899088,
+    "last_success_ts": 1798462161.899088,
     "last_candidates": 0,
-    "last_published": 0,
-    "queue_size": 17
+    "last_published": 1,
+    "queue_size": 16
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1798465541.8936908,
-      "reason": "The read operation timed out",
-      "updated_at": 1798461941.8936937
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1798462166.7776146
     },
     "GROQ": {
-      "disabled_until": 1798465544.9209795,
-      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1798461944.9209816
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1798462159.9516559
     },
     "OPENAI": {
-      "disabled_until": 1798548360.0896683,
-      "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1798461960.0896697
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1798462159.9516559
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2195,9 +2156,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1798465559.2722027,
-      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1798461959.2722049
+      "disabled_until": 0,
+      "reason": "",
+      "updated_at": 1798462159.9516559
     }
   },
   "stories": {
@@ -2620,10 +2581,16 @@
       "desc": "Я Максим Катрушенко, занимаюсь внедрением ИИ в ПГК Диджитал — IT‑дочке Первой Грузовой компании (ПГК), одного из крупнейших частных железнодорожных операторов. Мы доверили ИИ‑агентам часть работы по аналитике перевозок, подготовке отчётов и учёту трудозатрат. Сейчас у нас 5 агентов в работе и ещё 7 в разработке и планах, лёгкое беспокойство при словах «это же можно завайбкодить» и желание поделиться пройденным путём. В статье расскажу, какие задачи мы выбрали для трёх основных агентов и с какими проблемами столкнулись. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "7f86e75be81de85b729b0b78c24afb28f12805dd88f75522743c8f6fa4422698": {
+      "time": 1798462161,
+      "title": "Loop engineering: как строить агентные циклы, которые не разваливаются",
+      "desc": "Возьмите обычный агентный цикл — строк этак тридцать на каком-нибудь Python. while True , вызов модели, два-три инструмента, всё как у людей. На демо он безупречен как слеза младенца. Всего пять шагов, нужный файл найден, отчёт собран, все довольны. Но стоит попробовать дать ему настоящую работу… Какой нибудь рефакторинг на час, миграция, поиск бага в чужом репозитории. Примерно на сороковой итерации цикл может начать разваливаться. Модель повторяет вызов, который уже падал, получает ту же ошибку — и повторяет снова. Теряет половину условия. Под конец вежливо отчитывается об успехе с «некоторыми оговорками», а успеха то и не было. К концу 2026 года этот разрыв между демо и продом стал главным местом, где ломаются агенты. Причины чисто количественные. METR измеряет у моделей «горизонт автономности» — длину задачи, которую система закрывает с вероятностью 50% — на наборе Time Horizon 1.1 из софтверных, ML и кибербезопасных задач. У Claude Opus 4.5 это около 4 часов 49 минут человеческой работы. GPT-5.1-Codex-Max OpenAI позиционирует под сутки непрерывной работы — режим compounding, несколько контекстных окон подряд. GLM-5.1 у Z.ai в их же тестах не выходит на плато и после сотой итерации — сессии в 600+ итераций и 6000+ вызовов инструментов, автономные пробеги до 8 часов. Длинные циклы перестали быть экзотикой. Но не стоит путать пупу с лупой, и в этой статье мы и обозрим второе — агентский цикл, agentic loop. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "WORLD",
     "RUSSIA",
     "RUSSIA",
     "RUSSIA",
@@ -2642,97 +2609,10 @@
     "RUSSIA",
     "RUSSIA",
     "WORLD",
+    "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798210646,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 11.53,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 17,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/articles/1125238/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125238",
-            "image_url": "https://habrastorage.org/extt/f6/b4/0f/f6b40f71b3e015e59b94e4ccc5d63efd.jpeg",
-            "width": 1024,
-            "height": 784,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 6.5,
-          "bonus_total": 39.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 6.0,
-            "bonus": 18.0,
-            "reason": "Прямого влияния на текущие AI-проекты нет, но меняется ландшафт госзаказа и инвестиций в глубокие технологии.",
-            "title": "Джаред Айзекман — миллиардер, лётчик, астронавт и глава НАСА",
-            "final_score": 72.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 8,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798210919,
       "status": "OK",
@@ -24585,11 +24465,101 @@
           "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
+    },
+    {
+      "ts": 1798462161,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 10.98,
+      "candidates": 0,
+      "queue_before": 17,
+      "queue_after": 16,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/companies/bothub/articles/1126186/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126186",
+            "image_url": "https://habrastorage.org/extt/c5/d4/85/c5d4855bb6175b7eef905f056dfa11d4.jpg",
+            "width": 1170,
+            "height": 658,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.5,
+          "bonus_total": 45.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Необходимость пересмотра архитектуры агентных систем для предотвращения деградации производительности на длинных задачах.",
+            "title": "Loop engineering: как строить агентные циклы, которые не разваливаются",
+            "final_score": 75.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1798461685.022998,
-  "last_publish_ts": 1798461685.022998,
+  "last_publish_ts": 1798462161.899088,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
