@@ -1504,10 +1504,6 @@
     "465f0e02d577afdfa179d715a22d76cca4d602a5199dc5434e18154f0cfc66c4": 1798440314
   },
   "known": {
-    "258364b99ae5e4b6a3f8e70351de7da0bc14fd52107c63ef7523685db8305b1e": 1798436000.4252896,
-    "4d80c4e924f6ec9bd5738a00e5950265559c7eabe691ac050b6d04a688039ca1": 1798436000.4252896,
-    "765a0ecf5bb4b07c0d7ad3a75ac951efc75a743876d2e8ee80b2190405719eda": 1798436000.4252896,
-    "3abf1a22620b3eeb09c5a569423bf9d5f432d4c27ff2222b947fbc640624f153": 1798436000.4252896,
     "92b2d06d4d969efb0f78240550832bae730c10dbd87a9164e5da2b2547e1bca1": 1798438164.4472828,
     "379f0656f1a7640a53b167219f0684739d658a619ef806cc2613bdca0df2f15b": 1798438164.4472828,
     "36a75bda887c48f322cbb6fdd38a77d7376b6134c6e621e420d414eba28abb4d": 1798438164.4472828,
@@ -1554,7 +1550,11 @@
       ],
       "audience_score": 7.0,
       "tier": "A",
-      "russia_weight_bonus": 0.0
+      "russia_weight_bonus": 0.0,
+      "last_failed_at": 1798441766,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1798442066
     },
     {
       "region": "WORLD",
@@ -1572,26 +1572,30 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 1.5,
+        "freshness": 1.0,
         "low_signal_penalty": 0.0,
-        "base_score": 48.5,
+        "base_score": 48.0,
         "audience_score": 6.0,
         "audience_bonus": 18.0,
-        "final_score": 66.5
+        "final_score": 66.0
       },
-      "base_score": 48.5,
+      "base_score": 48.0,
       "audience_bonus": 18.0,
       "score_stage": "final",
-      "score": 66.5,
+      "score": 66.0,
       "key": "4d80c4e924f6ec9bd5738a00e5950265559c7eabe691ac050b6d04a688039ca1",
-      "importance": 66.5,
+      "importance": 66.0,
       "editorial_value": 50.0,
       "topics": [
         "agents",
         "robotics"
       ],
       "audience_score": 6.0,
-      "tier": "A"
+      "tier": "A",
+      "last_failed_at": 1798441766,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1798442066
     },
     {
       "region": "WORLD",
@@ -1779,30 +1783,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798440314.846526,
+    "last_start_ts": 1798441766.0291266,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798440314.846526,
-    "last_success_ts": 1798440314.846526,
-    "last_candidates": 18,
-    "last_published": 1,
+    "last_run_ts": 1798441766.0291266,
+    "last_success_ts": 1798441766.0291266,
+    "last_candidates": 0,
+    "last_published": 0,
     "queue_size": 7
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798440346.644527
+      "disabled_until": 1798445386.1064677,
+      "reason": "The read operation timed out",
+      "updated_at": 1798441786.1064703
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798436956.2427287
+      "disabled_until": 1798445389.162024,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798441789.1620262
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798436956.2427287
+      "disabled_until": 1798528194.7268124,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1798441794.7268147
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -1810,26 +1814,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798436956.2427287
+      "disabled_until": 1798445393.7675784,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798441793.7675803
     }
   },
   "stories": {
-    "34adc3de49942da63a8fc13f9eda9dba62fb53aa528190b9de30e498537026c3": {
-      "time": 1798354158,
-      "title": "Renesas договорилась со стартапом Atom о разработке новых чипов для гуманоидных роботов - iXBT.com",
-      "desc": "Renesas договорилась со стартапом Atom о разработке новых чипов для гуманоидных роботов iXBT.com",
-      "source": "iXBT.com",
-      "region": "RUSSIA"
-    },
-    "997153b54c8845e3c9a011a7782c811c522700080263294f5ad103cc4b6a5a58": {
-      "time": 1798354635,
-      "title": "Пинг 2,6 секунды, 1 кадр в 20 секунд и обогрев полонием: как советские инженеры рулили «Луноходом» с Земли",
-      "desc": "Когда мы смотрим на современные марсоходы вроде Perseverance, они кажутся почти самостоятельными роботами: сами строят карту рельефа, объезжают камни и получают пакеты команд раз в сутки. Но в ноябре 1970 года, когда на Луну выехал первый в истории планетоход «Луноход-1» , никакой автономной навигации не существовало. Машиной весом 756 килограммов управлял экипаж из пяти человек, сидевший в бункере под Симферополем. Чтобы понять, насколько это было сложно, представьте условия их работы: Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "85783f7c2807034b9335950302032871795dd589c38e6469815d22cdb6d8db29": {
       "time": 1798356804,
       "title": "Nvidia in 2026: AI chip breakthroughs, growing competition and what lies ahead in 2027",
@@ -2183,147 +2173,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798188316,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 40.02,
-      "candidates": 20,
-      "queue_before": 5,
-      "queue_after": 5,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 12,
-        "known_recent": 1,
-        "already_queued": 4,
-        "story_queue": 0,
-        "story_history": 2,
-        "added": 1,
-        "candidate_count": 20,
-        "admission_rate": 5.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://www.soapcentral.com/entertainment/japan-backs-sakana-ai-22-billion-build-self-improving-ai-agents",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 8.0,
-          "bonus_total": 72.0,
-          "max_score": 9.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Технология самообучающихся агентов может сократить расходы на R&D и поддержку ИИ-продуктов в среднесрочной перспективе.",
-            "title": "Japan backs Sakana AI with ¥22 billion to build self-improving AI agents - Soap Central",
-            "final_score": 61.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 63,
-        "query_errors": 1,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 8,
-        "direct_feed_errors": 2,
-        "direct_raw_items": 89,
-        "raw_items": 536,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": -1,
-          "Hugging Face": 0,
-          "Ars Technica": 0,
-          "Habr AI/News": 40,
-          "CNews": 37,
-          "Euronews": 11
-        },
-        "score_filtered": 493,
-        "quality_filtered": 23,
-        "story_dedup": 0,
-        "candidates": 20,
-        "candidate_rate": 0.0447,
-        "score_buckets": {
-          "0–39": 463,
-          "40–49": 52,
-          "50–59": 18,
-          "60–69": 3,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 1,
-          "5": 0,
-          "6": 0,
-          "7": 3,
-          "8": 2,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 2,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798188842,
       "status": "OK",
@@ -24126,6 +23975,83 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1798441766,
+      "status": "OK",
+      "business_result": "PUBLISH_FAILED",
+      "business_reason": "all_attempted_items_failed",
+      "searched": false,
+      "duration_sec": 28.76,
+      "candidates": 0,
+      "queue_before": 7,
+      "queue_after": 7,
+      "published": 0,
+      "publish_attempts": 2,
+      "item_failures": 2,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 4,
+        "blocked": 12,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
