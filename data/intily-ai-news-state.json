@@ -1515,10 +1515,6 @@
     "33d6dfcb3de298410f41752cf14c8de53d3f2e44a9b583371b986db240babe5c": 1798453522
   },
   "known": {
-    "5c2bd9941fea010c805e4d3aba5683c27532f061ebbb5589cbf415aed3b6152c": 1798449457.421996,
-    "478861658d6ff38042932cd391e6f6ec65a8d099ea5588242b96e028d2ceaabb": 1798449457.421996,
-    "69fb8a82dd5d9d5a9b475ba0f1ca51891d4f1cf38aadd3170a4d21d83f12f748": 1798449457.421996,
-    "9938944946855e97974e13e4f30f17b25fdb81d0e915bfe1638eb4c5fae299b9": 1798449457.421996,
     "4f290528da1633c4dabe341f0325bbcfa08d26fcedec88f44fc53f771cc40357": 1798451618.391607,
     "52b09e178e132093abfbf6800d766d4c7314c9e115e93a45ebefbbf643fa83ba": 1798451618.391607,
     "ea1493e0658c66b4f451e0066537fb4ec753f3569c7ca66e3c6df317aff73c52": 1798451618.391607,
@@ -2193,30 +2189,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798454765.6142926,
+    "last_start_ts": 1798455014.6972265,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798454765.6142926,
-    "last_success_ts": 1798454765.6142926,
+    "last_run_ts": 1798455014.6972265,
+    "last_success_ts": 1798455014.6972265,
     "last_candidates": 0,
     "last_published": 0,
     "queue_size": 18
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 1798458345.631683,
+      "disabled_until": 1798458589.122434,
       "reason": "The read operation timed out",
-      "updated_at": 1798454745.6316864
+      "updated_at": 1798454989.1224368
     },
     "GROQ": {
-      "disabled_until": 1798458348.723744,
+      "disabled_until": 1798458591.978163,
       "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1798454748.723746
+      "updated_at": 1798454991.9781644
     },
     "OPENAI": {
-      "disabled_until": 1798541165.491999,
+      "disabled_until": 1798541414.54994,
       "reason": "DAILY_QUOTA_OR_CREDITS",
-      "updated_at": 1798454765.4920006
+      "updated_at": 1798455014.5499413
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2224,9 +2220,9 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 1798458364.0360668,
+      "disabled_until": 1798458613.4195054,
       "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
-      "updated_at": 1798454764.0360687
+      "updated_at": 1798455013.4195082
     }
   },
   "stories": {
@@ -2632,78 +2628,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798203226,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 30.14,
-      "candidates": 0,
-      "queue_before": 17,
-      "queue_after": 17,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 12,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1798203938,
       "status": "OK",
@@ -24494,6 +24418,78 @@
             "title": "50–60 токенов в секунду на старом MAC CORE‑I7",
             "final_score": 60.5
           }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 2,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
+    },
+    {
+      "ts": 1798455014,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 45.92,
+      "candidates": 0,
+      "queue_before": 18,
+      "queue_after": 18,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 0,
+          "average_score": null,
+          "bonus_total": 0.0,
+          "max_score": null,
+          "high_fit_8_10": 0,
+          "last": null
         },
         "queue_score_audit": {
           "pre_ai_below_final_threshold": 2,
