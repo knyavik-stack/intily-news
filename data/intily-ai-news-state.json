@@ -1522,7 +1522,8 @@
     "5df0209cc8f0da850d6e646fe1b6dd5d113cf73b686fa9af07ae8f08edafecd5": 1798487850,
     "99b29047397007f9c0ade08a21ee735f5f32c91174180fbe37f4560b0c3de3de": 1798520731,
     "54133292d920a9eae57c4d048e17de13d6a53fd1963f8950434b04ed48bb2f54": 1798521452,
-    "c8f5d70c77814663974a2f1f38949b7c00407fa7e6e547dbc91f6c01b076b539": 1798521686
+    "c8f5d70c77814663974a2f1f38949b7c00407fa7e6e547dbc91f6c01b076b539": 1798521686,
+    "d95cefe6babd5f86597c2cb32467c4ed9f18971f5d370d6b8ace5bf348922fae": 1798522167
   },
   "known": {
     "f1a1d2c2a7886cc6995846b063be1384a0210eb623ba2b92683e98877d30c2f7": 1798520485.442801,
@@ -1536,45 +1537,6 @@
     "c036f2a3f4c98591dff8c362c1db6fa26f52cf3e4fda7078058fda9f2f3cf58b": 1798520485.442801
   },
   "queue": [
-    {
-      "region": "RUSSIA",
-      "title": "От альфа‑бета фильтра к ESKF: почему навигация на IMU улетает вбок и как это исправить",
-      "link": "https://habr.com/ru/articles/1126384/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126384",
-      "desc": "В начале 2023-го я писал здесь про альфа-бета фильтр Калмана — «фильтр Hello, world!» . Тогда в модели было два числа — координата и скорость, а датчик просто добавлял к координате гауссов шум. Для первого знакомства такая задача идеальна: пара строк обновления, понятный смысл весов, никакой матричной алгебры. Но стоит заменить абстрактную точку на робот с настоящим MEMS-гироскопом и акселерометром, и простая модель разваливается за считаные секунды. Причин тому три, и все они физические, а не программные. Акселерометр измеряет не то, что мы от него ждём, гироскоп медленно, но неумолимо плывёт, а спутниковая навигация не просто шумит — она иногда выдаёт ложные координаты на десятки метров. Добавьте сюда помещение или металлический ангар, где спутники пропадают вовсе, и становится ясно, почему в навигации не ограничиваются одним фильтром на два состояния. В этой статье пройдём путь от сырых показаний инерциального модуля до устойчивого слияния нескольких датчиков. Сначала разберёмся, откуда берутся ошибки IMU и куда они ведут при интегрировании. Потом посмотрим, как устроен фильтр ошибки состояния (ESKF) и зачем он нужен при уже знакомом кватернионе. Затем разберём гейт Махаланобиса и проверим его на числах: сколько ошибки он отрезает и сколько полезных измерений теряет. В конце добавим локализацию по радиомаякам UWB TDOA и обсудим, как отличить честный фильтр от красиво нарисованной кривой. Все численные результаты ниже получены на синтетическом стенде с фиксированным зерном генератора случайных чисел — их легко повторить на своём компьютере за пару секунд. Паспортные параметры MEMS приведены как типовые значения из открытой документации, статья официального отношения к производителю не имеет. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1798493019.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 7.0,
-        "event_concreteness": 13.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 0.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 46.0,
-        "audience_score": 7.0,
-        "audience_bonus": 21.0,
-        "final_score": 67.0
-      },
-      "base_score": 46.0,
-      "audience_bonus": 21.0,
-      "score_stage": "final",
-      "score": 67.0,
-      "key": "d95cefe6babd5f86597c2cb32467c4ed9f18971f5d370d6b8ace5bf348922fae",
-      "importance": 67.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "models",
-        "robotics",
-        "tools"
-      ],
-      "audience_score": 7.0,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
     {
       "region": "RUSSIA",
       "title": "Я заставил ИИ сделать мое приложение популярным, что я получил за 2 дня",
@@ -1613,6 +1575,43 @@
       "russia_weight_bonus": 0.0
     },
     {
+      "region": "WORLD",
+      "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPU1NZVGxfQk9uM250SG9BSnMzOEtYRU9EbmpGVXlXVWlQQVZMX0FWWGljRko4TUx0U0Etc29pdm1MdjFCYnRNSmZQU05mUDBBWngzaUNUODAtZTRWMDlnLWxpZGxpSDE5LVpwdVJ6SkNNTXBEYzVhNkd6QUlwMzBiSlZxdUFnSHFyalBuYWVzMUk5Q0NHUUl2MDk0cHdHb09nOWo0YVZGTmdEZTRUaEtCSV9sT1NTZm54UFhCbm5MdE82RVo2UWYyN0ZaMzJleW1wWkk0NlJkTFlpODFSelMwVDN6dFRwWEFMc0VFMEFjcWppV21rZWppNFc2bVU5akNVWWZOdDgtOG83TFBnM0NhWGYwMUd0Y2xnckxlWktvZU1fNmRWcWRyQXBBS1Z3QWZaSkFXMVBma1JzZ1VhejByYnh5RnhXQWxORDR4OXQ0UVlrZEkxcFhobFNR?oc=5",
+      "desc": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority Tom's Hardware",
+      "source": "Tom's Hardware",
+      "time": 1798483116.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 7.0,
+        "event_concreteness": 12.5,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 2.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 41.5,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 65.5
+      },
+      "base_score": 41.5,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 65.5,
+      "key": "025e8ae8c4e2692c1b5576c0e556590dc3f21d4ff62940f1c9fb669dc30eabc3",
+      "importance": 65.5,
+      "editorial_value": 50.0,
+      "topics": [
+        "chips",
+        "security_regulation"
+      ],
+      "audience_score": 8.0,
+      "tier": "A"
+    },
+    {
       "region": "RUSSIA",
       "title": "Почему мы сопротивляемся ИИ, даже когда он хорошо делает нашу работу?",
       "link": "https://habr.com/ru/companies/context4/articles/1126428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126428",
@@ -1646,6 +1645,44 @@
       "audience_score": 7.0,
       "tier": "A",
       "russia_weight_bonus": 0.0
+    },
+    {
+      "region": "WORLD",
+      "title": "Bitget Wallet denies breach after fake AI agent tools appear on PyPI - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6SEFwRlpITU80c2ZFT1AzQmFoZllTb0ttbjU1Rnk4SF9vQ2o0dkY2Y3I3LWpvdzZNVWlocElLdVZMaTlkbHZrMkhPMnpfQkpGVFp5YkU0TFZneUJ2REZDODdzTmc5emhsaGM1UkRjMzcwaE9Ga05IOA?oc=5",
+      "desc": "Bitget Wallet denies breach after fake AI agent tools appear on PyPI Crypto Briefing",
+      "source": "Crypto Briefing",
+      "time": 1798493015.0,
+      "_score_components": {
+        "relevance": 12.0,
+        "ai_specificity": 5.5,
+        "impact": 8.0,
+        "event_concreteness": 12.0,
+        "practical_value": 0.0,
+        "novelty": 0.0,
+        "source_quality": 2.0,
+        "evidence": 1.0,
+        "freshness": 0.5,
+        "low_signal_penalty": 0.0,
+        "base_score": 41.0,
+        "audience_score": 8.0,
+        "audience_bonus": 24.0,
+        "final_score": 65.0
+      },
+      "base_score": 41.0,
+      "audience_bonus": 24.0,
+      "score_stage": "final",
+      "score": 65.0,
+      "key": "c036f2a3f4c98591dff8c362c1db6fa26f52cf3e4fda7078058fda9f2f3cf58b",
+      "importance": 65.0,
+      "editorial_value": 50.0,
+      "topics": [
+        "agents",
+        "security_regulation",
+        "tools"
+      ],
+      "audience_score": 8.0,
+      "tier": "A"
     },
     {
       "region": "WORLD",
@@ -1737,117 +1774,42 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 1.0,
-        "freshness": 1.5,
+        "freshness": 1.0,
         "low_signal_penalty": 0.0,
-        "base_score": 43.0,
+        "base_score": 42.5,
         "audience_score": 5.0,
         "audience_bonus": 15.0,
-        "final_score": 58.0
+        "final_score": 57.5
       },
-      "base_score": 43.0,
+      "base_score": 42.5,
       "audience_bonus": 15.0,
       "score_stage": "final",
-      "score": 58.0,
+      "score": 57.5,
       "key": "07bf18d0c93c48e3118121b07146d25c62433b1dc02ee4837b58e9165539ce74",
-      "importance": 58.0,
+      "importance": 57.5,
       "editorial_value": 50.0,
       "topics": [
         "business"
       ],
       "audience_score": 5.0,
       "tier": "A"
-    },
-    {
-      "region": "WORLD",
-      "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPU1NZVGxfQk9uM250SG9BSnMzOEtYRU9EbmpGVXlXVWlQQVZMX0FWWGljRko4TUx0U0Etc29pdm1MdjFCYnRNSmZQU05mUDBBWngzaUNUODAtZTRWMDlnLWxpZGxpSDE5LVpwdVJ6SkNNTXBEYzVhNkd6QUlwMzBiSlZxdUFnSHFyalBuYWVzMUk5Q0NHUUl2MDk0cHdHb09nOWo0YVZGTmdEZTRUaEtCSV9sT1NTZm54UFhCbm5MdE82RVo2UWYyN0ZaMzJleW1wWkk0NlJkTFlpODFSelMwVDN6dFRwWEFMc0VFMEFjcWppV21rZWppNFc2bVU5akNVWWZOdDgtOG83TFBnM0NhWGYwMUd0Y2xnckxlWktvZU1fNmRWcWRyQXBBS1Z3QWZaSkFXMVBma1JzZ1VhejByYnh5RnhXQWxORDR4OXQ0UVlrZEkxcFhobFNR?oc=5",
-      "desc": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority Tom's Hardware",
-      "source": "Tom's Hardware",
-      "time": 1798483116.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 7.0,
-        "event_concreteness": 12.5,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 2.0,
-        "freshness": 0.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 41.5,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 41.5
-      },
-      "base_score": 41.5,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 41.5,
-      "key": "025e8ae8c4e2692c1b5576c0e556590dc3f21d4ff62940f1c9fb669dc30eabc3",
-      "importance": 41.5,
-      "editorial_value": 50.0,
-      "topics": [
-        "chips",
-        "security_regulation"
-      ],
-      "audience_score": null,
-      "tier": "A"
-    },
-    {
-      "region": "WORLD",
-      "title": "Bitget Wallet denies breach after fake AI agent tools appear on PyPI - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6SEFwRlpITU80c2ZFT1AzQmFoZllTb0ttbjU1Rnk4SF9vQ2o0dkY2Y3I3LWpvdzZNVWlocElLdVZMaTlkbHZrMkhPMnpfQkpGVFp5YkU0TFZneUJ2REZDODdzTmc5emhsaGM1UkRjMzcwaE9Ga05IOA?oc=5",
-      "desc": "Bitget Wallet denies breach after fake AI agent tools appear on PyPI Crypto Briefing",
-      "source": "Crypto Briefing",
-      "time": 1798493015.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 5.5,
-        "impact": 8.0,
-        "event_concreteness": 12.0,
-        "practical_value": 0.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 1.0,
-        "freshness": 0.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 41.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 41.0
-      },
-      "base_score": 41.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 41.0,
-      "key": "c036f2a3f4c98591dff8c362c1db6fa26f52cf3e4fda7078058fda9f2f3cf58b",
-      "importance": 41.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "security_regulation",
-        "tools"
-      ],
-      "audience_score": null,
-      "tier": "A"
     }
   ],
   "health": {
-    "last_start_ts": 1798521686.7986841,
+    "last_start_ts": 1798522167.0376234,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798521686.7986841,
-    "last_success_ts": 1798521686.7986841,
+    "last_run_ts": 1798522167.0376234,
+    "last_success_ts": 1798522167.0376234,
     "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 8
+    "queue_size": 7
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798521686.7497644
+      "updated_at": 1798522172.1605432
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2241,12 +2203,18 @@
       "desc": "UK watchdog warns against sharing bank details with AI agents as cyberattacks rattle global banking Firstpost",
       "source": "Firstpost",
       "region": "WORLD"
+    },
+    "d95cefe6babd5f86597c2cb32467c4ed9f18971f5d370d6b8ace5bf348922fae": {
+      "time": 1798522167,
+      "title": "От альфа‑бета фильтра к ESKF: почему навигация на IMU улетает вбок и как это исправить",
+      "desc": "В начале 2023-го я писал здесь про альфа-бета фильтр Калмана — «фильтр Hello, world!» . Тогда в модели было два числа — координата и скорость, а датчик просто добавлял к координате гауссов шум. Для первого знакомства такая задача идеальна: пара строк обновления, понятный смысл весов, никакой матричной алгебры. Но стоит заменить абстрактную точку на робот с настоящим MEMS-гироскопом и акселерометром, и простая модель разваливается за считаные секунды. Причин тому три, и все они физические, а не программные. Акселерометр измеряет не то, что мы от него ждём, гироскоп медленно, но неумолимо плывёт, а спутниковая навигация не просто шумит — она иногда выдаёт ложные координаты на десятки метров. Добавьте сюда помещение или металлический ангар, где спутники пропадают вовсе, и становится ясно, почему в навигации не ограничиваются одним фильтром на два состояния. В этой статье пройдём путь от сырых показаний инерциального модуля до устойчивого слияния нескольких датчиков. Сначала разберёмся, откуда берутся ошибки IMU и куда они ведут при интегрировании. Потом посмотрим, как устроен фильтр ошибки состояния (ESKF) и зачем он нужен при уже знакомом кватернионе. Затем разберём гейт Махаланобиса и проверим его на числах: сколько ошибки он отрезает и сколько полезных измерений теряет. В конце добавим локализацию по радиомаякам UWB TDOA и обсудим, как отличить честный фильтр от красиво нарисованной кривой. Все численные результаты ниже получены на синтетическом стенде с фиксированным зерном генератора случайных чисел — их легко повторить на своём компьютере за пару секунд. Паспортные параметры MEMS приведены как типовые значения из открытой документации, статья официального отношения к производителю не имеет. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "WORLD",
@@ -2263,97 +2231,10 @@
     "WORLD",
     "WORLD",
     "WORLD",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798263447,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 7.14,
-      "candidates": 0,
-      "queue_before": 6,
-      "queue_after": 5,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://www.tokenpost.com/news/technology/82395",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 9.0,
-          "bonus_total": 54.0,
-          "max_score": 10.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Снижение затрат на производство 3D-контента и ускорение рабочих процессов для медиа-продакшена.",
-            "title": "Nvidia Releases AI Agent for Creating Editable 3D Video Scenes - TOKENPOST",
-            "final_score": 67.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 2,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798264884,
       "status": "OK",
@@ -24284,11 +24165,101 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798522167,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 14.93,
+      "candidates": 0,
+      "queue_before": 8,
+      "queue_after": 7,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/articles/1126384/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126384",
+            "image_url": "https://habrastorage.org/extt/2e/c1/f8/2ec1f8d38b9ec4eae13b8159533b45e2.png",
+            "width": 1649,
+            "height": 640,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 7.67,
+          "bonus_total": 69.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Критически важная база для разработчиков робототехники и систем навигации, предотвращающая фатальные ошибки в алгоритмах.",
+            "title": "От альфа‑бета фильтра к ESKF: почему навигация на IMU улетает вбок и как это исправить",
+            "final_score": 67.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1798520485.442801,
-  "last_publish_ts": 1798521686.7986841,
+  "last_publish_ts": 1798522167.0376234,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
