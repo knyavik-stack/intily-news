@@ -1,7 +1,5 @@
 {
   "published": {
-    "fc983ca3457eb2b6c2a4d0df4231eb2bfd053259cfaaa1cc3cc13226ea781b40": 1796031909,
-    "078fa77fb8c47ec7719831477f5eb45dcddc4737221cbbd47d10825f4bdfee2d": 1796032150,
     "06771df3fd19ee5d5a5b55f55005b9a627c0c4f15e844efdca97a8cd35f0fbc6": 1796032633,
     "592e13ee57da83243910bf9bcc43d9cb521ea6d5ecd36098194870bfa8ed457d": 1796032866,
     "e861a503c40e6f8023911c672a4913fefb6719d0bc0734f4dffc0f49bc1ffcdb": 1796034782,
@@ -1618,19 +1616,19 @@
         "novelty": 0.0,
         "source_quality": 2.0,
         "evidence": 3.0,
-        "freshness": 2.0,
+        "freshness": 1.5,
         "low_signal_penalty": 0.0,
-        "base_score": 45.5,
+        "base_score": 45.0,
         "audience_score": 8.0,
         "audience_bonus": 24.0,
-        "final_score": 69.5
+        "final_score": 69.0
       },
-      "base_score": 45.5,
+      "base_score": 45.0,
       "audience_bonus": 24.0,
       "score_stage": "final",
-      "score": 69.5,
+      "score": 69.0,
       "key": "ec54e194435a39491cea803774c2140c946d4463f27f7f07f55c901242fe5578",
-      "importance": 69.5,
+      "importance": 69.0,
       "editorial_value": 50.0,
       "topics": [
         "models"
@@ -1920,21 +1918,21 @@
         "freshness": 1.0,
         "low_signal_penalty": 0.0,
         "base_score": 45.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 45.0
+        "audience_score": 4.0,
+        "audience_bonus": 12.0,
+        "final_score": 57.0
       },
       "base_score": 45.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 45.0,
+      "audience_bonus": 12.0,
+      "score_stage": "final",
+      "score": 57.0,
       "key": "2e2c6a93f145b84c0469e82df1b9c3e5abbce2189b8541198f606448a547e512",
-      "importance": 45.0,
+      "importance": 57.0,
       "editorial_value": 50.0,
       "topics": [
         "research"
       ],
-      "audience_score": null,
+      "audience_score": 4.0,
       "tier": "A"
     },
     {
@@ -2122,30 +2120,30 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798623688.584278,
+    "last_start_ts": 1798624201.0441236,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798623688.584278,
-    "last_success_ts": 1798623688.584278,
+    "last_run_ts": 1798624201.0441236,
+    "last_success_ts": 1798624201.0441236,
     "last_candidates": 0,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 15
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798623688.4645422
+      "disabled_until": 1798627784.0660353,
+      "reason": "The read operation timed out",
+      "updated_at": 1798624184.0660381
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798622486.89427
+      "disabled_until": 1798627787.15075,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798624187.1507525
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798622486.89427
+      "disabled_until": 1798710600.8958578,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1798624200.8958597
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2153,19 +2151,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798622486.89427
+      "disabled_until": 1798627799.3920066,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798624199.3920085
     }
   },
   "stories": {
-    "3178406d82cab47c1ebfae162a0ff2619ca5f02c0feb658c153b12a5ba70d2fc": {
-      "time": 1798537526,
-      "title": "Как я сделал пошаговую стратегию в духе HoMM без опыта в разработке на «железе» без видеокарты",
-      "desc": "Начну довольно банально — я не разработчик и уж тем более у меня нет опыта в разработке игр, но есть определенная насмотренность в игровой индустрии с самого детства, ну и общее понимания того, как делаются проекты, в общем‑то любые. Осенью после того как я сделал все задачи обязательные которые нужны были мне для работы, а подписка клода была уже оплачена я по‑приколу отправил ИИ первый промпт о том, что разработай ка игру мне в духе героев. Было интересно посмотреть что он сделает, ну и как‑то шаг за шагом я втянулся и решил довести эту задачку до какого‑то логического завершения. Так сказать хотелось проверить на что способна технология. 20 декабря я наконец закончил игру и выложил ее на itch.io (кому будет интересно самому поиграть, ссылка будет в конце статьи). Игра была собрана максимально бюджетно, насколько это было только возможно, сервак с одним ядром и 2 ГБ памяти, видеокарты нет. Код и картинки делали Claude и GPT. Подписки обычные: ChatGPT Plus за 20 долларов в месяц и Claude Pro. Моя работа была в том, чтобы ставить задачи, играть в каждую сборку и говорить, что получилось плохо. Плохо получалось часто. Ниже одни и те же сцены в трёх версиях игры. Это не реконструкция: история проекта сохранилась целиком, я запустил старые сборки и снял их заново. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "a47ce9ffdc3bcdb81ed1f5f6576fcb88b02a9c363abcebe05b960fc2ff351f60": {
       "time": 1798538489,
       "title": "Достать ножи: киберзащитники готовятся к новогодним атакам с применением ИИ‑агентов",
@@ -2596,147 +2587,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1798373359,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 42.35,
-      "candidates": 17,
-      "queue_before": 0,
-      "queue_after": 6,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 10,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 7,
-        "candidate_count": 17,
-        "admission_rate": 41.18,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "unknown": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": null,
-            "source_url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
-            "image_url": null,
-            "width": null,
-            "height": null,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 7.33,
-          "bonus_total": 66.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Демонстрация автономных агентов указывает на скорый переход от чат-ботов к автоматизации бизнес-процессов.",
-            "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
-            "final_score": 66.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 6,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 58,
-        "raw_items": 486,
-        "source_counts": {
-          "TechCrunch AI": 0,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 0,
-          "Habr AI/News": 40,
-          "CNews": 0,
-          "Euronews": 18
-        },
-        "score_filtered": 459,
-        "quality_filtered": 6,
-        "story_dedup": 4,
-        "candidates": 17,
-        "candidate_rate": 0.0397,
-        "score_buckets": {
-          "0–39": 438,
-          "40–49": 27,
-          "50–59": 20,
-          "60–69": 1,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 2,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798374849,
       "status": "OK",
@@ -23094,6 +22944,84 @@
         "OPENAI": {
           "blocked": false,
           "reason": ""
+        }
+      }
+    },
+    {
+      "ts": 1798624201,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "no_eligible_item",
+      "searched": false,
+      "duration_sec": 42.31,
+      "candidates": 0,
+      "queue_before": 15,
+      "queue_after": 15,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 4.0,
+          "bonus_total": 12.0,
+          "max_score": 4.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 4.0,
+            "bonus": 12.0,
+            "reason": "Новость носит ознакомительный характер о развивающемся рынке без прямой применимости для текущих бизнес-процессов.",
+            "title": "Tanzania’s 2026 tech breakthroughs: $90 million startup funding, first satellite and AI push - www.thecitizen.co.tz",
+            "final_score": 57.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 5,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
         }
       }
     }
