@@ -1,6 +1,5 @@
 {
   "published": {
-    "c8c714ac74599a1b55cf1f5df15b4389b4b5b0dde63ae513871e788bb7a73520": 1796056865,
     "79e4e935ce2ee1b80ae26911f44eb2ca4f9ccfb595bdd26b3f5245b447affa7d": 1796057585,
     "b425752ed31348edd85ed18c068e306d5b351f3fe664fff970f6119de4afc0ec": 1796058080,
     "570934f8f55c9bcaccc8cf69fbe6213c642850525bdd9b375ed90f309dce2026": 1796059505,
@@ -1555,7 +1554,8 @@
     "948390f76a12b05176b0b0510a7b3f365b51e9ef66c12307d7729b112d6abd53": 1798643596,
     "ba6428c655cd00a1877435c7760454917f078b9c9c0f04b0ffa780491035e5c3": 1798645294,
     "a8fa121af86d0d4511d4cb338d3a7ed4a0acdec284c3dfbd7af9f6182696e115": 1798645522,
-    "3da877570b3f487fd64ab18d5f4813d875a26a502d572e0ac02798ee1fd72187": 1798648641
+    "3da877570b3f487fd64ab18d5f4813d875a26a502d572e0ac02798ee1fd72187": 1798648641,
+    "340ac3ea38598137a99e780ba87ae593adebd385b3d6547e1cb499a82c531aa8": 1798649143
   },
   "known": {
     "a8fa121af86d0d4511d4cb338d3a7ed4a0acdec284c3dfbd7af9f6182696e115": 1798643836.025287,
@@ -1604,7 +1604,11 @@
       ],
       "audience_score": 8.0,
       "tier": "A",
-      "russia_weight_bonus": 0.0
+      "russia_weight_bonus": 0.0,
+      "last_failed_at": 1798649143,
+      "last_failure": "AI_PROVIDERS_UNAVAILABLE | ",
+      "failure_count": 1,
+      "next_retry_at": 1798649443
     },
     {
       "region": "WORLD",
@@ -2197,70 +2201,33 @@
       ],
       "audience_score": 4.0,
       "tier": "A"
-    },
-    {
-      "region": "RUSSIA",
-      "title": "Роутерами Netcraze теперь можно управлять через Алису, DeepSeek и других ИИ-агентов — компания запустила MCP-сервер - iXBT.com",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNS1PT0l4TUVTa0tFaGVTMEx6SmpPOEJhVnJQcjg0RHg4X3RGTVFYVVM1dWZoTGVaVEtMZFVpU1JQdzRUaDZQZjJfSTlQRzQ1YTkwajZYTzljTU4wVzdTNk1YUUpFdnY0MGpnY3Z5S3BSZ1FHT2VWSUpONmhQVjN4ODdRbWxIUVRqS2ZaX0hmbTM4OVFJcFVBN1c2OVFiU29kNEZKRnMwdjNBQWY1am9wTGQ3bzFyX1dYWGpJaDB0Z0I0Ul9DU1FmVm9sRnJzd2gwTmEwWF9ZMXdONFEtUUpvMlR3Zm53WUhJZmfSAe8BQVVfeXFMUC1JY2pOeDcyZjFEUE13Sl80Zi1wTk1VQm9NTlBVM2o1RFdHZ3ZfOFZUN1YyTU0yOW9uMzY4OUpvZFFzT0RBdGp2OVJkeWJyZ3dRQm03dEpLNFV3bDFCN1lkMGFYX2VaZjRTbTI4d3ByUzBLX3BKbUVVREdTMWhLYklwNzRJc3pDQncyT3lVZzI1VG81M2VfSGJ5WHdfem90OEUtX2tnMU5KQUZyWkowblZnUTV2QWMyNU5wdEVNMzBvRDlZOVNnc3Vsd0dkc0JCWnFPZWJjanVyYTZ6VnBQeHNQWHJrWVJWQ05obXBKemM?oc=5",
-      "desc": "Роутерами Netcraze теперь можно управлять через Алису, DeepSeek и других ИИ-агентов — компания запустила MCP-сервер iXBT.com",
-      "source": "iXBT.com",
-      "time": 1798639380.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 4.5,
-        "impact": 7.0,
-        "event_concreteness": 10.0,
-        "practical_value": 3.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 2.0,
-        "freshness": 1.5,
-        "low_signal_penalty": 0.0,
-        "base_score": 42.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 42.0
-      },
-      "base_score": 42.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 42.0,
-      "key": "340ac3ea38598137a99e780ba87ae593adebd385b3d6547e1cb499a82c531aa8",
-      "importance": 42.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
     }
   ],
   "health": {
-    "last_start_ts": 1798648641.4871156,
+    "last_start_ts": 1798649143.4026237,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798648641.4871156,
-    "last_success_ts": 1798648641.4871156,
-    "last_candidates": 35,
+    "last_run_ts": 1798649143.4026237,
+    "last_success_ts": 1798649143.4026237,
+    "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 18
+    "queue_size": 17
   },
   "providers": {
     "GEMINI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798648641.3642106
+      "disabled_until": 1798652740.1759262,
+      "reason": "The read operation timed out",
+      "updated_at": 1798649140.175929
     },
     "GROQ": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798648631.7180884
+      "disabled_until": 1798652746.6589334,
+      "reason": "GROQ_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798649146.6589355
     },
     "OPENAI": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798648631.7180884
+      "disabled_until": 1798735570.2889419,
+      "reason": "DAILY_QUOTA_OR_CREDITS",
+      "updated_at": 1798649170.2889438
     },
     "GITHUB_MODELS": {
       "disabled_until": 0,
@@ -2268,26 +2235,12 @@
       "updated_at": 1789464749.646598
     },
     "OPENROUTER": {
-      "disabled_until": 0,
-      "reason": "",
-      "updated_at": 1798648631.7180884
+      "disabled_until": 1798652769.3329544,
+      "reason": "OPENROUTER_EMPTY_OR_INVALID_CONTENT",
+      "updated_at": 1798649169.3329563
     }
   },
   "stories": {
-    "93adbd58eba29b1dca869ee1346268d7329344aaf8b1abc8af8256f8ab08a00d": {
-      "time": 1798562483,
-      "title": "Как мы автоматизировали анализ конкурентов с помощью Claude Code",
-      "desc": "Привет, Хабр! Меня зовут Таня, я продуктовый аналитик в команде Naumen Erudite — платформы для автоматизации клиентского сервиса и продаж с помощью голосовых роботов, чат‑ботов и ИИ‑агентов. Раньше на подробный анализ одного конкурента у меня уходило от одного до двух рабочих дней . Сейчас большую часть информации собирает Claude, и на ту же задачу я трачу от получаса до двух часов . К началу автоматизации у нас уже был отлаженный процесс. Хотелось сохранить и глубину исследования, и привычный формат работы с результатами. А еще очень не хотелось потратить сэкономленные на сборе информации часы на проверку того, что насобирала нейросеть. Расскажу, как мы перенесли наш процесс в Claude Code, зачем понадобились линтер и отдельный агент-ревьюер и как теперь используем накопленные исследования в работе над продуктом. Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
-    "f80852cb7ccd40c1264155682c43c8ec8a419bcc2834197fa9327476ace9f7d8": {
-      "time": 1798562723,
-      "title": "Собрал SaaS сервис-индексатор на нейросетях, а потом спасал прод по инфе из 90-х",
-      "desc": "Некоторое время назад, я делился своими мыслями по поводу экономии при использовании нейросетей при выполнении задач по созданию SaaS-сервиса. Интересно было увидеть реакции читателей и публикуя статью, я со стороны еще раз просмотрел данную ситуацию и сделал соответсвующие выводы)) Так как программистом я не стал – то эту роль я оставил моим нейросетевым помощникам, каждый из них выполнял свою задачу, перепоручал другому – короче получилось что-то вроде тамагочи. В комментариях мне писали, что создать сервис сейчас несложно, гораздо трудней привлечь на него посетителей, заставить его приносить деньги, править и обновлять при необходимости, чтобы в итоге не закопаться в этих правках и не получить на выходе неповоротливого монстра. И с этими людьми я полностью согласен. После задорного стучания себя по груди пяткой, наступила серая рутина: то тестировщики выявят двойные начисления, после оптимизации в истории у клиентов нули вылазиют, страшная ошибка 500, после какой то простенькой команды в консоли, после которой все очереди встали. Возможно если работала команда спецов – все это вызывало бы скуку, или даже не появилось бы, но для меня это был очередной алярм, который начинал постепенно утомлять. Как выяснилось нейросеть код пишут быстро и красиво, но получаются такие ошибки от которых программисты закатывают глаза и говорят «Пфф – мы знали про это с 90х» Хочу поделиться в данной статье пятью историями, которые возможно другим помогут обойти грабли и перестать по ним бегать, а сервисы не будут падать. Что за сервис я сделал? Мое детище называется indexerpro.net , который выполняет несложную но уникальную и востребованную функцию ускорения индексации ссылок. В большинстве случаев на переобход ботами от поисковых систем стоит ограничение на количество отправляемых урлов, а также нет возможности приводить ботов на чужие ссылки. Секрет привлечения ботов на ссылки я конечно не расскажу, речь пойдёт про веб-кабинет, биллинг, базу и фоновую часть моего сервиса индексации ссылок для Google и Яндекса, расскажу только про SaaS-обвязку. При начальном составления проекта кабинета, я сразу отказался от микросервисов, Docker-оркестраторов и лишнего зоопарка. Мне нужно было понимать, что где лежит на сервере, и не чинить потом пять слоёв инфраструктуры ради одной правки. Сделал монолит на PHP 8.3, Laravel 13 и Blade. За месяцы развития кабинет заметно оброс мясом: сейчас в кодовой базе 66 миграций, 16 моделей, 51 контроллер, 20 сервисных классов, 18 консольных команд, 7 фоновых Job-ов, 80 Blade-шаблонов и около 300 маршрутов (из них 16 эндпоинтов Developer REST API). Основная база это MySQL, и очереди крутятся там же, на драйвере database, без Redis на старте, чтобы не плодить лишние сервисы. Кэш и сессии файловые. По функциям там обычный набор сервиса, которых на просторах интернета пруд пруди: внутренний биллинг с балансом в баллах, журналом транзакций и автоматическими возвратами, несколько платёжных шлюзов (ЮKassa (потом Читать далее",
-      "source": "Habr AI/News",
-      "region": "RUSSIA"
-    },
     "01c40d55eeedb91cff6db6a4012a40488fb27916bc53957fc4619e179857c013": {
       "time": 1798562975,
       "title": "Google says attacker stole code of Gemini AI models in cyber breach - CNBC",
@@ -2749,11 +2702,17 @@
       "desc": "В августе я опубликовал на Хабре статью «Почему робот за $20 000 может оказаться дороже рабочего за $50 000 в год» , в которой попытался посчитать реальную стоимость эксплуатации человекоподобного робота на производстве. Одним из допущений в расчётах была четверть ставки сотрудника на надзор за каждым роботом. В комментариях один из читателей задал вполне закономерный вопрос: Почему на каждого робота повесили сотрудника на 1/4 ставки? Один человек с утра до вечера следит за 4 роботами? Спустя четыре месяца мне попался довольно любопытный пример из реального производства. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "340ac3ea38598137a99e780ba87ae593adebd385b3d6547e1cb499a82c531aa8": {
+      "time": 1798649143,
+      "title": "Роутерами Netcraze теперь можно управлять через Алису, DeepSeek и других ИИ-агентов — компания запустила MCP-сервер - iXBT.com",
+      "desc": "Роутерами Netcraze теперь можно управлять через Алису, DeepSeek и других ИИ-агентов — компания запустила MCP-сервер iXBT.com",
+      "source": "iXBT.com",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "WORLD",
@@ -2771,149 +2730,10 @@
     "RUSSIA",
     "WORLD",
     "WORLD",
+    "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798438164,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 34.46,
-      "candidates": 17,
-      "queue_before": 6,
-      "queue_after": 9,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 6,
-        "known_recent": 0,
-        "already_queued": 5,
-        "story_queue": 2,
-        "story_history": 0,
-        "added": 4,
-        "candidate_count": 17,
-        "admission_rate": 23.53,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/articles/1125886/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125886",
-            "image_url": "https://habrastorage.org/extt/eb/88/62/eb8862abb9ee1dd7d2071442b4ab198e.jpg",
-            "width": 760,
-            "height": 428,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.5,
-          "bonus_total": 45.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Критический риск безопасности для медицинских AI-продуктов требует немедленного внедрения жестких guardrails.",
-            "title": "Исследование: чат‑боты отказываются от безопасных медрекомендаций при возражениях пользователей",
-            "final_score": 74.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 56,
-        "raw_items": 582,
-        "source_counts": {
-          "TechCrunch AI": 2,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 0,
-          "Habr AI/News": 36,
-          "CNews": 7,
-          "Euronews": 11
-        },
-        "score_filtered": 545,
-        "quality_filtered": 17,
-        "story_dedup": 3,
-        "candidates": 17,
-        "candidate_rate": 0.0323,
-        "score_buckets": {
-          "0–39": 510,
-          "40–49": 52,
-          "50–59": 17,
-          "60–69": 3,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 2,
-          "7": 4,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 1,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798438424,
       "status": "OK",
@@ -23167,11 +22987,103 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798649143,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 51.44,
+      "candidates": 0,
+      "queue_before": 18,
+      "queue_after": 17,
+      "published": 1,
+      "publish_attempts": 2,
+      "item_failures": 1,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 1,
+          "fallback_reasons": {
+            "HTTP Error 403: Forbidden": 1
+          },
+          "sources": {},
+          "last": {
+            "status": "fallback_text",
+            "method": null,
+            "source_url": null,
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": "HTTP Error 403: Forbidden"
+          }
+        },
+        "audience": {
+          "evaluated": 1,
+          "average_score": 7.0,
+          "bonus_total": 21.0,
+          "max_score": 7.0,
+          "high_fit_8_10": 0,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Новый способ автоматизации сетевого оборудования через ИИ‑агентов",
+            "title": "Роутерами Netcraze теперь можно управлять через Алису, DeepSeek и других ИИ-агентов — компания запустила MCP-сервер - iXBT.com",
+            "final_score": 63.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [
+          "GROQ",
+          "OPENROUTER",
+          "OPENAI"
+        ],
+        "used": null,
+        "failovers": 0,
+        "failures": 3,
+        "blocked": 5,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": true,
+          "reason": "The read operation timed out"
+        },
+        "GROQ": {
+          "blocked": true,
+          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
+        },
+        "OPENAI": {
+          "blocked": true,
+          "reason": "DAILY_QUOTA_OR_CREDITS"
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1798648641.4871156,
-  "last_publish_ts": 1798648641.4871156,
+  "last_publish_ts": 1798649143.4026237,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
