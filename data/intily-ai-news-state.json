@@ -1559,20 +1559,20 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1798710085.6694489,
+    "last_start_ts": 1798710310.6590395,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798710085.6694489,
-    "last_success_ts": 1798710085.6694489,
-    "last_candidates": 15,
-    "last_published": 1,
+    "last_run_ts": 1798710310.6590395,
+    "last_success_ts": 1798710310.6590395,
+    "last_candidates": 14,
+    "last_published": 0,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798710111.9557736
+      "updated_at": 1798710349.4662783
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1596,13 +1596,6 @@
     }
   },
   "stories": {
-    "0b138ead337a42c450213ca719e0e3587cb543a0918dc2003e204a5fac07b321": {
-      "time": 1798623688,
-      "title": "South Korea says cyberattacks may have exposed foreign travellers' immigration records",
-      "desc": "The disclosure comes days after South Korea’s customs authorities reported a separate cyberattack that may have exposed the personal data of 860,000 travellers. The agency suspects hackers used AI in the attack.",
-      "source": "Euronews",
-      "region": "WORLD"
-    },
     "6e16ddc12b95529c484ebb33ee19aeb5fe78819fe7d3bb1be8a49a493dc5d207": {
       "time": 1798624408,
       "title": "Oxford Scientists Develop AI Tool Using 19,000 Patient Scans to Detect Hidden Heart Attack Risk Years Early - International Business Times UK",
@@ -2068,139 +2061,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1798464086,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": true,
-      "duration_sec": 69.36,
-      "candidates": 26,
-      "queue_before": 14,
-      "queue_after": 18,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 13,
-        "known_recent": 2,
-        "already_queued": 3,
-        "story_queue": 2,
-        "story_history": 2,
-        "added": 4,
-        "candidate_count": 26,
-        "admission_rate": 15.38,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 8.0,
-          "bonus_total": 24.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Реальный опыт внедрения агентов позволяет избежать типичных ошибок при автоматизации бизнес-процессов.",
-            "title": "Что доверить ИИ‑агентам в крупной компании?",
-            "final_score": 78.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 4,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 63,
-        "query_errors": 1,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 155,
-        "raw_items": 1068,
-        "source_counts": {
-          "TechCrunch AI": 0,
-          "VentureBeat AI": -1,
-          "The Verge AI": 3,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 2,
-          "Habr AI/News": 40,
-          "CNews": 82,
-          "Euronews": 28
-        },
-        "score_filtered": 1000,
-        "quality_filtered": 35,
-        "story_dedup": 7,
-        "candidates": 26,
-        "candidate_rate": 0.0285,
-        "score_buckets": {
-          "0–39": 940,
-          "40–49": 95,
-          "50–59": 25,
-          "60–69": 8,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 2,
-          "6": 3,
-          "7": 9,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI",
-          "GROQ",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 4,
-        "blocked": 4,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1798464389,
       "status": "OK",
@@ -23049,10 +22909,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798710310,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 38.84,
+      "candidates": 14,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 13,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 0,
+        "candidate_count": 14,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.0,
+          "bonus_total": 48.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Необходимость учета регуляторных рисков при планировании инфраструктуры для обучения и масштабирования ИИ-проектов.",
+            "title": "Anthropic confirms it was a target too; CEO backs law tying AI research computing to security - CASRAI",
+            "final_score": 71.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 57,
+        "raw_items": 475,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 33,
+          "CNews": 3,
+          "Euronews": 21
+        },
+        "score_filtered": 443,
+        "quality_filtered": 17,
+        "story_dedup": 1,
+        "candidates": 14,
+        "candidate_rate": 0.0335,
+        "score_buckets": {
+          "0–39": 402,
+          "40–49": 58,
+          "50–59": 14,
+          "60–69": 1,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798710085.6694489,
+  "last_search_ts": 1798710310.6590395,
   "last_publish_ts": 1798710085.6694489,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
