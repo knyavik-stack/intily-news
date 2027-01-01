@@ -1558,31 +1558,33 @@
     "c45f14e44ed2fcde7326cc148de753f796cc1b7ca0b459407d5903cf0addf358": 1798787090,
     "df7119c8f9deea8cfaf1c9e94b289b9ccfb095f5ecf436a09ff403db14c2c8e4": 1798788049,
     "ec2b62e79ba3e41e53bc72a986df250b002ec8ad73f6486e7a832ecff9c37cc0": 1798788540,
-    "0e8c0da317a56d4af126f11abf20966e8139ccbd00b937fe7abbf45eb913eb86": 1798788770
+    "0e8c0da317a56d4af126f11abf20966e8139ccbd00b937fe7abbf45eb913eb86": 1798788770,
+    "98acd6cbb3a1f7a0185fdf3214a954a7f38cb021ecb5a4826f3933ce20b12e6d": 1798790923
   },
   "known": {
     "9d29c6f5dc451ca0c57b15ebb059759c670606bf19bf8db97befe86ff866478d": 1798786126.138095,
     "c45f14e44ed2fcde7326cc148de753f796cc1b7ca0b459407d5903cf0addf358": 1798787090.993801,
     "df7119c8f9deea8cfaf1c9e94b289b9ccfb095f5ecf436a09ff403db14c2c8e4": 1798788049.954812,
     "ec2b62e79ba3e41e53bc72a986df250b002ec8ad73f6486e7a832ecff9c37cc0": 1798788540.5337813,
-    "0e8c0da317a56d4af126f11abf20966e8139ccbd00b937fe7abbf45eb913eb86": 1798788770.1546412
+    "0e8c0da317a56d4af126f11abf20966e8139ccbd00b937fe7abbf45eb913eb86": 1798788770.1546412,
+    "98acd6cbb3a1f7a0185fdf3214a954a7f38cb021ecb5a4826f3933ce20b12e6d": 1798790923.9152305
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1798790220.031168,
+    "last_start_ts": 1798790923.9152305,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798790220.031168,
-    "last_success_ts": 1798790220.031168,
-    "last_candidates": 10,
-    "last_published": 0,
+    "last_run_ts": 1798790923.9152305,
+    "last_success_ts": 1798790923.9152305,
+    "last_candidates": 11,
+    "last_published": 1,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798790250.2507544
+      "updated_at": 1798790954.891639
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1906,12 +1908,18 @@
       "desc": "WSJ рассказала о необычной для авиавластей США сделке с ИИ-стартапом РБК",
       "source": "РБК",
       "region": "RUSSIA"
+    },
+    "98acd6cbb3a1f7a0185fdf3214a954a7f38cb021ecb5a4826f3933ce20b12e6d": {
+      "time": 1798790923,
+      "title": "Anthropic to overhaul privacy practices, audit vendors after two incidents involving Claude users - ET Enterprise AI",
+      "desc": "Anthropic to overhaul privacy practices, audit vendors after two incidents involving Claude users ET Enterprise AI",
+      "source": "ET Enterprise AI",
+      "region": "WORLD"
     }
   },
   "publication_regions": [
     "WORLD",
     "WORLD",
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "WORLD",
@@ -1928,87 +1936,10 @@
     "WORLD",
     "RUSSIA",
     "WORLD",
-    "RUSSIA"
+    "RUSSIA",
+    "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1798560860,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 59.87,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 19,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 7.0,
-          "bonus_total": 21.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Понимание ландшафта инвестиций Nvidia помогает предсказать технологические тренды и потенциальные партнерства для бизнеса.",
-            "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-            "final_score": 71.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1798561544,
       "status": "OK",
@@ -23665,11 +23596,151 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798790923,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 33.37,
+      "candidates": 11,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 9,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 1,
+        "candidate_count": 11,
+        "admission_rate": 9.09,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 1,
+          "fallback_reasons": {
+            "HTTP Error 400: Bad Request": 1
+          },
+          "sources": {},
+          "last": {
+            "status": "fallback_text",
+            "method": null,
+            "source_url": null,
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": "HTTP Error 400: Bad Request"
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.0,
+          "bonus_total": 48.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Необходимость пересмотра политик безопасности при работе с облачными LLM из-за рисков утечки конфиденциальных данных.",
+            "title": "Anthropic to overhaul privacy practices, audit vendors after two incidents involving Claude users - ET Enterprise AI",
+            "final_score": 76.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 28,
+        "raw_items": 400,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 14,
+          "CNews": 0,
+          "Euronews": 14
+        },
+        "score_filtered": 379,
+        "quality_filtered": 9,
+        "story_dedup": 1,
+        "candidates": 11,
+        "candidate_rate": 0.0296,
+        "score_buckets": {
+          "0–39": 357,
+          "40–49": 31,
+          "50–59": 10,
+          "60–69": 2,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798790220.031168,
-  "last_publish_ts": 1798788770.1546412,
+  "last_search_ts": 1798790923.9152305,
+  "last_publish_ts": 1798790923.9152305,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
