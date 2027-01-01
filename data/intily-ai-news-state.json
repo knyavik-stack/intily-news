@@ -1557,21 +1557,23 @@
     "da0ea5739c7de8f8db145113865351fda9286e3922c66d0b16ce43d66005b672": 1798781560,
     "9d29c6f5dc451ca0c57b15ebb059759c670606bf19bf8db97befe86ff866478d": 1798786126,
     "c45f14e44ed2fcde7326cc148de753f796cc1b7ca0b459407d5903cf0addf358": 1798787090,
-    "df7119c8f9deea8cfaf1c9e94b289b9ccfb095f5ecf436a09ff403db14c2c8e4": 1798788049
+    "df7119c8f9deea8cfaf1c9e94b289b9ccfb095f5ecf436a09ff403db14c2c8e4": 1798788049,
+    "ec2b62e79ba3e41e53bc72a986df250b002ec8ad73f6486e7a832ecff9c37cc0": 1798788540
   },
   "known": {
     "9d29c6f5dc451ca0c57b15ebb059759c670606bf19bf8db97befe86ff866478d": 1798786126.138095,
     "c45f14e44ed2fcde7326cc148de753f796cc1b7ca0b459407d5903cf0addf358": 1798787090.993801,
-    "df7119c8f9deea8cfaf1c9e94b289b9ccfb095f5ecf436a09ff403db14c2c8e4": 1798788049.954812
+    "df7119c8f9deea8cfaf1c9e94b289b9ccfb095f5ecf436a09ff403db14c2c8e4": 1798788049.954812,
+    "ec2b62e79ba3e41e53bc72a986df250b002ec8ad73f6486e7a832ecff9c37cc0": 1798788540.5337813
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1798788049.954812,
+    "last_start_ts": 1798788540.5337813,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798788049.954812,
-    "last_success_ts": 1798788049.954812,
-    "last_candidates": 5,
+    "last_run_ts": 1798788540.5337813,
+    "last_success_ts": 1798788540.5337813,
+    "last_candidates": 8,
     "last_published": 1,
     "queue_size": 0
   },
@@ -1579,7 +1581,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798788086.9444273
+      "updated_at": 1798788570.013664
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1910,10 +1912,16 @@
       "desc": "Разработчик из команды GitHub Copilot в Microsoft Берк Холланд выпустил заявление в своём блоге, что «он покончил с ПО», так как эпоха классической разработки подошла к концу, а любой программный продукт стал «просто промптом». Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "ec2b62e79ba3e41e53bc72a986df250b002ec8ad73f6486e7a832ecff9c37cc0": {
+      "time": 1798788540,
+      "title": "SpaceXSI Launches Grok 5, Betting Big on AI Engineering and Coding Capabilities: Elon Musk Says It Is 'Not Nerfed' in a Swipe at Anthropic - NewsBreak: Local News & Alerts",
+      "desc": "SpaceXSI Launches Grok 5, Betting Big on AI Engineering and Coding Capabilities: Elon Musk Says It Is 'Not Nerfed' in a Swipe at Anthropic NewsBreak: Local News & Alerts",
+      "source": "NewsBreak: Local News & Alerts",
+      "region": "WORLD"
     }
   },
   "publication_regions": [
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "WORLD",
@@ -1932,86 +1940,10 @@
     "WORLD",
     "WORLD",
     "WORLD",
-    "RUSSIA"
+    "RUSSIA",
+    "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1798557203,
-      "status": "OK",
-      "business_result": "PUBLISH_FAILED",
-      "business_reason": "all_attempted_items_failed",
-      "searched": false,
-      "duration_sec": 20.05,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 19,
-      "published": 0,
-      "publish_attempts": 2,
-      "item_failures": 2,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GROQ",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": null,
-        "failovers": 0,
-        "failures": 4,
-        "blocked": 12,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "GEMINI_HTTP_503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\","
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1798557685,
       "status": "OK",
@@ -23480,11 +23412,151 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798788540,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 30.36,
+      "candidates": 8,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 6,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 1,
+        "candidate_count": 8,
+        "admission_rate": 12.5,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://finance.biggo.com/news/f215f863-f10d-45b1-af79-bb3103a1d94c",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.5,
+          "bonus_total": 45.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Рост стоимости и дефицит инфраструктуры напрямую влияют на бюджеты и стратегию внедрения ИИ-решений.",
+            "title": "Nvidia Reportedly to Invest $6.8 Billion to Help Samsung Electro-Mechanics Build Two AI Packaging Substrate Plants - BigGo Finance",
+            "final_score": 66.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 26,
+        "raw_items": 396,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 13,
+          "CNews": 0,
+          "Euronews": 13
+        },
+        "score_filtered": 379,
+        "quality_filtered": 8,
+        "story_dedup": 1,
+        "candidates": 8,
+        "candidate_rate": 0.0216,
+        "score_buckets": {
+          "0–39": 359,
+          "40–49": 28,
+          "50–59": 9,
+          "60–69": 0,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798788049.954812,
-  "last_publish_ts": 1798788049.954812,
+  "last_search_ts": 1798788540.5337813,
+  "last_publish_ts": 1798788540.5337813,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
