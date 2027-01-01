@@ -1559,12 +1559,12 @@
   "known": {},
   "queue": [],
   "health": {
-    "last_start_ts": 1798785421.128581,
+    "last_start_ts": 1798785887.7774749,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798785421.128581,
-    "last_success_ts": 1798785421.128581,
-    "last_candidates": 4,
+    "last_run_ts": 1798785887.7774749,
+    "last_success_ts": 1798785887.7774749,
+    "last_candidates": 6,
     "last_published": 0,
     "queue_size": 0
   },
@@ -1572,7 +1572,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798785452.4008892
+      "updated_at": 1798785922.4481
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1596,13 +1596,6 @@
     }
   },
   "stories": {
-    "5cdf896757d5c86ff7c4624e4e72283615ce02397128bd81f2c6c763d4276c26": {
-      "time": 1798699278,
-      "title": "Shapiro joins four other Democratic governors calling for states to enact AI regulations - Pittsburgh Business Times - The Business Journals",
-      "desc": "Shapiro joins four other Democratic governors calling for states to enact AI regulations - Pittsburgh Business Times The Business Journals",
-      "source": "The Business Journals",
-      "region": "WORLD"
-    },
     "4ecbc054de72d33e5625b9d84e05f056483f274bace14874408a2e3a134fdde1": {
       "time": 1798699509,
       "title": "Microsoft AI chief predicts rogue AI incident, medical breakthroughs in 2027 - South China Morning Post",
@@ -1935,78 +1928,6 @@
     "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1798553170,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": false,
-      "duration_sec": 39.53,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 19,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1798554108,
       "status": "OK",
@@ -23145,10 +23066,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798785887,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 34.68,
+      "candidates": 6,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 6,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 6,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.5,
+          "bonus_total": 45.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Необходимость адаптации внутренних политик безопасности и комплаенса под новые региональные стандарты регулирования ИИ.",
+            "title": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance - ABC7 Chicago",
+            "final_score": 63.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 60,
+        "query_errors": 4,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 24,
+        "raw_items": 358,
+        "source_counts": {
+          "TechCrunch AI": 1,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 10,
+          "CNews": 0,
+          "Euronews": 13
+        },
+        "score_filtered": 346,
+        "quality_filtered": 5,
+        "story_dedup": 1,
+        "candidates": 6,
+        "candidate_rate": 0.018,
+        "score_buckets": {
+          "0–39": 326,
+          "40–49": 25,
+          "50–59": 7,
+          "60–69": 0,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798785421.128581,
+  "last_search_ts": 1798785887.7774749,
   "last_publish_ts": 1798781560.8370986,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
