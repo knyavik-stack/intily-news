@@ -1578,16 +1578,15 @@
     "50e67741a95a67440c6d56d53f639deba93f1988cbb3bc16ac0972d44bf62c69": 1798878066
   },
   "known": {
-    "e7918a9ead0501d873a469be662988bbe7095e15198fc008c0ac4f6afdb4ac3d": 1798877328.0486066,
     "50e67741a95a67440c6d56d53f639deba93f1988cbb3bc16ac0972d44bf62c69": 1798878066.6975853
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1798882360.2210116,
+    "last_start_ts": 1798882840.692564,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798882360.2210116,
-    "last_success_ts": 1798882360.2210116,
+    "last_run_ts": 1798882840.692564,
+    "last_success_ts": 1798882840.692564,
     "last_candidates": 13,
     "last_published": 0,
     "queue_size": 0
@@ -1596,7 +1595,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798882396.232944
+      "updated_at": 1798882870.466087
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2029,96 +2028,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798659939,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 15.74,
-      "candidates": 0,
-      "queue_before": 17,
-      "queue_after": 16,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/articles/1127194/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127194",
-            "image_url": "https://habrastorage.org/extt/c2/b8/23/c2b8238b7d7f8ac778eeb049e83528c1.jpg",
-            "width": 1344,
-            "height": 756,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 6.0,
-          "bonus_total": 54.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Позволяет кратно сократить расходы и время на проверку AI-гипотез через создание локальной инфраструктуры.",
-            "title": "80 ГБ HBM2 по цене одной RTX 3090",
-            "final_score": 69.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 2,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798660162,
       "status": "OK",
@@ -25290,10 +25199,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798882840,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 29.79,
+      "candidates": 13,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 12,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 0,
+        "candidate_count": 13,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.0,
+          "bonus_total": 48.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Снижение стоимости и упрощение автоматизированного поиска уязвимостей требует пересмотра процессов безопасности.",
+            "title": "Microsoft launches MAI Cyber 2 Flash, a low-cost AI model for finding software vulnerabilities - ET CIO",
+            "final_score": 75.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 62,
+        "query_errors": 2,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 40,
+        "raw_items": 474,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 30,
+          "CNews": 0,
+          "Euronews": 10
+        },
+        "score_filtered": 440,
+        "quality_filtered": 16,
+        "story_dedup": 5,
+        "candidates": 13,
+        "candidate_rate": 0.03,
+        "score_buckets": {
+          "0–39": 419,
+          "40–49": 36,
+          "50–59": 17,
+          "60–69": 1,
+          "70–79": 1,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798882360.2210116,
+  "last_search_ts": 1798882840.692564,
   "last_publish_ts": 1798878066.6975853,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
