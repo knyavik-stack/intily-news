@@ -1590,20 +1590,20 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1798875169.3535643,
+    "last_start_ts": 1798875399.3028672,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798875169.3535643,
-    "last_success_ts": 1798875169.3535643,
+    "last_run_ts": 1798875399.3028672,
+    "last_success_ts": 1798875399.3028672,
     "last_candidates": 13,
-    "last_published": 1,
+    "last_published": 0,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798875200.5589845
+      "updated_at": 1798875440.2340038
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1627,13 +1627,6 @@
     }
   },
   "stories": {
-    "0e8c0da317a56d4af126f11abf20966e8139ccbd00b937fe7abbf45eb913eb86": {
-      "time": 1798788770,
-      "title": "WSJ рассказала о необычной для авиавластей США сделке с ИИ-стартапом - РБК",
-      "desc": "WSJ рассказала о необычной для авиавластей США сделке с ИИ-стартапом РБК",
-      "source": "РБК",
-      "region": "RUSSIA"
-    },
     "98acd6cbb3a1f7a0185fdf3214a954a7f38cb021ecb5a4826f3933ce20b12e6d": {
       "time": 1798790923,
       "title": "Anthropic to overhaul privacy practices, audit vendors after two incidents involving Claude users - ET Enterprise AI",
@@ -2043,143 +2036,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798648641,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 44.52,
-      "candidates": 35,
-      "queue_before": 19,
-      "queue_after": 18,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 18,
-        "known_recent": 1,
-        "already_queued": 7,
-        "story_queue": 0,
-        "story_history": 9,
-        "added": 0,
-        "candidate_count": 35,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/articles/1127132/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127132",
-            "image_url": "https://habr.com/share/publication/1127132/dc7f79a0968f8b22efe40d1d43643763/",
-            "width": 1200,
-            "height": 630,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 5.5,
-          "bonus_total": 33.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 4.0,
-            "bonus": 12.0,
-            "reason": "Личный лайфхак автора не несет прямой ценности для бизнес-процессов или разработки ИИ-продуктов.",
-            "title": "ИИ-моделирование своего веса, неделя 5",
-            "final_score": 57.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 63,
-        "query_errors": 1,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 144,
-        "raw_items": 1179,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 4,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 2,
-          "Habr AI/News": 40,
-          "CNews": 47,
-          "Euronews": 50
-        },
-        "score_filtered": 1102,
-        "quality_filtered": 31,
-        "story_dedup": 11,
-        "candidates": 35,
-        "candidate_rate": 0.0338,
-        "score_buckets": {
-          "0–39": 1044,
-          "40–49": 87,
-          "50–59": 42,
-          "60–69": 5,
-          "70–79": 1,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 4,
-          "5": 3,
-          "6": 3,
-          "7": 5,
-          "8": 1,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798649143,
       "status": "OK",
@@ -25118,10 +24974,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798875399,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 40.95,
+      "candidates": 13,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 10,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 3,
+        "added": 0,
+        "candidate_count": 13,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.0,
+          "bonus_total": 48.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Снижение стоимости и ускорение процесса поиска уязвимостей в коде для бизнеса.",
+            "title": "Microsoft launches MAI Cyber 2 Flash, a low-cost AI model for finding software vulnerabilities - ET CIO",
+            "final_score": 75.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 62,
+        "query_errors": 2,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 28,
+        "raw_items": 415,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 19,
+          "CNews": 0,
+          "Euronews": 8
+        },
+        "score_filtered": 383,
+        "quality_filtered": 14,
+        "story_dedup": 5,
+        "candidates": 13,
+        "candidate_rate": 0.0336,
+        "score_buckets": {
+          "0–39": 364,
+          "40–49": 33,
+          "50–59": 16,
+          "60–69": 1,
+          "70–79": 1,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798875169.3535643,
+  "last_search_ts": 1798875399.3028672,
   "last_publish_ts": 1798875169.3535643,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
