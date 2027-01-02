@@ -1578,7 +1578,8 @@
     "c0697ef56263f32464a85acce2a5be96d978147a9ec336131f324b21a8c3242c": 1798896527,
     "3cf7353fd7c98fe50b71b578933644bf5ca55881c0b58a37f69b08a6c64aa5c8": 1798897991,
     "5e35f6248686808bde2cea2fd96b2ce3f1a0773c1895ec0964a8708d9015c8f9": 1798898227,
-    "3077c63978cd165e06a6a47bb0b6a8ca5d3816132a63b18c16ec2f4c7af2380b": 1798898467
+    "3077c63978cd165e06a6a47bb0b6a8ca5d3816132a63b18c16ec2f4c7af2380b": 1798898467,
+    "dc48949cb78a6f493735e3ffb45b5753547a56eb93c80d0abc34ea949d0a8342": 1798898694
   },
   "known": {
     "4b6b67479145f7de014ff12107cb8ccf7ead3a032183c34a761e6acc2d2e1ad7": 1798893671.693906,
@@ -1668,45 +1669,6 @@
       "tier": "A"
     },
     {
-      "region": "RUSSIA",
-      "title": "Harness Engineering на практике. Как я перестала вручную управлять Codex и начала проверять результат",
-      "link": "https://habr.com/ru/articles/1127614/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127614",
-      "desc": "В первой статье я рассказывала, почему отказалась от Paperclip как обязательного контура разработки собственных продуктов и решила перейти к прямой работе с Codex. Тогда у меня был план: построить инженерную среду вокруг AI-исполнителя и проверить её на реальных задачах. Первые результаты оказались интереснее, чем я ожидала. Мы не только добавили правила работы в репозиторий. Пришлось изменить саму модель завершения задачи, научить агента доказывать изоляцию тестового окружения, отдельно проверять продуктовые результаты и не считать зелёный CI разрешением на релиз. Самый показательный случай: в аналитическом проекте прошло более тысячи тестов, включая реальные браузерные проверки. Pull request был принят. Но при подготовке обновления существующей базы данных обнаружилась несовместимая миграция. Выпуск функции остановился до записи в рабочую БД. Расскажу не о том, что такое Harness Engineering, а о том, как его внедрить в уже существующий проект. Приведу структуру файлов, промпты, проверки и реальные результаты. В конце — минимальный пример, который можно запустить без AI API и отдельной инфраструктуры. Кейсы основаны на моём инженерном опыте и обезличены: названия проектов, внутренние идентификаторы, бизнес-данные и детали рабочей инфраструктуры исключены. Фрагменты инструкций адаптированы для повторного использования; учебные примеры используют вымышленные данные и не являются исходным кодом приложений. Читать далее",
-      "source": "Habr AI/News",
-      "time": 1798897062.0,
-      "_score_components": {
-        "relevance": 12.0,
-        "ai_specificity": 6.0,
-        "impact": 9.0,
-        "event_concreteness": 12.0,
-        "practical_value": 8.0,
-        "novelty": 0.0,
-        "source_quality": 2.0,
-        "evidence": 3.0,
-        "freshness": 2.0,
-        "low_signal_penalty": 0.0,
-        "base_score": 54.0,
-        "audience_score": null,
-        "audience_bonus": 0.0,
-        "final_score": 54.0
-      },
-      "base_score": 54.0,
-      "audience_bonus": 0.0,
-      "score_stage": "pre_ai",
-      "score": 54.0,
-      "key": "dc48949cb78a6f493735e3ffb45b5753547a56eb93c80d0abc34ea949d0a8342",
-      "importance": 54.0,
-      "editorial_value": 50.0,
-      "topics": [
-        "agents",
-        "business",
-        "models"
-      ],
-      "audience_score": null,
-      "tier": "A",
-      "russia_weight_bonus": 0.0
-    },
-    {
       "region": "WORLD",
       "title": "OpenAI releases 55 manuscripts claiming Navier-Stokes and Riemann proofs - OpenTools",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUEdjVTFTdFJSbFY4MmNRaHdoLV9LOXF2c0FnNHA0TzdmWUNTZW1JNFVNcEl0YXAzZWwtNk55Ym5XZXhQSC1Gay00dWljVUlCY1FXSm5IbC1LQTJiODJuTGhxQ2wwSDlzQ29VeUxwaEZXeVNmTllnWExPd1dWMFBSbVM3MkY2b1M1QU5hMVBTOA?oc=5",
@@ -1744,20 +1706,20 @@
     }
   ],
   "health": {
-    "last_start_ts": 1798898467.7816877,
+    "last_start_ts": 1798898694.8450882,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798898467.7816877,
-    "last_success_ts": 1798898467.7816877,
-    "last_candidates": 10,
+    "last_run_ts": 1798898694.8450882,
+    "last_success_ts": 1798898694.8450882,
+    "last_candidates": 0,
     "last_published": 1,
-    "queue_size": 4
+    "queue_size": 3
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798898495.865854
+      "updated_at": 1798898694.836136
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2102,10 +2064,16 @@
       "desc": "Язык программирования из 90-х. Я помню его со школы в качестве шелла в UNIX, затем я пользовался Tcl/Tk для пользовательских интерфейсов. Tk произвёл на меня очень сильное впечатление. С его помощью очень легко и быстро можно написать графический интерфейс пользователя. К сожалению, Tcl насколько прост в освоении, настолько же нетороплив. В итоге многие языки программирования взяли Tk и внедрили у себя. Так я пользовался Perl/Tk, существуют его варианты в Python (Tkinter), Ruby, R, Haskell, Go и другие. Tcl же на долгое время ушёл в узкие ниши. В 2024, с выходом Tcl 9.0, снова началось движение, но я не из их тусовки, не могу рассказать подробно. Я разрабатываю свою графическую библиотеку для ESP32 . Эта библиотека используется в моём игровом движке . Сначала в движке описание действий, движений, взаимодействий и прочего происходило на своём скриптовом языке - описывалось, сколько времени показывается каждый кадр каждого движения. В качестве теста я использую Принца Персии (1989), его реимплементацию SDLPoP. С одной стороны, многие вещи я перенёс из Си-кода в скрипты, с другой, специфичного кода Принца всё ещё много. Мне стало страшно, что скриптовый язык вырастет в язык программирования, только в процессе эволюции может стать плохим языком программирования общего назначения. Второй пункт - писать GUI на Си всё-таки путь настоящих бойцов. А что если на Tk? Оказывается, моя модель раскладывания и общения с виджетами уже очень хорошо подходит под Tk-style. Хм… Третий пункт - совпадение первых двух: если всё равно будет язык программирования, да ещё и с Tk-графикой, то зачем изобретать свой - потом нужно пройти долгий путь, чтобы этот язык знали IDE, агенты… Альтернативы - Lua и MicroPython. У первого Tk есть только через интерпретатор того же Tcl, от второго я не ожидал быстродействия. Если перекладывать то, что было в Си, на скрипт, то он должен быть достаточно эффективным. Написать свой парсер Tcl кажется совсем не сложно… Существуют поделки на 500-600 строчек на Си: Picol, partcl. Для ESP32 я нашёл только tinyTcl, переделку того же partcl, но он заброшен ещё в 2022. И команд там всего ничего: переменные, процедуры, if , while , арифметика и ввод-вывод, даже списков нет. Рассматривал портирование Jim Tcl, но он, как и другие крупные реализации Tcl, ориентирован на настоящие операционные системы, базирующиеся на POSIX или Windows. Портировать 17 000 строк кода, вырезая ненужное, адаптируя нужное… Основная лицензия BSD - свою часть я мог бы выпустить под MIT, но для кода Jim пришлось бы сохранить условия BSD. В итоге решил идти с нуля. Ведь парсер написать не сложно, да? Затем AOT-компилятор и виртуальную машину. Подумать, что неудобно, чего не хватает, как оптимизировать… В этой статье речь о моём диалекте Tcl. Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "dc48949cb78a6f493735e3ffb45b5753547a56eb93c80d0abc34ea949d0a8342": {
+      "time": 1798898694,
+      "title": "Harness Engineering на практике. Как я перестала вручную управлять Codex и начала проверять результат",
+      "desc": "В первой статье я рассказывала, почему отказалась от Paperclip как обязательного контура разработки собственных продуктов и решила перейти к прямой работе с Codex. Тогда у меня был план: построить инженерную среду вокруг AI-исполнителя и проверить её на реальных задачах. Первые результаты оказались интереснее, чем я ожидала. Мы не только добавили правила работы в репозиторий. Пришлось изменить саму модель завершения задачи, научить агента доказывать изоляцию тестового окружения, отдельно проверять продуктовые результаты и не считать зелёный CI разрешением на релиз. Самый показательный случай: в аналитическом проекте прошло более тысячи тестов, включая реальные браузерные проверки. Pull request был принят. Но при подготовке обновления существующей базы данных обнаружилась несовместимая миграция. Выпуск функции остановился до записи в рабочую БД. Расскажу не о том, что такое Harness Engineering, а о том, как его внедрить в уже существующий проект. Приведу структуру файлов, промпты, проверки и реальные результаты. В конце — минимальный пример, который можно запустить без AI API и отдельной инфраструктуры. Кейсы основаны на моём инженерном опыте и обезличены: названия проектов, внутренние идентификаторы, бизнес-данные и детали рабочей инфраструктуры исключены. Фрагменты инструкций адаптированы для повторного использования; учебные примеры используют вымышленные данные и не являются исходным кодом приложений. Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "RUSSIA",
@@ -2124,139 +2092,10 @@
     "WORLD",
     "WORLD",
     "WORLD",
+    "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798706480,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "admission_blocked_published_key",
-      "searched": true,
-      "duration_sec": 31.69,
-      "candidates": 12,
-      "queue_before": 0,
-      "queue_after": 0,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 10,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 2,
-        "added": 0,
-        "candidate_count": 12,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 6.5,
-          "bonus_total": 39.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 5.0,
-            "bonus": 15.0,
-            "reason": "Прогноз носит спекулятивный характер и не требует немедленных изменений в бизнес-процессах или стратегии.",
-            "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 - Reuters",
-            "final_score": 66.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 58,
-        "query_errors": 6,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 43,
-        "raw_items": 451,
-        "source_counts": {
-          "TechCrunch AI": 0,
-          "VentureBeat AI": -1,
-          "The Verge AI": 0,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 1,
-          "Habr AI/News": 22,
-          "CNews": 2,
-          "Euronews": 18
-        },
-        "score_filtered": 421,
-        "quality_filtered": 15,
-        "story_dedup": 3,
-        "candidates": 12,
-        "candidate_rate": 0.0294,
-        "score_buckets": {
-          "0–39": 381,
-          "40–49": 55,
-          "50–59": 13,
-          "60–69": 2,
-          "70–79": 0,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 0,
-          "5": 0,
-          "6": 0,
-          "7": 0,
-          "8": 0,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 1,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798706958,
       "status": "OK",
@@ -25654,11 +25493,99 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798898694,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": false,
+      "duration_sec": 7.28,
+      "candidates": 0,
+      "queue_before": 4,
+      "queue_after": 3,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 0,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 0,
+        "added": 0,
+        "candidate_count": 0,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://opentools.ai/news/openai-55-math-papers-navier-stokes-grand-riemann-hypothesis",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 6.0,
+          "bonus_total": 36.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 4.0,
+            "bonus": 12.0,
+            "reason": "Пока это лишь теоретический шум без верифицированных доказательств, не влияющий на текущие бизнес-процессы.",
+            "title": "OpenAI releases 55 manuscripts claiming Navier-Stokes and Riemann proofs - OpenTools",
+            "final_score": 53.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 1,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {},
+      "provider": {
+        "attempts": [],
+        "used": null,
+        "failovers": 0,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
   "last_search_ts": 1798898467.7816877,
-  "last_publish_ts": 1798898467.7816877,
+  "last_publish_ts": 1798898694.8450882,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
