@@ -1,6 +1,5 @@
 {
   "published": {
-    "120e0cb73f36c6e9f90357463be4252022667b910122de1e259cd8e54b3920ad": 1796291126,
     "f8622eea7488c234324a416a19636a164f95b6d52d0ea501ae9bfe2f20bd6367": 1796292567,
     "1db7aa5ead3ae8987f55f37d7916619cad17ca10582e77d16c6e485151f0da42": 1796293048,
     "711ec86ef875b88720ed4b3cec74715ec68c6f9522c786acfd2ae3c888cb6ca9": 1796293520,
@@ -1575,27 +1574,28 @@
     "75df673b7c1ff4a8ab3ad9e6bf689ff95bc38a3ea909e4bb8120505b0a21c380": 1798874688,
     "37ac2832dce92018bc24fd24b8ef294eb433b53f7302221ec70ae971dd66d63b": 1798875169,
     "e7918a9ead0501d873a469be662988bbe7095e15198fc008c0ac4f6afdb4ac3d": 1798877328,
-    "50e67741a95a67440c6d56d53f639deba93f1988cbb3bc16ac0972d44bf62c69": 1798878066
+    "50e67741a95a67440c6d56d53f639deba93f1988cbb3bc16ac0972d44bf62c69": 1798878066,
+    "60f1c67c670c7f38a62c3ed8d072166254ef6e824311a322600d5ec8d60481cd": 1798884049
   },
   "known": {
-    "50e67741a95a67440c6d56d53f639deba93f1988cbb3bc16ac0972d44bf62c69": 1798878066.6975853
+    "60f1c67c670c7f38a62c3ed8d072166254ef6e824311a322600d5ec8d60481cd": 1798884049.219665
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1798882840.692564,
+    "last_start_ts": 1798884049.219665,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798882840.692564,
-    "last_success_ts": 1798882840.692564,
-    "last_candidates": 13,
-    "last_published": 0,
+    "last_run_ts": 1798884049.219665,
+    "last_success_ts": 1798884049.219665,
+    "last_candidates": 14,
+    "last_published": 1,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798882870.466087
+      "updated_at": 1798884082.1090083
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2003,11 +2003,17 @@
       "desc": "ProjectDiscovery: ИИ-агент допустил утечку ключей GitHub UPweek",
       "source": "UPweek",
       "region": "RUSSIA"
+    },
+    "60f1c67c670c7f38a62c3ed8d072166254ef6e824311a322600d5ec8d60481cd": {
+      "time": 1798884049,
+      "title": "Как я ускорила построение HNSW на Go с помощью ILP, SIMD и батчинга",
+      "desc": "Привет! Меня зовут Даша, я бэкенд-разработчик на Go. Уже больше года я разрабатываю Emys -- встраиваемый поисковый движок. С его помощью можно добавить в приложение полнотекстовый и семантический поиск без развёртывания отдельного сервиса. Начинала я с полнотекстового поиска, а со временем захотела добавить возможность искать документы по смыслу. Для этого я использую эмбеддинги. Модель преобразует тексты и запрос в векторы, а движок вычисляет расстояние между ними и ищет среди них ближайшие к вектору запроса. Первые замеры я делала на кратких описаниях статей из дампа англоязычной Википедии (Wikipedia Abstracts). В выборку попали 244 014 документов. Описания короткие, поэтому я обошлась без разбиения на чанки. На каждый документ приходился один вектор из 768 значений float32 . Представим, что модель уже отработала и у нас есть эмбеддинги для всех документов. Осталось построить индекс. В Emys данные разбиты на независимые сегменты. У каждого свой HNSW-граф, поэтому при добавлении новых документов не приходится перестраивать весь индекс. В моём случае получилось десять сегментов. В перспективе я планирую распараллелить построение независимых графов. Но это не отменяет такую операцию, как компакция. Так как на момент эксперимента частичная компакция пока не поддерживалась, когда я решила объединить все десять сегментов в один, понадобилось заново построить граф по всем 244 014 векторам. А один граф Emys пока строит последовательно . Итак, на компакцию у меня ушло 5 минут 53 секунды без учёта сохранения и проверки индекса. Стало интересно, насколько можно ускорить этот процесс в одном потоке и по-прежнему обходиться без GPU. Подглядывать",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "RUSSIA",
-    "RUSSIA",
     "WORLD",
     "WORLD",
     "RUSSIA",
@@ -2025,99 +2031,10 @@
     "WORLD",
     "RUSSIA",
     "WORLD",
+    "RUSSIA",
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798660162,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 13.6,
-      "candidates": 0,
-      "queue_before": 16,
-      "queue_after": 15,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-            "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7593x4271+0+395/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F26%2F8b36db0b4d6cb005c48292ceb165%2Fap26343571520430.jpg",
-            "width": 1400,
-            "height": 787,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 3,
-          "average_score": 6.0,
-          "bonus_total": 54.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 1,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость пересмотра протоколов безопасности и защиты интеллектуальной собственности в ИИ-проектах.",
-            "title": "Hacker steals Google's powerful AI code, feds search for attacker - NPR",
-            "final_score": 66.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798660640,
       "status": "OK",
@@ -25329,11 +25246,151 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798884049,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 37.08,
+      "candidates": 14,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 12,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 1,
+        "candidate_count": 14,
+        "admission_rate": 7.14,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "og_image": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": "og_image",
+            "source_url": "https://habr.com/ru/articles/1127568/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127568",
+            "image_url": "https://habrastorage.org/extt/82/cb/87/82cb870a5bb9a30c33d386e6feedf71d.jpg",
+            "width": 1672,
+            "height": 941,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 7.5,
+          "bonus_total": 45.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 1,
+          "last": {
+            "score": 7.0,
+            "bonus": 21.0,
+            "reason": "Практический кейс по оптимизации векторного поиска на Go, полезный для разработчиков высоконагруженных систем.",
+            "title": "Как я ускорила построение HNSW на Go с помощью ILP, SIMD и батчинга",
+            "final_score": 72.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 53,
+        "query_errors": 11,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 49,
+        "raw_items": 443,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 0,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 38,
+          "CNews": 0,
+          "Euronews": 11
+        },
+        "score_filtered": 413,
+        "quality_filtered": 12,
+        "story_dedup": 4,
+        "candidates": 14,
+        "candidate_rate": 0.0355,
+        "score_buckets": {
+          "0–39": 394,
+          "40–49": 30,
+          "50–59": 16,
+          "60–69": 2,
+          "70–79": 1,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798882840.692564,
-  "last_publish_ts": 1798878066.6975853,
+  "last_search_ts": 1798884049.219665,
+  "last_publish_ts": 1798884049.219665,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
