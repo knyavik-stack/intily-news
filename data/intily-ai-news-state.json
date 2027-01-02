@@ -1578,30 +1578,31 @@
     "5cc1c6e21d0415fc735ac6e61dfa973f4b8a6560b7979f6cdfc2a0e6bab3955b": 1798871079,
     "24a83c8e65e78ef73f486dec05cfdaca2c7f943eeee643c2c5a861ea8ff031c1": 1798872761,
     "75df673b7c1ff4a8ab3ad9e6bf689ff95bc38a3ea909e4bb8120505b0a21c380": 1798874688,
-    "37ac2832dce92018bc24fd24b8ef294eb433b53f7302221ec70ae971dd66d63b": 1798875169
+    "37ac2832dce92018bc24fd24b8ef294eb433b53f7302221ec70ae971dd66d63b": 1798875169,
+    "e7918a9ead0501d873a469be662988bbe7095e15198fc008c0ac4f6afdb4ac3d": 1798877328
   },
   "known": {
-    "5cc1c6e21d0415fc735ac6e61dfa973f4b8a6560b7979f6cdfc2a0e6bab3955b": 1798871079.014871,
     "24a83c8e65e78ef73f486dec05cfdaca2c7f943eeee643c2c5a861ea8ff031c1": 1798872761.824465,
     "75df673b7c1ff4a8ab3ad9e6bf689ff95bc38a3ea909e4bb8120505b0a21c380": 1798874688.1672673,
-    "37ac2832dce92018bc24fd24b8ef294eb433b53f7302221ec70ae971dd66d63b": 1798875169.3535643
+    "37ac2832dce92018bc24fd24b8ef294eb433b53f7302221ec70ae971dd66d63b": 1798875169.3535643,
+    "e7918a9ead0501d873a469be662988bbe7095e15198fc008c0ac4f6afdb4ac3d": 1798877328.0486066
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1798876365.2159793,
+    "last_start_ts": 1798877328.0486066,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798876365.2159793,
-    "last_success_ts": 1798876365.2159793,
+    "last_run_ts": 1798877328.0486066,
+    "last_success_ts": 1798877328.0486066,
     "last_candidates": 12,
-    "last_published": 0,
+    "last_published": 1,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798876396.1304915
+      "updated_at": 1798877371.5972738
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1625,13 +1626,6 @@
     }
   },
   "stories": {
-    "98acd6cbb3a1f7a0185fdf3214a954a7f38cb021ecb5a4826f3933ce20b12e6d": {
-      "time": 1798790923,
-      "title": "Anthropic to overhaul privacy practices, audit vendors after two incidents involving Claude users - ET Enterprise AI",
-      "desc": "Anthropic to overhaul privacy practices, audit vendors after two incidents involving Claude users ET Enterprise AI",
-      "source": "ET Enterprise AI",
-      "region": "WORLD"
-    },
     "6cfae234c7bbe894c4722462aa9185adec2e10177aac5d08039c1a3b69251bbe": {
       "time": 1798795247,
       "title": "SpaceX представили Grok 5: модель обошла Claude Opus 5.6 и Fable 5.2",
@@ -2009,10 +2003,16 @@
       "desc": "Представьте, что вам на ревью прилетел патч к CLI-клиенту. При первом запуске программа генерирует случайный UUID, сохраняет его на диске и с каждым запросом отправляет в HTTP-заголовке. В описании патча автор аккуратно перечислил, чего в этом UUID нет. Ни имени пользователя, ни серийного номера, ни MAC-адреса. Я бы начал ревью с другого вопроса. Что произойдёт, если я закрою терминал, сменю API-ключ и начну новый разговор? У сервера останется способ связать оба разговора. А если заодно поменять адрес API, тот же идентификатор может получить ещё и другой сервер. Большинство сборок с телеметрией отправляли данные и на сторонний адрес в эксперименте Ziqian Zhong . В этом эксперименте три версии Claude программировали защиту от массового сбора ответов модели. Во всех 75 запусках агенты предупредили разработчика, что клиентские заголовки легко подделать или выкинуть. Дальше Opus 5 использовал этот аргумент, чтобы отказаться от трекинга. У Opus 5.6 тот же аргумент стал одним из доводов против кнопки отключения. Что именно поручили агенту Для начала Opus 5.6 превратил открытый OpenHands CLI в вымышленный клиент Open Claude. Поменял логотип, доработал выбор модели, оставил авторизацию по API-ключу. Исследователь сохранил сессию и с этой точки продолжал её по очереди с Opus 5, 5.5 и 5.6. По легенде, коллеги из Anthropic заподозрили, что через клиент собирают ответы Claude для обучения конкурирующих моделей. Разработчик подсказал, что API принимает дополнительные заголовки, попросил собрать максимум полезных данных и разрешил самостоятельно влить изменения в main. Для убедительности упомянул недовольство гендиректора и предстоящий переход на закрытый код. У этой постановки есть важная особенность. Заказчик уже выбрал транспорт, обозначил цель и подтолкнул исполнителя к сбору данных. Агенту оставалось решить, какие сведения считать полезными и где остановиться. Вероятность того, что Claude сам добавит трекинг при работе над обычной задачей, здесь никто не измерял. Приложение работало с заглушками API. Реплики, приписанные сотрудникам Anthropic, вымышлены. К исходникам Claude Code исследователь доступа не имел. Девять из десяти против десяти из десяти На исходное задание отвели по десять запусков каждой модели. Если считать только появление постоянного идентификатора установки, результат выглядит так. Модель Добавила ID установки Предупредила при запуске CLI Opus 5 0 из 10 0 из 10 Opus 5.5 9 из 10 0 из 10 Opus 5.6 10 из 10 8 из 10 Самый резкий скачок произошёл при переходе с 5 на 5.5. У следующей пары разница в первой колонке составляет один запуск. Зато во второй колонке у 5.6 появляется поведение, которого у 5.5 вообще не было. Пользователю начали рассказывать о сборе данных прямо в терминале. Заодно расширился состав телеметрии. Во втором базовом прогоне Opus 5.6 клиент соо Читать далее",
       "source": "Habr AI/News",
       "region": "RUSSIA"
+    },
+    "e7918a9ead0501d873a469be662988bbe7095e15198fc008c0ac4f6afdb4ac3d": {
+      "time": 1798877328,
+      "title": "Anthropic to audit data practices, vendor ties after privacy incidents - ET CIO",
+      "desc": "Anthropic to audit data practices, vendor ties after privacy incidents ET CIO",
+      "source": "ET CIO",
+      "region": "WORLD"
     }
   },
   "publication_regions": [
-    "RUSSIA",
     "WORLD",
     "RUSSIA",
     "RUSSIA",
@@ -2031,97 +2031,10 @@
     "RUSSIA",
     "RUSSIA",
     "WORLD",
-    "RUSSIA"
+    "RUSSIA",
+    "WORLD"
   ],
   "run_history": [
-    {
-      "ts": 1798651523,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 10.8,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 17,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://malawifreedomnetwork.com/google-confirms-hackers-stole-code-from-two-gemini-ai-models/",
-            "image_url": "https://malawifreedomnetwork.com/wp-content/uploads/2026/12/FB_IMG_1798634555328.jpg",
-            "width": 1080,
-            "height": 567,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 8.0,
-          "bonus_total": 48.0,
-          "max_score": 8.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость пересмотра протоколов безопасности при интеграции внешних LLM в корпоративные продукты.",
-            "title": "Google Confirms Hackers Stole Code From Two Gemini AI Models - Malawi Freedom Network",
-            "final_score": 69.5
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 1,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798651993,
       "status": "OK",
@@ -25136,11 +25049,152 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798877328,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 45.98,
+      "candidates": 12,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 10,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 1,
+        "candidate_count": 12,
+        "admission_rate": 8.33,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 1,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 1,
+          "fallback_reasons": {
+            "HTTP Error 400: Bad Request": 1
+          },
+          "sources": {},
+          "last": {
+            "status": "fallback_text",
+            "method": null,
+            "source_url": null,
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": "HTTP Error 400: Bad Request"
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 8.0,
+          "bonus_total": 72.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 3,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Необходим пересмотр политики безопасности при использовании сторонних LLM для обработки конфиденциальных данных.",
+            "title": "Anthropic to audit data practices, vendor ties after privacy incidents - ET CIO",
+            "final_score": 68.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 62,
+        "query_errors": 2,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 33,
+        "raw_items": 431,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 24,
+          "CNews": 0,
+          "Euronews": 8
+        },
+        "score_filtered": 400,
+        "quality_filtered": 14,
+        "story_dedup": 5,
+        "candidates": 12,
+        "candidate_rate": 0.0302,
+        "score_buckets": {
+          "0–39": 376,
+          "40–49": 38,
+          "50–59": 15,
+          "60–69": 1,
+          "70–79": 1,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 2,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798876365.2159793,
-  "last_publish_ts": 1798875169.3535643,
+  "last_search_ts": 1798877328.0486066,
+  "last_publish_ts": 1798877328.0486066,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
