@@ -1,6 +1,5 @@
 {
   "published": {
-    "090fa469a7d5c2fec6c9f7ddd3b4cfaf37c5c1e3bebf8f958ca909acd6c27a9a": 1796279131,
     "e9859bd9d03f18c133124bfc7d52f8e7c81e9e2e28067942d39b432057cd12b6": 1796279862,
     "d4c77f60887bbf7540778bc00a7d384162b3c79763c6b22cfd25ea5103935702": 1796280321,
     "2e81d3b05b3e474937a0f5c0074d85015d2c4f0e1654c27ffe2ca79ca94e1795": 1796281763,
@@ -1587,32 +1586,26 @@
     "5cc1c6e21d0415fc735ac6e61dfa973f4b8a6560b7979f6cdfc2a0e6bab3955b": 1798871079
   },
   "known": {
-    "019b812b1a1aefa58128d7aac11e9939165409102f31f8d01af7c2814cc6cfdf": 1798866049.1173775,
-    "f67230c57e5398ff15c8c6e4d8c2fc0b6927c1ffe69ffce4e2fd9aab4b64d4b7": 1798866049.1173775,
-    "2e5039bc37806c6734f76a45ba1bf299f676543829e7e8fa26377347a12479dc": 1798866049.1173775,
-    "7ab5f8fc6946c1f19d07291f67737700ce1375dcc6c7e642b1db98cad4d77fcd": 1798866049.1173775,
-    "3bcbcf258812d68f3dd443ded11c23ee6c873594d60b49338f784b419c9c8284": 1798866049.1173775,
-    "79ae7fe21d72e6af785f74256694585e3c6f2a33eb8a4423a544001036b57757": 1798866049.1173775,
     "b8f9fb1fe2b1e380789cbab4382a7a47ba74fc4943cdbf7a65146410040a007b": 1798867971.2200713,
     "23930b9d7457ac94ceafa8c33ce1262e71374025e9ed3c7bd2ef0506dcea330e": 1798868446.5932393,
     "5cc1c6e21d0415fc735ac6e61dfa973f4b8a6560b7979f6cdfc2a0e6bab3955b": 1798871079.014871
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1798871079.014871,
+    "last_start_ts": 1798871563.6755142,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798871079.014871,
-    "last_success_ts": 1798871079.014871,
-    "last_candidates": 12,
-    "last_published": 1,
+    "last_run_ts": 1798871563.6755142,
+    "last_success_ts": 1798871563.6755142,
+    "last_candidates": 10,
+    "last_published": 0,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798871116.2452896
+      "updated_at": 1798871599.3024497
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2059,96 +2052,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798643596,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 11.7,
-      "candidates": 0,
-      "queue_before": 18,
-      "queue_after": 17,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/companies/click/articles/1127122/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127122",
-            "image_url": "https://habrastorage.org/extt/8c/5e/3e/8c5e3eab27c29ed1272cd5d07b1281cb.png",
-            "width": 1350,
-            "height": 810,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 1,
-          "average_score": 7.0,
-          "bonus_total": 21.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Прогноз требует пересмотра маркетинговых бюджетов и операционных процессов агентств для сохранения рентабельности.",
-            "title": "Рынок растет на бумаге: тренды на 2027 год",
-            "final_score": 68.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI"
-        ],
-        "used": "GEMINI",
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798643836,
       "status": "OK",
@@ -24930,10 +24833,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798871563,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 35.66,
+      "candidates": 10,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 7,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 3,
+        "added": 0,
+        "candidate_count": 10,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.0,
+          "bonus_total": 48.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Необходимость пересмотра стратегии безопасности и хранения данных при использовании внешних API.",
+            "title": "Google and Anthropic report security breaches targeting proprietary AI models - TechGig",
+            "final_score": 73.0
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 24,
+        "raw_items": 366,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 16,
+          "CNews": 0,
+          "Euronews": 6
+        },
+        "score_filtered": 338,
+        "quality_filtered": 14,
+        "story_dedup": 4,
+        "candidates": 10,
+        "candidate_rate": 0.0292,
+        "score_buckets": {
+          "0–39": 315,
+          "40–49": 37,
+          "50–59": 13,
+          "60–69": 1,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798871079.014871,
+  "last_search_ts": 1798871563.6755142,
   "last_publish_ts": 1798871079.014871,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
