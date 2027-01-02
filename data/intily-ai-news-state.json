@@ -1583,7 +1583,8 @@
     "79ae7fe21d72e6af785f74256694585e3c6f2a33eb8a4423a544001036b57757": 1798867740,
     "b8f9fb1fe2b1e380789cbab4382a7a47ba74fc4943cdbf7a65146410040a007b": 1798867971,
     "3bcbcf258812d68f3dd443ded11c23ee6c873594d60b49338f784b419c9c8284": 1798868446,
-    "23930b9d7457ac94ceafa8c33ce1262e71374025e9ed3c7bd2ef0506dcea330e": 1798869403
+    "23930b9d7457ac94ceafa8c33ce1262e71374025e9ed3c7bd2ef0506dcea330e": 1798869403,
+    "5cc1c6e21d0415fc735ac6e61dfa973f4b8a6560b7979f6cdfc2a0e6bab3955b": 1798871079
   },
   "known": {
     "019b812b1a1aefa58128d7aac11e9939165409102f31f8d01af7c2814cc6cfdf": 1798866049.1173775,
@@ -1593,24 +1594,25 @@
     "3bcbcf258812d68f3dd443ded11c23ee6c873594d60b49338f784b419c9c8284": 1798866049.1173775,
     "79ae7fe21d72e6af785f74256694585e3c6f2a33eb8a4423a544001036b57757": 1798866049.1173775,
     "b8f9fb1fe2b1e380789cbab4382a7a47ba74fc4943cdbf7a65146410040a007b": 1798867971.2200713,
-    "23930b9d7457ac94ceafa8c33ce1262e71374025e9ed3c7bd2ef0506dcea330e": 1798868446.5932393
+    "23930b9d7457ac94ceafa8c33ce1262e71374025e9ed3c7bd2ef0506dcea330e": 1798868446.5932393,
+    "5cc1c6e21d0415fc735ac6e61dfa973f4b8a6560b7979f6cdfc2a0e6bab3955b": 1798871079.014871
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1798870369.054967,
+    "last_start_ts": 1798871079.014871,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798870369.054967,
-    "last_success_ts": 1798870369.054967,
-    "last_candidates": 13,
-    "last_published": 0,
+    "last_run_ts": 1798871079.014871,
+    "last_success_ts": 1798871079.014871,
+    "last_candidates": 12,
+    "last_published": 1,
     "queue_size": 0
   },
   "providers": {
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798870409.6437314
+      "updated_at": 1798871116.2452896
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2025,11 +2027,17 @@
       "desc": "New York's new AI safety law is now in force, with fines of up to $3 million for repeat violations Latin Times",
       "source": "Latin Times",
       "region": "WORLD"
+    },
+    "5cc1c6e21d0415fc735ac6e61dfa973f4b8a6560b7979f6cdfc2a0e6bab3955b": {
+      "time": 1798871079,
+      "title": "Российский разработчик запустил локальный ИИ Qwen с флешки на RTX 3090 без Windows, Linux и CUDA - Клуб DNS",
+      "desc": "Российский разработчик запустил локальный ИИ Qwen с флешки на RTX 3090 без Windows, Linux и CUDA Клуб DNS",
+      "source": "Клуб DNS",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
     "WORLD",
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "RUSSIA",
@@ -2047,102 +2055,10 @@
     "WORLD",
     "WORLD",
     "RUSSIA",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798643368,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": false,
-      "duration_sec": 70.73,
-      "candidates": 0,
-      "queue_before": 19,
-      "queue_after": 18,
-      "published": 1,
-      "publish_attempts": 2,
-      "item_failures": 1,
-      "admission": {
-        "published_key": 0,
-        "known_recent": 0,
-        "already_queued": 0,
-        "story_queue": 0,
-        "story_history": 0,
-        "added": 0,
-        "candidate_count": 0,
-        "admission_rate": 0.0,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://habr.com/ru/companies/click/articles/1127122/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127122",
-            "image_url": "https://habrastorage.org/extt/8c/5e/3e/8c5e3eab27c29ed1272cd5d07b1281cb.png",
-            "width": 1350,
-            "height": 810,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 7.0,
-          "bonus_total": 42.0,
-          "max_score": 7.0,
-          "high_fit_8_10": 0,
-          "last": {
-            "score": 7.0,
-            "bonus": 21.0,
-            "reason": "Снижает порог входа и затраты на обучение моделей компьютерного зрения для робототехники.",
-            "title": "RoboSense Launches SC1 Camera for Robot Training and Deployment - Unite.AI",
-            "final_score": 63.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 0,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {},
-      "provider": {
-        "attempts": [
-          "GEMINI",
-          "GROQ",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": null,
-        "failovers": 0,
-        "failures": 4,
-        "blocked": 4,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1798643596,
       "status": "OK",
@@ -24873,11 +24789,152 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798871079,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 37.86,
+      "candidates": 12,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 6,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 5,
+        "added": 1,
+        "candidate_count": 12,
+        "admission_rate": 8.33,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://club.dns-shop.ru/digest/191576-rossiiskii-razrabotchik-zapustil-lokalnyii-ii-qwen-s-fleshki-na-rt/?comm_id=6021188",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 3,
+          "average_score": 8.0,
+          "bonus_total": 72.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 3,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Снижение зависимости от инфраструктурного ПО и возможность оптимизации затрат на развертывание локальных LLM.",
+            "title": "Российский разработчик запустил локальный ИИ Qwen с флешки на RTX 3090 без Windows, Linux и CUDA - Клуб DNS",
+            "final_score": 64.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 25,
+        "raw_items": 376,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 1,
+          "Habr AI/News": 16,
+          "CNews": 0,
+          "Euronews": 7
+        },
+        "score_filtered": 348,
+        "quality_filtered": 12,
+        "story_dedup": 4,
+        "candidates": 12,
+        "candidate_rate": 0.0342,
+        "score_buckets": {
+          "0–39": 321,
+          "40–49": 39,
+          "50–59": 15,
+          "60–69": 1,
+          "70–79": 0,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 2,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798870369.054967,
-  "last_publish_ts": 1798869403.9284587,
+  "last_search_ts": 1798871079.014871,
+  "last_publish_ts": 1798871079.014871,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
