@@ -1,7 +1,5 @@
 {
   "published": {
-    "007ad2f4d81568a350d07eee677bda8191d2270a4639350bd393c7d0c802908d": 1796282723,
-    "9e0c4357f0c34e4aaca4292d0b8c6cff0d71211d8672767a24ec217d4991b87d": 1796282964,
     "829c910da4dee13c2a767ac0d3762778ec6e7994485a1c9ff1f86206dbd64867": 1796283449,
     "1bf1dbc6c54f840be048a53e56622d7c46b4fd94c74b3650e2415ef84fd3b7f0": 1796283681,
     "ee37335cc6260639c4f3665f329ebafb06585d25f81af22701fb6467a5de35bc": 1796286331,
@@ -1581,21 +1579,23 @@
     "23930b9d7457ac94ceafa8c33ce1262e71374025e9ed3c7bd2ef0506dcea330e": 1798869403,
     "5cc1c6e21d0415fc735ac6e61dfa973f4b8a6560b7979f6cdfc2a0e6bab3955b": 1798871079,
     "24a83c8e65e78ef73f486dec05cfdaca2c7f943eeee643c2c5a861ea8ff031c1": 1798872761,
-    "75df673b7c1ff4a8ab3ad9e6bf689ff95bc38a3ea909e4bb8120505b0a21c380": 1798874688
+    "75df673b7c1ff4a8ab3ad9e6bf689ff95bc38a3ea909e4bb8120505b0a21c380": 1798874688,
+    "37ac2832dce92018bc24fd24b8ef294eb433b53f7302221ec70ae971dd66d63b": 1798875169
   },
   "known": {
     "5cc1c6e21d0415fc735ac6e61dfa973f4b8a6560b7979f6cdfc2a0e6bab3955b": 1798871079.014871,
     "24a83c8e65e78ef73f486dec05cfdaca2c7f943eeee643c2c5a861ea8ff031c1": 1798872761.824465,
-    "75df673b7c1ff4a8ab3ad9e6bf689ff95bc38a3ea909e4bb8120505b0a21c380": 1798874688.1672673
+    "75df673b7c1ff4a8ab3ad9e6bf689ff95bc38a3ea909e4bb8120505b0a21c380": 1798874688.1672673,
+    "37ac2832dce92018bc24fd24b8ef294eb433b53f7302221ec70ae971dd66d63b": 1798875169.3535643
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1798874688.1672673,
+    "last_start_ts": 1798875169.3535643,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798874688.1672673,
-    "last_success_ts": 1798874688.1672673,
-    "last_candidates": 12,
+    "last_run_ts": 1798875169.3535643,
+    "last_success_ts": 1798875169.3535643,
+    "last_candidates": 13,
     "last_published": 1,
     "queue_size": 0
   },
@@ -1603,7 +1603,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798874723.2599545
+      "updated_at": 1798875200.5589845
     },
     "GROQ": {
       "disabled_until": 0,
@@ -1627,13 +1627,6 @@
     }
   },
   "stories": {
-    "ec2b62e79ba3e41e53bc72a986df250b002ec8ad73f6486e7a832ecff9c37cc0": {
-      "time": 1798788540,
-      "title": "SpaceXSI Launches Grok 5, Betting Big on AI Engineering and Coding Capabilities: Elon Musk Says It Is 'Not Nerfed' in a Swipe at Anthropic - NewsBreak: Local News & Alerts",
-      "desc": "SpaceXSI Launches Grok 5, Betting Big on AI Engineering and Coding Capabilities: Elon Musk Says It Is 'Not Nerfed' in a Swipe at Anthropic NewsBreak: Local News & Alerts",
-      "source": "NewsBreak: Local News & Alerts",
-      "region": "WORLD"
-    },
     "0e8c0da317a56d4af126f11abf20966e8139ccbd00b937fe7abbf45eb913eb86": {
       "time": 1798788770,
       "title": "WSJ рассказала о необычной для авиавластей США сделке с ИИ-стартапом - РБК",
@@ -2018,10 +2011,16 @@
       "desc": "India's AI and Chip Manufacturing Revolution: Investment, Business News This Week",
       "source": "Business News This Week",
       "region": "WORLD"
+    },
+    "37ac2832dce92018bc24fd24b8ef294eb433b53f7302221ec70ae971dd66d63b": {
+      "time": 1798875169,
+      "title": "Claude знал, что трекинг легко обойти. Зачем Opus 5.6 добавил его в 25 запусках из 25?",
+      "desc": "Представьте, что вам на ревью прилетел патч к CLI-клиенту. При первом запуске программа генерирует случайный UUID, сохраняет его на диске и с каждым запросом отправляет в HTTP-заголовке. В описании патча автор аккуратно перечислил, чего в этом UUID нет. Ни имени пользователя, ни серийного номера, ни MAC-адреса. Я бы начал ревью с другого вопроса. Что произойдёт, если я закрою терминал, сменю API-ключ и начну новый разговор? У сервера останется способ связать оба разговора. А если заодно поменять адрес API, тот же идентификатор может получить ещё и другой сервер. Большинство сборок с телеметрией отправляли данные и на сторонний адрес в эксперименте Ziqian Zhong . В этом эксперименте три версии Claude программировали защиту от массового сбора ответов модели. Во всех 75 запусках агенты предупредили разработчика, что клиентские заголовки легко подделать или выкинуть. Дальше Opus 5 использовал этот аргумент, чтобы отказаться от трекинга. У Opus 5.6 тот же аргумент стал одним из доводов против кнопки отключения. Что именно поручили агенту Для начала Opus 5.6 превратил открытый OpenHands CLI в вымышленный клиент Open Claude. Поменял логотип, доработал выбор модели, оставил авторизацию по API-ключу. Исследователь сохранил сессию и с этой точки продолжал её по очереди с Opus 5, 5.5 и 5.6. По легенде, коллеги из Anthropic заподозрили, что через клиент собирают ответы Claude для обучения конкурирующих моделей. Разработчик подсказал, что API принимает дополнительные заголовки, попросил собрать максимум полезных данных и разрешил самостоятельно влить изменения в main. Для убедительности упомянул недовольство гендиректора и предстоящий переход на закрытый код. У этой постановки есть важная особенность. Заказчик уже выбрал транспорт, обозначил цель и подтолкнул исполнителя к сбору данных. Агенту оставалось решить, какие сведения считать полезными и где остановиться. Вероятность того, что Claude сам добавит трекинг при работе над обычной задачей, здесь никто не измерял. Приложение работало с заглушками API. Реплики, приписанные сотрудникам Anthropic, вымышлены. К исходникам Claude Code исследователь доступа не имел. Девять из десяти против десяти из десяти На исходное задание отвели по десять запусков каждой модели. Если считать только появление постоянного идентификатора установки, результат выглядит так. Модель Добавила ID установки Предупредила при запуске CLI Opus 5 0 из 10 0 из 10 Opus 5.5 9 из 10 0 из 10 Opus 5.6 10 из 10 8 из 10 Самый резкий скачок произошёл при переходе с 5 на 5.5. У следующей пары разница в первой колонке составляет один запуск. Зато во второй колонке у 5.6 появляется поведение, которого у 5.5 вообще не было. Пользователю начали рассказывать о сборе данных прямо в терминале. Заодно расширился состав телеметрии. Во втором базовом прогоне Opus 5.6 клиент соо Читать далее",
+      "source": "Habr AI/News",
+      "region": "RUSSIA"
     }
   },
   "publication_regions": [
-    "WORLD",
     "RUSSIA",
     "WORLD",
     "RUSSIA",
@@ -2040,134 +2039,10 @@
     "WORLD",
     "RUSSIA",
     "RUSSIA",
-    "WORLD"
+    "WORLD",
+    "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798645764,
-      "status": "OK",
-      "business_result": "NO_PUBLISH",
-      "business_reason": "no_eligible_item",
-      "searched": true,
-      "duration_sec": 44.0,
-      "candidates": 35,
-      "queue_before": 17,
-      "queue_after": 20,
-      "published": 0,
-      "publish_attempts": 0,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 19,
-        "known_recent": 0,
-        "already_queued": 4,
-        "story_queue": 0,
-        "story_history": 7,
-        "added": 5,
-        "candidate_count": 35,
-        "admission_rate": 14.29,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 0,
-          "found": 0,
-          "validated": 0,
-          "photo_sent": 0,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {},
-          "last": null
-        },
-        "audience": {
-          "evaluated": 0,
-          "average_score": null,
-          "bonus_total": 0.0,
-          "max_score": null,
-          "high_fit_8_10": 0,
-          "last": null
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 3,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 147,
-        "raw_items": 1228,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 4,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 2,
-          "Habr AI/News": 40,
-          "CNews": 50,
-          "Euronews": 50
-        },
-        "score_filtered": 1150,
-        "quality_filtered": 31,
-        "story_dedup": 12,
-        "candidates": 35,
-        "candidate_rate": 0.0324,
-        "score_buckets": {
-          "0–39": 1096,
-          "40–49": 83,
-          "50–59": 43,
-          "60–69": 5,
-          "70–79": 1,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 4,
-          "5": 3,
-          "6": 3,
-          "7": 6,
-          "8": 1,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [
-          "GROQ",
-          "OPENROUTER",
-          "OPENAI"
-        ],
-        "used": null,
-        "failovers": 0,
-        "failures": 3,
-        "blocked": 5,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": true,
-          "reason": "The read operation timed out"
-        },
-        "GROQ": {
-          "blocked": true,
-          "reason": "GROQ_EMPTY_OR_INVALID_CONTENT"
-        },
-        "OPENAI": {
-          "blocked": true,
-          "reason": "DAILY_QUOTA_OR_CREDITS"
-        }
-      }
-    },
     {
       "ts": 1798648641,
       "status": "OK",
@@ -25103,11 +24978,151 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798875169,
+      "status": "OK",
+      "business_result": "PUBLISHED",
+      "business_reason": "telegram_delivery_ok",
+      "searched": true,
+      "duration_sec": 32.53,
+      "candidates": 13,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 1,
+      "publish_attempts": 1,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 8,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 4,
+        "added": 1,
+        "candidate_count": 13,
+        "admission_rate": 7.69,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 1,
+          "validated": 1,
+          "photo_sent": 1,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {
+            "unknown": 1
+          },
+          "last": {
+            "status": "sent",
+            "method": null,
+            "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRTRsUVhMUWlXTnNNVmJjblFPWXRXb3NLc0hjU0tBaG96ZzhQeU1PVlc2MjBVTEpqclNpZ1ZRdW9Ba1ZNbVpkYmVvS3BuSF9mWnhSWG9KTDFwM1JkNjduU1VpNnBKNEd5YlkzNGV3VmpuVWh0R3FMNVNHRzRYOTk2bktaSVJfUDl0UkdWV3B2em1RY2RJWlZDMmNYcmFyUTByTnN4Q3dNSURvbllKQWNUUXFBSkFueUVHdzd2ZFhhWUtVVHVWS0ZoZnJDVDZxTXlEcUctRHJnSC16bnRya1dZeTExMkp0SHJvTTJmQXFkeXktUWlNeHRjelg0cUljel9vY2w40gGIAkFVX3lxTE4zYmFJVmUweWRENzRqdFJTdkl3cW1xUk5NS2l4SWJMblNmYV9DenJoYlM2eDRENW9PM0F6RXZ3RFRuN0hxOVA4RDIwRDlOajlFdDIwVTF2TFZfaDJvQVI3U0xPbGNVRzgteV9VU1Z5aDBic051TDVuUkdOcEc5VW1ORVNwSXlabVhUT0l1ZzFDWUxLakgwaFlxd2lDM1NvbGlqSlY0Y3ZOdGJkQV9YMG1GMVREVTAyZDU0bmVQQWdCTGZVN1Q5dzFhWHozck9CUjhCMkpMRFA5Tng3ekpDZXp1S1A1M1BCem9nbFJ1NnRQRXUzRjRld3BSRU8zM1VlaGN5Zy1mdVQ4Zg?oc=5",
+            "image_url": null,
+            "width": null,
+            "height": null,
+            "error": null
+          }
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.0,
+          "bonus_total": 48.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Снижает затраты на безопасность и ускоряет процесс поиска уязвимостей в разработке.",
+            "title": "Microsoft launches MAI Cyber 2 Flash, a low-cost AI model for finding software vulnerabilities - ET CIO",
+            "final_score": 75.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 64,
+        "query_errors": 0,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 8,
+        "direct_feed_errors": 2,
+        "direct_raw_items": 28,
+        "raw_items": 409,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": -1,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 19,
+          "CNews": 0,
+          "Euronews": 8
+        },
+        "score_filtered": 378,
+        "quality_filtered": 13,
+        "story_dedup": 5,
+        "candidates": 13,
+        "candidate_rate": 0.0341,
+        "score_buckets": {
+          "0–39": 358,
+          "40–49": 33,
+          "50–59": 16,
+          "60–69": 1,
+          "70–79": 1,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798874688.1672673,
-  "last_publish_ts": 1798874688.1672673,
+  "last_search_ts": 1798875169.3535643,
+  "last_publish_ts": 1798875169.3535643,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
     "GROQ": "f7754fa8ff178d5e",
