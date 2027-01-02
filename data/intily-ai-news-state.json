@@ -1589,11 +1589,11 @@
   },
   "queue": [],
   "health": {
-    "last_start_ts": 1798878770.31575,
+    "last_start_ts": 1798879241.065188,
     "last_status": "OK",
     "last_error": "",
-    "last_run_ts": 1798878770.31575,
-    "last_success_ts": 1798878770.31575,
+    "last_run_ts": 1798879241.065188,
+    "last_success_ts": 1798879241.065188,
     "last_candidates": 13,
     "last_published": 0,
     "queue_size": 0
@@ -1602,7 +1602,7 @@
     "GEMINI": {
       "disabled_until": 0,
       "reason": "",
-      "updated_at": 1798878801.2914615
+      "updated_at": 1798879278.2104084
     },
     "GROQ": {
       "disabled_until": 0,
@@ -2042,143 +2042,6 @@
     "RUSSIA"
   ],
   "run_history": [
-    {
-      "ts": 1798654403,
-      "status": "OK",
-      "business_result": "PUBLISHED",
-      "business_reason": "telegram_delivery_ok",
-      "searched": true,
-      "duration_sec": 44.5,
-      "candidates": 39,
-      "queue_before": 20,
-      "queue_after": 19,
-      "published": 1,
-      "publish_attempts": 1,
-      "item_failures": 0,
-      "admission": {
-        "published_key": 19,
-        "known_recent": 0,
-        "already_queued": 11,
-        "story_queue": 0,
-        "story_history": 7,
-        "added": 2,
-        "candidate_count": 39,
-        "admission_rate": 5.13,
-        "dominant_block": "published_key",
-        "image": {
-          "attempts": 1,
-          "found": 1,
-          "validated": 1,
-          "photo_sent": 1,
-          "text_fallback": 0,
-          "fallback_reasons": {},
-          "sources": {
-            "og_image": 1
-          },
-          "last": {
-            "status": "sent",
-            "method": "og_image",
-            "source_url": "https://ru.themoscowtimes.com/2026/12/30/zachem-tratit-gody-i-milliardy-esli-mozhno-ukrast-rossiyu-i-kitay-zapodozrili-v-a815273",
-            "image_url": "https://static.themoscowtimes.com/image/article_1360/e1/pexels-tima-miroshnichenko-5380603.jpg",
-            "width": 1360,
-            "height": 765,
-            "error": null
-          }
-        },
-        "audience": {
-          "evaluated": 2,
-          "average_score": 8.5,
-          "bonus_total": 51.0,
-          "max_score": 9.0,
-          "high_fit_8_10": 2,
-          "last": {
-            "score": 8.0,
-            "bonus": 24.0,
-            "reason": "Необходимость пересмотра протоколов безопасности и защиты интеллектуальной собственности в ИИ-проектах.",
-            "title": "«Зачем тратить годы и миллиарды, если можно украсть?» Россию и Китай заподозрили в краже передовых ИИ-моделей Google - Русская служба The Moscow Times",
-            "final_score": 71.0
-          }
-        },
-        "queue_score_audit": {
-          "pre_ai_below_final_threshold": 4,
-          "final_below_threshold": 0,
-          "invariant_ok": true
-        }
-      },
-      "rss": {
-        "queries_attempted": 64,
-        "queries_ok": 64,
-        "query_errors": 0,
-        "direct_feeds_attempted": 10,
-        "direct_feeds_ok": 9,
-        "direct_feed_errors": 1,
-        "direct_raw_items": 142,
-        "raw_items": 1343,
-        "source_counts": {
-          "TechCrunch AI": 1,
-          "VentureBeat AI": -1,
-          "The Verge AI": 4,
-          "OpenAI News": 0,
-          "Google DeepMind": 0,
-          "Hugging Face": 0,
-          "Ars Technica": 2,
-          "Habr AI/News": 40,
-          "CNews": 45,
-          "Euronews": 50
-        },
-        "score_filtered": 1263,
-        "quality_filtered": 34,
-        "story_dedup": 7,
-        "candidates": 39,
-        "candidate_rate": 0.0325,
-        "score_buckets": {
-          "0–39": 1203,
-          "40–49": 93,
-          "50–59": 42,
-          "60–69": 4,
-          "70–79": 1,
-          "80–84": 0,
-          "85–89": 0,
-          "90–100": 0
-        },
-        "audience_buckets": {
-          "1": 0,
-          "2": 0,
-          "3": 0,
-          "4": 4,
-          "5": 2,
-          "6": 2,
-          "7": 5,
-          "8": 1,
-          "9": 0,
-          "10": 0
-        },
-        "audience_stage": "post_editorial"
-      },
-      "provider": {
-        "attempts": [],
-        "used": null,
-        "failovers": 0,
-        "failures": 0,
-        "blocked": 0,
-        "skipped_no_key": 0,
-        "retries": 0
-      },
-      "provider_state": {
-        "GEMINI": {
-          "blocked": false,
-          "reason": ""
-        },
-        "GROQ": {
-          "blocked": false,
-          "reason": ""
-        },
-        "OPENAI": {
-          "blocked": false,
-          "reason": ""
-        }
-      }
-    },
     {
       "ts": 1798655600,
       "status": "OK",
@@ -25284,10 +25147,140 @@
           "reason": ""
         }
       }
+    },
+    {
+      "ts": 1798879241,
+      "status": "OK",
+      "business_result": "NO_PUBLISH",
+      "business_reason": "admission_blocked_published_key",
+      "searched": true,
+      "duration_sec": 37.16,
+      "candidates": 13,
+      "queue_before": 0,
+      "queue_after": 0,
+      "published": 0,
+      "publish_attempts": 0,
+      "item_failures": 0,
+      "admission": {
+        "published_key": 12,
+        "known_recent": 0,
+        "already_queued": 0,
+        "story_queue": 0,
+        "story_history": 1,
+        "added": 0,
+        "candidate_count": 13,
+        "admission_rate": 0.0,
+        "dominant_block": "published_key",
+        "image": {
+          "attempts": 0,
+          "found": 0,
+          "validated": 0,
+          "photo_sent": 0,
+          "text_fallback": 0,
+          "fallback_reasons": {},
+          "sources": {},
+          "last": null
+        },
+        "audience": {
+          "evaluated": 2,
+          "average_score": 8.0,
+          "bonus_total": 48.0,
+          "max_score": 8.0,
+          "high_fit_8_10": 2,
+          "last": {
+            "score": 8.0,
+            "bonus": 24.0,
+            "reason": "Снижение стоимости и ускорение процесса поиска уязвимостей в коде для разработчиков и ИБ-специалистов.",
+            "title": "Microsoft launches MAI Cyber 2 Flash, a low-cost AI model for finding software vulnerabilities - ET CIO",
+            "final_score": 75.5
+          }
+        },
+        "queue_score_audit": {
+          "pre_ai_below_final_threshold": 0,
+          "final_below_threshold": 0,
+          "invariant_ok": true
+        }
+      },
+      "rss": {
+        "queries_attempted": 64,
+        "queries_ok": 55,
+        "query_errors": 9,
+        "direct_feeds_attempted": 10,
+        "direct_feeds_ok": 9,
+        "direct_feed_errors": 1,
+        "direct_raw_items": 37,
+        "raw_items": 438,
+        "source_counts": {
+          "TechCrunch AI": 0,
+          "VentureBeat AI": -1,
+          "The Verge AI": 1,
+          "OpenAI News": 0,
+          "Google DeepMind": 0,
+          "Hugging Face": 0,
+          "Ars Technica": 0,
+          "Habr AI/News": 27,
+          "CNews": 0,
+          "Euronews": 9
+        },
+        "score_filtered": 405,
+        "quality_filtered": 16,
+        "story_dedup": 4,
+        "candidates": 13,
+        "candidate_rate": 0.0324,
+        "score_buckets": {
+          "0–39": 387,
+          "40–49": 33,
+          "50–59": 16,
+          "60–69": 1,
+          "70–79": 1,
+          "80–84": 0,
+          "85–89": 0,
+          "90–100": 0
+        },
+        "audience_buckets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "audience_stage": "post_editorial"
+      },
+      "provider": {
+        "attempts": [
+          "GEMINI",
+          "GEMINI"
+        ],
+        "used": "GEMINI",
+        "failovers": 1,
+        "failures": 0,
+        "blocked": 0,
+        "skipped_no_key": 0,
+        "retries": 0
+      },
+      "provider_state": {
+        "GEMINI": {
+          "blocked": false,
+          "reason": ""
+        },
+        "GROQ": {
+          "blocked": false,
+          "reason": ""
+        },
+        "OPENAI": {
+          "blocked": false,
+          "reason": ""
+        }
+      }
     }
   ],
   "kpi_monitoring_enabled": true,
-  "last_search_ts": 1798878770.31575,
+  "last_search_ts": 1798879241.065188,
   "last_publish_ts": 1798878066.6975853,
   "_provider_key_fingerprints": {
     "GEMINI": "59e3b5a021c25401",
